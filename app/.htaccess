@@ -2,8 +2,9 @@
 <IfModule mod_headers.c>
   Header set X-Robots-Tag "noindex, nofollow"
 </IfModule>
-# データは毎朝変わるので、古いものを持ち続けないようにする
-<FilesMatch "\.json$">
+# データは毎朝変わり、プログラムも直すたびに変わるので、古いものを使い回さない
+# （no-cache＝毎回「変わっていないか」をサーバーに確かめる。変わっていなければ通信はごく少ない）
+<FilesMatch "\.(json|js|css|html)$">
   <IfModule mod_headers.c>
     Header set Cache-Control "no-cache"
   </IfModule>
