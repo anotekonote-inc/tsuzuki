@@ -1,0 +1,20 @@
+name: 一時：間違えて作ったコピーを消す
+on: workflow_dispatch
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          KEY: ${{ secrets.XSERVER_SSH_KEY }}
+        run: |
+          mkdir -p ~/.ssh; printf '%s\n' "$KEY" > ~/.ssh/k; chmod 600 ~/.ssh/k
+          ssh-keyscan -p 10022 sv14838.xserver.jp >> ~/.ssh/known_hosts 2>/dev/null
+          ssh -p 10022 -i ~/.ssh/k xs943201@sv14838.xserver.jp '
+            set -e
+            A=~/anotekonote-inc.com/public_html/app
+            B=~/xs943201.xsrv.jp/public_html/tsuzuki-manga
+            # app フォルダに tsuzuki-manga 以外があれば、何も消さずに止める
+            if [ -d "$A" ] && [ "$(ls -A "$A")" != "tsuzuki-manga" ]; then echo "STOP: app に他のものがあります"; ls -A "$A"; exit 1; fi
+            [ -d "$A" ] && rm -rf "$A" && echo "消しました: $A"
+            [ -d "$B" ] && rm -rf "$B" && echo "消しました: $B"
+            ls -d "$A" "$B" 2>/dev/null || echo "どちらも残っていません"'
