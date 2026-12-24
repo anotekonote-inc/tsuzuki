@@ -16,10 +16,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
-      # エックスサーバーへ送るための設定（リポジトリの Settings → Secrets and variables → Actions に登録）
-      XSERVER_HOST: ${{ secrets.XSERVER_HOST }}
-      XSERVER_USER: ${{ secrets.XSERVER_USER }}
-      XSERVER_PATH: ${{ secrets.XSERVER_PATH }}
+      # エックスサーバーの送り先（秘密ではないので、ここに書いておく）
+      XSERVER_HOST: sv14838.xserver.jp
+      XSERVER_USER: xs943201
+      XSERVER_PATH: /home/xs943201/xs943201.xsrv.jp/public_html/tsuzuki-manga
+      # 秘密鍵だけは Secrets に登録する（Settings → Secrets and variables → Actions → XSERVER_SSH_KEY）
+      HAS_KEY: ${{ secrets.XSERVER_SSH_KEY != '' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -39,7 +41,7 @@ jobs:
           if-no-files-found: ignore
 
       - name: エックスサーバーへ送る
-        if: env.XSERVER_HOST != ''
+        if: env.HAS_KEY == 'true'
         env:
           XSERVER_SSH_KEY: ${{ secrets.XSERVER_SSH_KEY }}
         run: |
@@ -55,5 +57,5 @@ jobs:
           rm -f ~/.ssh/xserver
 
       - name: 送り先が未設定のとき
-        if: env.XSERVER_HOST == ''
-        run: echo "エックスサーバーの設定（Secrets）がまだないので、送らずに終わります。master.json は check-report からダウンロードできます。"
+        if: env.HAS_KEY != 'true'
+        run: echo "秘密鍵（XSERVER_SSH_KEY）がまだ登録されていないので、送らずに終わります。master.json は check-report からダウンロードできます。"

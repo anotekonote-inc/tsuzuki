@@ -25,16 +25,11 @@
 - GitHub の「Actions」タブ →「毎朝の反映」→「Run workflow」
 - 手元で試す：`node scripts/build.mjs`（公開CSVを読む）／`node scripts/build.mjs --from フォルダ`（手元のCSVを読む）
 
-## エックスサーバーへ送るための設定（Secrets）
+## エックスサーバーへ送るための設定
 
-リポジトリの Settings → Secrets and variables → Actions に登録します。登録するまでは、送らずに終わります。
-
-| 名前 | 中身 |
-| --- | --- |
-| `XSERVER_HOST` | SSHの接続先（例：sv14838.xserver.jp） |
-| `XSERVER_USER` | サーバーID |
-| `XSERVER_PATH` | 置き場所のフォルダ（サブドメインの公開フォルダ） |
-| `XSERVER_SSH_KEY` | SSHの秘密鍵（ファイルの中身をそのまま貼る） |
+- 送り先（サーバー・サーバーID・フォルダ）は `.github/workflows/daily.yml` に書いてある。
+  - 試しの置き場：https://xs943201.xsrv.jp/tsuzuki-manga/data/master.json
+- 秘密鍵だけは、リポジトリの Settings → Secrets and variables → Actions に `XSERVER_SSH_KEY` として登録する。登録するまでは、送らずに終わる。
 
 ## 出典の表示
 
