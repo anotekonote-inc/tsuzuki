@@ -36,7 +36,7 @@ try {
     state.titles[id] = t;
     if (mode === 'full' || !old || !old.checked_at || t.changed) todo.push(id);
   };
-  for (const [id, info] of serials) touch(id, info, '連載');
+  for (const [id, info] of serials) touch(id, info, oneshots.has(id) ? '読切' : '連載');
   for (const [id, info] of oneshots) if (!serials.has(id)) touch(id, info, '読切');
   // 一覧から消えた作品は消さずに印を付ける（完結・掲載終了の可能性）
   for (const [id, t] of Object.entries(state.titles)) if (t.last_listed_at !== now) t.unlisted = true; else delete t.unlisted;

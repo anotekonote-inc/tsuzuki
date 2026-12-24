@@ -22,7 +22,7 @@ export async function listSerials(b) {
     const m = href.match(/^\/manga\/(\d+)\/chapter\/(\d+)/);
     if (!m || out.has(m[1])) continue;
     const d = text.match(/(\d{1,2}\/\d{1,2})更新！?/);
-    const title = text.replace(/\s*\d{1,2}\/\d{1,2}更新！?.*$/, '').trim();
+    const title = text.replace(/^毎日無料\s*\d+回\s*/, '').replace(/\s*\d{1,2}\/\d{1,2}更新！?.*$/, '').trim();
     if (!title) continue;
     out.set(m[1], { title, url: BASE + href, list_date: d ? d[1] : '' });
   }
@@ -50,12 +50,21 @@ export async function listOneshots(b) {
 // 作品ページ：話の一覧（全ページ）と、作品の事実
 export async function readTitle(b, url) {
   const page = await b.visit(url);
-  // 表示件数を「100話ずつ」にする（なければ10話ずつのまま全ページをめくる）
+  // 表示件数を、選べるうちいちばん多いもの（最大100話ずつ）にする。選べないときはメニューを閉じて、10話ずつのまま全ページをめくる
   try {
     await page.getByText('10話ずつ', { exact: true }).first().click({ timeout: 5000 });
-    await page.getByText('100話ずつ', { exact: true }).last().click({ timeout: 5000 });
-    await page.waitForTimeout(1500);
-  } catch { /* 話が少ない作品は切り替えがない */ }
+    await page.waitForTimeout(300);
+    const opts = await page.evaluate(() => [...new Set([...document.querySelectorAll('button,li,a,span')].map(e => e.innerText.trim()).filter(t => /^\d+話ずつ$/.test(t)))]);
+    const best = opts.map(t => Number(t.match(/\d+/)[0])).sort((a, b) => b - a)[0];
+    if (best && best > 10) {
+      await page.getByText(`${best}話ずつ`, { exact: true }).last().click({ timeout: 5000 });
+      await page.waitForTimeout(1500);
+    } else await page.keyboard.press('Escape');
+  } catch { await page.keyboard.press('Escape').catch(() => {}); }
+  // 開いたままのメニューの「透明な覆い」があれば閉じる
+  if (await page.locator('div.fixed.left-0.top-0.h-screen.w-screen').count()) {
+    await page.locator('div.fixed.left-0.top-0.h-screen.w-screen').first().click({ force: true }).catch(() => {});
+  }
 
   const readItems = () => page.evaluate(() => {
     const items = [...document.querySelectorAll('div.cursor-pointer.block')].filter(d => d.querySelector('p.text-primary'));
@@ -73,7 +82,7 @@ export async function readTitle(b, url) {
   const facts = await page.evaluate(() => {
     const t = document.body.innerText;
     const total = Number((t.match(/全([\d,]+)話/) || [])[1]?.replace(/,/g, '')) || null;
-    const schedule = (t.match(/\n(毎週[月火水木金土日]曜|隔週[月火水木金土日]曜|毎月\d+日|月\d回[^\n]*|不定期[^\n]*)\n/) || [])[1] || '';
+    const schedule = (t.match(/\n((?:毎週|隔週|毎月|月\d回|不定期|第\d[・、]第\d|完結)[^\n]{0,20})\n/) || [])[1] || '';
     const next = (t.match(/次回は(\d{1,2})月(\d{1,2})日に更新/) || []).slice(1).map(Number);
     const finished = /完結/.test((t.match(/お気に入り[\s\S]{0,0}/) || [''])[0]) || /\n完結\n/.test(t);
     return { total, schedule, next_update: next.length ? next : null, finished };
