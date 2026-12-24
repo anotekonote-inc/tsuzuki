@@ -22,7 +22,7 @@ export async function listSerials(b) {
     const m = href.match(/^\/manga\/(\d+)\/chapter\/(\d+)/);
     if (!m || out.has(m[1])) continue;
     const d = text.match(/(\d{1,2}\/\d{1,2})更新！?/);
-    const title = text.replace(/^毎日無料\s*\d+回\s*/, '').replace(/\s*\d{1,2}\/\d{1,2}更新！?.*$/, '').trim();
+    const title = text.replace(/^毎日無料\s*\d+(?:回|話)\s*/, '').replace(/\s*\d{1,2}\/\d{1,2}更新！?.*$/, '').trim();
     if (!title) continue;
     out.set(m[1], { title, url: BASE + href, list_date: d ? d[1] : '' });
   }
