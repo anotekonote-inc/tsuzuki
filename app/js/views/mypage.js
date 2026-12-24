@@ -2,11 +2,11 @@
 // ・MY BEST（殿堂入り）はやめて、コレクション（インスタのコレクションのようなまとまり）にした
 // ・☆（お気に入り）は、マイページの「読んだ」の書影にだけ出す（まだ読んでいない作品には付けない）
 import { app } from '../state.js';
-import { h, icon, coverTile, sectionHead, openSheet, confirmSheet, toast, errorToast, onLongPress } from '../ui.js';
+import { h, icon, coverTile, sectionHead, openSheet, confirmSheet, toast, errorToast, onLongPress, isPointerFine } from '../ui.js';
 import {
   user, saveSettings, collections, collectionOf, toggleInCollection, setCollectionItems, addCollection, renameCollection, deleteCollection,
 } from '../store.js';
-import { workLink, coverOf, favStar, spineOf, shelfViewSwitch } from './common.js';
+import { workLink, coverOf, colorOf, favStar, spineOf, shelfViewSwitch } from './common.js';
 import { renderList } from './list.js';
 
 const view = { col: 'fav', sorting: false };
@@ -51,7 +51,7 @@ function collage(ids) {
   if (!ids.length) return h('p', { class: 'sum-empty' }, 'まだありません。「読んだ」にすると、ここに表紙が集まります。');
   return h('div', { class: 'collage', 'aria-hidden': 'true' }, ids.slice(0, 8).map((id, i) => {
     const w = app.ix.works.get(id);
-    return h('div', { class: 'collage-item', style: `left:${SPOT[i][0]}%;top:${SPOT[i][1]}px;--tilt:${TILT[i]}deg;--i:${i}` }, coverTile(w.title, { small: true, src: coverOf(id) }));
+    return h('div', { class: 'collage-item', style: `left:${SPOT[i][0]}%;top:${SPOT[i][1]}px;--tilt:${TILT[i]}deg;--i:${i}` }, coverTile(w.title, { small: true, src: coverOf(id), color: colorOf(id) }));
   }));
 }
 function summarySection() {
@@ -118,7 +118,7 @@ function openRename(c) {
 function sortGrid(c, works) {
   let order = works.map(w => `work:${w.work_id}`);
   const grid = h('ul', { class: 'tile-grid col-sort is-sorting' }, works.map(w => h('li', { class: 'tile-wrap', 'data-id': `work:${w.work_id}` },
-    h('div', { class: 'tile' }, coverTile(w.title, { src: coverOf(w.work_id) }), h('span', { class: 'tile-title' }, w.title)))));
+    h('div', { class: 'tile' }, coverTile(w.title, { src: coverOf(w.work_id), color: colorOf(w.work_id) }), h('span', { class: 'tile-title' }, w.title)))));
   let dragging = null;
   grid.addEventListener('pointerdown', (e) => {
     const li = e.target.closest('li'); if (!li) return;
@@ -140,11 +140,12 @@ function sortGrid(c, works) {
     try { await setCollectionItems(c.id, [...order, ...rest]); view.sorting = false; toast('並べ替えました'); app.render(); } catch (e) { errorToast(e); }
   };
   return h('div', { class: 'stack' },
-    h('div', { class: 'row-between' }, h('p', { class: 'note' }, '指で動かして並べ替えます。'), h('button', { class: 'btn btn-final btn-s', onclick: done }, '完了')),
+    h('div', { class: 'row-between' }, h('p', { class: 'note' }, isPointerFine() ? 'マウスで書影をつかんで動かし、並べ替えます。' : '指で動かして並べ替えます。'), h('button', { class: 'btn btn-final btn-s', onclick: done }, '完了')),
     grid);
 }
 
 function collectionSection() {
+  const pc = isPointerFine();
   const cols = collections();
   if (!cols.some(c => c.id === view.col)) view.col = 'fav';
   const c = collectionOf(view.col);
@@ -163,25 +164,27 @@ function collectionSection() {
     }));
   } else if (works.length) {
     body = h('ul', { class: 'shelf' }, works.map(w => {
-      const link = workLink(w.work_id, h('div', { class: 'tile' }, coverTile(w.title, { src: coverOf(w.work_id) }), h('span', { class: 'tile-title' }, w.title)));
+      const link = workLink(w.work_id, h('div', { class: 'tile' }, coverTile(w.title, { src: coverOf(w.work_id), color: colorOf(w.work_id) }), h('span', { class: 'tile-title' }, w.title)));
       onLongPress(link, () => { view.sorting = true; app.render(); });
       return h('li', { class: 'tile-wrap shelf-item' }, favStar(`work:${w.work_id}`, w.title), link);
     }));
   } else {
-    body = h('p', { class: 'note' }, c.id === 'fav' ? '下の「読んだ」の書影にある ☆ を押すと、ここに入ります。' : 'まだ作品が入っていません。☆を長押しすると、このコレクションを選べます。');
+    body = h('p', { class: 'note' }, c.id === 'fav' ? '下の「読んだ」の書影にある ☆ を押すと、ここに入ります。' : (pc ? 'まだ作品が入っていません。☆の横の「▾」で、このコレクションを選べます。' : 'まだ作品が入っていません。☆を長押しすると、このコレクションを選べます。'));
   }
   return h('section', { class: 'section stack' },
     sectionHead('FAVORITE', 'お気に入り・コレクション'),
     h('div', { class: 'chips' }, cols.map(chip), h('button', { class: 'chip chip-add', onclick: openNewCollection }, '＋ 新しく作る')),
     body,
-    view.sorting || c.id === 'fav' ? null : h('div', { class: 'choice-row' },
-      h('button', { class: 'btn btn-s', onclick: () => openRename(c) }, '名前を変える'),
-      h('button', { class: 'btn btn-s btn-danger-outline', onclick: async () => {
+    view.sorting || (c.id === 'fav' && !(pc && works.length > 1)) ? null : h('div', { class: 'choice-row' },
+      // パソコンでは、長押しの代わりに「並べ替え」ボタン
+      pc && works.length > 1 ? h('button', { class: 'btn btn-s', onclick: () => { view.sorting = true; app.render(); } }, '並べ替え') : null,
+      c.id === 'fav' ? null : h('button', { class: 'btn btn-s', onclick: () => openRename(c) }, '名前を変える'),
+      c.id === 'fav' ? null : h('button', { class: 'btn btn-s btn-danger-outline', onclick: async () => {
         const ok = await confirmSheet({ title: 'コレクションを消す', message: `「${c.name}」を消します。入っていた作品は、お気に入りには残ります。`, okLabel: '消す', danger: true });
         if (!ok) return;
         try { await deleteCollection(c.id); view.col = 'fav'; toast('コレクションを消しました'); app.render(); } catch (e) { errorToast(e); }
       } }, '消す')),
-    !view.sorting && works.length ? h('p', { class: 'note' }, '☆を押すとお気に入り、長押しでコレクションに分けられます。書影を長押しすると並べ替え。') : null);
+    !view.sorting && works.length ? h('p', { class: 'note' }, pc ? '☆を押すとお気に入り、横の「▾」でコレクションに分けられます。' : '☆を押すとお気に入り、長押しでコレクションに分けられます。書影を長押しすると並べ替え。') : null);
 }
 
 export function renderMypage(root) {

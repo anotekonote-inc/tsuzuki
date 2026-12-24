@@ -607,3 +607,17 @@ body.is-collect-dragging { user-select: none; -webkit-user-select: none; }
 /* パソコン：スワイプ・長押しの代わりの「興味なし」「元に戻す」ボタン（2026-12-24） */
 .item-actions .btn-hide { margin-left: auto; }
 .news-actions .btn-hide { grid-column: 1 / -1; }
+/* 管理表の「書影の色」で塗った無地タイル：文字色は色の明るさで黒か白 */
+.cover.has-color .cover-title { color: var(--cover-ink); }
+/* パソコン：☆の横の「▾」（コレクションを選ぶ） */
+.fav-pair { display: inline-flex; align-items: center; flex: none; }
+.fav-more { min-width: 20px; min-height: 32px; border: 0; background: transparent; color: var(--sub); font-size: 11px; cursor: pointer; border-radius: var(--r); padding: 0 2px; }
+.fav-more:hover, .fav-more:focus-visible { color: var(--text); background: var(--tile); }
+.tile-wrap > .fav-pair { position: absolute; top: 2px; right: 2px; z-index: 1; background: var(--bg); border-radius: var(--r); }
+.tile-wrap > .fav-pair .fav { min-width: 32px; min-height: 32px; }
+.detail-hero > .fav-pair { align-self: flex-start; margin-left: auto; }
+.item-head .fav-pair { margin-top: -6px; margin-right: -6px; }
+/* パソコン：話の行の「ここまで既読」（マウスを乗せたときだけ見える） */
+.chapter-list.with-upto .chapter-row { grid-template-columns: auto 6.5em 1fr auto; }
+.chapter-row .btn-upto { visibility: hidden; }
+.chapter-row:hover .btn-upto, .chapter-row .btn-upto:focus-visible { visibility: visible; }

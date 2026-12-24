@@ -3,7 +3,7 @@ import { app, LABEL } from '../state.js';
 import { h, coverTile, swipeRow, toast, errorToast, isPointerFine } from '../ui.js';
 import { user, isHidden, setHidden, setStatus, restoreWork, saveSettings } from '../store.js';
 import { statusButtons } from '../flows.js';
-import { workLink, coverOf } from './common.js';
+import { workLink, coverOf, colorOf } from './common.js';
 
 // スワイプで「気になる」（きっかけの入力は出さず、「元に戻す」を出す）
 async function swipeKeep(id) {
@@ -32,7 +32,7 @@ export function itemRow(w, { meta = [], extra = [], swipe = 'both' } = {}) {
     : hidden ? h('button', { class: 'btn btn-s btn-hide', onclick: () => swipeHide(w.work_id, false) }, '元に戻す')
     : swipe === 'both' ? h('button', { class: 'btn btn-s btn-hide', onclick: () => swipeHide(w.work_id, true) }, '興味なし') : null;
   const content = h('div', { class: 'item' + (hidden ? ' is-hidden' : '') },
-    workLink(w.work_id, coverTile(w.title, { small: true, src: coverOf(w.work_id) }), 'item-cover'),
+    workLink(w.work_id, coverTile(w.title, { small: true, src: coverOf(w.work_id), color: colorOf(w.work_id) }), 'item-cover'),
     h('div', { class: 'item-main' },
       h('div', { class: 'item-head' },
         workLink(w.work_id, h('span', { class: 'result-title' }, w.title), 'result-title-link')),

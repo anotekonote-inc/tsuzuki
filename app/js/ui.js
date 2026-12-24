@@ -121,8 +121,14 @@ export function confirmSheet({ title, message, okLabel, danger = false, twice = 
 }
 
 // 表紙。src（画像）があれば画像、なければ・読み込めなければ作品名入りの無地タイル
-export function coverTile(title, { small = false, src = null } = {}) {
+// color（#RRGGBB）があれば、無地タイルをその色で塗り、文字は読みやすい黒か白にする（管理表の「書影の色」）
+export function inkOn(hex) {
+  const n = parseInt(hex.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255;
+  return (0.299 * r + 0.587 * g + 0.114 * b) > 150 ? '#000' : '#fff';
+}
+export function coverTile(title, { small = false, src = null, color = null } = {}) {
   const tile = h('div', { class: small ? 'cover cover-small' : 'cover' }, h('span', { class: 'cover-title' }, title));
+  if (color && /^#[0-9A-Fa-f]{6}$/.test(color)) { tile.style.background = color; tile.style.setProperty('--cover-ink', inkOn(color)); tile.classList.add('has-color'); }
   if (src) {
     const img = h('img', { class: 'cover-img', src, alt: '', loading: 'lazy', decoding: 'async' });
     img.addEventListener('error', () => { img.remove(); tile.classList.remove('has-img'); });

@@ -32,6 +32,7 @@ const SPEC = {
       format: ['enum', true, ['単行本', 'Web連載']], volumes_complete: ['bool', false],
       latest_chapter: ['int', false], authors: ['text', false], publisher: ['text', false],
       magazine: ['text', false], check_status: ['enum', true, CHECK], source_url: ['url', false],
+      cover_color: ['color', false],
     },
   },
   volumes: {
@@ -172,7 +173,8 @@ function checkAll() {
     const w = v.work_id && W.get(v.work_id);
     if (v.work_id && !w) err('volumes', v._row, 'work_id', `作品ID「${v.work_id}」が works にありません`);
     else if (w && w.format === 'Web連載') warn('volumes', v._row, 'work_id', `作品「${w.title}」はWeb連載（巻なし）ですが、巻が登録されています`);
-    if (v.release_date && v.release_month && v.release_date.slice(0, 7) !== v.release_month) warn('volumes', v._row, 'release_month', `発売日（${v.release_date}）と発売年月（${v.release_month}）が合いません`);
+    // 発売年月（NDL）は奥付の月なので、月末に出る本は翌月になる。同じ月か翌月なら正しいとみなす
+    if (v.release_date && v.release_month && !monthOk_(v.release_date, v.release_month)) warn('volumes', v._row, 'release_month', `発売日（${v.release_date}）と発売年月（${v.release_month}）が2か月以上ずれています`);
     if (v.volume_id && v.work_id && v.volume_id.indexOf(v.work_id + '-') !== 0) warn('volumes', v._row, 'volume_id', `巻IDが作品ID「${v.work_id}」で始まっていません`);
   }
   for (const c of T.chapters) {
@@ -320,6 +322,10 @@ function parse_(type, raw, disp, allowed) {
     }
     case 'url':
       return /^https?:\/\/\S+$/.test(disp) ? { value: disp } : { error: `URLは https:// から書いてください（${disp}）` };
+    case 'color': {
+      const c = disp.replace(/^#/, '');
+      return /^[0-9a-fA-F]{6}$/.test(c) ? { value: '#' + c.toUpperCase() } : { error: `書影の色は #1A2B3C のように、#と6けたの英数字で入れてください（${disp}）` };
+    }
     case 'month':
       if (raw instanceof Date) return { value: Utilities.formatDate(raw, 'Asia/Tokyo', 'yyyy-MM'), warn: `発売年月が日付に変わっています。2026-02 の形の文字にしてください` };
       return /^\d{4}-(0[1-9]|1[0-2])$/.test(disp) ? { value: disp } : { error: `発売年月は 2026-02 の形で入れてください（${disp}）` };
@@ -327,4 +333,11 @@ function parse_(type, raw, disp, allowed) {
       return /^\d{4}-(winter|spring|summer|autumn)$/.test(disp) ? { value: disp } : { error: `放送クールは 2026-autumn の形で入れてください（${disp}）` };
   }
   return { value: disp };
+}
+
+// 発売日（YYYY-MM-DD）と発売年月（YYYY-MM）が、同じ月か翌月か
+function monthOk_(date, month) {
+  const y = Number(date.slice(0, 4)), m = Number(date.slice(5, 7));
+  const next = m === 12 ? `${y + 1}-01` : `${y}-${String(m + 1).padStart(2, '0')}`;
+  return month === date.slice(0, 7) || month === next;
 }

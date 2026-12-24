@@ -43,7 +43,7 @@ async function hide(id) {
 // 横スクロールの1枚
 function card(e) {
   const w = app.ix.works.get(e.id);
-  const cover = workLink(e.id, coverTile(w.title, { src: w.cover }), 'news-cover');
+  const cover = workLink(e.id, coverTile(w.title, { src: w.cover, color: w.cover_color }), 'news-cover');
   const pc = isPointerFine();
   if (!pc) onLongPress(cover, () => hide(e.id));
   const li = h('li', { class: 'news-card' + (user.works.has(e.id) ? ' is-recorded' : '') },

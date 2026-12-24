@@ -138,6 +138,7 @@ export function renderSettings(root) {
         h('dt', {}, 'アプリ'), h('dd', {}, h('span', { class: 'num' }, `v${APP_VERSION}`)),
         h('dt', {}, '作品データ'), h('dd', {}, `${app.ix.works.size}作品（作成：${(app.master.generated_at || '').slice(0, 10) || '不明'}）`),
         h('dt', {}, '保存場所'), h('dd', {}, syncState.user ? 'このブラウザのIndexedDB／クラウド（Firebase・東京）' : 'このブラウザのIndexedDB'),
+        h('dt', {}, 'データの出典'), h('dd', {}, h('a', { href: 'https://ndlsearch.ndl.go.jp/', target: '_blank', rel: 'noopener' }, 'NDLサーチ'), 'のAPIを使っています（巻のISBN・発売年月）'),
         h('dt', {}, 'フォント'), h('dd', {}, 'Zen Maru Gothic、Montserrat（SIL Open Font License 1.1／Google Fonts）')),
       h('p', { class: 'note' }, '作品データの対応表には、確認中の仮データが含まれます。')));
 }

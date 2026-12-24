@@ -3,8 +3,8 @@ import { app, go } from '../state.js';
 import { h, coverTile, errorToast, icon, markSwiped } from '../ui.js';
 import { user, saveSettings } from '../store.js';
 import { acquisitionText } from '../flows.js';
-import { hero, readStatusText, hasAnime, workLink, newSince, favStar, coverOf, publisherOf, spineOf, openCollectionPicker } from './common.js';
-import { onLongPress } from '../ui.js';
+import { hero, readStatusText, hasAnime, workLink, newSince, favStar, coverOf, colorOf, publisherOf, spineOf, openCollectionPicker } from './common.js';
+import { onLongPress, isPointerFine } from '../ui.js';
 
 // 絞り込みの状態（タブごと。保存はしない）
 const filters = { KEEP: newFilter(), CHECK: newFilter() };
@@ -77,7 +77,7 @@ export function renderList(root, status, { embedded = false, paged = false, star
     const kind = m.is_oneshot ? '読切' : m.is_candidate ? '新着候補' : '';
     const meta = [publisherOf(w.work_id).replace(/^【テスト】/, ''), rs].filter(Boolean).join('・');
     const link = workLink(w.work_id, h('div', { class: 'tile' },
-      coverTile(m.title, { src: coverOf(w.work_id) }),
+      coverTile(m.title, { src: coverOf(w.work_id), color: colorOf(w.work_id) }),
       h('span', { class: 'tile-title' }, m.title),
       meta ? h('span', { class: 'tile-sub' }, meta) : null,
       (kind || hasAnime(w.work_id) || n.vols || n.chs) ? h('span', { class: 'tile-meta' },
@@ -95,7 +95,7 @@ export function renderList(root, status, { embedded = false, paged = false, star
     return h('li', {}, link);
   };
   const spineMode = star && user.settings.shelf_view === 'spine';
-  const grid = spineMode ? h('div', { class: 'stack-s' }, h('ul', { class: 'spine-shelf' }, matched.map(spineItem)), h('p', { class: 'note' }, '背表紙を押すと作品、長押しでコレクションに入れられます。★の印はお気に入り。'))
+  const grid = spineMode ? h('div', { class: 'stack-s' }, h('ul', { class: 'spine-shelf' }, matched.map(spineItem)), h('p', { class: 'note' }, (isPointerFine() ? '背表紙を押すと作品が開きます。★の印はお気に入り。' : '背表紙を押すと作品、長押しでコレクションに入れられます。★の印はお気に入り。')))
     : paged ? pager(matched, tile, status) : h('ul', { class: 'tile-grid' }, matched.map(tile));
 
   let body;

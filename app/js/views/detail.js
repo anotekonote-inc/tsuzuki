@@ -1,6 +1,6 @@
 // S-04 作品詳細：状態、きっかけ、入手方法、アニメから原作を読む、巻一覧／話一覧
 import { app, LABEL } from '../state.js';
-import { h, coverTile, sectionHead, toast, errorToast, confirmSheet, openSheet, bindLongPress, helpToggle, icon } from '../ui.js';
+import { h, coverTile, sectionHead, toast, errorToast, confirmSheet, openSheet, bindLongPress, helpToggle, icon, isPointerFine } from '../ui.js';
 import { user, setSeasonWatched, deleteWorkRecord, markWorkSeen } from '../store.js';
 import {
   statusButtons, changeStatus, openRecommendationSheet, openAcquisitionSheet, acquisitionText, effectiveVolumeAcq, markVolumes, markChapters,
@@ -9,7 +9,7 @@ import {
   animeForChapter, animeForVolume, chaptersForEpisode, continuationFor, seasonFullyConfirmed,
   placeOriginals, volumeLabel,
 } from '../lib/mapping.js';
-import { hero, readStats, readStatusText, backButton, newSince, autoMark, authorLinks, coverOf } from './common.js';
+import { hero, readStats, readStatusText, backButton, newSince, autoMark, authorLinks, coverOf, colorOf } from './common.js';
 
 // 作品ごとに「どの話を選んでいるか」（調べるための操作。保存しない＝視聴記録にしない）
 const picked = new Map();
@@ -152,7 +152,7 @@ function volumeRow(work, v) {
   const chapters = app.ix.chaptersByVolume.get(v.volume_id) || [];
   return h('li', { class: 'vol' },
     h('div', { class: 'vol-main' },
-      coverTile(volumeLabel(v), { small: true, src: v.cover }),
+      coverTile(volumeLabel(v), { small: true, src: v.cover, color: colorOf(v.work_id) }),
       h('div', { class: 'vol-info stack-xs' },
         h('button', { class: 'vol-title', 'aria-expanded': String(open), onclick: () => { open ? openVolumes.delete(v.volume_id) : openVolumes.add(v.volume_id); app.render(); } },
           h('span', { class: 'heading' }, volumeLabel(v)), icon('chevron', 16)),
@@ -170,22 +170,26 @@ function volumeRow(work, v) {
 // readWorkId を渡すと、話ごとの「読んだ？」を付ける（Web連載。長押しで「この話まで既読」）
 function chapterList(chapters, emptyText, readWorkId = null) {
   if (!chapters.length) return h('p', { class: 'note' }, emptyText);
-  return h('ul', { class: 'chapter-list' + (readWorkId ? ' with-read' : '') }, chapters.map((c, idx) => {
+  const pc = !!readWorkId && isPointerFine();
+  return h('ul', { class: 'chapter-list' + (readWorkId ? ' with-read' : '') + (pc ? ' with-upto' : '') }, chapters.map((c, idx) => {
     const refs = animeForChapter(app.ix, c.chapter_id);
-    let check = null;
+    let check = null, upto = null;
     if (readWorkId) {
       const isRead = !!user.chapters.get(c.chapter_id)?.is_read;
       check = h('button', { class: 'read-check read-check-s' + (isRead ? ' is-on' : ''), 'aria-pressed': String(isRead), 'aria-label': `${c.label}を${isRead ? '未読に戻す' : '既読にする'}（長押しで「この話まで既読」）` },
         h('span', { class: 'read-text' }, isRead ? '✓ 既読' : '読んだ？'));
-      bindLongPress(check, async () => {
+      const uptoHere = async () => {
         const ok = await confirmSheet({ title: 'この話まで既読', message: `最初の話から${c.label}まで（${idx + 1}話）を既読にします。`, okLabel: '既読にする' });
         if (ok) await markChapters(readWorkId, chapters.slice(0, idx + 1).map(x => x.chapter_id), true);
-      }, () => markChapters(readWorkId, [c.chapter_id], !isRead));
+      };
+      bindLongPress(check, uptoHere, () => markChapters(readWorkId, [c.chapter_id], !isRead));
+      // パソコンでは、行にマウスを乗せると「ここまで既読」のボタンが出る
+      if (pc) upto = h('button', { class: 'btn btn-s btn-upto', onclick: uptoHere }, 'ここまで既読');
     }
     return h('li', { class: 'chapter-row' },
       check,
       h('span', { class: 'body' }, c.label, c.origin === '自動取得' ? autoMark() : null),
-      h('span', { class: refs.length ? 'note' : 'note muted' }, refs.length ? refs.map(animeRefText).join('／') : '—'));
+      h('span', { class: refs.length ? 'note' : 'note muted' }, refs.length ? refs.map(animeRefText).join('／') : '—'), upto);
   }));
 }
 
@@ -244,7 +248,7 @@ export function renderDetail(root, workId) {
     const chapters = app.ix.chaptersByWork.get(workId) || [];
     sections.push(h('section', { class: 'section stack' },
       sectionHead('CHAPTERS', '話一覧（Web連載）'),
-      h('p', { class: 'note' }, `登録済み：${chapters.length}話${work.latest_chapter != null ? `（最新は第${work.latest_chapter}話）` : ''}。既読 ${chapters.filter(c => user.chapters.get(c.chapter_id)?.is_read).length}話。「読んだ？」の長押しで、その話まで まとめて既読にできます。`),
+      h('p', { class: 'note' }, `登録済み：${chapters.length}話${work.latest_chapter != null ? `（最新は第${work.latest_chapter}話）` : ''}。既読 ${chapters.filter(c => user.chapters.get(c.chapter_id)?.is_read).length}話。${isPointerFine() ? '行にマウスを乗せて出る「ここまで既読」' : '「読んだ？」の長押し'}で、その話まで まとめて既読にできます。`),
       chapterList(chapters, '話はまだ登録されていません。', workId),
       h('p', { class: 'note' }, '「—」は対応するアニメが登録されていない話です。アニメ化されていないとは限りません（未確認の場合があります）。')));
   } else {
@@ -260,7 +264,7 @@ export function renderDetail(root, workId) {
       sectionHead('VOLUMES', '巻一覧'),
       volumes.length ? h('p', { class: 'note' }, `既読 ${st.read}/${st.total}巻${st.complete ? '' : '（登録済みの巻のみ。刊行済みの巻がすべて登録されているとは限りません）'}`) : h('p', { class: 'note' }, '巻はまだ登録されていません。'),
       volumes.length ? h('ul', { class: 'vol-list' }, items) : null,
-      volumes.length ? h('p', { class: 'note' }, '巻名を押すと収録話が開きます。既読ボタンの長押し、または「一括既読」で「この巻まで既読」にできます。アニメの対応欄が空の話は、未確認の場合があります。') : null));
+      volumes.length ? h('p', { class: 'note' }, `巻名を押すと収録話が開きます。${isPointerFine() ? '' : '既読ボタンの長押し、または'}「一括既読」で「この巻まで既読」にできます。アニメの対応欄が空の話は、未確認の場合があります。`) : null));
   }
 
   // 削除
@@ -282,7 +286,7 @@ export function renderDetail(root, workId) {
     fresh.vols || fresh.chs ? h('div', { class: 'box box-point' }, h('p', { class: 'body strong' }, `${[fresh.vols ? `まだ読んでいない新刊が${fresh.vols}冊` : '', fresh.chs ? `前回見たあとに最新話が${fresh.chs}話` : ''].filter(Boolean).join('・')}あります`)) : null,
     readPlaces(work));
   root.append(backButton(),
-    h('div', { class: 'detail-hero' }, coverTile(work.title, { src: coverOf(workId) }), hero(work.title, work.format === 'Web連載' ? 'Web連載（巻なし）' : '単行本')),
+    h('div', { class: 'detail-hero' }, coverTile(work.title, { src: coverOf(workId), color: colorOf(workId) }), hero(work.title, work.format === 'Web連載' ? 'Web連載（巻なし）' : '単行本')),
     ...(authorLinks(work.authors || work.author) ? [h('p', { class: 'section-s body' }, authorLinks(work.authors || work.author))] : []),
     ...(info.childElementCount ? [info] : []),
     ...sections);
@@ -294,7 +298,7 @@ export function renderDetail(root, workId) {
 function renderOneshotDetail(root, work, uw) {
   const site = work.site_id ? app.ix.sites.get(work.site_id) : null;
   root.append(backButton(),
-    h('div', { class: 'detail-hero' }, coverTile(work.title, { src: work.cover }), hero(work.title, '読切')),
+    h('div', { class: 'detail-hero' }, coverTile(work.title, { src: work.cover, color: work.cover_color }), hero(work.title, '読切')),
     h('div', { class: 'section stack-s' },
       authorLinks(work.author) ? h('p', { class: 'body' }, authorLinks(work.author)) : null,
       h('p', { class: 'note' }, `${(work.published_at || '').replaceAll('-', '/')} 公開・${site ? site.name : ''}`),

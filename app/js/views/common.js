@@ -1,6 +1,6 @@
 // 複数の画面で使う集計と表示部品。
 import { app, go, LABEL } from '../state.js';
-import { h, icon, toast, errorToast, toastOnce, bindLongPress, openSheet, fxMark, fxRecent } from '../ui.js';
+import { h, icon, toast, errorToast, toastOnce, bindLongPress, openSheet, fxMark, fxRecent, isPointerFine } from '../ui.js';
 import { user, saveSettings, isFavorite, toggleFavorite, collections, collectionOf, toggleInCollection, addCollection, setCollections } from '../store.js';
 
 // 既読巻数／登録済み巻数（要件4）
@@ -69,7 +69,7 @@ export function favStar(key, label = '') {
     try {
       const now = await toggleFavorite(key);
       if (now) fxMark(`fav:${key}`);
-      if (now) toastOnce('fav-on', 'お気に入りにしました。☆を長押しすると、コレクションにも分けられます');
+      if (now) toastOnce('fav-on', isPointerFine() ? 'お気に入りにしました。☆の横の「▾」で、コレクションにも分けられます' : 'お気に入りにしました。☆を長押しすると、コレクションにも分けられます');
       else if (before.some(c => c.id !== 'fav' && c.items.includes(key))) {
         toast('お気に入りから外しました（コレクションからも外れました）', 'info', { label: '元に戻す', onclick: async () => { await setCollections(before); app.render(); } });
       } else toastOnce('fav-off', 'お気に入りから外しました');
@@ -78,7 +78,11 @@ export function favStar(key, label = '') {
   });
   // リンクの上に重なっているので、押してもリンクを開かない
   btn.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); });
-  return btn;
+  if (!isPointerFine()) return btn;
+  // パソコンでは、長押しの代わりに ☆ の横の「▾」でコレクションを選ぶ
+  const more = h('button', { class: 'fav-more', 'aria-label': `${label}を入れるコレクションを選ぶ`, title: 'コレクションを選ぶ' }, '▾');
+  more.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); openCollectionPicker(key, label); });
+  return h('span', { class: 'fav-pair' }, btn, more);
 }
 
 // コレクションを選ぶ（押すたびに入れる／外す）。お気に入りは必ず入る
@@ -124,6 +128,9 @@ export function coverOf(workId) {
   return app.ix.works.get(workId)?.cover || null;
 }
 
+// 管理表の「書影の色」（なければ null）
+export const colorOf = (workId) => app.ix.works.get(workId)?.cover_color || null;
+
 // 出版社（作品に無ければ、載っているサイトの運営元）。【テスト】の印は表示で外す
 export function publisherOf(workId) {
   const w = app.ix.works.get(workId);
@@ -168,8 +175,10 @@ export function spineOf(workId) {
   const drawn = h('div', { class: 'spine-drawn', style: `width:${34 + (n % 4) * 4}px` },
     h('span', { class: 'spine-title' }, (w?.title || '').replace(/^【テスト】/, '')),
     h('span', { class: 'spine-author' }, (Array.isArray(w?.authors) ? w.authors[0]?.name : w?.author) || ''));
-  paintSpine(drawn, spineColor.get(workId) || PALETTE[n % PALETTE.length]);
-  sampleColor(workId, coverOf(workId), drawn);
+  // 色は、管理表の「書影の色」→表紙から取った色→仮の色、の順に使う
+  const set = w?.cover_color && /^#[0-9A-Fa-f]{6}$/.test(w.cover_color) ? (() => { const v = parseInt(w.cover_color.slice(1), 16); return [v >> 16, (v >> 8) & 255, v & 255]; })() : null;
+  paintSpine(drawn, set || spineColor.get(workId) || PALETTE[n % PALETTE.length]);
+  if (!set) sampleColor(workId, coverOf(workId), drawn);
   const box = h('div', { class: 'spine' + (isFavorite(`work:${workId}`) ? ' is-fav' : '') });
   if (isbn) {
     const img = h('img', { class: 'spine-img', src: OPENCOVER(isbn), alt: '', loading: 'lazy', decoding: 'async' });
