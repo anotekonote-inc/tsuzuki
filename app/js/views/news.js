@@ -9,7 +9,8 @@ import { hero, authorLinks, workLink, colorOf } from './common.js';
 import { itemRow, readLink } from './rows.js';
 import { statusButtons } from '../flows.js';
 
-const TODAY = '2026-12-23'; // 試作：作品データの「今日」
+// 日本時間の今日（2026-12-25 の形）。開いたときの時刻で決まる
+const TODAY = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
 const DAYS = 7;
 const WEEK_EN = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
 const WEEK_JA = ['日', '月', '火', '水', '木', '金', '土'];
