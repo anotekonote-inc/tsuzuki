@@ -161,6 +161,9 @@ export function bindLongPress(el, onLong, onTap) {
   el.addEventListener('click', (e) => { if (long) { e.preventDefault(); long = false; return; } onTap(e); });
 }
 
+// パソコン（マウスで操作する画面）か。スワイプ・長押しの代わりにボタンを出すのに使う
+export const isPointerFine = () => !!(window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches);
+
 // ---- スワイプできる行 ----
 // left / right：{ label, onDone }。左にスワイプすると右側から left.label が、右にスワイプすると左側から right.label が見える。
 // 行の幅の35%以上動かして指を離したときだけ決まる（それより手前で離すと元に戻る）。

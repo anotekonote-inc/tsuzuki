@@ -1,6 +1,6 @@
 // 作品・新連載の候補・読切の「1行」。どの画面でも星の位置・表紙の大きさ・ボタン・スワイプをそろえる。
 import { app, LABEL } from '../state.js';
-import { h, coverTile, swipeRow, toast, errorToast } from '../ui.js';
+import { h, coverTile, swipeRow, toast, errorToast, isPointerFine } from '../ui.js';
 import { user, isHidden, setHidden, setStatus, restoreWork, saveSettings } from '../store.js';
 import { statusButtons } from '../flows.js';
 import { workLink, coverOf } from './common.js';
@@ -26,15 +26,20 @@ async function swipeHide(id, v) {
 // swipe：'both'（左＝興味なし・右＝気になる）、'keep'（右＝気になるだけ）、'none'
 export function itemRow(w, { meta = [], extra = [], swipe = 'both' } = {}) {
   const hidden = isHidden(w.work_id);
+  // パソコンでは、スワイプの代わりに「興味なし」「元に戻す」のボタンを並びの右端に出す
+  const pc = isPointerFine() && swipe !== 'none';
+  const hideBtn = !pc ? null
+    : hidden ? h('button', { class: 'btn btn-s btn-hide', onclick: () => swipeHide(w.work_id, false) }, '元に戻す')
+    : swipe === 'both' ? h('button', { class: 'btn btn-s btn-hide', onclick: () => swipeHide(w.work_id, true) }, '興味なし') : null;
   const content = h('div', { class: 'item' + (hidden ? ' is-hidden' : '') },
     workLink(w.work_id, coverTile(w.title, { small: true, src: coverOf(w.work_id) }), 'item-cover'),
     h('div', { class: 'item-main' },
       h('div', { class: 'item-head' },
         workLink(w.work_id, h('span', { class: 'result-title' }, w.title), 'result-title-link')),
       meta.filter(Boolean).map(m => h('p', { class: 'note' }, m)),
-      hidden ? h('p', { class: 'note strong' }, '興味なしにしています（右にスワイプで戻せます）') : null,
+      hidden ? h('p', { class: 'note strong' }, pc ? '興味なしにしています' : '興味なしにしています（右にスワイプで戻せます）') : null,
       h('div', { class: 'item-actions' },
-        statusButtons(w.work_id), extra)));
+        statusButtons(w.work_id), extra, hideBtn)));
   if (swipe === 'none') return swipeRow(content);
   if (hidden) return swipeRow(content, { right: { label: '元に戻す', onDone: () => swipeHide(w.work_id, false) } });
   return swipeRow(content, {
@@ -58,7 +63,7 @@ export function readLink(url) {
 // kind：'both'（← 興味なし ／ 気になる →）、'keep'（気になる →）、'restore'（元に戻す →）
 export function swipeHint(kind) {
   const seen = user.settings.hints_seen || [];
-  if (seen.includes(kind)) return null;
+  if (seen.includes(kind) || isPointerFine()) return null; // パソコンではスワイプしないので出さない
   const text = { both: ['← 左にスワイプで 興味なし', '右にスワイプで 気になる →'], keep: ['', '右にスワイプで 気になる →'], restore: ['', '隠した行は、右にスワイプで 元に戻す →'] }[kind];
   // 説明そのものを練習台にする：左右どちらにスワイプしても消え、次から出ない
   const done = async () => { try { await saveSettings({ hints_seen: [...seen, kind] }); app.render(); } catch (e) { errorToast(e); } };

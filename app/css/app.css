@@ -603,3 +603,7 @@ body.is-collect-dragging { user-select: none; -webkit-user-select: none; }
 /* ロゴ（手描き風のSVG。色は文字色に合わせる） */
 .logo-mark { display: inline-flex; color: var(--text); }
 .logo-mark svg { display: block; }
+
+/* パソコン：スワイプ・長押しの代わりの「興味なし」「元に戻す」ボタン（2026-12-24） */
+.item-actions .btn-hide { margin-left: auto; }
+.news-actions .btn-hide { grid-column: 1 / -1; }

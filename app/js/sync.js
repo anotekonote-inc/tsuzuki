@@ -42,7 +42,10 @@ async function loadFirebase() {
   if (fb) return fb;
   const [a, au, fs] = await Promise.all([
     import(`${SDK}/firebase-app.js`), import(`${SDK}/firebase-auth.js`), import(`${SDK}/firebase-firestore.js`),
-  ]).catch(() => { throw new Error('ログインの部品を読み込めませんでした。通信状態を確かめてください'); });
+  ]).catch((e) => {
+    // 原因を確かめられるよう、ブラウザが返した理由もそのまま見せる
+    throw new Error(`ログインの部品を読み込めませんでした（${(e && e.message) || '理由不明'}）`);
+  });
   const fapp = a.initializeApp(CONFIG);
   fb = { au, fs, auth: au.getAuth(fapp), db: fs.initializeFirestore(fapp, { ignoreUndefinedProperties: true }) };
   return fb;
@@ -102,7 +105,29 @@ function authMessage(e) {
   return `ログインできませんでした（${c || (e && e.message) || '不明なエラー'}）`;
 }
 
+// LINE・Claude・Instagram などのアプリの中で開いた画面か。
+// Googleは、アプリの中の画面からのログインを認めていない（安全のための決まり）ので、ブラウザで開き直してもらう
+export function inAppBrowser() {
+  const ua = navigator.userAgent || '';
+  if (/\bLine\//i.test(ua)) return 'LINE';
+  if (/FBAN|FBAV|Instagram/i.test(ua)) return 'アプリ';
+  if (/Android/.test(ua) && /; wv\)/.test(ua)) return 'アプリ'; // AndroidのWebView（アプリの中の画面）
+  if (/iPhone|iPad/.test(ua) && !/Safari\//.test(ua)) return 'アプリ';
+  return null;
+}
+// いま開いているページを、外のブラウザで開くためのアドレス
+export function externalUrl() {
+  const u = new URL(location.href);
+  u.hash = '#settings';
+  if (/\bLine\//i.test(navigator.userAgent || '')) { u.searchParams.set('openExternalBrowser', '1'); return u.toString(); }
+  if (/Android/.test(navigator.userAgent || '')) {
+    return `intent://${u.host}${u.pathname}${u.search}#settings#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=${encodeURIComponent(u.toString())};end`;
+  }
+  return u.toString();
+}
+
 export async function signIn() {
+  if (inAppBrowser()) throw new Error('アプリの中の画面では、Googleでログインできません。ブラウザで開き直してください');
   const { au, auth } = await loadFirebase();
   const provider = new au.GoogleAuthProvider();
   provider.setCustomParameters({ prompt: 'select_account' });

@@ -6,7 +6,7 @@ import { notesList } from './search.js';
 import { hero } from './common.js';
 import { acquisitionText } from '../flows.js';
 import { isMemoryMode } from '../db.js';
-import { syncState, signIn, signOut, runSync } from '../sync.js';
+import { syncState, signIn, signOut, runSync, inAppBrowser, externalUrl } from '../sync.js';
 
 export const APP_VERSION = '1.0.0';
 
@@ -43,7 +43,15 @@ function accountSection() {
     if (st.phase === 'error' || st.phase === 'expired') rows.push(h('div', { class: 'box box-warn' }, h('p', { class: 'body' }, st.error)));
     rows.push(h('p', { class: 'body' }, 'Googleでログインすると、記録がクラウドにも保存され、スマホとパソコンで同じ記録を使えます。ログインしなくても、この端末だけで使えます。'));
     rows.push(h('p', { class: 'note' }, 'はじめてログインしたときは、この端末の記録とクラウドの記録を合わせます（同じ作品は新しく記録した方を残します）。'));
-    rows.push(loginBtn);
+    const inApp = inAppBrowser();
+    if (inApp) {
+      // アプリの中の画面ではGoogleがログインを断るので、ボタンの代わりにブラウザで開く案内を出す
+      rows.push(h('div', { class: 'box box-warn stack-s' },
+        h('p', { class: 'body strong' }, `${inApp === 'LINE' ? 'LINE' : 'アプリ'}の中の画面では、Googleでログインできません`),
+        h('p', { class: 'body' }, 'Googleの安全のための決まりで、アプリの中で開いたページからはログインできません。Chromeなどのブラウザで開き直してから、ログインしてください。'),
+        h('p', { class: 'note' }, 'この画面で付けた記録は、ブラウザで開いたツヅキとは別に保存されています。'),
+        h('a', { class: 'btn', href: externalUrl(), target: '_blank', rel: 'noopener' }, 'ブラウザで開く')));
+    } else rows.push(loginBtn);
   }
   return h('section', { class: 'section stack' }, sectionHead('ACCOUNT', 'ログインと同期'), ...rows);
 }
