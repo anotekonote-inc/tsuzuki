@@ -1,0 +1,8 @@
+{
+  "name": "tsuzuki",
+  "private": true,
+  "type": "module",
+  "description": "ツヅキ：管理表を点検して、アプリ用データ（master.json）を作る",
+  "scripts": { "build": "node scripts/build.mjs" },
+  "engines": { "node": ">=20" }
+}

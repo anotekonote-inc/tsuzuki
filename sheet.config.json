@@ -1,0 +1,8 @@
+{
+  "note": "管理表「ツヅキ_作品データ管理」を「ウェブに公開」したときのURLと、タブごとの番号（gid）",
+  "published_base": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSfAQ_6fohe_difjmCyMwgw9tzfjYWUBJ7YxavSdHv6456VvSau3lw8iQ8-Oyo0-3BtRYRgATPLcm1S/pub",
+  "gids": {
+    "works": 1, "volumes": 2, "chapters": 3, "anime_seasons": 4,
+    "anime_episodes": 5, "mappings": 6, "read_places": 7, "reading_apps": 8
+  }
+}

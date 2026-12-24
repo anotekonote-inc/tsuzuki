@@ -1,0 +1,59 @@
+# 毎朝の反映：管理表を読んで点検し、エラーがなければ master.json をエックスサーバーへ送る。
+# 失敗したときは、GitHub から登録メールに「失敗しました」の通知が届く。
+name: 毎朝の反映
+
+on:
+  schedule:
+    - cron: '0 20 * * *'   # 日本時間 毎朝5:00（GitHubの時刻はUTC。UTCの20:00＝日本の5:00）
+  workflow_dispatch:        # 「Run workflow」ボタンで手動でも動かせる
+
+concurrency:
+  group: daily-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      # エックスサーバーへ送るための設定（リポジトリの Settings → Secrets and variables → Actions に登録）
+      XSERVER_HOST: ${{ secrets.XSERVER_HOST }}
+      XSERVER_USER: ${{ secrets.XSERVER_USER }}
+      XSERVER_PATH: ${{ secrets.XSERVER_PATH }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: 管理表を読んで点検し、master.json を作る
+        run: node scripts/build.mjs
+
+      - name: 点検結果を保存する（Actionsの画面からダウンロードできる）
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: check-report
+          path: dist/
+          if-no-files-found: ignore
+
+      - name: エックスサーバーへ送る
+        if: env.XSERVER_HOST != ''
+        env:
+          XSERVER_SSH_KEY: ${{ secrets.XSERVER_SSH_KEY }}
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$XSERVER_SSH_KEY" > ~/.ssh/xserver
+          chmod 600 ~/.ssh/xserver
+          ssh-keyscan -p 10022 "$XSERVER_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+          SSH="ssh -p 10022 -i $HOME/.ssh/xserver"
+          # いったん別名で送ってから入れ替える（送っている途中の壊れたファイルを見せないため）
+          $SSH "$XSERVER_USER@$XSERVER_HOST" "mkdir -p '$XSERVER_PATH/data'"
+          scp -P 10022 -i ~/.ssh/xserver dist/master.json "$XSERVER_USER@$XSERVER_HOST:$XSERVER_PATH/data/master.json.new"
+          $SSH "$XSERVER_USER@$XSERVER_HOST" "mv '$XSERVER_PATH/data/master.json.new' '$XSERVER_PATH/data/master.json'"
+          rm -f ~/.ssh/xserver
+
+      - name: 送り先が未設定のとき
+        if: env.XSERVER_HOST == ''
+        run: echo "エックスサーバーの設定（Secrets）がまだないので、送らずに終わります。master.json は check-report からダウンロードできます。"

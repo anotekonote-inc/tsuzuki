@@ -1,0 +1,126 @@
+// 管理表（ウェブに公開したCSV）を読み、点検して、アプリ用の master.json を作る。
+//
+// 使い方
+//   node scripts/build.mjs                 … 公開CSVを読んで dist/ に書き出す
+//   node scripts/build.mjs --from <フォルダ> … 手元のCSV（works.csv など）で試す
+//
+// エラーが1件でもあれば master.json を作らず、終了コード1で止まる（前日のデータのまま）。
+// 結果は dist/check-report.txt にも書く。
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { join } from 'node:path';
+import { parseCSV } from './csv.mjs';
+import { SPEC, checkAll } from './rules.mjs';
+
+const config = JSON.parse(await readFile(new URL('../sheet.config.json', import.meta.url), 'utf8'));
+const args = process.argv.slice(2);
+const fromDir = args.includes('--from') ? args[args.indexOf('--from') + 1] : null;
+const OUT = 'dist';
+
+async function loadTables() {
+  const tables = {};
+  for (const tab of Object.keys(SPEC)) {
+    let text;
+    if (fromDir) {
+      text = await readFile(join(fromDir, `${tab}.csv`), 'utf8');
+    } else {
+      const url = `${config.published_base}?gid=${config.gids[tab]}&single=true&output=csv`;
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`「${tab}」タブのCSVを読めませんでした（HTTP ${res.status}）`);
+      text = await res.text();
+      if (text.trimStart().startsWith('<')) throw new Error(`「${tab}」タブのCSVの代わりにWebページが返ってきました。ウェブへの公開が止まっていないか確かめてください`);
+    }
+    tables[tab] = parseCSV(text);
+  }
+  return tables;
+}
+
+// 「高橋留美子（作）、山田花子（作画）」→ [{ name, role }]
+function parseAuthors(s) {
+  if (!s) return [];
+  return s.split(/[、,／\/]/).map(x => x.trim()).filter(Boolean).map(x => {
+    const m = x.match(/^(.+?)[（(]([^）)]+)[）)]$/);
+    return m ? { name: m[1].trim(), role: m[2].trim() } : { name: x, role: '' };
+  });
+}
+
+// 日本時間の今日から、今のクール（2026-autumn など）を出す
+function currentCour(now) {
+  const jst = new Date(now.getTime() + 9 * 3600 * 1000);
+  const y = jst.getUTCFullYear(), m = jst.getUTCMonth() + 1;
+  const [id, label] = m <= 3 ? ['winter', '冬（1〜3月）'] : m <= 6 ? ['spring', '春（4〜6月）'] : m <= 9 ? ['summer', '夏（7〜9月）'] : ['autumn', '秋（10〜12月）'];
+  return { id: `${y}-${id}`, label: `${y}年${label}` };
+}
+
+function toMaster(T, now) {
+  const kari = o => o.check_status === '仮';
+  const placesByWork = new Map();
+  for (const p of T.read_places) {
+    if (!placesByWork.has(p.work_id)) placesByWork.set(p.work_id, []);
+    placesByWork.get(p.work_id).push(p.url ? { app_id: p.app_id, url: p.url } : { app_id: p.app_id });
+  }
+  const iso = new Date(now.getTime() + 9 * 3600 * 1000).toISOString().replace('Z', '+09:00').replace(/\.\d+/, '');
+  return {
+    format: 'tsuzuki-master',
+    schema_version: 2,
+    generated_at: iso,
+    current_cour: currentCour(now),
+    works: T.works.map(w => ({
+      work_id: w.work_id, title: w.title, title_kana: w.title_kana, format: w.format,
+      volumes_complete: !!w.volumes_complete, latest_chapter: w.latest_chapter,
+      authors: parseAuthors(w.authors), publisher: w.publisher, magazine: w.magazine,
+      read_at: placesByWork.get(w.work_id) || [], provisional: kari(w),
+    })),
+    volumes: T.volumes.map(v => ({
+      volume_id: v.volume_id, work_id: v.work_id, number: v.number, label: v.label, isbn: v.isbn,
+      release_date: v.release_date, release_month: v.release_month,
+      chapters_complete: !!v.chapters_complete, provisional: kari(v),
+    })),
+    chapters: T.chapters.map(c => ({
+      chapter_id: c.chapter_id, work_id: c.work_id, volume_id: c.volume_id, sort_order: c.sort_order,
+      label: c.label, provisional: kari(c),
+    })),
+    anime_seasons: T.anime_seasons.map(s => ({
+      season_id: s.season_id, work_id: s.work_id, sort_order: s.sort_order, name: s.name, kind: s.kind,
+      episode_count: s.episode_count, cour: s.cour, start_date: s.start_date,
+      continue_volume_id: s.continue_volume_id, continue_chapter_no: s.continue_chapter_no,
+      provisional: kari(s),
+    })),
+    anime_episodes: T.anime_episodes.map(e => ({
+      episode_id: e.episode_id, season_id: e.season_id, sort_order: e.sort_order, label: e.label,
+      coverage_status: e.coverage_status, continuation_chapter_id: e.continuation_chapter_id, air_date: e.air_date,
+    })),
+    mappings: T.mappings.map(m => ({
+      mapping_id: m.mapping_id, season_id: m.season_id, episode_id: m.episode_id,
+      chapter_from_id: m.chapter_from_id, chapter_to_id: m.chapter_to_id, kind: m.kind,
+    })),
+    reading_apps: T.reading_apps.map(a => ({ app_id: a.app_id, name: a.name, sort_order: a.sort_order })),
+    // 新着（Web連載の新連載・読切）は、まだ管理表にない。アプリが空として扱えるよう空の配列を入れる
+    sites: [], candidates: [], oneshots: [],
+    update_log: { last_success_at: iso, last_run_at: iso, last_status: '成功' },
+  };
+}
+
+const now = new Date();
+await mkdir(OUT, { recursive: true });
+let tables;
+try { tables = await loadTables(); }
+catch (e) {
+  const msg = `読み込みに失敗しました：${e.message}`;
+  await writeFile(join(OUT, 'check-report.txt'), msg + '\n');
+  console.error(msg);
+  process.exit(1);
+}
+const { T, issues } = checkAll(tables);
+const errors = issues.filter(i => i[0] === 'エラー');
+const lines = issues.map(i => `${i[0]}\t${i[1]}\t${i[2]}行目\t${i[3]}\t${i[4]}`);
+const summary = errors.length
+  ? `点検：エラー ${errors.length}件、注意 ${issues.length - errors.length}件。master.json は作りません（前日のデータのまま）。`
+  : `点検：エラーなし（注意 ${issues.length}件）。master.json を作りました。`;
+await writeFile(join(OUT, 'check-report.txt'), [summary, ...lines].join('\n') + '\n');
+console.log(summary);
+lines.forEach(l => console.log(l));
+if (errors.length) process.exit(1);
+
+const master = toMaster(T, now);
+await writeFile(join(OUT, 'master.json'), JSON.stringify(master, null, 1) + '\n');
+console.log(`作品 ${master.works.length}・巻 ${master.volumes.length}・話 ${master.chapters.length}・アニメのシーズン ${master.anime_seasons.length}`);
