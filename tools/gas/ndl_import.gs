@@ -116,8 +116,9 @@ function ndlImportChecked() {
     const rng = volSh.getRange(start, 1, newRows.length, vt.keys.length);
     rng.setNumberFormat('@');
     if (vcol.number) volSh.getRange(start, vcol.number, newRows.length, 1).setNumberFormat('0');
-    if (vcol.chapters_complete) volSh.getRange(start, vcol.chapters_complete, newRows.length, 1).insertCheckboxes();
     rng.setValues(newRows);
+    // チェックボックスの列は文字にしない（文字にすると false が文字になり、点検でエラーになる）
+    if (vcol.chapters_complete) volSh.getRange(start, vcol.chapters_complete, newRows.length, 1).setNumberFormat('General').insertCheckboxes().setValue(false);
     // 作品ID・巻番号の順に並べ直す（見出しの2行は動かさない）
     volSh.getRange(HEADER_ROWS + 1, 1, volSh.getLastRow() - HEADER_ROWS, volSh.getLastColumn())
       .sort([{ column: vcol.work_id, ascending: true }, { column: vcol.number, ascending: true }]);
