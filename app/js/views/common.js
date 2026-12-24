@@ -1,6 +1,6 @@
 // 複数の画面で使う集計と表示部品。
 import { app, go, LABEL } from '../state.js';
-import { h, icon, toast, errorToast, toastOnce, bindLongPress, openSheet, fxMark, fxRecent, isPointerFine } from '../ui.js';
+import { h, icon, toast, errorToast, toastOnce, bindLongPress, openSheet, fxMark, fxRecent, isPointerFine, coverPaint } from '../ui.js';
 import { user, saveSettings, isFavorite, toggleFavorite, collections, collectionOf, toggleInCollection, addCollection, setCollections } from '../store.js';
 
 // 既読巻数／登録済み巻数（要件4）
@@ -129,7 +129,11 @@ export function coverOf(workId) {
 }
 
 // 管理表の「書影の色」（なければ null）
-export const colorOf = (workId) => app.ix.works.get(workId)?.cover_color || null;
+export const colorOf = (workId) => {
+  const w = app.ix.works.get(workId);
+  if (!w?.cover_color) return null;
+  return w.cover_color_bottom ? { top: w.cover_color, bottom: w.cover_color_bottom } : w.cover_color;
+};
 
 // 出版社（作品に無ければ、載っているサイトの運営元）。【テスト】の印は表示で外す
 export function publisherOf(workId) {
@@ -176,11 +180,20 @@ export function spineOf(workId) {
     h('span', { class: 'spine-title' }, (w?.title || '').replace(/^【テスト】/, '')),
     h('span', { class: 'spine-author' }, (Array.isArray(w?.authors) ? w.authors[0]?.name : w?.author) || ''));
   // 色は、管理表の「書影の色」→表紙から取った色→仮の色、の順に使う
-  const set = w?.cover_color && /^#[0-9A-Fa-f]{6}$/.test(w.cover_color) ? (() => { const v = parseInt(w.cover_color.slice(1), 16); return [v >> 16, (v >> 8) & 255, v & 255]; })() : null;
-  paintSpine(drawn, set || spineColor.get(workId) || PALETTE[n % PALETTE.length]);
-  if (!set) sampleColor(workId, coverOf(workId), drawn);
+  const set = coverPaint(colorOf(workId));
+  if (set) {
+    // 管理表の色：上3分の2に題名、下3分の1に作家名。文字の色はそれぞれの面に合わせる
+    drawn.style.background = set.background;
+    if (set.topInk !== set.bottomInk || colorOf(workId)?.bottom) drawn.classList.add('is-two');
+    drawn.querySelector('.spine-title').style.color = set.topInk;
+    drawn.querySelector('.spine-author').style.color = set.bottomInk;
+  } else {
+    paintSpine(drawn, spineColor.get(workId) || PALETTE[n % PALETTE.length]);
+    sampleColor(workId, coverOf(workId), drawn);
+  }
   const box = h('div', { class: 'spine' + (isFavorite(`work:${workId}`) ? ' is-fav' : '') });
-  if (isbn) {
+  // 管理表で色を決めた作品は、その色で描いた背表紙を使う
+  if (isbn && !set) {
     const img = h('img', { class: 'spine-img', src: OPENCOVER(isbn), alt: '', loading: 'lazy', decoding: 'async' });
     img.addEventListener('error', () => img.replaceWith(drawn));
     box.append(img);

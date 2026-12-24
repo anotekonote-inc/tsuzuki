@@ -621,3 +621,5 @@ body.is-collect-dragging { user-select: none; -webkit-user-select: none; }
 .chapter-list.with-upto .chapter-row { grid-template-columns: auto 6.5em 1fr auto; }
 .chapter-row .btn-upto { visibility: hidden; }
 .chapter-row:hover .btn-upto, .chapter-row .btn-upto:focus-visible { visibility: visible; }
+/* 上下2色の背表紙：題名は上の面（3分の2）に収める */
+.spine-drawn.is-two .spine-title { max-height: 118px; }

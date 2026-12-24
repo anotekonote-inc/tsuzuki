@@ -126,9 +126,22 @@ export function inkOn(hex) {
   const n = parseInt(hex.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255;
   return (0.299 * r + 0.587 * g + 0.114 * b) > 150 ? '#000' : '#fff';
 }
+// 色は1色（#RRGGBB）か、上下2色 { top, bottom }（上3分の2・下3分の1。漫画の表紙・背表紙によくある塗り分け）
+const HEX = /^#[0-9A-Fa-f]{6}$/;
+export function coverPaint(color) {
+  if (!color) return null;
+  const top = typeof color === 'string' ? color : color.top;
+  const bottom = typeof color === 'string' ? null : color.bottom;
+  if (!HEX.test(top || '')) return null;
+  if (!HEX.test(bottom || '')) return { background: top, topInk: inkOn(top), bottomInk: inkOn(top) };
+  // 境目をぼかさず、2つの面としてはっきり分ける
+  return { background: `linear-gradient(to bottom, ${top} 0 66.67%, ${bottom} 66.67% 100%)`, topInk: inkOn(top), bottomInk: inkOn(bottom) };
+}
 export function coverTile(title, { small = false, src = null, color = null } = {}) {
   const tile = h('div', { class: small ? 'cover cover-small' : 'cover' }, h('span', { class: 'cover-title' }, title));
-  if (color && /^#[0-9A-Fa-f]{6}$/.test(color)) { tile.style.background = color; tile.style.setProperty('--cover-ink', inkOn(color)); tile.classList.add('has-color'); }
+  const paint = coverPaint(color);
+  // 作品名はタイルの下に置くので、文字の色は下の色に合わせる
+  if (paint) { tile.style.background = paint.background; tile.style.setProperty('--cover-ink', paint.bottomInk); tile.classList.add('has-color'); }
   if (src) {
     const img = h('img', { class: 'cover-img', src, alt: '', loading: 'lazy', decoding: 'async' });
     img.addEventListener('error', () => { img.remove(); tile.classList.remove('has-img'); });

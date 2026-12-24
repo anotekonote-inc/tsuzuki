@@ -32,7 +32,7 @@ const SPEC = {
       format: ['enum', true, ['単行本', 'Web連載']], volumes_complete: ['bool', false],
       latest_chapter: ['int', false], authors: ['text', false], publisher: ['text', false],
       magazine: ['text', false], check_status: ['enum', true, CHECK], source_url: ['url', false],
-      cover_color: ['color', false],
+      cover_color: ['color', false], cover_color_bottom: ['color', false],
     },
   },
   volumes: {

@@ -298,7 +298,7 @@ export function renderDetail(root, workId) {
 function renderOneshotDetail(root, work, uw) {
   const site = work.site_id ? app.ix.sites.get(work.site_id) : null;
   root.append(backButton(),
-    h('div', { class: 'detail-hero' }, coverTile(work.title, { src: work.cover, color: work.cover_color }), hero(work.title, '読切')),
+    h('div', { class: 'detail-hero' }, coverTile(work.title, { src: work.cover, color: colorOf(work.oneshot_id || work.work_id) }), hero(work.title, '読切')),
     h('div', { class: 'section stack-s' },
       authorLinks(work.author) ? h('p', { class: 'body' }, authorLinks(work.author)) : null,
       h('p', { class: 'note' }, `${(work.published_at || '').replaceAll('-', '/')} 公開・${site ? site.name : ''}`),

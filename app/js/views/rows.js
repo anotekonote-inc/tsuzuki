@@ -26,11 +26,14 @@ async function swipeHide(id, v) {
 // swipe：'both'（左＝興味なし・右＝気になる）、'keep'（右＝気になるだけ）、'none'
 export function itemRow(w, { meta = [], extra = [], swipe = 'both' } = {}) {
   const hidden = isHidden(w.work_id);
+  // 「気になる」「読んだ」に入れた作品は、興味なしにできない（隠す意味がないため）
+  const recorded = user.works.has(w.work_id);
+  const canHide = swipe === 'both' && !recorded;
   // パソコンでは、スワイプの代わりに「興味なし」「元に戻す」のボタンを並びの右端に出す
   const pc = isPointerFine() && swipe !== 'none';
   const hideBtn = !pc ? null
     : hidden ? h('button', { class: 'btn btn-s btn-hide', onclick: () => swipeHide(w.work_id, false) }, '元に戻す')
-    : swipe === 'both' ? h('button', { class: 'btn btn-s btn-hide', onclick: () => swipeHide(w.work_id, true) }, '興味なし') : null;
+    : canHide ? h('button', { class: 'btn btn-s btn-hide', onclick: () => swipeHide(w.work_id, true) }, '興味なし') : null;
   const content = h('div', { class: 'item' + (hidden ? ' is-hidden' : '') },
     workLink(w.work_id, coverTile(w.title, { small: true, src: coverOf(w.work_id), color: colorOf(w.work_id) }), 'item-cover'),
     h('div', { class: 'item-main' },
@@ -43,7 +46,7 @@ export function itemRow(w, { meta = [], extra = [], swipe = 'both' } = {}) {
   if (swipe === 'none') return swipeRow(content);
   if (hidden) return swipeRow(content, { right: { label: '元に戻す', onDone: () => swipeHide(w.work_id, false) } });
   return swipeRow(content, {
-    left: swipe === 'both' ? { label: '興味なし', onDone: () => swipeHide(w.work_id, true) } : null,
+    left: canHide ? { label: '興味なし', onDone: () => swipeHide(w.work_id, true) } : null,
     right: { label: '気になる', onDone: () => swipeKeep(w.work_id) },
   });
 }

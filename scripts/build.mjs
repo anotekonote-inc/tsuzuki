@@ -67,7 +67,7 @@ function toMaster(T, now) {
     works: T.works.map(w => ({
       work_id: w.work_id, title: w.title, title_kana: w.title_kana, format: w.format,
       volumes_complete: !!w.volumes_complete, latest_chapter: w.latest_chapter,
-      authors: parseAuthors(w.authors), publisher: w.publisher, magazine: w.magazine, cover_color: w.cover_color || null,
+      authors: parseAuthors(w.authors), publisher: w.publisher, magazine: w.magazine, cover_color: w.cover_color || null, cover_color_bottom: w.cover_color_bottom || null,
       read_at: placesByWork.get(w.work_id) || [], provisional: kari(w),
     })),
     volumes: T.volumes.map(v => ({

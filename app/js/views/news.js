@@ -5,7 +5,7 @@
 import { app } from '../state.js';
 import { h, sectionHead, coverTile, toast, errorToast, onLongPress, isPointerFine } from '../ui.js';
 import { user, isHidden, setHidden, saveSettings } from '../store.js';
-import { hero, authorLinks, workLink } from './common.js';
+import { hero, authorLinks, workLink, colorOf } from './common.js';
 import { itemRow, readLink } from './rows.js';
 import { statusButtons } from '../flows.js';
 
@@ -43,7 +43,7 @@ async function hide(id) {
 // 横スクロールの1枚
 function card(e) {
   const w = app.ix.works.get(e.id);
-  const cover = workLink(e.id, coverTile(w.title, { src: w.cover, color: w.cover_color }), 'news-cover');
+  const cover = workLink(e.id, coverTile(w.title, { src: w.cover, color: colorOf(e.id) }), 'news-cover');
   const pc = isPointerFine();
   if (!pc) onLongPress(cover, () => hide(e.id));
   const li = h('li', { class: 'news-card' + (user.works.has(e.id) ? ' is-recorded' : '') },
@@ -54,7 +54,7 @@ function card(e) {
     user.works.has(e.id) ? h('p', { class: 'news-recorded' }, '記録しました（次に開くと消えます）') : null,
     h('div', { class: 'news-actions' }, statusButtons(e.id),
       // パソコンでは、長押しの代わりに「興味なし」のボタンを出す
-      pc ? h('button', { class: 'btn btn-s btn-hide', onclick: () => hide(e.id) }, '興味なし') : null));
+      pc && !user.works.has(e.id) ? h('button', { class: 'btn btn-s btn-hide', onclick: () => hide(e.id) }, '興味なし') : null));
   // 押したら、この作品は今回は消さずに残す
   li.addEventListener('click', (ev) => { if (ev.target.closest('[data-status-btn]')) keptNow.add(e.id); }, true);
   return li;
