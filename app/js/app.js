@@ -35,6 +35,7 @@ import { renderMypage } from './views/mypage.js';
 import { renderAuthor } from './views/author.js';
 import { user, saveSettings } from './store.js';
 import { useToastSeen } from './ui.js';
+import { initSync } from './sync.js';
 useToastSeen({
   has: (k) => (user.settings.toasts_seen || []).includes(k),
   add: (k) => { saveSettings({ toasts_seen: [...(user.settings.toasts_seen || []), k] }).catch(() => {}); },
@@ -128,6 +129,8 @@ async function boot() {
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
   window.addEventListener('hashchange', render);
   render();
+  // ログインしていたら、クラウドとの同期を始める（終わったら画面を描き直す）
+  initSync();
 }
 
 // 試作では Service Worker を登録しない

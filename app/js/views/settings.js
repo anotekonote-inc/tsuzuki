@@ -6,8 +6,47 @@ import { notesList } from './search.js';
 import { hero } from './common.js';
 import { acquisitionText } from '../flows.js';
 import { isMemoryMode } from '../db.js';
+import { syncState, signIn, signOut, runSync } from '../sync.js';
 
 export const APP_VERSION = '1.0.0';
+
+// ---- アカウント（Googleログインと同期） ----
+function accountSection() {
+  const st = syncState;
+  const busy = (btn, label) => { btn.disabled = true; btn.textContent = label; };
+  const loginBtn = h('button', { class: 'btn', onclick: async (e) => {
+    busy(e.currentTarget, 'ログインしています…');
+    try { await signIn(); if (syncState.user) toast('ログインしました。記録をクラウドと合わせました'); }
+    catch (err) { errorToast(err); }
+    app.render();
+  } }, 'Googleでログイン');
+  const time = (t) => t ? new Date(t).toLocaleTimeString('ja-JP', { hour: '2-digit', minute: '2-digit' }) : '—';
+  const rows = [];
+  if (st.user) {
+    rows.push(h('div', { class: 'box stack-s' },
+      h('p', { class: 'label' }, 'ログイン中のアカウント'),
+      h('p', { class: 'body strong' }, st.user.name || st.user.email),
+      st.user.name ? h('p', { class: 'note' }, st.user.email) : null,
+      h('p', { class: 'note' }, st.phase === 'syncing' ? 'クラウドと同期しています…' : st.phase === 'ok' ? `同期済み（最終 ${time(st.lastAt)}）` : '')));
+    if (st.phase === 'error') rows.push(h('div', { class: 'box box-warn' }, h('p', { class: 'body' }, st.error)));
+    rows.push(h('div', { class: 'row-end' },
+      h('button', { class: 'btn btn-s', onclick: async (e) => { busy(e.currentTarget, '同期中…'); await runSync(); if (syncState.phase === 'ok') toast('同期しました'); } }, '今すぐ同期'),
+      h('button', { class: 'btn btn-s', onclick: async () => {
+        const ok = await confirmSheet({ title: 'ログアウト', okLabel: 'ログアウト',
+          message: 'ログアウトすると、この端末からは記録が消えます（クラウドには残り、もう一度ログインすると戻ります）。まだ送れていない記録があるときは、ログアウトせずにお知らせします。' });
+        if (!ok) return;
+        try { await signOut(); toast('ログアウトしました'); } catch (err) { errorToast(err); }
+        app.render();
+      } }, 'ログアウト')));
+  } else {
+    if (st.phase === 'loading') rows.push(h('p', { class: 'note' }, 'ログインの状態を確かめています…'));
+    if (st.phase === 'error' || st.phase === 'expired') rows.push(h('div', { class: 'box box-warn' }, h('p', { class: 'body' }, st.error)));
+    rows.push(h('p', { class: 'body' }, 'Googleでログインすると、記録がクラウドにも保存され、スマホとパソコンで同じ記録を使えます。ログインしなくても、この端末だけで使えます。'));
+    rows.push(h('p', { class: 'note' }, 'はじめてログインしたときは、この端末の記録とクラウドの記録を合わせます（同じ作品は新しく記録した方を残します）。'));
+    rows.push(loginBtn);
+  }
+  return h('section', { class: 'section stack' }, sectionHead('ACCOUNT', 'ログインと同期'), ...rows);
+}
 
 export function renderSettings(root) {
   const hidden = new Set(user.settings.hidden_app_ids || []);
@@ -59,7 +98,7 @@ export function renderSettings(root) {
 
   root.append(
     hero('設定', '記録の保存場所や、入手方法の候補を管理します。'),
-    ...(mockBox ? [mockBox] : []), updateBox,
+    ...(mockBox ? [mockBox] : []), accountSection(), updateBox,
     h('section', { class: 'section stack' }, sectionHead('SERVICES', '使っている電子書籍・漫画アプリ'),
       h('p', { class: 'note' }, '使っているサービスにだけチェックを付けると、入手方法を選ぶときにそれだけが出ます。すでに記録した作品のサービス名は、チェックを外しても表示されます。'),
       (() => { const d = user.settings.default_acq; return h('div', { class: 'box stack-s' },
@@ -71,9 +110,13 @@ export function renderSettings(root) {
     h('section', { class: 'section stack' }, sectionHead('MEMO', '見つからなかった作品のメモ'),
       h('div', { class: 'inline-form' }, noteInput, addBtn), noteErr, notesList()),
     h('section', { class: 'section stack' }, sectionHead('STORAGE', '記録の保存について'),
-      h('div', { class: 'box box-warn stack-s' },
-        h('p', { class: 'body strong' }, '注意：記録はこの端末のこのブラウザの中にだけ保存されています'),
-        h('p', { class: 'body' }, 'AndroidとPCの記録は別々で、同期しません。バックアップ機能はないため、ブラウザのデータ消去・アプリの再インストール・機種変更などで記録が失われます。')),
+      syncState.user
+        ? h('div', { class: 'box stack-s' },
+          h('p', { class: 'body strong' }, '記録はこの端末と、あなた専用のクラウドの両方に保存されています'),
+          h('p', { class: 'body' }, '通信できないときも記録でき、つながったときにクラウドへ送ります。機種変更しても、同じGoogleアカウントでログインすれば記録が戻ります。'))
+        : h('div', { class: 'box box-warn stack-s' },
+          h('p', { class: 'body strong' }, '注意：記録はこの端末のこのブラウザの中にだけ保存されています'),
+          h('p', { class: 'body' }, 'ログインしていないあいだは、ほかの端末と同期しません。ブラウザのデータ消去・アプリの再インストール・機種変更などで記録が失われます。上の「Googleでログイン」で、クラウドにも保存できます。')),
       persistLine),
     h('section', { class: 'section stack' }, sectionHead('RESET', '記録の全削除'),
       h('p', { class: 'note' }, '気になる／読んだ・既読・きっかけ・入手方法・視聴・登録待ちメモ・コレクション・設定をすべて消して、最初の状態に戻します。作品のデータは消えません。'),
@@ -86,7 +129,7 @@ export function renderSettings(root) {
       h('dl', { class: 'about' },
         h('dt', {}, 'アプリ'), h('dd', {}, h('span', { class: 'num' }, `v${APP_VERSION}`)),
         h('dt', {}, '作品データ'), h('dd', {}, `${app.ix.works.size}作品（作成：${(app.master.generated_at || '').slice(0, 10) || '不明'}）`),
-        h('dt', {}, '保存場所'), h('dd', {}, 'このブラウザのIndexedDB'),
+        h('dt', {}, '保存場所'), h('dd', {}, syncState.user ? 'このブラウザのIndexedDB／クラウド（Firebase・東京）' : 'このブラウザのIndexedDB'),
         h('dt', {}, 'フォント'), h('dd', {}, 'Zen Maru Gothic、Montserrat（SIL Open Font License 1.1／Google Fonts）')),
       h('p', { class: 'note' }, '作品データの対応表には、確認中の仮データが含まれます。')));
 }

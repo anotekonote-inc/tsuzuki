@@ -1,0 +1,14 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 利用者ごとの記録：users/{利用者ID}/{記録の種類}/{記録のID}
+    // ログインした本人だけが、決まった種類の記録だけを読み書きできる。それ以外はすべて拒否
+    match /users/{uid}/{kind}/{id} {
+      allow read, write: if request.auth != null
+        && request.auth.uid == uid
+        && kind in ['user_works', 'user_volumes', 'user_seasons', 'wishlist_notes', 'settings',
+                    'user_oneshots', 'user_candidates', 'user_favorites', 'user_authors',
+                    'user_chapters', 'user_log'];
+    }
+  }
+}

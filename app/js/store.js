@@ -33,7 +33,8 @@ export async function loadUserData() {
   user.notes = new Map(notes.map(o => [o.note_id, o]));
   const s = settings.find(o => o.key === 'main');
   user.settings = s ? { ...DEFAULT_SETTINGS(), ...s } : DEFAULT_SETTINGS();
-  if (!s) await write([{ store: 'settings', put: user.settings }]);
+  // はじめての設定は「いちばん古い」扱いにする（ログインしたとき、クラウドの設定を上書きしないため）
+  if (!s) await write([{ store: 'settings', put: user.settings }], { local: true });
 }
 
 const now = () => new Date().toISOString();

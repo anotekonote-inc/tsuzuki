@@ -1,7 +1,7 @@
 // IndexedDB（ブラウザ内のデータベース）への保存。失敗したら例外を投げ、呼び出し側でエラー表示する。
 // 試作（モック）用：本番の記録と混ざらないよう、別の保存場所を使う
 const DB_NAME = 'tsuzuki-mock-r2'; // 2026-12-24 試作をはじめの状態に戻すため名前を変更
-const DB_VERSION = 3; // 2：お気に入り・追いかけ中の作家を追加／3：話ごとの既読・記録の履歴を追加
+const DB_VERSION = 4; // 2：お気に入り・追いかけ中の作家／3：話ごとの既読・記録の履歴／4：同期の送り待ち（sync_outbox）
 export const STORES = {
   user_works: 'work_id',
   user_volumes: 'volume_id',
@@ -15,13 +15,21 @@ export const STORES = {
   user_chapters: 'chapter_id', // 話ごとの既読（2026-12-24）
   user_log: 'id',           // 記録の履歴：いつ・何を・どうしたか（まとめ・年間の振り返り用）
 };
+// ログイン中にクラウドへ送る記録の種類（上の全部）。sync_outbox は「消したこと」を送るまで覚えておく場所で、送らない
+export const SYNC_STORES = Object.keys(STORES);
+const OUTBOX = 'sync_outbox';
+const ALL_STORES = { ...STORES, [OUTBOX]: 'id' };
+
+// 書き込みのたびに呼ぶ関数（同期の予約に使う）。sync.js が登録する
+let afterWrite = null;
+export const onWrite = (fn) => { afterWrite = fn; };
 
 let dbPromise = null;
 // 保存場所（IndexedDB）が使えない環境では、画面を開いている間だけ記録を覚える予備の動きにする
 let memory = null;
 export const isMemoryMode = () => !!memory;
 function useMemory() {
-  if (!memory) memory = Object.fromEntries(Object.entries(STORES).map(([n, k]) => [n, { key: k, map: new Map() }]));
+  if (!memory) memory = Object.fromEntries(Object.entries(ALL_STORES).map(([n, k]) => [n, { key: k, map: new Map() }]));
   return memory;
 }
 
@@ -32,7 +40,7 @@ export function openDB() {
     const req = indexedDB.open(DB_NAME, DB_VERSION);
     req.onupgradeneeded = () => {
       const db = req.result;
-      for (const [name, keyPath] of Object.entries(STORES)) {
+      for (const [name, keyPath] of Object.entries(ALL_STORES)) {
         if (!db.objectStoreNames.contains(name)) db.createObjectStore(name, { keyPath });
       }
     };
@@ -53,9 +61,35 @@ export async function getAll(store) {
   });
 }
 
+export const getOutbox = () => getAll(OUTBOX);
+
 // ops: [{ store, put: obj } | { store, del: key } | { store, clear: true }]
 // すべて1つのトランザクションで書く。途中で失敗したら全部取り消される。
-export async function write(ops) {
+// 記録には更新日時 _u を付ける（同期で「新しい方」を決めるため）。
+// local: true … この端末だけの書き込み（同期で受け取った記録・ログアウト時の消去）。日時を付け直さず、送り待ちにも入れない
+export async function write(ops, { local = false } = {}) {
+  const t = new Date().toISOString();
+  const all = [];
+  for (const o of ops) {
+    if (o.put && !local) o.put._u = t;
+    if (o.store === OUTBOX || local) { all.push(o); continue; }
+    if (o.del !== undefined) {
+      all.push(o, { store: OUTBOX, put: { id: `${o.store}/${o.del}`, store: o.store, key: o.del, _u: t } });
+    } else if (o.clear) {
+      // 全部消すときも、消した記録を1件ずつ送り待ちに入れる
+      const keyPath = STORES[o.store];
+      const rows = await getAll(o.store);
+      all.push(o, ...rows.map(r => ({ store: OUTBOX, put: { id: `${o.store}/${r[keyPath]}`, store: o.store, key: r[keyPath], _u: t } })));
+    } else {
+      // 消したあとに同じ記録を作り直したら、「消した」の送り待ちは取り下げる
+      all.push(o, { store: OUTBOX, del: `${o.store}/${o.put[STORES[o.store]]}` });
+    }
+  }
+  await rawWrite(all);
+  if (!local && afterWrite) afterWrite();
+}
+
+async function rawWrite(ops) {
   let db;
   try { db = await openDB(); } catch {
     const m = useMemory();
@@ -66,6 +100,7 @@ export async function write(ops) {
     return;
   }
   const names = [...new Set(ops.map(o => o.store))];
+  if (!names.length) return;
   return new Promise((resolve, reject) => {
     const tx = db.transaction(names, 'readwrite');
     for (const o of ops) {
@@ -78,4 +113,9 @@ export async function write(ops) {
     tx.onerror = () => reject(tx.error || new Error('保存に失敗しました'));
     tx.onabort = () => reject(tx.error || new Error('保存が中断されました'));
   });
+}
+
+// この端末の記録をすべて消す（ログアウト時）。クラウドの記録は消さない
+export async function clearLocal() {
+  await write([...Object.keys(ALL_STORES).map(store => ({ store, clear: true }))], { local: true });
 }

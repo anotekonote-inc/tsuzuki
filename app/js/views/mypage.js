@@ -40,7 +40,7 @@ function heroBlock() {
     h('button', { class: 'avatar avatar-btn', 'aria-label': 'アイコンの画像を変える', onclick: pickAvatar },
       a ? h('img', { src: a, alt: '' }) : icon('mypage', 32), h('span', { class: 'avatar-edit' }, '変える')),
     h('div', {}, h('h1', { class: 'display' }, 'マイページ'),
-      h('p', { class: 'lead' }, 'アイコンを押すと画像を変えられます。Googleでログインして、スマホとパソコンで記録をそろえる機能は準備中です。')));
+      h('p', { class: 'lead' }, 'アイコンを押すと画像を変えられます。設定でGoogleにログインすると、スマホとパソコンで記録をそろえられます。')));
 }
 
 // ---- まとめ（2026-12-24 その5）：眺めて楽しむ場所なので、ここだけShelf風のカードにする（デザインルールの例外）。
