@@ -83,6 +83,8 @@ function toMaster(T, now) {
       season_id: s.season_id, work_id: s.work_id, sort_order: s.sort_order, name: s.name, kind: s.kind,
       episode_count: s.episode_count, cour: s.cour, start_date: s.start_date,
       continue_volume_id: s.continue_volume_id, continue_chapter_no: s.continue_chapter_no,
+      // 続きのメモが「確認済み」で始まっていれば、続きは確定とみなす（シーズン自体の確認状況とは別に扱う）
+      continue_provisional: !(s.continue_note || '').startsWith('確認済み'),
       provisional: kari(s),
     })),
     anime_episodes: T.anime_episodes.map(e => ({

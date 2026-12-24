@@ -65,6 +65,24 @@ function episodeResult(ep) {
     continuationBox(continuationFor(app.ix, ep.episode_id)));
 }
 
+// シーズンの「続き」（管理表で運営者が入れた目安）。話ごとの対応がまだなくても出せる
+function seasonContinue(s) {
+  const cour = app.master.current_cour;
+  const airing = !!(cour && s.cour === cour.id);
+  const vol = s.continue_volume_id ? app.ix.volumes.get(s.continue_volume_id) : null;
+  const ch = s.continue_chapter_no != null ? `第${s.continue_chapter_no}話` : '';
+  if (!vol && !ch) {
+    return airing ? h('p', { class: 'note' }, '放送中です。続きの目安は、確認でき次第ここに出します。') : null;
+  }
+  const where = [vol ? volumeLabel(vol) : '', ch].filter(Boolean).join('・');
+  const notes = [airing ? '放送中のため、最新の放送回までの目安です。' : 'このシーズンを最後まで観たら、ここから読めます。'];
+  if (s.continue_provisional ?? s.provisional) notes.push('確認中の情報です。');
+  return h('div', { class: 'box box-point stack-s' },
+    h('p', { class: 'label' }, airing ? 'いま放送中の話の続き' : 'このシーズンの続き'),
+    h('p', { class: 'point' }, `${where}から`),
+    h('p', { class: 'note' }, notes.join(' ')));
+}
+
 function seasonCard(work, s) {
   const eps = app.ix.episodesBySeason.get(s.season_id) || [];
   const registered = user.works.has(work.work_id);
@@ -101,8 +119,9 @@ function seasonCard(work, s) {
         h('h3', { class: 'heading' }, s.name),
         h('span', { class: 'note' }, [s.kind, s.episode_count != null ? `全${s.episode_count}話` : '全話数は未確認'].join('・'))),
       watchBtn),
-    finale ? h('div', { class: 'stack-s' }, h('p', { class: 'note' }, '最終話まで観た場合'), continuationBox(finale)) : null,
-    eps.length ? h('div', { class: 'stack-s' }, h('label', { class: 'label' }, '観た話から原作を調べる'), select) : h('p', { class: 'note' }, 'このシーズンの話はまだ登録されていません。'),
+    finale ? h('div', { class: 'stack-s' }, h('p', { class: 'note' }, '最終話まで観た場合'), continuationBox(finale)) : seasonContinue(s),
+    eps.length ? h('div', { class: 'stack-s' }, h('label', { class: 'label' }, '観た話から原作を調べる'), select)
+      : h('p', { class: 'note' }, (s.continue_volume_id || s.continue_chapter_no != null) ? '話ごとの原作の範囲は、まだ登録されていません。' : 'このシーズンの話はまだ登録されていません。'),
     ep ? episodeResult(ep) : null,
     coverage,
     originals.length ? h('p', { class: 'note' }, `アニメオリジナル回：${originals.map(e => e.label).join('・')}`) : null);
