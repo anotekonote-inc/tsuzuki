@@ -2,7 +2,11 @@
   "name": "tsuzuki",
   "private": true,
   "type": "module",
-  "description": "ツヅキ：管理表を点検して、アプリ用データ（master.json）を作る",
-  "scripts": { "build": "node scripts/build.mjs" },
-  "engines": { "node": ">=20" }
+  "description": "ツヅキ：管理表を点検して、アプリ用データ（master.json）を作る。Web連載サイトを巡回する",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "crawl": "node crawlers/run.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "devDependencies": { "playwright": "1.63.0" }
 }

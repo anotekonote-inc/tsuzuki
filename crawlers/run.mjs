@@ -1,0 +1,67 @@
+// 巡回の入口。
+//   node crawlers/run.mjs --site manga-one --mode light   … 一覧を見て、最新話の日付が変わった作品だけ詳しく見る（毎日）
+//   node crawlers/run.mjs --site manga-one --mode full    … 全作品を詳しく見直す（週1回）
+//   --limit 5 を付けると、詳しく見る作品を5件までにする（試すとき用）
+// 結果は data/crawl/<site>.json に書く。管理表には書かない（管理表の値が優先されるのは build.mjs の側）。
+import { openBrowser, loadJson, saveJson, nowJst } from './lib.mjs';
+
+const args = process.argv.slice(2);
+const opt = (k, d) => (args.includes(k) ? args[args.indexOf(k) + 1] : d);
+const siteId = opt('--site', 'manga-one');
+const mode = opt('--mode', 'light');
+const limit = Number(opt('--limit', 0)) || Infinity;
+
+const mod = await import(`./sites/${siteId}.mjs`);
+const { site } = mod;
+const path = `data/crawl/${site.site_id}.json`;
+const state = await loadJson(path, { site, first_run_at: null, titles: {} });
+state.site = site;
+const firstRun = !state.first_run_at;
+const now = nowJst();
+
+const b = await openBrowser(site.host);
+let checked = 0, failed = 0;
+try {
+  const serials = await mod.listSerials(b);
+  const oneshots = mod.listOneshots ? await mod.listOneshots(b) : new Map();
+  if (serials.size < 10) throw new Error(`連載一覧が ${serials.size} 件しか読めませんでした。画面の作りが変わった可能性があります`);
+  console.log(`連載 ${serials.size}件・読切 ${oneshots.size}件を一覧で見つけました`);
+
+  const todo = [];
+  const touch = (id, info, kind) => {
+    const old = state.titles[id];
+    const t = old || { first_seen_at: now, baseline: firstRun };
+    Object.assign(t, { kind, title: info.title, url: info.url, last_listed_at: now });
+    if (info.list_date !== undefined) { t.changed = t.list_date !== info.list_date; t.list_date = info.list_date; }
+    state.titles[id] = t;
+    if (mode === 'full' || !old || !old.checked_at || t.changed) todo.push(id);
+  };
+  for (const [id, info] of serials) touch(id, info, '連載');
+  for (const [id, info] of oneshots) if (!serials.has(id)) touch(id, info, '読切');
+  // 一覧から消えた作品は消さずに印を付ける（完結・掲載終了の可能性）
+  for (const [id, t] of Object.entries(state.titles)) if (t.last_listed_at !== now) t.unlisted = true; else delete t.unlisted;
+
+  for (const id of todo.slice(0, limit)) {
+    const t = state.titles[id];
+    try {
+      const d = await mod.readTitle(b, t.url);
+      Object.assign(t, {
+        authors: d.authors, schedule: d.schedule, next_update: d.next_update, total: d.total,
+        chapters: d.chapters, volumes: d.volumes, checked_at: now,
+      });
+      delete t.changed; delete t.error;
+      checked++;
+      console.log(`  ✓ ${t.title}：${d.chapters.length}話${d.total && d.total !== d.chapters.length ? `（サイト上は全${d.total}話）` : ''}`);
+    } catch (e) {
+      failed++; t.error = String(e.message || e).slice(0, 200);
+      console.log(`  × ${t.title}：${t.error}`);
+    }
+  }
+  if (!state.first_run_at) state.first_run_at = now;
+  state.last_run = { at: now, mode, listed: serials.size + oneshots.size, checked, failed, left: Math.max(0, todo.length - checked - failed) };
+} finally {
+  await b.close();
+  await saveJson(path, state);
+}
+console.log(`詳しく見た ${checked}件・失敗 ${failed}件`);
+if (failed > 0 && checked === 0) process.exit(1);

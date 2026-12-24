@@ -1,0 +1,60 @@
+# Web連載サイトの巡回。結果は data/crawl/ に保存し、毎朝の反映（daily.yml）がアプリ用データに足す。
+#   毎日（軽い見回り）：一覧を見て、最新話の日付が変わった作品だけ詳しく見る
+#   週1回（総点検）  ：全作品を詳しく見直す
+# 手動で動かすときは「Run workflow」で mode（light / full）と site を選ぶ。
+name: Web連載の巡回
+
+on:
+  schedule:
+    - cron: '20 15 * * *'   # 日本時間 毎日 0:20（マンガワンの更新 0:00 の少しあと）
+    - cron: '0 18 * * 6'    # 日本時間 毎週日曜 3:00（総点検）
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'light（変わった作品だけ）か full（全部）'
+        default: light
+        type: choice
+        options: [light, full]
+      site:
+        description: '巡回するサイト'
+        default: manga-one
+        type: choice
+        options: [manga-one]
+
+permissions:
+  contents: write   # 巡回の結果をリポジトリに保存するため
+
+concurrency:
+  group: crawl
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: 道具を入れる
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+      - name: 巡回する
+        run: |
+          MODE="${{ inputs.mode }}"
+          if [ -z "$MODE" ]; then
+            if [ "${{ github.event.schedule }}" = "0 18 * * 6" ]; then MODE=full; else MODE=light; fi
+          fi
+          node crawlers/run.mjs --site "${{ inputs.site || 'manga-one' }}" --mode "$MODE"
+      - name: 結果を保存する
+        if: always()
+        run: |
+          git config user.name "tsuzuki-crawler"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/crawl
+          if git diff --cached --quiet; then echo "変化なし"; exit 0; fi
+          git commit -m "巡回の結果を更新（$(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M')）"
+          git pull --rebase -q && git push

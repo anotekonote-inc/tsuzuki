@@ -1,0 +1,4930 @@
+{
+ "site": {
+  "site_id": "manga-one",
+  "name": "マンガワン",
+  "url": "https://manga-one.com/",
+  "host": "manga-one.com"
+ },
+ "first_run_at": "2026-12-25T03:23:46+09:00",
+ "titles": {
+  "1": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 37回 猛禽ちゃん",
+   "url": "https://manga-one.com/manga/1/chapter/1",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/12"
+  },
+  "2": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 90話 モブサイコ100",
+   "url": "https://manga-one.com/manga/2/chapter/51",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/23"
+  },
+  "3": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 142回 ケンガンアシュラ",
+   "url": "https://manga-one.com/manga/3/chapter/122",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "1/21"
+  },
+  "4": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 83回 Helck",
+   "url": "https://manga-one.com/manga/4/chapter/218",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "2/14"
+  },
+  "6": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 49回 ヒト喰イ",
+   "url": "https://manga-one.com/manga/6/chapter/253",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "7/23"
+  },
+  "10": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 58回 世界鬼",
+   "url": "https://manga-one.com/manga/10/chapter/461",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/31"
+  },
+  "12": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 10回 間宮さんといっしょ",
+   "url": "https://manga-one.com/manga/12/chapter/565",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "6/25"
+  },
+  "21": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 62回 ヒトクイ-origin-",
+   "url": "https://manga-one.com/manga/21/chapter/1313",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "1/15"
+  },
+  "22": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 73回 IT’S MY LIFE",
+   "url": "https://manga-one.com/manga/22/chapter/1314",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "4/1"
+  },
+  "24": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 144回 勇者が死んだ！",
+   "url": "https://manga-one.com/manga/24/chapter/1316",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "4/3"
+  },
+  "42": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 91回 銀狼ブラッドボーン",
+   "url": "https://manga-one.com/manga/42/chapter/2997",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/16"
+  },
+  "43": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 81回 テラモリ",
+   "url": "https://manga-one.com/manga/43/chapter/3002",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/1"
+  },
+  "55": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 209回 灼熱カバディ",
+   "url": "https://manga-one.com/manga/55/chapter/4225",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "1/14"
+  },
+  "60": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 20回 クリミナーレ！",
+   "url": "https://manga-one.com/manga/60/chapter/4781",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/21"
+  },
+  "62": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 40回 たくのみ。",
+   "url": "https://manga-one.com/manga/62/chapter/5546",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/30"
+  },
+  "64": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 14回 心が叫びたがってるんだ。",
+   "url": "https://manga-one.com/manga/64/chapter/4645",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "7/23"
+  },
+  "66": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "出会って5秒でバトル",
+   "url": "https://manga-one.com/manga/66/chapter/363016",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/24"
+  },
+  "79": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "スラップスティック",
+   "url": "https://manga-one.com/manga/79/chapter/182137",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "3/11"
+  },
+  "80": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 2回 マギ",
+   "url": "https://manga-one.com/manga/80/chapter/314848",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/9"
+  },
+  "86": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 85回 翼くんはあかぬけたいのに",
+   "url": "https://manga-one.com/manga/86/chapter/9139",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "6/1"
+  },
+  "87": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 37回 サツリクルート",
+   "url": "https://manga-one.com/manga/87/chapter/9166",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "1/15"
+  },
+  "94": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 ギャラリーフェイク",
+   "url": "https://manga-one.com/manga/94/chapter/337830",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/29"
+  },
+  "97": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 29回 グッド・ナイト・ワールド",
+   "url": "https://manga-one.com/manga/97/chapter/11187",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "7/31"
+  },
+  "98": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 149回 送球ボーイズ",
+   "url": "https://manga-one.com/manga/98/chapter/11191",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "4/8"
+  },
+  "104": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 51回 Sレア装備の似合う彼女",
+   "url": "https://manga-one.com/manga/104/chapter/11196",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/1"
+  },
+  "125": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 36回 邪神の花嫁",
+   "url": "https://manga-one.com/manga/125/chapter/112848",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "2/19"
+  },
+  "134": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 39回 しのびがたき",
+   "url": "https://manga-one.com/manga/134/chapter/15138",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/1"
+  },
+  "145": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 つるピカハゲ丸",
+   "url": "https://manga-one.com/manga/145/chapter/346797",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "2/24"
+  },
+  "153": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 78回 秘密のレプタイルズ",
+   "url": "https://manga-one.com/manga/153/chapter/16597",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "4/27"
+  },
+  "174": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ダンベル何キロ持てる？",
+   "url": "https://manga-one.com/manga/174/chapter/263630",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/2"
+  },
+  "177": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 107回 圧勝",
+   "url": "https://manga-one.com/manga/177/chapter/20426",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/23"
+  },
+  "200": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ペルソナ5",
+   "url": "https://manga-one.com/manga/200/chapter/364045",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/13"
+  },
+  "229": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "拡散型投稿サイト 『マンガイチ』受賞作品",
+   "url": "https://manga-one.com/manga/229/chapter/362281",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/30"
+  },
+  "234": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 43回 亜獣譚",
+   "url": "https://manga-one.com/manga/234/chapter/24581",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "3/17"
+  },
+  "235": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "勇者様、湯加減はいかがですか？",
+   "url": "https://manga-one.com/manga/235/chapter/112764",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "2/24"
+  },
+  "243": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 200回 血と灰の女王",
+   "url": "https://manga-one.com/manga/243/chapter/25398",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/8"
+  },
+  "244": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 18回 死にあるき",
+   "url": "https://manga-one.com/manga/244/chapter/25401",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "5/20"
+  },
+  "248": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 28回 テラーナイト",
+   "url": "https://manga-one.com/manga/248/chapter/25264",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "5/1"
+  },
+  "264": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 24回 ぼくらのQ",
+   "url": "https://manga-one.com/manga/264/chapter/29401",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/1"
+  },
+  "288": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "青のオーケストラ",
+   "url": "https://manga-one.com/manga/288/chapter/360712",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/17"
+  },
+  "289": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 23回 夜の世界は美しい",
+   "url": "https://manga-one.com/manga/289/chapter/29956",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/1"
+  },
+  "305": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 22回 懲役339年【タテヨミ】",
+   "url": "https://manga-one.com/manga/305/chapter/30499",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/3"
+  },
+  "308": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 4回 ケンガンアシュラゼロ【タテヨミ】",
+   "url": "https://manga-one.com/manga/308/chapter/30509",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/3"
+  },
+  "311": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 あずみ",
+   "url": "https://manga-one.com/manga/311/chapter/324493",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/22"
+  },
+  "320": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 月下の棋士",
+   "url": "https://manga-one.com/manga/320/chapter/310801",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/28"
+  },
+  "325": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 100回 愚連街",
+   "url": "https://manga-one.com/manga/325/chapter/33828",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/16"
+  },
+  "335": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 86回 1000円ヒーロー",
+   "url": "https://manga-one.com/manga/335/chapter/33343",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "2/23"
+  },
+  "342": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 32回 彼は彼女に変わるので",
+   "url": "https://manga-one.com/manga/342/chapter/33710",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/19"
+  },
+  "349": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 43回 マルセイ!!",
+   "url": "https://manga-one.com/manga/349/chapter/33639",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "3/15"
+  },
+  "370": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 深夜食堂",
+   "url": "https://manga-one.com/manga/370/chapter/336600",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/28"
+  },
+  "378": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 17回 センコウガール",
+   "url": "https://manga-one.com/manga/378/chapter/37293",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/14"
+  },
+  "432": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 69回 プロミス・シンデレラ",
+   "url": "https://manga-one.com/manga/432/chapter/42621",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/23"
+  },
+  "487": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "REIGEN",
+   "url": "https://manga-one.com/manga/487/chapter/75492",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/12"
+  },
+  "493": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 25回 愛してるって言わなきゃ、死ぬ。",
+   "url": "https://manga-one.com/manga/493/chapter/48133",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/21"
+  },
+  "517": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 57回 下北ジャンクロード",
+   "url": "https://manga-one.com/manga/517/chapter/51964",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "1/4"
+  },
+  "523": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 12回 夜人",
+   "url": "https://manga-one.com/manga/523/chapter/52819",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/22"
+  },
+  "526": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 57回 お姉ちゃんは恋妖怪",
+   "url": "https://manga-one.com/manga/526/chapter/52033",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/21"
+  },
+  "529": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 34回 あなたの鼓動を見させて。",
+   "url": "https://manga-one.com/manga/529/chapter/53542",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/21"
+  },
+  "538": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 22回 ハイメと臓器姫",
+   "url": "https://manga-one.com/manga/538/chapter/52762",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "1/16"
+  },
+  "570": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ヒマチの嬢王",
+   "url": "https://manga-one.com/manga/570/chapter/362671",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/3"
+  },
+  "579": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 10回 不死身のパイセン",
+   "url": "https://manga-one.com/manga/579/chapter/60144",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/1"
+  },
+  "582": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 4回 ピウイ 〜ふしぎないきもの〜",
+   "url": "https://manga-one.com/manga/582/chapter/57813",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/7"
+  },
+  "603": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "付き合ってあげてもいいかな",
+   "url": "https://manga-one.com/manga/603/chapter/361315",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/13"
+  },
+  "627": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 響〜小説家になる方法〜",
+   "url": "https://manga-one.com/manga/627/chapter/325681",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/23"
+  },
+  "659": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ケンガンオメガ",
+   "url": "https://manga-one.com/manga/659/chapter/363736",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/17"
+  },
+  "698": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 15回 あーとかうーしか言えない",
+   "url": "https://manga-one.com/manga/698/chapter/68759",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "6/25"
+  },
+  "701": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 54回 邪剣さんはすぐブレる",
+   "url": "https://manga-one.com/manga/701/chapter/68792",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/4"
+  },
+  "741": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "薬屋のひとりごと〜猫猫の後宮謎解き手帳〜",
+   "url": "https://manga-one.com/manga/741/chapter/363814",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/25"
+  },
+  "756": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 30回 ドクザクラ",
+   "url": "https://manga-one.com/manga/756/chapter/75540",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/19"
+  },
+  "801": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ブラックガールズトーク",
+   "url": "https://manga-one.com/manga/801/chapter/363865",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/24"
+  },
+  "804": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 15回 孤島部長",
+   "url": "https://manga-one.com/manga/804/chapter/81270",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "5/1"
+  },
+  "810": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 100回 幸せな恋、集めました。",
+   "url": "https://manga-one.com/manga/810/chapter/81906",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "3/12"
+  },
+  "816": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 27回 先生で○○しちゃいけません！",
+   "url": "https://manga-one.com/manga/816/chapter/81879",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "7/12"
+  },
+  "825": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 太陽の黙示録",
+   "url": "https://manga-one.com/manga/825/chapter/305446",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/27"
+  },
+  "834": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 27回 異世界に救世主として喚ばれましたが、アラサーには無理なので、ひっそりブックカフェ始めました。",
+   "url": "https://manga-one.com/manga/834/chapter/84216",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "3/6"
+  },
+  "874": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "死に戻り、全てを救うために最強へと至る @comic",
+   "url": "https://manga-one.com/manga/874/chapter/270287",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "3/9"
+  },
+  "939": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "史上最強オークさんの楽しい異世界ハーレムづくり",
+   "url": "https://manga-one.com/manga/939/chapter/363847",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/20"
+  },
+  "1020": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "寿エンパイア",
+   "url": "https://manga-one.com/manga/1020/chapter/362938",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/23"
+  },
+  "1119": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 BASARA",
+   "url": "https://manga-one.com/manga/1119/chapter/329598",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/25"
+  },
+  "1122": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 53回 ミドリノバショ",
+   "url": "https://manga-one.com/manga/1122/chapter/105882",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "6/2"
+  },
+  "1155": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "裏バイト:逃亡禁止",
+   "url": "https://manga-one.com/manga/1155/chapter/192884",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/19"
+  },
+  "1161": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 34回 殺し屋は今日もBBAを殺せない。",
+   "url": "https://manga-one.com/manga/1161/chapter/107487",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/18"
+  },
+  "1188": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 150回 はなにあらし",
+   "url": "https://manga-one.com/manga/1188/chapter/112539",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/25"
+  },
+  "1218": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "うしろの正面カムイさん",
+   "url": "https://manga-one.com/manga/1218/chapter/362407",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/18"
+  },
+  "1224": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 35回 茨城ごじゃっぺカルテット",
+   "url": "https://manga-one.com/manga/1224/chapter/115652",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "4/1"
+  },
+  "1230": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 12回 私の夫は冷凍庫に眠っている",
+   "url": "https://manga-one.com/manga/1230/chapter/114597",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/12"
+  },
+  "1233": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 68回 出会ってひと突きで絶頂除霊！@comic",
+   "url": "https://manga-one.com/manga/1233/chapter/115715",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "2/28"
+  },
+  "1301": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "塩対応の佐藤さんが俺にだけ甘い@comic",
+   "url": "https://manga-one.com/manga/1301/chapter/340701",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/9"
+  },
+  "1304": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 101回 教え子がAV女優、監督はボク。",
+   "url": "https://manga-one.com/manga/1304/chapter/123980",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/1"
+  },
+  "1307": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 8回 九条学園生徒会は交わる",
+   "url": "https://manga-one.com/manga/1307/chapter/124568",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/11"
+  },
+  "1313": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 48回 ウソツキ皐月は死が視える",
+   "url": "https://manga-one.com/manga/1313/chapter/124733",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/1"
+  },
+  "1346": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 17回 実験島",
+   "url": "https://manga-one.com/manga/1346/chapter/126875",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/19"
+  },
+  "1349": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "異剣戦記ヴェルンディオ",
+   "url": "https://manga-one.com/manga/1349/chapter/362839",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/21"
+  },
+  "1384": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 あそこではたらくムスブさん",
+   "url": "https://manga-one.com/manga/1384/chapter/294871",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "7/20"
+  },
+  "1398": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "任侠転生−異世界のヤクザ姫−",
+   "url": "https://manga-one.com/manga/1398/chapter/361570",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/16"
+  },
+  "1563": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 空母いぶき",
+   "url": "https://manga-one.com/manga/1563/chapter/343758",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "2/7"
+  },
+  "1587": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 24回 来迎國/らいごうのくに",
+   "url": "https://manga-one.com/manga/1587/chapter/144699",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/25"
+  },
+  "1617": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 21回 悪役令嬢は夜告鳥をめざす",
+   "url": "https://manga-one.com/manga/1617/chapter/277720",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "1/10"
+  },
+  "1659": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 22回 元将軍のアンデッドナイト@comic",
+   "url": "https://manga-one.com/manga/1659/chapter/149934",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/25"
+  },
+  "1680": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 20回 お荷物と呼ばれた転生姫は、召喚勇者に恋をして聖女になりました",
+   "url": "https://manga-one.com/manga/1680/chapter/151260",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/25"
+  },
+  "1686": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 34回 ひともんちゃくなら喜んで！",
+   "url": "https://manga-one.com/manga/1686/chapter/153123",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/1"
+  },
+  "1692": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 20回 勇者は校則違反になりますか？",
+   "url": "https://manga-one.com/manga/1692/chapter/153063",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/25"
+  },
+  "1707": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "つれない彼女のひとりじめ",
+   "url": "https://manga-one.com/manga/1707/chapter/362626",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/24"
+  },
+  "1716": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "灰被り姫は結婚した、なお王子は",
+   "url": "https://manga-one.com/manga/1716/chapter/362329",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/18"
+  },
+  "1749": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "最強女師匠たちが育成方針を巡って修羅場",
+   "url": "https://manga-one.com/manga/1749/chapter/364039",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/25"
+  },
+  "1752": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 47回 ガチャマン",
+   "url": "https://manga-one.com/manga/1752/chapter/157011",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "4/15"
+  },
+  "1755": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "アフターゴッド",
+   "url": "https://manga-one.com/manga/1755/chapter/358291",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/24"
+  },
+  "1773": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 72回 煩悩☆西遊記",
+   "url": "https://manga-one.com/manga/1773/chapter/159138",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "5/10"
+  },
+  "1782": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 19回 ザッケン！",
+   "url": "https://manga-one.com/manga/1782/chapter/328574",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/27"
+  },
+  "1785": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 14回 猫のしもべにされまして",
+   "url": "https://manga-one.com/manga/1785/chapter/159429",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "1/4"
+  },
+  "1818": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 ウソツキ！ゴクオーくん",
+   "url": "https://manga-one.com/manga/1818/chapter/318541",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/28"
+  },
+  "1860": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 49回 OMEGA ONE",
+   "url": "https://manga-one.com/manga/1860/chapter/165162",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "1/17"
+  },
+  "1921": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 9回 恋に病み、愛を唄う",
+   "url": "https://manga-one.com/manga/1921/chapter/174454",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/16"
+  },
+  "1924": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "日本三國",
+   "url": "https://manga-one.com/manga/1924/chapter/354658",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/16"
+  },
+  "1927": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "異世界ありがとう",
+   "url": "https://manga-one.com/manga/1927/chapter/362878",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/12"
+  },
+  "1993": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "負けヒロインが多すぎる！@comic",
+   "url": "https://manga-one.com/manga/1993/chapter/364030",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/25"
+  },
+  "2002": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "風の槍",
+   "url": "https://manga-one.com/manga/2002/chapter/362206",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/29"
+  },
+  "2026": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 53回 ウェルベルム-言葉の戦争-",
+   "url": "https://manga-one.com/manga/2026/chapter/184189",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "3/3"
+  },
+  "2032": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 21回 ヒソカニアサレ",
+   "url": "https://manga-one.com/manga/2032/chapter/184792",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/1"
+  },
+  "2035": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 5回 勇者が死んだ！神の国編",
+   "url": "https://manga-one.com/manga/2035/chapter/184804",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/22"
+  },
+  "2038": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 13回 ABURA",
+   "url": "https://manga-one.com/manga/2038/chapter/185527",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/2"
+  },
+  "2047": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 27回 はぐれ人魚のディアナ",
+   "url": "https://manga-one.com/manga/2047/chapter/189212",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/1"
+  },
+  "2060": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 29回 後宮を追放された稀代の悪女は離宮で愛犬をモフモフしてたい",
+   "url": "https://manga-one.com/manga/2060/chapter/188243",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/20"
+  },
+  "2084": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "遥かなるマナーバトル",
+   "url": "https://manga-one.com/manga/2084/chapter/364230",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/24"
+  },
+  "2090": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 28回 神蛇",
+   "url": "https://manga-one.com/manga/2090/chapter/191507",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "7/13"
+  },
+  "2093": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 40回 ヒーローは中にいる！",
+   "url": "https://manga-one.com/manga/2093/chapter/191567",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/1"
+  },
+  "2099": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 デッドデッドデーモンズデデデデデストラクション",
+   "url": "https://manga-one.com/manga/2099/chapter/319540",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/29"
+  },
+  "2136": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "さて、来週の佐々江さんは？",
+   "url": "https://manga-one.com/manga/2136/chapter/240415",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "7/2"
+  },
+  "2142": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "たりない竜のピルグリム",
+   "url": "https://manga-one.com/manga/2142/chapter/207997",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/26"
+  },
+  "2154": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 14回 ツイてないゲーム実況者は憧れの人に課金される",
+   "url": "https://manga-one.com/manga/2154/chapter/199332",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/18"
+  },
+  "2160": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 11回 朝日向先生は秘密の診察をしているらしい",
+   "url": "https://manga-one.com/manga/2160/chapter/200214",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/14"
+  },
+  "2166": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "星屑の王子様",
+   "url": "https://manga-one.com/manga/2166/chapter/363916",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/17"
+  },
+  "2169": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ホタルの嫁入り",
+   "url": "https://manga-one.com/manga/2169/chapter/219213",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/9"
+  },
+  "2176": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ほどなく、お別れです",
+   "url": "https://manga-one.com/manga/2176/chapter/360700",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/24"
+  },
+  "2185": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 29回 キミ特！～キミにも特撮映画が撮れる!!～",
+   "url": "https://manga-one.com/manga/2185/chapter/202129",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/21"
+  },
+  "2188": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 24回 ENDO",
+   "url": "https://manga-one.com/manga/2188/chapter/202303",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "6/13"
+  },
+  "2191": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "少年院ウシジマくん",
+   "url": "https://manga-one.com/manga/2191/chapter/362881",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/14"
+  },
+  "2194": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 29回 恋せよメオト。",
+   "url": "https://manga-one.com/manga/2194/chapter/202246",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "5/11"
+  },
+  "2245": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "もう興味がないと離婚された令嬢の意外と楽しい新生活",
+   "url": "https://manga-one.com/manga/2245/chapter/362848",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/23"
+  },
+  "2260": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 9回 グッドナイト・ワールドエンド",
+   "url": "https://manga-one.com/manga/2260/chapter/206449",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/6"
+  },
+  "2272": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あくたの死に際",
+   "url": "https://manga-one.com/manga/2272/chapter/362440",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/18"
+  },
+  "2275": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "一勝千金",
+   "url": "https://manga-one.com/manga/2275/chapter/361366",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "list_date": "12/21",
+   "authors": [
+    "サンドロビッチ・ヤバ子",
+    "ＭＡＡＭ"
+   ],
+   "schedule": "隔週月曜",
+   "next_update": [
+    1,
+    4
+   ],
+   "total": 102,
+   "chapters": [
+    {
+     "cid": "207556",
+     "label": "第0話",
+     "subtitle": "革命の時間だよ☆",
+     "date": "2023/05/01",
+     "badge": "無料"
+    },
+    {
+     "cid": "207559",
+     "label": "第1話",
+     "subtitle": "全部解決じゃん",
+     "date": "2023/05/15",
+     "badge": "無料"
+    },
+    {
+     "cid": "207631",
+     "label": "第2話",
+     "subtitle": "死んじゃいますよ？",
+     "date": "2023/05/29",
+     "badge": null
+    },
+    {
+     "cid": "207739",
+     "label": "第3話",
+     "subtitle": "これ、私の貯金です",
+     "date": "2023/06/12",
+     "badge": null
+    },
+    {
+     "cid": "211480",
+     "label": "第4話",
+     "subtitle": "英雄になっちゃいましょ",
+     "date": "2023/06/26",
+     "badge": null
+    },
+    {
+     "cid": "214401",
+     "label": "第5話",
+     "subtitle": "連れてきてくださいよ",
+     "date": "2023/07/24",
+     "badge": null
+    },
+    {
+     "cid": "214710",
+     "label": "第6話",
+     "subtitle": "信じてましたよ",
+     "date": "2023/08/07",
+     "badge": null
+    },
+    {
+     "cid": "218085",
+     "label": "第7話",
+     "subtitle": "この熱気が欲しかったんだ！！",
+     "date": "2023/08/21",
+     "badge": null
+    },
+    {
+     "cid": "220428",
+     "label": "第8話",
+     "subtitle": "貴方「速い」ですね",
+     "date": "2023/09/18",
+     "badge": null
+    },
+    {
+     "cid": "222585",
+     "label": "1巻コミックPR＆サンドロビッチ・ヤバ子祭り情報",
+     "subtitle": "",
+     "date": "2023/09/18",
+     "badge": "無料"
+    },
+    {
+     "cid": "222063",
+     "label": "第9話",
+     "subtitle": "イイ感じ",
+     "date": "2023/10/02",
+     "badge": null
+    },
+    {
+     "cid": "223677",
+     "label": "第10話",
+     "subtitle": "姉妹のヤベぇ方",
+     "date": "2023/10/16",
+     "badge": null
+    },
+    {
+     "cid": "224241",
+     "label": "第11話",
+     "subtitle": "来いヨ怪物",
+     "date": "2023/11/13",
+     "badge": null
+    },
+    {
+     "cid": "226206",
+     "label": "第12話",
+     "subtitle": "これが狙いだった",
+     "date": "2023/11/27",
+     "badge": null
+    },
+    {
+     "cid": "227247",
+     "label": "第13話",
+     "subtitle": "ベストではないけどネ",
+     "date": "2023/12/11",
+     "badge": null
+    },
+    {
+     "cid": "227532",
+     "label": "第14話",
+     "subtitle": "底が見えねえ",
+     "date": "2023/12/25",
+     "badge": null
+    },
+    {
+     "cid": "228258",
+     "label": "第15話",
+     "subtitle": "六道破天",
+     "date": "2024/01/08",
+     "badge": null
+    },
+    {
+     "cid": "229473",
+     "label": "第16話",
+     "subtitle": "喜んでくれたかな？",
+     "date": "2024/01/22",
+     "badge": null
+    },
+    {
+     "cid": "231580",
+     "label": "第17話",
+     "subtitle": "新世界の母となれ",
+     "date": "2024/02/05",
+     "badge": null
+    },
+    {
+     "cid": "233053",
+     "label": "第18話",
+     "subtitle": "仲良く、ね？",
+     "date": "2024/02/19",
+     "badge": null
+    },
+    {
+     "cid": "233548",
+     "label": "第19話",
+     "subtitle": "足らへんやん…",
+     "date": "2024/03/04",
+     "badge": null
+    },
+    {
+     "cid": "242032",
+     "label": "2巻コミックPR",
+     "subtitle": "",
+     "date": "2024/03/04",
+     "badge": "無料"
+    },
+    {
+     "cid": "234358",
+     "label": "第20話",
+     "subtitle": "こりゃあいけるぜ",
+     "date": "2024/03/18",
+     "badge": null
+    },
+    {
+     "cid": "238954",
+     "label": "第21話",
+     "subtitle": "全部が無理",
+     "date": "2024/04/01",
+     "badge": null
+    },
+    {
+     "cid": "240865",
+     "label": "第22話",
+     "subtitle": "痛えのが好きか？",
+     "date": "2024/04/15",
+     "badge": null
+    },
+    {
+     "cid": "244057",
+     "label": "第23話",
+     "subtitle": "破壊してやる",
+     "date": "2024/04/29",
+     "badge": null
+    },
+    {
+     "cid": "244846",
+     "label": "第24話",
+     "subtitle": "ド外道ヨ",
+     "date": "2024/05/13",
+     "badge": null
+    },
+    {
+     "cid": "246083",
+     "label": "第25話",
+     "subtitle": "こんなにも遠い",
+     "date": "2024/05/27",
+     "badge": null
+    },
+    {
+     "cid": "247103",
+     "label": "第26話",
+     "subtitle": "お話しよか♡",
+     "date": "2024/06/10",
+     "badge": null
+    },
+    {
+     "cid": "248444",
+     "label": "第27話",
+     "subtitle": "悪者だな、テメェ？",
+     "date": "2024/06/24",
+     "badge": null
+    },
+    {
+     "cid": "249998",
+     "label": "第28話",
+     "subtitle": "「一撃必殺」って知ってっか？",
+     "date": "2024/07/08",
+     "badge": null
+    },
+    {
+     "cid": "251168",
+     "label": "第29話",
+     "subtitle": "だから獣は嫌いなんだ",
+     "date": "2024/07/22",
+     "badge": null
+    },
+    {
+     "cid": "255473",
+     "label": "第30話",
+     "subtitle": "「星取り」をしよう",
+     "date": "2024/08/05",
+     "badge": null
+    },
+    {
+     "cid": "265088",
+     "label": "3巻コミックPR",
+     "subtitle": "",
+     "date": "2024/08/05",
+     "badge": "無料"
+    },
+    {
+     "cid": "256964",
+     "label": "第31話",
+     "subtitle": "ウチに来いよ",
+     "date": "2024/08/19",
+     "badge": null
+    },
+    {
+     "cid": "260693",
+     "label": "第32話",
+     "subtitle": "実にそそられる",
+     "date": "2024/09/02",
+     "badge": null
+    },
+    {
+     "cid": "266417",
+     "label": "第33話",
+     "subtitle": "我慢できないよ",
+     "date": "2024/09/16",
+     "badge": null
+    },
+    {
+     "cid": "267024",
+     "label": "第34話",
+     "subtitle": "お前をぶっ飛ばす",
+     "date": "2024/09/30",
+     "badge": null
+    },
+    {
+     "cid": "268376",
+     "label": "第35話",
+     "subtitle": "やっとれんわ",
+     "date": "2024/10/14",
+     "badge": null
+    },
+    {
+     "cid": "269102",
+     "label": "第36話",
+     "subtitle": "頼んだぜ希望",
+     "date": "2024/10/28",
+     "badge": null
+    },
+    {
+     "cid": "270305",
+     "label": "第37話",
+     "subtitle": "「敵」ですよ？",
+     "date": "2024/11/11",
+     "badge": null
+    },
+    {
+     "cid": "271064",
+     "label": "第38話",
+     "subtitle": "一丁やるっきゃねえな",
+     "date": "2024/11/25",
+     "badge": null
+    },
+    {
+     "cid": "272844",
+     "label": "第39話",
+     "subtitle": "通称KAWAIIロール",
+     "date": "2024/12/09",
+     "badge": null
+    },
+    {
+     "cid": "276597",
+     "label": "4巻コミック＆コラボ情報PR",
+     "subtitle": "",
+     "date": "2024/12/09",
+     "badge": "無料"
+    },
+    {
+     "cid": "274557",
+     "label": "第40話",
+     "subtitle": "あ～焦った♪",
+     "date": "2024/12/23",
+     "badge": null
+    },
+    {
+     "cid": "275586",
+     "label": "第41話",
+     "subtitle": "忠告しとくよ",
+     "date": "2025/01/06",
+     "badge": null
+    },
+    {
+     "cid": "276651",
+     "label": "第42話",
+     "subtitle": "大ッッ変長らくお待たせしましたッッッ!!!",
+     "date": "2025/01/20",
+     "badge": null
+    },
+    {
+     "cid": "276654",
+     "label": "第43話",
+     "subtitle": "他は何ができるの？",
+     "date": "2025/02/03",
+     "badge": null
+    },
+    {
+     "cid": "279071",
+     "label": "第44話",
+     "subtitle": "争いなさい戦いなさい",
+     "date": "2025/02/17",
+     "badge": null
+    },
+    {
+     "cid": "279230",
+     "label": "第45話",
+     "subtitle": "甘かったよ姫奈ちゃん",
+     "date": "2025/03/03",
+     "badge": null
+    },
+    {
+     "cid": "280724",
+     "label": "第46話",
+     "subtitle": "超えてみて？",
+     "date": "2025/03/17",
+     "badge": null
+    },
+    {
+     "cid": "281852",
+     "label": "第47話",
+     "subtitle": "もしも～し？",
+     "date": "2025/03/31",
+     "badge": null
+    },
+    {
+     "cid": "283214",
+     "label": "第48話",
+     "subtitle": "逃がしませんよ",
+     "date": "2025/04/14",
+     "badge": null
+    },
+    {
+     "cid": "284756",
+     "label": "第49話",
+     "subtitle": "不安だ…",
+     "date": "2025/04/28",
+     "badge": null
+    },
+    {
+     "cid": "289279",
+     "label": "5巻コミックPR",
+     "subtitle": "",
+     "date": "2025/04/28",
+     "badge": "無料"
+    },
+    {
+     "cid": "285709",
+     "label": "第50話",
+     "subtitle": "ファンシーッッ",
+     "date": "2025/05/12",
+     "badge": null
+    },
+    {
+     "cid": "286558",
+     "label": "第51話",
+     "subtitle": "本当に気持ち悪いよ♥",
+     "date": "2025/05/26",
+     "badge": null
+    },
+    {
+     "cid": "288316",
+     "label": "第52話",
+     "subtitle": "ダメダメダメです!!!",
+     "date": "2025/06/09",
+     "badge": null
+    },
+    {
+     "cid": "290077",
+     "label": "第53話",
+     "subtitle": "約束しよう",
+     "date": "2025/06/23",
+     "badge": null
+    },
+    {
+     "cid": "290716",
+     "label": "第54話",
+     "subtitle": "楽しませておくれよ",
+     "date": "2025/07/07",
+     "badge": null
+    },
+    {
+     "cid": "291301",
+     "label": "第55話",
+     "subtitle": "「必殺」？",
+     "date": "2025/07/21",
+     "badge": null
+    },
+    {
+     "cid": "291856",
+     "label": "第56話",
+     "subtitle": "アイヤアアアアアッ",
+     "date": "2025/08/04",
+     "badge": null
+    },
+    {
+     "cid": "295159",
+     "label": "第57話",
+     "subtitle": "これは日和った戒メ",
+     "date": "2025/08/18",
+     "badge": null
+    },
+    {
+     "cid": "296419",
+     "label": "第58話",
+     "subtitle": "これが中国拳法だアァーーーーッッ!!",
+     "date": "2025/09/01",
+     "badge": null
+    },
+    {
+     "cid": "296704",
+     "label": "第59話",
+     "subtitle": "私はかませ犬じゃねえッッッ",
+     "date": "2025/09/15",
+     "badge": null
+    },
+    {
+     "cid": "300553",
+     "label": "第60話",
+     "subtitle": "虐殺♡",
+     "date": "2025/09/29",
+     "badge": null
+    },
+    {
+     "cid": "310798",
+     "label": "6巻コミックPR",
+     "subtitle": "",
+     "date": "2025/09/29",
+     "badge": "無料"
+    },
+    {
+     "cid": "302143",
+     "label": "第61話",
+     "subtitle": "躾",
+     "date": "2025/10/13",
+     "badge": null
+    },
+    {
+     "cid": "316621",
+     "label": "グッズ発売PR",
+     "subtitle": "",
+     "date": "2025/10/13",
+     "badge": "無料"
+    },
+    {
+     "cid": "307450",
+     "label": "第62話",
+     "subtitle": "出し惜しみはできないよねえ",
+     "date": "2025/10/27",
+     "badge": null
+    },
+    {
+     "cid": "308347",
+     "label": "第63話",
+     "subtitle": "少し強めに打ってみよう",
+     "date": "2025/11/10",
+     "badge": null
+    },
+    {
+     "cid": "309367",
+     "label": "第64話",
+     "subtitle": "弥栄ッ！",
+     "date": "2025/11/24",
+     "badge": null
+    },
+    {
+     "cid": "312508",
+     "label": "第65話",
+     "subtitle": "三対一だ",
+     "date": "2025/12/08",
+     "badge": null
+    },
+    {
+     "cid": "316723",
+     "label": "第66話",
+     "subtitle": "皆一緒だよ♡",
+     "date": "2025/12/22",
+     "badge": null
+    },
+    {
+     "cid": "319459",
+     "label": "第67話",
+     "subtitle": "開けんかいゴラァッッ!!!!",
+     "date": "2026/01/05",
+     "badge": null
+    },
+    {
+     "cid": "322090",
+     "label": "第68話",
+     "subtitle": "面白いねえ君",
+     "date": "2026/01/19",
+     "badge": null
+    },
+    {
+     "cid": "324331",
+     "label": "第69話",
+     "subtitle": "僕と遊んでよ",
+     "date": "2026/02/02",
+     "badge": null
+    },
+    {
+     "cid": "328703",
+     "label": "第70話",
+     "subtitle": "ほうほう☆",
+     "date": "2026/02/16",
+     "badge": null
+    },
+    {
+     "cid": "329300",
+     "label": "第71話",
+     "subtitle": "すごいんですよ？",
+     "date": "2026/03/02",
+     "badge": null
+    },
+    {
+     "cid": "340515",
+     "label": "第72話",
+     "subtitle": "とりあえず殴っとけ",
+     "date": "2026/03/16",
+     "badge": null
+    },
+    {
+     "cid": "341346",
+     "label": "第73話",
+     "subtitle": "始めちゃってよ",
+     "date": "2026/03/30",
+     "badge": null
+    },
+    {
+     "cid": "342588",
+     "label": "第74話",
+     "subtitle": "獣とじゃれ合う気はねえよ",
+     "date": "2026/04/13",
+     "badge": null
+    },
+    {
+     "cid": "343632",
+     "label": "第75話",
+     "subtitle": "待ちわびた",
+     "date": "2026/04/27",
+     "badge": null
+    },
+    {
+     "cid": "345753",
+     "label": "第76話",
+     "subtitle": "痒いぜ",
+     "date": "2026/05/11",
+     "badge": null
+    },
+    {
+     "cid": "352101",
+     "label": "第77話",
+     "subtitle": "言ったでしょ",
+     "date": "2026/05/25",
+     "badge": null
+    },
+    {
+     "cid": "352842",
+     "label": "第78話",
+     "subtitle": "ナメるな餓鬼共",
+     "date": "2026/06/08",
+     "badge": null
+    },
+    {
+     "cid": "353284",
+     "label": "第79話",
+     "subtitle": "梶マリ子。死刑囚さ。",
+     "date": "2026/06/22",
+     "badge": null
+    },
+    {
+     "cid": "353782",
+     "label": "第80話",
+     "subtitle": "六道だね？",
+     "date": "2026/07/06",
+     "badge": null
+    },
+    {
+     "cid": "354532",
+     "label": "第81話",
+     "subtitle": "姫奈ちゃん…",
+     "date": "2026/07/20",
+     "badge": null
+    },
+    {
+     "cid": "354907",
+     "label": "第82話",
+     "subtitle": "リアネイキッドチョーク",
+     "date": "2026/08/03",
+     "badge": null
+    },
+    {
+     "cid": "357709",
+     "label": "7巻コミックPR",
+     "subtitle": "",
+     "date": "2026/08/03",
+     "badge": "無料"
+    },
+    {
+     "cid": "355690",
+     "label": "第83話",
+     "subtitle": "これは、もう……",
+     "date": "2026/08/17",
+     "badge": null
+    },
+    {
+     "cid": "356122",
+     "label": "第84話",
+     "subtitle": "やってくれたね",
+     "date": "2026/08/31",
+     "badge": null
+    },
+    {
+     "cid": "356692",
+     "label": "第85話",
+     "subtitle": "強すぎる!!!",
+     "date": "2026/09/14",
+     "badge": null
+    },
+    {
+     "cid": "357169",
+     "label": "第86話",
+     "subtitle": "はい、おしまい",
+     "date": "2026/09/28",
+     "badge": null
+    },
+    {
+     "cid": "357985",
+     "label": "第87話",
+     "subtitle": "間違えちゃったね",
+     "date": "2026/10/12",
+     "badge": null
+    },
+    {
+     "cid": "358579",
+     "label": "第88話",
+     "subtitle": "よくできました☆",
+     "date": "2026/10/26",
+     "badge": null
+    },
+    {
+     "cid": "359152",
+     "label": "第89話",
+     "subtitle": "いつでもどうぞ",
+     "date": "2026/11/09",
+     "badge": null
+    },
+    {
+     "cid": "360235",
+     "label": "第90話",
+     "subtitle": "待ってろよ",
+     "date": "2026/11/23",
+     "badge": null
+    },
+    {
+     "cid": "360238",
+     "label": "第91話",
+     "subtitle": "思い出せるかもしれないな～☆",
+     "date": "2026/12/07",
+     "badge": null
+    },
+    {
+     "cid": "361366",
+     "label": "第92話",
+     "subtitle": "やれるぜ私は",
+     "date": "2026/12/21",
+     "badge": "無料"
+    },
+    {
+     "cid": "361678",
+     "label": "第93話",
+     "subtitle": "希望さん大好き♡",
+     "date": "2027/01/04",
+     "badge": "先読"
+    }
+   ],
+   "volumes": [
+    {
+     "number": 1,
+     "release_date": "2023-09-19"
+    },
+    {
+     "number": 2,
+     "release_date": "2024-03-19"
+    },
+    {
+     "number": 3,
+     "release_date": "2024-08-19"
+    },
+    {
+     "number": 4,
+     "release_date": "2024-12-12"
+    },
+    {
+     "number": 5,
+     "release_date": "2025-05-12"
+    },
+    {
+     "number": 6,
+     "release_date": "2025-10-10"
+    },
+    {
+     "number": 7,
+     "release_date": "2026-08-19"
+    }
+   ],
+   "checked_at": "2026-12-25T03:23:46+09:00"
+  },
+  "2293": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "柚木さんちの四兄弟。",
+   "url": "https://manga-one.com/manga/2293/chapter/361714",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/20"
+  },
+  "2314": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "まだら模様のヨイ",
+   "url": "https://manga-one.com/manga/2314/chapter/356512",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/19"
+  },
+  "2335": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 15回 3分待って むぎ先輩",
+   "url": "https://manga-one.com/manga/2335/chapter/212128",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "2/16"
+  },
+  "2338": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 8回 ハルスケル",
+   "url": "https://manga-one.com/manga/2338/chapter/212140",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/1"
+  },
+  "2341": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "雷雷雷",
+   "url": "https://manga-one.com/manga/2341/chapter/362851",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/25"
+  },
+  "2379": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "獣王と薬草",
+   "url": "https://manga-one.com/manga/2379/chapter/362857",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/23"
+  },
+  "2433": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "BEYBLADE X",
+   "url": "https://manga-one.com/manga/2433/chapter/361741",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/13"
+  },
+  "2451": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "運命の巻戻士",
+   "url": "https://manga-one.com/manga/2451/chapter/361738",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/13"
+  },
+  "2478": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 23回 江口さんはゲーム脳",
+   "url": "https://manga-one.com/manga/2478/chapter/220530",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/25"
+  },
+  "2484": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 3回 ようこそ！FACT(東京S区第二支部)へ",
+   "url": "https://manga-one.com/manga/2484/chapter/220560",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/17"
+  },
+  "2529": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ドラゴン養ってください",
+   "url": "https://manga-one.com/manga/2529/chapter/362980",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/16"
+  },
+  "2550": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "たみふる先生が審査！「創作百合」漫画賞受賞作品",
+   "url": "https://manga-one.com/manga/2550/chapter/223980",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/30"
+  },
+  "2559": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 29回 終末の箱庭",
+   "url": "https://manga-one.com/manga/2559/chapter/225483",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "4/11"
+  },
+  "2562": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 29回 アヤシデ 怪神手",
+   "url": "https://manga-one.com/manga/2562/chapter/225618",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "4/13"
+  },
+  "2565": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "妖怪殲滅のサイコリリー",
+   "url": "https://manga-one.com/manga/2565/chapter/356947",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/27"
+  },
+  "2577": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 63回 変人のサラダボウル@comic",
+   "url": "https://manga-one.com/manga/2577/chapter/226311",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "5/22"
+  },
+  "2625": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 38回 小鳥遊家の妹は花嫁になりたいっ!!",
+   "url": "https://manga-one.com/manga/2625/chapter/228171",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/2"
+  },
+  "2637": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "巻き添えで異世界に喚び出されたので、世界観無視して和菓子作ります",
+   "url": "https://manga-one.com/manga/2637/chapter/232549",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/16"
+  },
+  "2640": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 25回 インフォーマ －INFORMA－",
+   "url": "https://manga-one.com/manga/2640/chapter/228597",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/21"
+  },
+  "2643": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 20回 やり直し令嬢は、大好きな旦那様に離婚しようと言わせたい！",
+   "url": "https://manga-one.com/manga/2643/chapter/230508",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/14"
+  },
+  "2655": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 17回 偽物令嬢の復讐～仇討ちのため、5人の侯爵令息の婚約者になります～",
+   "url": "https://manga-one.com/manga/2655/chapter/229311",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "6/27"
+  },
+  "2661": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 14回 異世界ポメラニアンと虹のもふもふ旅",
+   "url": "https://manga-one.com/manga/2661/chapter/229488",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "4/4"
+  },
+  "2685": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "リミテッドアイドル",
+   "url": "https://manga-one.com/manga/2685/chapter/300181",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/10"
+  },
+  "2691": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 16回 セカンドバージン・セカンドライフ～バツのち、セフ活～",
+   "url": "https://manga-one.com/manga/2691/chapter/231610",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "7/10"
+  },
+  "2692": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "パワハラ限界勇者、魔王軍から好待遇でスカウトされる～勇者ランキング１位なのに手取りがゴミ過ぎて生活できません～＠comic",
+   "url": "https://manga-one.com/manga/2692/chapter/362266",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/14"
+  },
+  "2704": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "義娘が悪役令嬢として破滅することを知ったので、めちゃくちゃ愛します～契約結婚で私に関心がなかったはずの公爵様に、気づいたら溺愛されてました～@comic",
+   "url": "https://manga-one.com/manga/2704/chapter/362842",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/14"
+  },
+  "2725": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 12回 球神転生",
+   "url": "https://manga-one.com/manga/2725/chapter/233653",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "4/6"
+  },
+  "2809": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "魔王都市@comic",
+   "url": "https://manga-one.com/manga/2809/chapter/362941",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/15"
+  },
+  "2831": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "全部救ってやる",
+   "url": "https://manga-one.com/manga/2831/chapter/363721",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "list_date": "12/22",
+   "authors": [
+    "常喜寝太郎"
+   ],
+   "schedule": "毎週月曜",
+   "next_update": [
+    12,
+    28
+   ],
+   "total": 111,
+   "chapters": [
+    {
+     "cid": "247928",
+     "label": "第1話",
+     "subtitle": "この世界を知らなすぎた",
+     "date": "2024/04/29",
+     "badge": "無料"
+    },
+    {
+     "cid": "247931",
+     "label": "第2話",
+     "subtitle": "何も考えていない",
+     "date": "2024/05/06",
+     "badge": "無料"
+    },
+    {
+     "cid": "247934",
+     "label": "第3話",
+     "subtitle": "自分で見極めるしかない",
+     "date": "2024/05/13",
+     "badge": "無料"
+    },
+    {
+     "cid": "247937",
+     "label": "第4話",
+     "subtitle": "動物に縁をつなぐとこ",
+     "date": "2024/05/27",
+     "badge": "無料"
+    },
+    {
+     "cid": "251162",
+     "label": "第5話",
+     "subtitle": "日本中に家族がいる",
+     "date": "2024/06/03",
+     "badge": "無料"
+    },
+    {
+     "cid": "252521",
+     "label": "第6話",
+     "subtitle": "ブランドイメージを大切にしろ",
+     "date": "2024/06/10",
+     "badge": "無料"
+    },
+    {
+     "cid": "255719",
+     "label": "第7話",
+     "subtitle": "私の道が残ってた",
+     "date": "2024/06/24",
+     "badge": "無料"
+    },
+    {
+     "cid": "258176",
+     "label": "第8話",
+     "subtitle": "トイレしたいらしい",
+     "date": "2024/07/01",
+     "badge": null
+    },
+    {
+     "cid": "260606",
+     "label": "第9話",
+     "subtitle": "1頭にかけられる時間",
+     "date": "2024/07/08",
+     "badge": null
+    },
+    {
+     "cid": "261419",
+     "label": "第10話",
+     "subtitle": "やばい状態のイヌ",
+     "date": "2024/07/22",
+     "badge": null
+    },
+    {
+     "cid": "263795",
+     "label": "第11話",
+     "subtitle": "図星だったんだ",
+     "date": "2024/07/29",
+     "badge": null
+    },
+    {
+     "cid": "264668",
+     "label": "第12話",
+     "subtitle": "向き合わないといけない",
+     "date": "2024/08/05",
+     "badge": null
+    },
+    {
+     "cid": "265547",
+     "label": "第13話",
+     "subtitle": "誰かを映しながら",
+     "date": "2024/08/19",
+     "badge": null
+    },
+    {
+     "cid": "266925",
+     "label": "第14話",
+     "subtitle": "程よい距離",
+     "date": "2024/08/26",
+     "badge": null
+    },
+    {
+     "cid": "267563",
+     "label": "1巻コミックPR",
+     "subtitle": "",
+     "date": "2024/08/26",
+     "badge": "無料"
+    },
+    {
+     "cid": "267584",
+     "label": "第15話",
+     "subtitle": "15年経った今も",
+     "date": "2024/09/09",
+     "badge": null
+    },
+    {
+     "cid": "268604",
+     "label": "第16話",
+     "subtitle": "私にもできること",
+     "date": "2024/09/16",
+     "badge": null
+    },
+    {
+     "cid": "269084",
+     "label": "第17話",
+     "subtitle": "飽きたなぁ",
+     "date": "2024/09/23",
+     "badge": null
+    },
+    {
+     "cid": "269351",
+     "label": "第18話",
+     "subtitle": "善人が損する世界なんですね",
+     "date": "2024/09/30",
+     "badge": null
+    },
+    {
+     "cid": "269729",
+     "label": "第19話",
+     "subtitle": "カメの保護活動",
+     "date": "2024/10/14",
+     "badge": null
+    },
+    {
+     "cid": "270896",
+     "label": "第20話",
+     "subtitle": "煙",
+     "date": "2024/10/21",
+     "badge": null
+    },
+    {
+     "cid": "271340",
+     "label": "第21話",
+     "subtitle": "大間違いやで",
+     "date": "2024/10/28",
+     "badge": null
+    },
+    {
+     "cid": "272352",
+     "label": "第22話",
+     "subtitle": "承認欲求のためじゃないか",
+     "date": "2024/11/11",
+     "badge": null
+    },
+    {
+     "cid": "273450",
+     "label": "第23話",
+     "subtitle": "ありがとう",
+     "date": "2024/11/18",
+     "badge": null
+    },
+    {
+     "cid": "274644",
+     "label": "第24話",
+     "subtitle": "ディフェンド",
+     "date": "2024/11/25",
+     "badge": null
+    },
+    {
+     "cid": "274929",
+     "label": "2巻コミックPR",
+     "subtitle": "",
+     "date": "2024/12/02",
+     "badge": "無料"
+    },
+    {
+     "cid": "275574",
+     "label": "第25話",
+     "subtitle": "ファミリーやのに",
+     "date": "2024/12/09",
+     "badge": null
+    },
+    {
+     "cid": "276351",
+     "label": "第26話",
+     "subtitle": "全部覚えてます",
+     "date": "2024/12/16",
+     "badge": null
+    },
+    {
+     "cid": "277371",
+     "label": "第27話",
+     "subtitle": "火事の後処理",
+     "date": "2024/12/23",
+     "badge": null
+    },
+    {
+     "cid": "277984",
+     "label": "第28話",
+     "subtitle": "地域猫問題",
+     "date": "2025/01/06",
+     "badge": null
+    },
+    {
+     "cid": "278563",
+     "label": "第29話",
+     "subtitle": "こんな人が住んでたんだ",
+     "date": "2025/01/13",
+     "badge": null
+    },
+    {
+     "cid": "279002",
+     "label": "第30話",
+     "subtitle": "ご近所ネットワーク",
+     "date": "2025/01/20",
+     "badge": null
+    },
+    {
+     "cid": "279392",
+     "label": "第31話",
+     "subtitle": "誰かのために",
+     "date": "2025/02/03",
+     "badge": null
+    },
+    {
+     "cid": "280721",
+     "label": "第32話",
+     "subtitle": "看取りシェルター",
+     "date": "2025/02/10",
+     "badge": null
+    },
+    {
+     "cid": "281558",
+     "label": "第33話",
+     "subtitle": "やっちゃん",
+     "date": "2025/02/17",
+     "badge": null
+    },
+    {
+     "cid": "282248",
+     "label": "第34話",
+     "subtitle": "進むしかない",
+     "date": "2025/03/03",
+     "badge": null
+    },
+    {
+     "cid": "282905",
+     "label": "第35話",
+     "subtitle": "クラファンの相談",
+     "date": "2025/03/10",
+     "badge": null
+    },
+    {
+     "cid": "284426",
+     "label": "3巻コミックPR",
+     "subtitle": "",
+     "date": "2025/03/10",
+     "badge": "無料"
+    },
+    {
+     "cid": "284729",
+     "label": "第36話",
+     "subtitle": "愛じゃないかな",
+     "date": "2025/03/17",
+     "badge": null
+    },
+    {
+     "cid": "284921",
+     "label": "第37話",
+     "subtitle": "パーフェクトライフ",
+     "date": "2025/03/31",
+     "badge": null
+    },
+    {
+     "cid": "286279",
+     "label": "第38話",
+     "subtitle": "小野さんは悪い人じゃない",
+     "date": "2025/04/07",
+     "badge": null
+    },
+    {
+     "cid": "286420",
+     "label": "第39話",
+     "subtitle": "元気でね",
+     "date": "2025/04/14",
+     "badge": null
+    },
+    {
+     "cid": "287356",
+     "label": "第40話",
+     "subtitle": "玉のような子",
+     "date": "2025/04/28",
+     "badge": null
+    },
+    {
+     "cid": "289567",
+     "label": "4巻コミックPR",
+     "subtitle": "",
+     "date": "2025/04/28",
+     "badge": "無料"
+    },
+    {
+     "cid": "289651",
+     "label": "第41話",
+     "subtitle": "ウサギの保護活動",
+     "date": "2025/05/05",
+     "badge": null
+    },
+    {
+     "cid": "289774",
+     "label": "第42話",
+     "subtitle": "あなたが動くんだ",
+     "date": "2025/05/12",
+     "badge": null
+    },
+    {
+     "cid": "290254",
+     "label": "第43話",
+     "subtitle": "命の授業",
+     "date": "2025/05/26",
+     "badge": null
+    },
+    {
+     "cid": "291145",
+     "label": "第44話",
+     "subtitle": "そうでもいいか",
+     "date": "2025/06/02",
+     "badge": null
+    },
+    {
+     "cid": "291511",
+     "label": "第45話",
+     "subtitle": "ムシロウ",
+     "date": "2025/06/09",
+     "badge": null
+    },
+    {
+     "cid": "292051",
+     "label": "第46話",
+     "subtitle": "柳内川水族館",
+     "date": "2025/06/23",
+     "badge": null
+    },
+    {
+     "cid": "292948",
+     "label": "第47話",
+     "subtitle": "デートだああああ",
+     "date": "2025/06/30",
+     "badge": null
+    },
+    {
+     "cid": "295702",
+     "label": "第48話",
+     "subtitle": "次はきっとうまくいく",
+     "date": "2025/07/07",
+     "badge": null
+    },
+    {
+     "cid": "296038",
+     "label": "第49話",
+     "subtitle": "柳の大明神",
+     "date": "2025/07/21",
+     "badge": null
+    },
+    {
+     "cid": "297367",
+     "label": "第50話",
+     "subtitle": "保護の神様",
+     "date": "2025/07/28",
+     "badge": null
+    },
+    {
+     "cid": "300184",
+     "label": "第51話",
+     "subtitle": "サモエドのブリーダー",
+     "date": "2025/08/04",
+     "badge": null
+    },
+    {
+     "cid": "300265",
+     "label": "5巻コミックPR",
+     "subtitle": "",
+     "date": "2025/08/04",
+     "badge": "無料"
+    },
+    {
+     "cid": "300907",
+     "label": "第52話",
+     "subtitle": "出ておいで",
+     "date": "2025/08/18",
+     "badge": null
+    },
+    {
+     "cid": "306214",
+     "label": "第53話",
+     "subtitle": "長内さんの家",
+     "date": "2025/08/25",
+     "badge": null
+    },
+    {
+     "cid": "307786",
+     "label": "第54話",
+     "subtitle": "おそらく地獄が待ってる",
+     "date": "2025/09/01",
+     "badge": null
+    },
+    {
+     "cid": "308257",
+     "label": "第55話",
+     "subtitle": "救っても救っても",
+     "date": "2025/09/15",
+     "badge": null
+    },
+    {
+     "cid": "308326",
+     "label": "記念イラスト",
+     "subtitle": "「次にくるマンガ大賞」5位受賞！",
+     "date": "2025/09/22",
+     "badge": "無料"
+    },
+    {
+     "cid": "309358",
+     "label": "第56話",
+     "subtitle": "私は神様なんだもん",
+     "date": "2025/09/22",
+     "badge": null
+    },
+    {
+     "cid": "310201",
+     "label": "第57話",
+     "subtitle": "ブリーダーの仕事",
+     "date": "2025/09/29",
+     "badge": null
+    },
+    {
+     "cid": "312490",
+     "label": "第58話",
+     "subtitle": "罰ゲーム執行だな",
+     "date": "2025/10/13",
+     "badge": null
+    },
+    {
+     "cid": "316720",
+     "label": "第59話",
+     "subtitle": "足りないのは遊びだよ",
+     "date": "2025/10/20",
+     "badge": null
+    },
+    {
+     "cid": "317119",
+     "label": "第60話",
+     "subtitle": "金魚の保護活動",
+     "date": "2025/10/27",
+     "badge": null
+    },
+    {
+     "cid": "319507",
+     "label": "第61話",
+     "subtitle": "金魚すくいの闇",
+     "date": "2025/11/10",
+     "badge": null
+    },
+    {
+     "cid": "322336",
+     "label": "第62話(前編)",
+     "subtitle": "金魚救いの歌",
+     "date": "2025/11/17",
+     "badge": null
+    },
+    {
+     "cid": "322345",
+     "label": "第62話(後編)",
+     "subtitle": "金魚救いの歌",
+     "date": "2025/11/24",
+     "badge": null
+    },
+    {
+     "cid": "327922",
+     "label": "第63話",
+     "subtitle": "馬の保護活動",
+     "date": "2025/12/08",
+     "badge": null
+    },
+    {
+     "cid": "328985",
+     "label": "6巻コミックPR",
+     "subtitle": "",
+     "date": "2025/12/08",
+     "badge": "無料"
+    },
+    {
+     "cid": "329219",
+     "label": "第64話",
+     "subtitle": "もう一度",
+     "date": "2025/12/15",
+     "badge": null
+    },
+    {
+     "cid": "329589",
+     "label": "第65話",
+     "subtitle": "がんばれパウンドタイガー",
+     "date": "2025/12/22",
+     "badge": null
+    },
+    {
+     "cid": "328988",
+     "label": "第66話(前編)",
+     "subtitle": "未来は変わっていきますよ",
+     "date": "2026/01/05",
+     "badge": null
+    },
+    {
+     "cid": "340488",
+     "label": "第66話(後編)",
+     "subtitle": "未来は変わっていきますよ",
+     "date": "2026/01/12",
+     "badge": null
+    },
+    {
+     "cid": "341268",
+     "label": "第67話",
+     "subtitle": "あれは飼い主じゃない",
+     "date": "2026/01/26",
+     "badge": null
+    },
+    {
+     "cid": "342600",
+     "label": "第68話",
+     "subtitle": "人間が……？",
+     "date": "2026/02/02",
+     "badge": null
+    },
+    {
+     "cid": "343629",
+     "label": "第69話",
+     "subtitle": "まさか犯人ですか？",
+     "date": "2026/02/09",
+     "badge": null
+    },
+    {
+     "cid": "344319",
+     "label": "第70話",
+     "subtitle": "どういう感情なのかな",
+     "date": "2026/02/16",
+     "badge": null
+    },
+    {
+     "cid": "346461",
+     "label": "第71話",
+     "subtitle": "世の中の声の代弁者なんだ",
+     "date": "2026/03/02",
+     "badge": null
+    },
+    {
+     "cid": "352542",
+     "label": "7巻コミックPR",
+     "subtitle": "",
+     "date": "2026/03/09",
+     "badge": "無料"
+    },
+    {
+     "cid": "352080",
+     "label": "第72話(前編)",
+     "subtitle": "１秒でも遅れたら",
+     "date": "2026/03/23",
+     "badge": null
+    },
+    {
+     "cid": "352083",
+     "label": "第72話(後編)",
+     "subtitle": "１秒でも遅れたら",
+     "date": "2026/03/30",
+     "badge": null
+    },
+    {
+     "cid": "345699",
+     "label": "第73話",
+     "subtitle": "これは本物だ",
+     "date": "2026/04/06",
+     "badge": null
+    },
+    {
+     "cid": "353236",
+     "label": "第74話",
+     "subtitle": "連鎖の仕組み",
+     "date": "2026/04/20",
+     "badge": null
+    },
+    {
+     "cid": "353953",
+     "label": "第75話",
+     "subtitle": "久我のモーニングルーティン",
+     "date": "2026/04/27",
+     "badge": null
+    },
+    {
+     "cid": "354238",
+     "label": "第76話",
+     "subtitle": "行くわけないじゃん",
+     "date": "2026/05/04",
+     "badge": null
+    },
+    {
+     "cid": "354469",
+     "label": "第77話",
+     "subtitle": "軍鶏の保護活動",
+     "date": "2026/05/18",
+     "badge": null
+    },
+    {
+     "cid": "354826",
+     "label": "第78話(前編)",
+     "subtitle": "私の夢は…？",
+     "date": "2026/05/25",
+     "badge": null
+    },
+    {
+     "cid": "354829",
+     "label": "第78話(後編)",
+     "subtitle": "私の夢は…？",
+     "date": "2026/06/01",
+     "badge": null
+    },
+    {
+     "cid": "355372",
+     "label": "第79話",
+     "subtitle": "闘鶏とは",
+     "date": "2026/06/15",
+     "badge": null
+    },
+    {
+     "cid": "355843",
+     "label": "第80話(前編)",
+     "subtitle": "もうほっとけないよ",
+     "date": "2026/06/22",
+     "badge": null
+    },
+    {
+     "cid": "355867",
+     "label": "第80話(後編)",
+     "subtitle": "もうほっとけないよ",
+     "date": "2026/06/29",
+     "badge": null
+    },
+    {
+     "cid": "356563",
+     "label": "8巻コミックPR",
+     "subtitle": "",
+     "date": "2026/07/06",
+     "badge": "無料"
+    },
+    {
+     "cid": "356374",
+     "label": "第81話",
+     "subtitle": "言いたいこと",
+     "date": "2026/07/13",
+     "badge": null
+    },
+    {
+     "cid": "356875",
+     "label": "第82話",
+     "subtitle": "見つけた",
+     "date": "2026/07/20",
+     "badge": null
+    },
+    {
+     "cid": "357136",
+     "label": "第83話",
+     "subtitle": "応えてあげたいだけ",
+     "date": "2026/07/27",
+     "badge": null
+    },
+    {
+     "cid": "357382",
+     "label": "第84話",
+     "subtitle": "中途半端でいいじゃん",
+     "date": "2026/08/10",
+     "badge": null
+    },
+    {
+     "cid": "358072",
+     "label": "おまけイラスト",
+     "subtitle": "",
+     "date": "2026/08/17",
+     "badge": "無料"
+    },
+    {
+     "cid": "359824",
+     "label": "お知らせ",
+     "subtitle": "",
+     "date": "2026/09/28",
+     "badge": "無料"
+    },
+    {
+     "cid": "357937",
+     "label": "第85話",
+     "subtitle": "憎くなんてないよ",
+     "date": "2026/10/05",
+     "badge": null
+    },
+    {
+     "cid": "360202",
+     "label": "第86話",
+     "subtitle": "譲渡会出えや",
+     "date": "2026/10/12",
+     "badge": null
+    },
+    {
+     "cid": "360514",
+     "label": "第87話",
+     "subtitle": "言い方 伝え方",
+     "date": "2026/10/19",
+     "badge": null
+    },
+    {
+     "cid": "360811",
+     "label": "第88話",
+     "subtitle": "薄れるぐらい幸せなんだ",
+     "date": "2026/11/02",
+     "badge": null
+    },
+    {
+     "cid": "361609",
+     "label": "第89話",
+     "subtitle": "僕は届けたかったんだ",
+     "date": "2026/11/09",
+     "badge": null
+    },
+    {
+     "cid": "361906",
+     "label": "第90話",
+     "subtitle": "初めて君に触れた",
+     "date": "2026/11/16",
+     "badge": null
+    },
+    {
+     "cid": "362188",
+     "label": "第91話",
+     "subtitle": "やれることやってみましょう",
+     "date": "2026/11/30",
+     "badge": null
+    },
+    {
+     "cid": "362758",
+     "label": "第92話",
+     "subtitle": "車に乗れなくなった",
+     "date": "2026/12/07",
+     "badge": null
+    },
+    {
+     "cid": "363721",
+     "label": "第93話",
+     "subtitle": "できること",
+     "date": "2026/12/14",
+     "badge": "無料"
+    },
+    {
+     "cid": "364455",
+     "label": "重大なお知らせ",
+     "subtitle": "アニメ化を目指して、皆さんのお力を！",
+     "date": "2026/12/22",
+     "badge": "無料"
+    },
+    {
+     "cid": "364078",
+     "label": "第94話",
+     "subtitle": "アニマルパスウェイ",
+     "date": "2026/12/28",
+     "badge": "先読"
+    }
+   ],
+   "volumes": [
+    {
+     "number": 1,
+     "release_date": "2024-09-11"
+    },
+    {
+     "number": 2,
+     "release_date": "2024-12-12"
+    },
+    {
+     "number": 3,
+     "release_date": "2025-03-12"
+    },
+    {
+     "number": 4,
+     "release_date": "2025-05-12"
+    },
+    {
+     "number": 5,
+     "release_date": "2025-08-08"
+    },
+    {
+     "number": 6,
+     "release_date": "2025-12-12"
+    },
+    {
+     "number": 7,
+     "release_date": "2026-03-12"
+    },
+    {
+     "number": 8,
+     "release_date": "2026-07-10"
+    }
+   ],
+   "checked_at": "2026-12-25T03:23:46+09:00"
+  },
+  "2843": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 24回 あたしをいじめたカノジョの子",
+   "url": "https://manga-one.com/manga/2843/chapter/246329",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "7/12"
+  },
+  "2846": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "恋人以上のことを、彼女じゃない君と。＠comic",
+   "url": "https://manga-one.com/manga/2846/chapter/256043",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/15"
+  },
+  "2852": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "パンをナメるな！",
+   "url": "https://manga-one.com/manga/2852/chapter/356206",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/25"
+  },
+  "2855": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 12回 勇者アルクはひとでなし",
+   "url": "https://manga-one.com/manga/2855/chapter/247952",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "4/8"
+  },
+  "2876": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 20回 アンビバレント～童貞を捨てたら死ぬ世界～",
+   "url": "https://manga-one.com/manga/2876/chapter/249446",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "7/8"
+  },
+  "2894": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 54回 限界！推し活伝説 YOSHIO",
+   "url": "https://manga-one.com/manga/2894/chapter/250829",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "6/20"
+  },
+  "2912": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ONE先生が審査！「マンガイチONE賞」受賞作品",
+   "url": "https://manga-one.com/manga/2912/chapter/252404",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "5/24"
+  },
+  "2981": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 13回 病弱な妹に全てを搾取されてきた令嬢はもう何も奪わせない",
+   "url": "https://manga-one.com/manga/2981/chapter/260444",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "1/14"
+  },
+  "2984": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "世界最強の騎士は、必ず死ぬヒロインを救うため異世界でも最強の騎士となる〜両手に花を、両手に剣を〜",
+   "url": "https://manga-one.com/manga/2984/chapter/361345",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/21"
+  },
+  "2993": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 17回 受胎の売人",
+   "url": "https://manga-one.com/manga/2993/chapter/260456",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "3/12"
+  },
+  "3002": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "闘魂姉妹",
+   "url": "https://manga-one.com/manga/3002/chapter/261353",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/9"
+  },
+  "3008": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "CHANGE THE WORLD",
+   "url": "https://manga-one.com/manga/3008/chapter/266937",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/3"
+  },
+  "3011": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "お針子令嬢と氷の伯爵の白い結婚",
+   "url": "https://manga-one.com/manga/3011/chapter/363637",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/18"
+  },
+  "3014": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "BFF",
+   "url": "https://manga-one.com/manga/3014/chapter/359374",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/5"
+  },
+  "3017": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 12回 異世界リュウジ 至高と虚無のバズレシピ旅",
+   "url": "https://manga-one.com/manga/3017/chapter/265034",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/3"
+  },
+  "3020": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "闇堕ち勇者の背信配信~追放され、隠しボス部屋に放り込まれた結果、ボスと探索者狩り配信を始める~@comic",
+   "url": "https://manga-one.com/manga/3020/chapter/363766",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/15"
+  },
+  "3023": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 25回 鬼龍伝",
+   "url": "https://manga-one.com/manga/3023/chapter/266946",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/8"
+  },
+  "3026": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "その炎の名は性癖",
+   "url": "https://manga-one.com/manga/3026/chapter/266961",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/7"
+  },
+  "3842": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 あさりちゃん",
+   "url": "https://manga-one.com/manga/3842/chapter/331248",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/27"
+  },
+  "3926": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 あすなろ白書",
+   "url": "https://manga-one.com/manga/3926/chapter/307144",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/29"
+  },
+  "6491": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 おかみさん",
+   "url": "https://manga-one.com/manga/6491/chapter/342903",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "1/31"
+  },
+  "9299": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 きらりん☆レボリューション",
+   "url": "https://manga-one.com/manga/9299/chapter/311857",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/29"
+  },
+  "9371": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 銀河鉄道999",
+   "url": "https://manga-one.com/manga/9371/chapter/312583",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/2"
+  },
+  "9776": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 クロサギ",
+   "url": "https://manga-one.com/manga/9776/chapter/349680",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "2/27"
+  },
+  "9788": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 クロスゲーム",
+   "url": "https://manga-one.com/manga/9788/chapter/297388",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/11"
+  },
+  "9920": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 ゲームセンターあらし",
+   "url": "https://manga-one.com/manga/9920/chapter/317989",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/27"
+  },
+  "11675": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 Sunny",
+   "url": "https://manga-one.com/manga/11675/chapter/317170",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/25"
+  },
+  "12854": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 女王の花",
+   "url": "https://manga-one.com/manga/12854/chapter/323421",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/21"
+  },
+  "14096": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 ７ＳＥＥＤＳ",
+   "url": "https://manga-one.com/manga/14096/chapter/303466",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/23"
+  },
+  "14741": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 そんなんじゃねえよ",
+   "url": "https://manga-one.com/manga/14741/chapter/346467",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "2/23"
+  },
+  "15542": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 小さい僕の春",
+   "url": "https://manga-one.com/manga/15542/chapter/296071",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "7/31"
+  },
+  "16268": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 テノゲカ",
+   "url": "https://manga-one.com/manga/16268/chapter/309073",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/15"
+  },
+  "17012": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 土佐の一本釣り",
+   "url": "https://manga-one.com/manga/17012/chapter/327127",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/26"
+  },
+  "18398": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 信長協奏曲",
+   "url": "https://manga-one.com/manga/18398/chapter/345756",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "2/22"
+  },
+  "19682": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 バンビ〜ノ!",
+   "url": "https://manga-one.com/manga/19682/chapter/309481",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/23"
+  },
+  "19688": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 バンビ〜ノ! SECONDO",
+   "url": "https://manga-one.com/manga/19688/chapter/322498",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/19"
+  },
+  "20396": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 ぴんとこな",
+   "url": "https://manga-one.com/manga/20396/chapter/313909",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/4"
+  },
+  "21509": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 弁護士のくず",
+   "url": "https://manga-one.com/manga/21509/chapter/342210",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "1/27"
+  },
+  "22136": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 墨攻",
+   "url": "https://manga-one.com/manga/22136/chapter/304846",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/25"
+  },
+  "22922": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 帝乃三姉妹は案外、チョロい。",
+   "url": "https://manga-one.com/manga/22922/chapter/292987",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "7/17"
+  },
+  "23000": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 ミステリと言う勿れ",
+   "url": "https://manga-one.com/manga/23000/chapter/293992",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "7/15"
+  },
+  "23018": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 みずぽろ",
+   "url": "https://manga-one.com/manga/23018/chapter/296173",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/4"
+  },
+  "23201": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 みゆき",
+   "url": "https://manga-one.com/manga/23201/chapter/304531",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/24"
+  },
+  "24503": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 妖怪ウォッチ",
+   "url": "https://manga-one.com/manga/24503/chapter/306259",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "8/28"
+  },
+  "24674": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 1回 よふかしのうた",
+   "url": "https://manga-one.com/manga/24674/chapter/293383",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "7/17"
+  },
+  "26171": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ゲーム悪役貴族に転生した俺は、チート筋肉で無双する",
+   "url": "https://manga-one.com/manga/26171/chapter/362917",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/16"
+  },
+  "26249": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 10回 婚約破棄された魔法薬師は炎の騎士に溺愛される〜ただ幸せに、なりたかった〜",
+   "url": "https://manga-one.com/manga/26249/chapter/270815",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "2/9"
+  },
+  "26282": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "サンドロビッチ・ヤバ子先生が審査！「マンガイチバトル漫画賞」受賞作品",
+   "url": "https://manga-one.com/manga/26282/chapter/272147",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/25"
+  },
+  "26349": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ハートクラッシュ",
+   "url": "https://manga-one.com/manga/26349/chapter/274584",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/4"
+  },
+  "26352": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "尻も結ばぬ糸 南東の雲は東へ向かう",
+   "url": "https://manga-one.com/manga/26352/chapter/274107",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/8"
+  },
+  "26355": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "リアル人生ゲーム",
+   "url": "https://manga-one.com/manga/26355/chapter/274110",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/5"
+  },
+  "26364": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 19回 アンダーク 新しい透明な力のすべて",
+   "url": "https://manga-one.com/manga/26364/chapter/290836",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "6/28"
+  },
+  "26367": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ちのと生首",
+   "url": "https://manga-one.com/manga/26367/chapter/276366",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/6"
+  },
+  "26370": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "住みつく女",
+   "url": "https://manga-one.com/manga/26370/chapter/274590",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/7"
+  },
+  "26373": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "拳とピースとさようなら",
+   "url": "https://manga-one.com/manga/26373/chapter/274593",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/10"
+  },
+  "26421": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "#先生",
+   "url": "https://manga-one.com/manga/26421/chapter/276510",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "1/21"
+  },
+  "26433": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 11回 愛するつもりなぞないんでしょうから",
+   "url": "https://manga-one.com/manga/26433/chapter/276657",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "2/5"
+  },
+  "26436": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ラブ・ディスカッション",
+   "url": "https://manga-one.com/manga/26436/chapter/276672",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "1/26"
+  },
+  "26466": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "老人と山",
+   "url": "https://manga-one.com/manga/26466/chapter/277227",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "1/20"
+  },
+  "26475": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "天女様がかえらない",
+   "url": "https://manga-one.com/manga/26475/chapter/310171",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/5"
+  },
+  "26478": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "勇魔の王国",
+   "url": "https://manga-one.com/manga/26478/chapter/362479",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/6"
+  },
+  "26481": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ミハルの戦場",
+   "url": "https://manga-one.com/manga/26481/chapter/364069",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/19"
+  },
+  "26518": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "懐けないかのじょ。",
+   "url": "https://manga-one.com/manga/26518/chapter/278239",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "1/25"
+  },
+  "26549": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "どろよい",
+   "url": "https://manga-one.com/manga/26549/chapter/278942",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "1/22"
+  },
+  "26552": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ブラックスパロウ",
+   "url": "https://manga-one.com/manga/26552/chapter/278945",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "1/23"
+  },
+  "26555": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "パリピ・オブ・ザ・デッド",
+   "url": "https://manga-one.com/manga/26555/chapter/279653",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "1/24"
+  },
+  "26627": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "安心のイブキ",
+   "url": "https://manga-one.com/manga/26627/chapter/282809",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "2/19"
+  },
+  "26630": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "空砲のあなた",
+   "url": "https://manga-one.com/manga/26630/chapter/282893",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "2/21"
+  },
+  "26633": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ちょっとだけ！ つまみちゃん！",
+   "url": "https://manga-one.com/manga/26633/chapter/283322",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "2/22"
+  },
+  "26636": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "Opa",
+   "url": "https://manga-one.com/manga/26636/chapter/283334",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "2/23"
+  },
+  "26639": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "アマデウス",
+   "url": "https://manga-one.com/manga/26639/chapter/283424",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "2/24"
+  },
+  "26642": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "怪獣調査、向かいます！",
+   "url": "https://manga-one.com/manga/26642/chapter/283406",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "2/25"
+  },
+  "26747": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "太刀んぼ キルコ",
+   "url": "https://manga-one.com/manga/26747/chapter/285495",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "3/20"
+  },
+  "26750": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "半生",
+   "url": "https://manga-one.com/manga/26750/chapter/285350",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "3/21"
+  },
+  "26753": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ミックス！！ジューース",
+   "url": "https://manga-one.com/manga/26753/chapter/285559",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "3/22"
+  },
+  "26756": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "DESIRE〜永遠の美〜",
+   "url": "https://manga-one.com/manga/26756/chapter/285239",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "3/23"
+  },
+  "26759": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ラストギフト",
+   "url": "https://manga-one.com/manga/26759/chapter/284837",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "3/24"
+  },
+  "26798": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ダーウィンの大罪",
+   "url": "https://manga-one.com/manga/26798/chapter/364165",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/22"
+  },
+  "26813": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "朝の支配者",
+   "url": "https://manga-one.com/manga/26813/chapter/285477",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "4/21"
+  },
+  "26815": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "グランプリは私ですけど何か？〜自己肯定モンスターのミスコン無双〜",
+   "url": "https://manga-one.com/manga/26815/chapter/362515",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/23"
+  },
+  "26818": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 14回 ワークスイートバランス",
+   "url": "https://manga-one.com/manga/26818/chapter/286375",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "3/8"
+  },
+  "26821": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ブルーウルスス",
+   "url": "https://manga-one.com/manga/26821/chapter/361360",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/20"
+  },
+  "26824": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 13回 FGフォーミュラガール",
+   "url": "https://manga-one.com/manga/26824/chapter/286951",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/24"
+  },
+  "26857": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "魔法少女フルハート",
+   "url": "https://manga-one.com/manga/26857/chapter/288382",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "4/22"
+  },
+  "26860": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "デスゲームレビュアー嵐",
+   "url": "https://manga-one.com/manga/26860/chapter/288307",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "4/23"
+  },
+  "26863": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "再会の森",
+   "url": "https://manga-one.com/manga/26863/chapter/289258",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "4/24"
+  },
+  "26866": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "インターネットで勝ちたくて",
+   "url": "https://manga-one.com/manga/26866/chapter/289531",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "4/25"
+  },
+  "26869": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "たろうのまにまに",
+   "url": "https://manga-one.com/manga/26869/chapter/362827",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/12"
+  },
+  "26872": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "氷結令嬢さまをフォローしたら、メチャメチャ溺愛されてしまった件@comic",
+   "url": "https://manga-one.com/manga/26872/chapter/357964",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/12"
+  },
+  "26875": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 10回 のけもの恋がたり～稀血の娘とあやかし狐～",
+   "url": "https://manga-one.com/manga/26875/chapter/289285",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "6/8"
+  },
+  "26878": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "異世界リーマン",
+   "url": "https://manga-one.com/manga/26878/chapter/289273",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/15"
+  },
+  "26899": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "橘オレコ先生が審査！「マンガイチ恋愛漫画賞」受賞作品",
+   "url": "https://manga-one.com/manga/26899/chapter/289393",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "4/27"
+  },
+  "26950": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毎日無料 7回 ヤバい事故物件 営繕3課の裏ファイル",
+   "url": "https://manga-one.com/manga/26950/chapter/290371",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/29"
+  },
+  "26956": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "幼児A ～史上最年少殺人犯と呼ばれた男～",
+   "url": "https://manga-one.com/manga/26956/chapter/364368",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/25"
+  },
+  "26962": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "かわいい同盟",
+   "url": "https://manga-one.com/manga/26962/chapter/362575",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/18"
+  },
+  "27124": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "天国2.0",
+   "url": "https://manga-one.com/manga/27124/chapter/362935",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/8"
+  },
+  "27160": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "星霜の心理士",
+   "url": "https://manga-one.com/manga/27160/chapter/344439",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "2/18"
+  },
+  "27163": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "初恋芸人",
+   "url": "https://manga-one.com/manga/27163/chapter/300634",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/4"
+  },
+  "27166": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "帝国第11前線基地魔導図書館、ただいま開館中",
+   "url": "https://manga-one.com/manga/27166/chapter/356749",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/19"
+  },
+  "27253": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ギャラクシーぷーちゃん 宇宙のはじっこでこんにちは",
+   "url": "https://manga-one.com/manga/27253/chapter/360988",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/6"
+  },
+  "27340": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "だろめおん先生が審査！「マンガイチ作画賞」受賞作品",
+   "url": "https://manga-one.com/manga/27340/chapter/309328",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/17"
+  },
+  "27343": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "お嬢様系底辺ダンジョン配信者、迷惑系をボコったらバズって伝説になってますわ！？",
+   "url": "https://manga-one.com/manga/27343/chapter/363004",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/25"
+  },
+  "27430": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ソシャゲのお姉ちゃん",
+   "url": "https://manga-one.com/manga/27430/chapter/316579",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "10/10"
+  },
+  "27448": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "私が愛した余命探偵",
+   "url": "https://manga-one.com/manga/27448/chapter/321496",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/28"
+  },
+  "27451": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "破滅を控えた悪役令嬢が無理してヒロインを演じた結果～怠惰な余生が憧れなのに、第二王子の溺愛ルートに困惑中～",
+   "url": "https://manga-one.com/manga/27451/chapter/362884",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/20"
+  },
+  "27454": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "私の焦がれる彼女",
+   "url": "https://manga-one.com/manga/27454/chapter/342894",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "4/1"
+  },
+  "27457": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ただいま待機中につき",
+   "url": "https://manga-one.com/manga/27457/chapter/361639",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/23"
+  },
+  "27460": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "後宮の髪結師は月に添う",
+   "url": "https://manga-one.com/manga/27460/chapter/362761",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/15"
+  },
+  "27463": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "かくて謀反の冬は去り",
+   "url": "https://manga-one.com/manga/27463/chapter/362185",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/14"
+  },
+  "27620": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "王子が空気読まなすぎる",
+   "url": "https://manga-one.com/manga/27620/chapter/362572",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/10"
+  },
+  "27632": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ヤメタイ！～あなたのリセット、代行します～",
+   "url": "https://manga-one.com/manga/27632/chapter/340524",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/13"
+  },
+  "27680": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "キルレート・カオス",
+   "url": "https://manga-one.com/manga/27680/chapter/362908",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/22"
+  },
+  "27699": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "救世の騎士姫 ファラン",
+   "url": "https://manga-one.com/manga/27699/chapter/363697",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/21"
+  },
+  "27789": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "メランコりん",
+   "url": "https://manga-one.com/manga/27789/chapter/341643",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "1/23"
+  },
+  "27792": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "及第点でも青春を！",
+   "url": "https://manga-one.com/manga/27792/chapter/361138",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/21"
+  },
+  "27864": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "と〜ふのあわこ",
+   "url": "https://manga-one.com/manga/27864/chapter/363868",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/25"
+  },
+  "27900": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "推したい申し上げます。",
+   "url": "https://manga-one.com/manga/27900/chapter/362557",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/24"
+  },
+  "27930": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "GREEN BOY",
+   "url": "https://manga-one.com/manga/27930/chapter/363019",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/25"
+  },
+  "27945": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "冷酷無慈悲な夫と身体が入れ替わったら、思ったよりも溺愛されていました@comic",
+   "url": "https://manga-one.com/manga/27945/chapter/359248",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/17"
+  },
+  "27967": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "怪物王子の愛しい魔女",
+   "url": "https://manga-one.com/manga/27967/chapter/361561",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/16"
+  },
+  "28015": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "魔女の媚薬はいかがでしょう？",
+   "url": "https://manga-one.com/manga/28015/chapter/363724",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/22"
+  },
+  "28018": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "まじめふまじめマジ恋路",
+   "url": "https://manga-one.com/manga/28018/chapter/363007",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/20"
+  },
+  "28024": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "女の子を天国に連れていくには",
+   "url": "https://manga-one.com/manga/28024/chapter/363655",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/24"
+  },
+  "28129": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "メイド＆ロイドはお嬢様のお役に立ちたい！",
+   "url": "https://manga-one.com/manga/28129/chapter/362644",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/12"
+  },
+  "28180": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "タタキザサイドハッスル",
+   "url": "https://manga-one.com/manga/28180/chapter/362875",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/5"
+  },
+  "28183": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "めしませマーメイド",
+   "url": "https://manga-one.com/manga/28183/chapter/356743",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/23"
+  },
+  "28198": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ぼくはポポ",
+   "url": "https://manga-one.com/manga/28198/chapter/361588",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/12"
+  },
+  "28225": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "異世界執事のおもてなし～異種族たちとカフェ開業します～",
+   "url": "https://manga-one.com/manga/28225/chapter/359146",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/17"
+  },
+  "28243": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "MAD BOY",
+   "url": "https://manga-one.com/manga/28243/chapter/361480",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/24"
+  },
+  "28246": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "サブソング",
+   "url": "https://manga-one.com/manga/28246/chapter/363646",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/19"
+  },
+  "28285": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "五十嵐家のSSメイド",
+   "url": "https://manga-one.com/manga/28285/chapter/356248",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "6/27"
+  },
+  "28315": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "奏くんの守護霊やります！",
+   "url": "https://manga-one.com/manga/28315/chapter/360850",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/16"
+  },
+  "28336": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "悪忍の頭領",
+   "url": "https://manga-one.com/manga/28336/chapter/361216",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/22"
+  },
+  "28339": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "供物のヴァンテ",
+   "url": "https://manga-one.com/manga/28339/chapter/363589",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/21"
+  },
+  "28342": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "紅葉と紅葉",
+   "url": "https://manga-one.com/manga/28342/chapter/362395",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/13"
+  },
+  "28345": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "かくして季節はアオを知る",
+   "url": "https://manga-one.com/manga/28345/chapter/364108",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/23"
+  },
+  "28348": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あむさんさん",
+   "url": "https://manga-one.com/manga/28348/chapter/362431",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/18"
+  },
+  "28363": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "おやすみシュガームーン",
+   "url": "https://manga-one.com/manga/28363/chapter/362752",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/25"
+  },
+  "28369": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "永遠の旅龍",
+   "url": "https://manga-one.com/manga/28369/chapter/357220",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/21"
+  },
+  "28408": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "水月の恋人",
+   "url": "https://manga-one.com/manga/28408/chapter/363733",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/20"
+  },
+  "28411": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "モネ先生のカクシゴト！？",
+   "url": "https://manga-one.com/manga/28411/chapter/362332",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/20"
+  },
+  "28438": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "流狼のまほろ",
+   "url": "https://manga-one.com/manga/28438/chapter/362179",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/14"
+  },
+  "28498": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "宵宮凪がマネに夜食を作る理由",
+   "url": "https://manga-one.com/manga/28498/chapter/364102",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/22"
+  },
+  "28501": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ザ・ウェイ・ユー・アー",
+   "url": "https://manga-one.com/manga/28501/chapter/362458",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/23"
+  },
+  "28504": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "リセット×マリッジ",
+   "url": "https://manga-one.com/manga/28504/chapter/363649",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/19"
+  },
+  "28507": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "極北天獄 ～Escape from the Far North～",
+   "url": "https://manga-one.com/manga/28507/chapter/361663",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/20"
+  },
+  "28519": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "京都デスゲーム",
+   "url": "https://manga-one.com/manga/28519/chapter/359218",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "9/8"
+  },
+  "28576": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "身分が逆転いたしまして",
+   "url": "https://manga-one.com/manga/28576/chapter/361651",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/12"
+  },
+  "28579": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ヒカゲモノ",
+   "url": "https://manga-one.com/manga/28579/chapter/362947",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/21"
+  },
+  "28639": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "嫁をダンジョンで殺したい",
+   "url": "https://manga-one.com/manga/28639/chapter/361297",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/15"
+  },
+  "28660": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "魔女は禁忌をひた隠す",
+   "url": "https://manga-one.com/manga/28660/chapter/362176",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/13"
+  },
+  "28699": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "異世界ぬいにミニチュアを作ったら参謀様に囲われました",
+   "url": "https://manga-one.com/manga/28699/chapter/363640",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/18"
+  },
+  "28702": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "忍ポコー忍法、恋の急所連打帖ー",
+   "url": "https://manga-one.com/manga/28702/chapter/362164",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/16"
+  },
+  "28783": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "冷め切った夫婦channel",
+   "url": "https://manga-one.com/manga/28783/chapter/362449",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/21"
+  },
+  "28792": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "死にかけ悪役令嬢の失踪After",
+   "url": "https://manga-one.com/manga/28792/chapter/363025",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/24"
+  },
+  "28795": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "桃の花が咲く頃に",
+   "url": "https://manga-one.com/manga/28795/chapter/362662",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "11/28"
+  },
+  "28837": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "戦乙女と雷帝",
+   "url": "https://manga-one.com/manga/28837/chapter/363745",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "list_date": "12/21",
+   "authors": [
+    "橘オレコ"
+   ],
+   "schedule": "毎週月曜",
+   "next_update": [
+    12,
+    28
+   ],
+   "total": 3,
+   "chapters": [
+    {
+     "cid": "363742",
+     "label": "第1話",
+     "subtitle": "戦乙女",
+     "date": "2026/12/14",
+     "badge": "無料"
+    },
+    {
+     "cid": "363745",
+     "label": "第2話",
+     "subtitle": "涙",
+     "date": "2026/12/21",
+     "badge": "無料"
+    },
+    {
+     "cid": "363763",
+     "label": "第3話",
+     "subtitle": "大天女",
+     "date": "2026/12/28",
+     "badge": "先読"
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T03:23:46+09:00"
+  },
+  "28840": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "サイトウくん探さないで",
+   "url": "https://manga-one.com/manga/28840/chapter/363664",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/20"
+  },
+  "28846": {
+   "first_seen_at": "2026-12-25T03:23:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "そんなの美術部で描くな！",
+   "url": "https://manga-one.com/manga/28846/chapter/363850",
+   "last_listed_at": "2026-12-25T03:23:46+09:00",
+   "changed": true,
+   "list_date": "12/23"
+  }
+ },
+ "last_run": {
+  "at": "2026-12-25T03:23:46+09:00",
+  "mode": "light",
+  "listed": 366,
+  "checked": 3,
+  "failed": 0,
+  "left": 327
+ }
+}
