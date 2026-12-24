@@ -1,4 +1,4 @@
-# 毎朝の反映：管理表を読んで点検し、エラーがなければ master.json をエックスサーバーへ送る。
+# 毎朝の反映：管理表を読んで点検し、エラーがなければ master.json とアプリ本体（app/）をエックスサーバーへ送る。
 # 失敗したときは、GitHub から登録メールに「失敗しました」の通知が届く。
 name: 毎朝の反映
 
@@ -50,10 +50,13 @@ jobs:
           chmod 600 ~/.ssh/xserver
           ssh-keyscan -p 10022 "$XSERVER_HOST" >> ~/.ssh/known_hosts 2>/dev/null
           SSH="ssh -p 10022 -i $HOME/.ssh/xserver"
-          # いったん別名で送ってから入れ替える（送っている途中の壊れたファイルを見せないため）
-          $SSH "$XSERVER_USER@$XSERVER_HOST" "mkdir -p '$XSERVER_PATH/data'"
-          scp -P 10022 -i ~/.ssh/xserver dist/master.json "$XSERVER_USER@$XSERVER_HOST:$XSERVER_PATH/data/master.json.new"
-          $SSH "$XSERVER_USER@$XSERVER_HOST" "mv '$XSERVER_PATH/data/master.json.new' '$XSERVER_PATH/data/master.json'"
+          DEST="$XSERVER_USER@$XSERVER_HOST"
+          # アプリ本体（app/ の中身）を送る。data/ は master.json の置き場なので消さない
+          $SSH "$DEST" "mkdir -p '$XSERVER_PATH/data'"
+          rsync -rlt --delete --exclude 'data/' -e "$SSH" app/ "$DEST:$XSERVER_PATH/"
+          # データは、いったん別名で送ってから入れ替える（送っている途中の壊れたファイルを見せないため）
+          scp -P 10022 -i ~/.ssh/xserver dist/master.json "$DEST:$XSERVER_PATH/data/master.json.new"
+          $SSH "$DEST" "mv '$XSERVER_PATH/data/master.json.new' '$XSERVER_PATH/data/master.json'"
           rm -f ~/.ssh/xserver
 
       - name: 送り先が未設定のとき

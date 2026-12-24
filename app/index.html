@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ツヅキ（試作）</title>
+<meta name="claude:search" content="漫画の続きをどこで・どこから読むかを記録するアプリの試作です。作品をKEEPやCHECKに入れ、巻の既読やアニメと原作の対応を確かめられます。新連載の候補と読切の一覧もあります。白地に表紙タイルが並ぶ、スマホ向けの読書記録アプリです。">
+<meta name="description" content="漫画の続きを、どこで・どこから読むかを記録する自分用アプリ">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16181B" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Zen+Maru+Gothic:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner" id="brand"></div></header>
+<main id="main" class="main"><p class="section note">読み込み中…</p></main>
+<nav id="tabs" class="tabs" aria-label="画面の切り替え"></nav>
+<div id="sheet-root"></div>
+<div id="toast-root" class="toast-root" aria-live="polite"></div>
+<noscript><p class="section">ツヅキを使うには JavaScript を有効にしてください。</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

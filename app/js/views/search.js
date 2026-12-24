@@ -1,0 +1,92 @@
+// S-01 探す：作品名・読み・作家名で探して「気になる」「読んだ」に記録。今期のアニメから探す。登録待ちメモ
+import { app } from '../state.js';
+import { h, coverTile, sectionHead, toast, errorToast } from '../ui.js';
+import { user, addNote, deleteNote } from '../store.js';
+import { normalizeForSearch } from '../lib/normalize.js';
+import { itemRow, hiddenToggle, swipeHint } from './rows.js';
+import { isHidden } from '../store.js';
+import { hero, statusLabel, workLink, readStatusText, authorLinks, coverOf, publisherOf } from './common.js';
+
+let query = '';
+let showHidden = false;
+let tab = 'title'; // 'title'：作品名で探す／'anime'：今期のアニメから探す
+
+export function searchWorks(q) {
+  const n = normalizeForSearch(q);
+  const works = app.ix.worksSorted;
+  if (!n) return works;
+  return works.filter(w => normalizeForSearch(w.title).includes(n) || normalizeForSearch(w.title_kana || '').includes(n) || (w.authors || []).some(a => normalizeForSearch(a.name).includes(n)));
+}
+
+// 作家・出版社の行
+const byLine = (w) => h('span', {}, authorLinks(w.authors), publisherOf(w.work_id) ? `・${publisherOf(w.work_id)}` : '');
+
+function resultRow(w) {
+  const st = statusLabel(w.work_id);
+  return itemRow(w, { meta: [byLine(w), [st === '未登録' ? '未登録' : `登録：${st}`, readStatusText(w.work_id)].filter(Boolean).join('　')] });
+}
+
+export function notesList() {
+  const notes = [...user.notes.values()].sort((a, b) => b.created_at.localeCompare(a.created_at));
+  if (!notes.length) return h('p', { class: 'note' }, 'まだありません。見つからなかった作品名をメモしておけます。');
+  return h('ul', { class: 'plain-list' }, notes.map(n => h('li', { class: 'note-row' },
+    h('span', { class: 'body' }, n.text),
+    h('button', { class: 'btn btn-s', onclick: async () => {
+      try { await deleteNote(n.note_id); toast('メモを削除しました'); app.render(); } catch (e) { errorToast(e); }
+    } }, '削除'))));
+}
+
+export function renderSearch(root) {
+  const input = h('input', { type: 'search', class: 'input input-search', placeholder: '作品名・読み・作家名で探す', value: query, 'aria-label': '作品名で検索', enterkeyhint: 'search' });
+  const results = h('div', {});
+  const update = () => {
+    query = input.value;
+    const found = searchWorks(query);
+    // 検索語がないときの一覧では、興味なしにした作品を隠す（検索すれば出る）
+    const hiddenCount = query.trim() ? 0 : found.filter(w => isHidden(w.work_id)).length;
+    const list = query.trim() || showHidden ? found : found.filter(w => !isHidden(w.work_id));
+    results.replaceChildren();
+    if (list.length) {
+      results.append(h('div', { class: 'list-head' }, h('p', { class: 'note' }, query.trim() ? `${list.length}件見つかりました` : `登録されている作品（${list.length}件）`),
+        hiddenToggle(hiddenCount, showHidden, () => { showHidden = !showHidden; update(); })),
+        ...[showHidden ? swipeHint('restore') : swipeHint('both')].filter(Boolean),
+        h('ul', { class: 'item-list' }, list.map(resultRow)));
+    } else {
+      const q = query.trim();
+      results.append(h('div', { class: 'empty box' },
+        h('p', { class: 'body' }, `「${q}」はまだ登録されていません。`),
+        h('p', { class: 'note' }, '登録待ちメモに残しておくと、あとでデータを追加するときの目印になります。'),
+        h('button', { class: 'btn', onclick: async () => {
+          if (!q) return;
+          try { await addNote(q); toast('登録待ちに追加しました'); app.render(); } catch (e) { errorToast(e); }
+        } }, '登録待ちに追加')));
+    }
+  };
+  input.addEventListener('input', update);
+  update();
+  const tabBtn = (v, label) => h('button', { class: 'seg-btn' + (tab === v ? ' is-on' : ''), 'aria-pressed': String(tab === v), onclick: () => { tab = v; app.render(); } }, label);
+  root.append(
+    hero('漫画を探して記録する', '読んだ漫画も、人に勧められた漫画も、ここで探して「気になる」「読んだ」に入れておけます。'),
+    h('div', { class: 'section stack' },
+      h('div', { class: 'seg', role: 'group', 'aria-label': '探し方' }, tabBtn('title', '作品名・作家名で'), tabBtn('anime', '今期のアニメから')),
+      tab === 'title' ? h('div', {}, input, results) : animeList()),
+    h('section', { class: 'section' }, sectionHead('MEMO', '見つからなかった作品のメモ'), notesList()),
+  );
+  if (query && tab === 'title') setTimeout(() => { input.focus(); input.setSelectionRange(query.length, query.length); }, 0);
+}
+
+// 今期（いま放送中）のアニメ：原作の続きがどこからかを、作品の詳細で確かめられる
+function animeList() {
+  const cour = app.master.current_cour || null;
+  const seasons = (app.master.anime_seasons || []).filter(s => cour && s.cour === cour.id);
+  if (!seasons.length) return h('p', { class: 'note' }, '今期のアニメはまだ登録されていません。');
+  return h('div', { class: 'stack' },
+    h('p', { class: 'note' }, `${cour.label}に放送中のアニメ（${seasons.length}本）。作品を開くと「アニメの何話まで観た→原作の続きはどこから」を確かめられます。`),
+    h('ul', { class: 'item-list' }, seasons.map(s => {
+      const w = app.ix.works.get(s.work_id);
+      return itemRow(w, {
+        meta: [byLine(w), `アニメ：${s.name}${s.episode_count ? `（全${s.episode_count}話）` : ""}`],
+        extra: [workLink(s.work_id, '続きは原作のどこから？', 'btn btn-s btn-link')],
+      });
+    })));
+}

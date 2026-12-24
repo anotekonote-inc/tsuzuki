@@ -1,0 +1,92 @@
+// S-05 設定：読めるアプリ、登録待ちメモ、全削除、保存の注意、クレジット
+import { app } from '../state.js';
+import { h, sectionHead, toast, errorToast, confirmSheet } from '../ui.js';
+import { user, saveSettings, addNote, clearAllUserData } from '../store.js';
+import { notesList } from './search.js';
+import { hero } from './common.js';
+import { acquisitionText } from '../flows.js';
+import { isMemoryMode } from '../db.js';
+
+export const APP_VERSION = '1.0.0';
+
+export function renderSettings(root) {
+  const hidden = new Set(user.settings.hidden_app_ids || []);
+  const appRows = app.ix.appsSorted.map(a => {
+    const shown = !hidden.has(a.app_id);
+    const locked = a.app_id === 'other';
+    return h('li', { class: 'check-row' },
+      h('label', { class: 'check-label' },
+        h('input', { type: 'checkbox', checked: shown, disabled: locked, onchange: async (e) => {
+          const next = new Set(user.settings.hidden_app_ids || []);
+          if (e.target.checked) next.delete(a.app_id); else next.add(a.app_id);
+          try { await saveSettings({ hidden_app_ids: [...next] }); app.render(); } catch (err) { errorToast(err); e.target.checked = !e.target.checked; }
+        } }),
+        h('span', { class: 'body' }, a.name), locked ? h('span', { class: 'note' }, '（常に表示）') : null));
+  });
+
+  const noteInput = h('input', { type: 'text', class: 'input', placeholder: '例：作品名や、どこで見かけたか', 'aria-label': '登録待ちメモ' });
+  const noteErr = h('p', { class: 'field-error', hidden: true });
+  noteInput.addEventListener('input', () => { noteErr.hidden = true; });
+  const addBtn = h('button', { class: 'btn', onclick: async () => {
+    if (!noteInput.value.trim()) { noteErr.textContent = 'メモを入力してください'; noteErr.hidden = false; return; }
+    try { await addNote(noteInput.value); toast('登録待ちに追加しました'); app.render(); } catch (e) { errorToast(e); }
+  } }, '追加');
+
+  const persistLine = h('p', { class: 'note' }, '保護の状態を確認しています…');
+  if (navigator.storage && navigator.storage.persisted) {
+    navigator.storage.persisted().then(p => {
+      persistLine.textContent = p
+        ? 'ブラウザに「この記録を自動で消さない」よう依頼済みです。ただし、ブラウザのデータ消去・アンインストール・機種変更では消えます。'
+        : 'ブラウザの判断で、空き容量が少ないときなどに記録が消される可能性があります（自動消去しない依頼は認められていません）。';
+    }).catch(() => { persistLine.textContent = '保護の状態を確認できませんでした。'; });
+  } else persistLine.textContent = 'このブラウザでは保護の状態を確認できません。';
+
+  // 保存できない環境の注意（試作の切り替えは 2026-12-24 に削除）
+  const mockBox = isMemoryMode() ? h('section', { class: 'section' }, h('div', { class: 'box box-warn' }, h('p', { class: 'body strong' }, 'この環境では記録を保存できないため、ページを閉じると記録が消えます。'))) : null;
+
+  // ---- 作品データの更新状況（第1.1版） ----
+  const log = app.master.update_log || {};
+  const added = log.added || {};
+  const fmt = (iso) => (iso ? `${iso.slice(0, 10).replaceAll('-', '/')} ${iso.slice(11, 16)}` : '不明');
+  const updateBox = h('section', { class: 'section stack' },
+    sectionHead('UPDATE', '作品データの自動更新'),
+    h('dl', { class: 'about' },
+      h('dt', {}, '最終更新'), h('dd', {}, h('span', { class: 'num' }, fmt(log.last_success_at))),
+      h('dt', {}, '前回の実行'), h('dd', {}, `${fmt(log.last_run_at)}・${log.last_status || '不明'}`),
+      h('dt', {}, '追加した数'), h('dd', {}, `新刊${added.volumes || 0}冊・最新話${added.chapters || 0}話・新連載${added.candidates || 0}件・読切${added.oneshots || 0}件`),
+      h('dt', {}, '取得元'), h('dd', {}, [...app.ix.sites.values()].map(x => x.name).join('、'))),
+    h('p', { class: 'note' }, '毎日1回、自動で作品データを更新しています。検証で問題が見つかった日は更新せず、前日までのデータを使います。'));
+
+  root.append(
+    hero('設定', '記録の保存場所や、入手方法の候補を管理します。'),
+    ...(mockBox ? [mockBox] : []), updateBox,
+    h('section', { class: 'section stack' }, sectionHead('SERVICES', '使っている電子書籍・漫画アプリ'),
+      h('p', { class: 'note' }, '使っているサービスにだけチェックを付けると、入手方法を選ぶときにそれだけが出ます。すでに記録した作品のサービス名は、チェックを外しても表示されます。'),
+      (() => { const d = user.settings.default_acq; return h('div', { class: 'box stack-s' },
+        h('p', { class: 'label' }, 'いつもの入手方法'),
+        h('p', { class: 'body' }, d ? `${acquisitionText(d.acq, d.app_id)}（「読んだ」にすると自動で記録）` : 'なし（「読んだ」にするたびに選ぶ）'),
+        d ? h('button', { class: 'btn btn-s', onclick: async () => { try { await saveSettings({ default_acq: null }); toast('いつもの入手方法をやめました'); app.render(); } catch (e) { errorToast(e); } } }, 'やめる（毎回選ぶ）')
+          : h('p', { class: 'note' }, '「読んだ」にしたときに出る入手方法の選択で「次からもこれにする」を付けると設定できます。')); })(),
+      h('ul', { class: 'plain-list check-list' }, appRows)),
+    h('section', { class: 'section stack' }, sectionHead('MEMO', '見つからなかった作品のメモ'),
+      h('div', { class: 'inline-form' }, noteInput, addBtn), noteErr, notesList()),
+    h('section', { class: 'section stack' }, sectionHead('STORAGE', '記録の保存について'),
+      h('div', { class: 'box box-warn stack-s' },
+        h('p', { class: 'body strong' }, '注意：記録はこの端末のこのブラウザの中にだけ保存されています'),
+        h('p', { class: 'body' }, 'AndroidとPCの記録は別々で、同期しません。バックアップ機能はないため、ブラウザのデータ消去・アプリの再インストール・機種変更などで記録が失われます。')),
+      persistLine),
+    h('section', { class: 'section stack' }, sectionHead('RESET', '記録の全削除'),
+      h('p', { class: 'note' }, '気になる／読んだ・既読・きっかけ・入手方法・視聴・登録待ちメモ・コレクション・設定をすべて消して、最初の状態に戻します。作品のデータは消えません。'),
+      h('button', { class: 'btn btn-danger-outline', onclick: async () => {
+        const ok = await confirmSheet({ title: '記録をすべて削除', message: `あなたの記録（作品${user.works.size}件、登録待ちメモ${user.notes.size}件、設定）をすべて削除します。元に戻せません。`, okLabel: 'すべて削除', danger: true, twice: true });
+        if (!ok) return;
+        try { await clearAllUserData(); toast('記録をすべて削除しました'); app.render(); } catch (e) { errorToast(e); }
+      } }, '記録をすべて削除')),
+    h('section', { class: 'section stack' }, sectionHead('ABOUT', 'このアプリについて'),
+      h('dl', { class: 'about' },
+        h('dt', {}, 'アプリ'), h('dd', {}, h('span', { class: 'num' }, `v${APP_VERSION}`)),
+        h('dt', {}, '作品データ'), h('dd', {}, `${app.ix.works.size}作品（作成：${(app.master.generated_at || '').slice(0, 10) || '不明'}）`),
+        h('dt', {}, '保存場所'), h('dd', {}, 'このブラウザのIndexedDB'),
+        h('dt', {}, 'フォント'), h('dd', {}, 'Zen Maru Gothic、Montserrat（SIL Open Font License 1.1／Google Fonts）')),
+      h('p', { class: 'note' }, '作品データの対応表には、確認中の仮データが含まれます。')));
+}

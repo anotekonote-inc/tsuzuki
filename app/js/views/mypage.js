@@ -1,0 +1,191 @@
+// マイページ（2026-12-24 作り直し）：まとめ → お気に入り・コレクション → 読んだ
+// ・MY BEST（殿堂入り）はやめて、コレクション（インスタのコレクションのようなまとまり）にした
+// ・☆（お気に入り）は、マイページの「読んだ」の書影にだけ出す（まだ読んでいない作品には付けない）
+import { app } from '../state.js';
+import { h, icon, coverTile, sectionHead, openSheet, confirmSheet, toast, errorToast, onLongPress } from '../ui.js';
+import {
+  user, saveSettings, collections, collectionOf, toggleInCollection, setCollectionItems, addCollection, renameCollection, deleteCollection,
+} from '../store.js';
+import { workLink, coverOf, favStar, spineOf, shelfViewSwitch } from './common.js';
+import { renderList } from './list.js';
+
+const view = { col: 'fav', sorting: false };
+
+// ---- アイコン画像：選んだ画像を正方形に切り抜き、小さくして保存する ----
+function pickAvatar() {
+  const input = h('input', { type: 'file', accept: 'image/*', hidden: true });
+  input.addEventListener('change', () => {
+    const file = input.files && input.files[0];
+    if (!file) return;
+    const img = new Image();
+    img.onload = async () => {
+      const size = 256, c = document.createElement('canvas');
+      c.width = size; c.height = size;
+      const s = Math.min(img.width, img.height);
+      c.getContext('2d').drawImage(img, (img.width - s) / 2, (img.height - s) / 2, s, s, 0, 0, size, size);
+      URL.revokeObjectURL(img.src);
+      try { await saveSettings({ avatar: c.toDataURL('image/jpeg', 0.85) }); toast('アイコンを変えました'); app.render(); } catch (e) { errorToast(e); }
+    };
+    img.onerror = () => toast('この画像は読み込めませんでした。別の画像を選んでください', 'error');
+    img.src = URL.createObjectURL(file);
+  });
+  document.body.append(input);
+  input.click();
+  setTimeout(() => input.remove(), 60000);
+}
+
+function heroBlock() {
+  const a = user.settings.avatar;
+  return h('header', { class: 'hero mypage-hero' },
+    h('button', { class: 'avatar avatar-btn', 'aria-label': 'アイコンの画像を変える', onclick: pickAvatar },
+      a ? h('img', { src: a, alt: '' }) : icon('mypage', 32), h('span', { class: 'avatar-edit' }, '変える')),
+    h('div', {}, h('h1', { class: 'display' }, 'マイページ'),
+      h('p', { class: 'lead' }, 'アイコンを押すと画像を変えられます。Googleでログインして、スマホとパソコンで記録をそろえる機能は準備中です。')));
+}
+
+// ---- まとめ（2026-12-24 その5）：眺めて楽しむ場所なので、ここだけShelf風のカードにする（デザインルールの例外）。
+// 色はコーポレートカラー（薄緑・イエロー・薄ベージュ）。カードを横にめくる。数字は画面に入ったときに数え上げる
+const TILT = [-8, 6, -3, 9, -6, 4, -10, 7];
+const SPOT = [[4, 30], [22, 6], [40, 34], [58, 8], [74, 30], [12, 58], [50, 60], [82, 62]];
+function collage(ids) {
+  if (!ids.length) return h('p', { class: 'sum-empty' }, 'まだありません。「読んだ」にすると、ここに表紙が集まります。');
+  return h('div', { class: 'collage', 'aria-hidden': 'true' }, ids.slice(0, 8).map((id, i) => {
+    const w = app.ix.works.get(id);
+    return h('div', { class: 'collage-item', style: `left:${SPOT[i][0]}%;top:${SPOT[i][1]}px;--tilt:${TILT[i]}deg;--i:${i}` }, coverTile(w.title, { small: true, src: coverOf(id) }));
+  }));
+}
+function summarySection() {
+  const now = new Date();
+  const inMonth = (iso) => { if (!iso) return false; const d = new Date(iso); return d.getFullYear() === now.getFullYear() && d.getMonth() === now.getMonth(); };
+  const checked = [...user.works.values()].filter(w => w.status === 'CHECK' && app.ix.works.has(w.work_id));
+  const isShot = (w) => !!app.ix.works.get(w.work_id)?.is_oneshot;
+  const series = checked.filter(w => !isShot(w)), shots = checked.filter(isShot);
+  const vols = [...user.volumes.values()].filter(v => v.is_read);
+  const monthWorks = checked.filter(w => inMonth(w.check_at)).sort((a, b) => (b.check_at || '').localeCompare(a.check_at || ''));
+  const n = (v) => h('span', { class: 'num', 'data-count': String(v) }, String(v));
+  // おすすめしてくれた人（読んだ作品のきっかけから）
+  const people = new Map();
+  checked.forEach(w => { if (w.rec_source === '人' && w.rec_person_name) people.set(w.rec_person_name, (people.get(w.rec_person_name) || 0) + 1); });
+  const top = [...people.entries()].sort((a, b) => b[1] - a[1]).slice(0, 3);
+
+  const cards = [
+    h('li', { class: 'sum-card sum-card-green' },
+      h('p', { class: 'sum-card-kicker' }, `${now.getMonth() + 1}月の記録`),
+      h('p', { class: 'sum-card-big' }, n(monthWorks.length), h('span', { class: 'sum-card-unit' }, '作品を読みました')),
+      collage(monthWorks.map(w => w.work_id))),
+    h('li', { class: 'sum-card sum-card-yellow' },
+      h('p', { class: 'sum-card-kicker' }, 'これまでに読んだ作品'),
+      h('p', { class: 'sum-card-big' }, n(checked.length), h('span', { class: 'sum-card-unit' }, '作品')),
+      h('ul', { class: 'sum-card-list' },
+        h('li', {}, h('span', {}, '連載作品'), h('span', {}, n(series.length), ' 作品')),
+        h('li', {}, h('span', {}, '読切'), h('span', {}, n(shots.length), ' 作品')),
+        h('li', {}, h('span', {}, '単行本'), h('span', {}, n(vols.length), ' 冊')))),
+    h('li', { class: 'sum-card sum-card-beige' },
+      h('p', { class: 'sum-card-kicker' }, 'おすすめしてくれた人'),
+      top.length ? h('ol', { class: 'sum-card-rank' }, top.map(([name, c], i) => h('li', {}, h('span', { class: 'num rank-no' }, String(i + 1)), h('span', { class: 'rank-name' }, name), h('span', {}, n(c), ' 作品'))))
+        : h('p', { class: 'sum-empty' }, '「気になる」に入れるときに、おすすめしてくれた人を記録すると、ここに並びます。')),
+  ];
+  return h('section', { class: 'section stack' },
+    sectionHead('SUMMARY', '読んだ記録のまとめ'),
+    h('ul', { class: 'sum-cards' }, cards),
+    h('p', { class: 'note' }, '横にめくると続きがあります。連載作品には、完結した作品やWeb連載も含みます。年末には「今年読んだもの」のまとめを出す予定です。'));
+}
+
+// ---- お気に入り・コレクション ----
+const readWorks = () => [...user.works.values()].filter(w => w.status === 'CHECK' && app.ix.works.has(w.work_id));
+
+function openNewCollection() {
+  const input = h('input', { class: 'input', placeholder: '例：読み返したい、泣ける、人に勧めたい', 'aria-label': 'コレクションの名前', maxlength: 20 });
+  const err = h('p', { class: 'note error', role: 'alert' });
+  const save = async () => {
+    try { const c = await addCollection(input.value); view.col = c.id; close(); toast(`「${c.name}」を作りました`); app.render(); }
+    catch (e) { err.textContent = e.message; }
+  };
+  const close = openSheet('新しいコレクション', h('div', { class: 'stack' },
+    h('p', { class: 'body' }, '読んだ作品を、自分で決めたまとまりに集められます。'),
+    input, err, h('div', { class: 'row-end' }, h('button', { class: 'btn', onclick: () => close() }, 'やめる'), h('button', { class: 'btn btn-final', onclick: save }, '作る'))));
+}
+
+function openRename(c) {
+  const input = h('input', { class: 'input', value: c.name, 'aria-label': 'コレクションの名前', maxlength: 20 });
+  const err = h('p', { class: 'note error', role: 'alert' });
+  const close = openSheet('名前を変える', h('div', { class: 'stack' }, input, err,
+    h('div', { class: 'row-end' }, h('button', { class: 'btn', onclick: () => close() }, 'やめる'),
+      h('button', { class: 'btn btn-final', onclick: async () => { try { await renameCollection(c.id, input.value); close(); app.render(); } catch (e) { err.textContent = e.message; } } }, '変える'))));
+}
+
+// 並べ替え：長押しで揺れるマスの表示になり、指で動かす。「完了」で保存（外すのは☆で）
+function sortGrid(c, works) {
+  let order = works.map(w => `work:${w.work_id}`);
+  const grid = h('ul', { class: 'tile-grid col-sort is-sorting' }, works.map(w => h('li', { class: 'tile-wrap', 'data-id': `work:${w.work_id}` },
+    h('div', { class: 'tile' }, coverTile(w.title, { src: coverOf(w.work_id) }), h('span', { class: 'tile-title' }, w.title)))));
+  let dragging = null;
+  grid.addEventListener('pointerdown', (e) => {
+    const li = e.target.closest('li'); if (!li) return;
+    dragging = li; li.classList.add('is-dragging'); grid.setPointerCapture?.(e.pointerId);
+  });
+  grid.addEventListener('pointermove', (e) => {
+    if (!dragging) return;
+    const over = [...grid.children].find(li => { const b = li.getBoundingClientRect(); return li !== dragging && e.clientX > b.left && e.clientX < b.right && e.clientY > b.top && e.clientY < b.bottom; });
+    if (!over) return;
+    const b = over.getBoundingClientRect();
+    over[e.clientX > b.left + b.width / 2 ? 'after' : 'before'](dragging);
+  });
+  const end = () => { if (!dragging) return; dragging.classList.remove('is-dragging'); dragging = null; order = [...grid.children].map(li => li.dataset.id); };
+  grid.addEventListener('pointerup', end); grid.addEventListener('pointercancel', end);
+  grid.addEventListener('touchmove', (e) => { if (dragging) e.preventDefault(); }, { passive: false });
+  grid.addEventListener('contextmenu', (e) => e.preventDefault());
+  const done = async () => {
+    const rest = collectionOf(c.id).items.filter(k => !order.includes(k));
+    try { await setCollectionItems(c.id, [...order, ...rest]); view.sorting = false; toast('並べ替えました'); app.render(); } catch (e) { errorToast(e); }
+  };
+  return h('div', { class: 'stack' },
+    h('div', { class: 'row-between' }, h('p', { class: 'note' }, '指で動かして並べ替えます。'), h('button', { class: 'btn btn-final btn-s', onclick: done }, '完了')),
+    grid);
+}
+
+function collectionSection() {
+  const cols = collections();
+  if (!cols.some(c => c.id === view.col)) view.col = 'fav';
+  const c = collectionOf(view.col);
+  const works = c.items.map(k => (k.startsWith('work:') ? app.ix.works.get(k.slice(5)) : null)).filter(Boolean);
+  const chip = (x) => h('button', { class: 'chip' + (x.id === c.id ? ' is-on' : ''), 'aria-pressed': String(x.id === c.id), onclick: () => { view.col = x.id; view.sorting = false; app.render(); } },
+    x.id === 'fav' ? `★ ${x.name}（${x.items.length}）` : `${x.name}（${x.items.length}）`);
+
+  let body;
+  if (view.sorting && works.length) body = sortGrid(c, works);
+  else if (works.length && user.settings.shelf_view === 'spine') {
+    body = h('ul', { class: 'spine-shelf' }, works.map(w => {
+      const link = workLink(w.work_id, spineOf(w.work_id), 'spine-link');
+      link.setAttribute('aria-label', w.title);
+      onLongPress(link, () => { view.sorting = true; app.render(); });
+      return h('li', {}, link);
+    }));
+  } else if (works.length) {
+    body = h('ul', { class: 'shelf' }, works.map(w => {
+      const link = workLink(w.work_id, h('div', { class: 'tile' }, coverTile(w.title, { src: coverOf(w.work_id) }), h('span', { class: 'tile-title' }, w.title)));
+      onLongPress(link, () => { view.sorting = true; app.render(); });
+      return h('li', { class: 'tile-wrap shelf-item' }, favStar(`work:${w.work_id}`, w.title), link);
+    }));
+  } else {
+    body = h('p', { class: 'note' }, c.id === 'fav' ? '下の「読んだ」の書影にある ☆ を押すと、ここに入ります。' : 'まだ作品が入っていません。☆を長押しすると、このコレクションを選べます。');
+  }
+  return h('section', { class: 'section stack' },
+    sectionHead('FAVORITE', 'お気に入り・コレクション'),
+    h('div', { class: 'chips' }, cols.map(chip), h('button', { class: 'chip chip-add', onclick: openNewCollection }, '＋ 新しく作る')),
+    body,
+    view.sorting || c.id === 'fav' ? null : h('div', { class: 'choice-row' },
+      h('button', { class: 'btn btn-s', onclick: () => openRename(c) }, '名前を変える'),
+      h('button', { class: 'btn btn-s btn-danger-outline', onclick: async () => {
+        const ok = await confirmSheet({ title: 'コレクションを消す', message: `「${c.name}」を消します。入っていた作品は、お気に入りには残ります。`, okLabel: '消す', danger: true });
+        if (!ok) return;
+        try { await deleteCollection(c.id); view.col = 'fav'; toast('コレクションを消しました'); app.render(); } catch (e) { errorToast(e); }
+      } }, '消す')),
+    !view.sorting && works.length ? h('p', { class: 'note' }, '☆を押すとお気に入り、長押しでコレクションに分けられます。書影を長押しすると並べ替え。') : null);
+}
+
+export function renderMypage(root) {
+  const read = h('section', { class: 'section stack' }, h('div', { class: 'section-head-row' }, sectionHead('READ', '読んだ'), shelfViewSwitch()));
+  renderList(read, 'CHECK', { embedded: true, paged: true, star: true });
+  root.append(heroBlock(), summarySection(), collectionSection(), read);
+}

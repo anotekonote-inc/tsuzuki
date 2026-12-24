@@ -1,0 +1,134 @@
+/*
+ * ツヅキ（第1版）— 漫画の「続き」をどこで・どこから読むかを記録・確認するPWA
+ *
+ * 用語集（画面の言い方はこれにそろえる）
+ *   作品        … マスターに登録された漫画1タイトル
+ *   巻          … 単行本の1冊。表示は label（例：第1巻）があればそれ、なければ「○巻」
+ *   話          … 原作の1話。表示は label（例：第7話、番外編）
+ *   シーズン    … アニメの期・劇場版・OVAなどのまとまり。表示は name（例：第1期）
+ *   アニメ話    … シーズン内の1話。表示は label
+ *   気になる    … これから読みたい作品の置き場所（保存する値は KEEP）
+ *   読んだ      … 読んでいる・読んだ作品の置き場所（保存する値は CHECK）。連載の途中でも「読んだ」
+ *   興味なし    … 新着・探すの一覧から隠す（探すで検索すれば出る）
+ *   コレクション … 読んだ作品を自分でまとめたもの。「お気に入り」は最初からあるコレクション
+ *   未登録      … マスターにあるが、自分の記録にはまだない状態
+ *   既読／未読  … 巻・話ごとの読んだかどうか（気になる／読んだとは別）
+ *   観た／観てない … シーズン単位の視聴記録
+ *   きっかけ    … 人におすすめされた／SNSで見た／なし
+ *   入手方法    … 紙の本を購入／紙の本を借りた／電子書籍・漫画アプリ／その他／未設定
+ *   登録待ちメモ … マスターにない作品名のメモ
+ *   続きを読む目安 … アニメの話から、次に読む原作の話（断定できないときは理由を表示）
+ *   一部対応／カット／未確認／アニメオリジナル … 対応表の区別（要件7）
+ *   「戻す」は「気になるへ戻す」「未読に戻す」「作品の設定に戻す」「元に戻す（取り消し）」だけに使う
+ */
+import { app } from './state.js';
+import { buildIndex } from './lib/mapping.js';
+import { MASTER_FORMAT } from './lib/validate.js';
+import { loadUserData } from './store.js';
+import { h, icon, logoMark, motif, countUp } from './ui.js';
+import { renderSearch } from './views/search.js';
+import { renderList } from './views/list.js';
+import { renderDetail } from './views/detail.js';
+import { renderSettings } from './views/settings.js';
+import { renderNews } from './views/news.js';
+import { renderMypage } from './views/mypage.js';
+import { renderAuthor } from './views/author.js';
+import { user, saveSettings } from './store.js';
+import { useToastSeen } from './ui.js';
+useToastSeen({
+  has: (k) => (user.settings.toasts_seen || []).includes(k),
+  add: (k) => { saveSettings({ toasts_seen: [...(user.settings.toasts_seen || []), k] }).catch(() => {}); },
+});
+
+// タブ：探す・新着・KEEP・マイページ・設定（2026-12-24 決定）
+const TABS = [
+  { id: 'search', label: '探す', icon: 'search', hash: '#search' },
+  { id: 'news', label: '新着', icon: 'news', hash: '#news' },
+  { id: 'keep', label: '気になる', icon: 'keep', hash: '#keep' },
+  { id: 'mypage', label: 'マイページ', icon: 'mypage', hash: '#mypage' },
+  { id: 'settings', label: '設定', icon: 'settings', hash: '#settings' },
+];
+const tabs = () => TABS;
+let lastTab = 'mypage';
+
+function parseRoute() {
+  // 画面の場所は「#search」「#work-t01」「#news-oneshot」の形（Claudeのページでも使える書き方）
+  let raw = (location.hash || '#mypage').slice(1);
+  if (raw.startsWith('/')) raw = raw.slice(1).replace('/', '-'); // 古い「#/work/t01」形式も読めるように
+  const i = raw.indexOf('-');
+  const name = i < 0 ? raw : raw.slice(0, i);
+  const arg = i < 0 ? null : decodeURIComponent(raw.slice(i + 1));
+  return { name: name || 'search', arg: arg ? decodeURIComponent(arg) : null };
+}
+
+function renderTabs(active) {
+  const nav = document.getElementById('tabs');
+  nav.replaceChildren(...tabs().map(t => h('a', {
+    href: t.hash, class: 'tab' + (t.id === active ? ' is-on' : ''), 'aria-current': t.id === active ? 'page' : null,
+  }, icon(t.icon, 22), h('span', { class: 'tab-label' }, t.label))));
+}
+
+function render() {
+  const main = document.getElementById('main');
+  const scrollY = window.scrollY;
+  const route = parseRoute();
+  const sameView = main.dataset.view === location.hash;
+  main.replaceChildren();
+  if (!sameView) app.viewSeq = (app.viewSeq || 0) + 1; // 別の画面に入った回数（新着の「今回記録したもの」を区切る）
+  main.dataset.view = location.hash;
+  try {
+    if (route.name === 'work' && route.arg) renderDetail(main, route.arg);
+    else if (route.name === 'keep') { lastTab = 'keep'; renderList(main, 'KEEP'); }
+    else if (route.name === 'settings') { lastTab = 'settings'; renderSettings(main); }
+    else if (route.name === 'news') { lastTab = 'news'; renderNews(main, route.arg); }
+    else if (route.name === 'mypage' || route.name === 'check') { lastTab = 'mypage'; renderMypage(main); }
+    else if (route.name === 'author' && route.arg) renderAuthor(main, route.arg);
+    else if (route.name === 'search') { lastTab = 'search'; renderSearch(main); }
+    else { lastTab = 'mypage'; renderMypage(main); }
+  } catch (e) {
+    console.error(e);
+    main.replaceChildren(h('div', { class: 'section box box-warn' }, h('p', { class: 'body' }, `画面を表示できませんでした：${e.message}`)));
+  }
+  renderTabs(['work', 'author'].includes(route.name) ? lastTab : route.name === 'check' ? 'mypage' : route.name);
+  // 同じ画面の再描画ではスクロール位置を保つ。画面が変わったら先頭へ
+  window.scrollTo(0, sameView ? scrollY : 0);
+  // 別の画面に入ったときだけ、カードや書影を順にふわっと出し、数字を数え上げる（描き直しのたびには動かさない）
+  if (!sameView) {
+    main.classList.remove('is-entering'); void main.offsetWidth; main.classList.add('is-entering');
+    clearTimeout(render.enterTimer); render.enterTimer = setTimeout(() => main.classList.remove('is-entering'), 1200);
+    countUp(main);
+  }
+}
+
+function fatal(message) {
+  document.getElementById('main').replaceChildren(h('div', { class: 'section box box-warn stack-s' },
+    h('p', { class: 'body strong' }, 'ツヅキを開けませんでした'), h('p', { class: 'body' }, message),
+    h('button', { class: 'btn', onclick: () => location.reload() }, '読み込み直す')));
+}
+
+async function boot() {
+  document.getElementById('brand').replaceChildren(h('a', { href: '#mypage', class: 'logo', 'aria-label': 'ツヅキ（マイページへ）' }, logoMark(28), motif(24)), h('span', { class: 'mock-badge' }, '試作'));
+  app.render = render;
+  let master;
+  try {
+    const res = await fetch('data/master.json', { cache: 'no-cache' });
+    if (!res.ok) throw new Error(`作品データを取得できませんでした（${res.status}）`);
+    master = await res.json();
+    if (master.format !== MASTER_FORMAT) throw new Error('作品データの形式が違います');
+  } catch (e) {
+    fatal(`${e.message}。通信状態を確認して、もう一度開いてください。`); return;
+  }
+  app.master = master;
+  app.ix = buildIndex(master);
+  const kana = (w) => w.title_kana || w.title;
+  app.ix.worksSorted.sort((a, b) => kana(a).localeCompare(kana(b), 'ja'));
+  try { await loadUserData(); }
+  catch (e) { fatal(`記録を読み込めませんでした：${e.message}`); return; }
+  // ブラウザに「記録を自動で消さない」よう依頼する（認められるかはブラウザ次第）
+  if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+  window.addEventListener('hashchange', render);
+  render();
+}
+
+// 試作では Service Worker を登録しない
+boot();

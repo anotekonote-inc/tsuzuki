@@ -1,0 +1,10 @@
+# 試作のあいだは検索エンジンに載せない（ページもデータも）
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex, nofollow"
+</IfModule>
+# データは毎朝変わるので、古いものを持ち続けないようにする
+<FilesMatch "\.json$">
+  <IfModule mod_headers.c>
+    Header set Cache-Control "no-cache"
+  </IfModule>
+</FilesMatch>

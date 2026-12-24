@@ -18,6 +18,7 @@
 | `scripts/rules.mjs` | 点検の決まり（管理表のGASと同じ。片方を直したら、もう片方も直す） |
 | `scripts/build.mjs` | CSVを読み、点検して、`dist/master.json` を作る |
 | `scripts/csv.mjs` | CSVの読み取り |
+| `app/` | アプリ本体（試作）。毎朝の反映で一緒に送る。検索エンジンには載せない設定（noindex） |
 | `.github/workflows/daily.yml` | 毎朝5時に動かす設定と、エックスサーバーへ送る手順 |
 
 ## 手で動かす
@@ -28,7 +29,7 @@
 ## エックスサーバーへ送るための設定
 
 - 送り先（サーバー・サーバーID・フォルダ）は `.github/workflows/daily.yml` に書いてある。
-  - 試しの置き場：https://xs943201.xsrv.jp/tsuzuki-manga/data/master.json
+  - 試しの置き場：http://xs943201.xsrv.jp/tsuzuki-manga/ （データは data/master.json。https はまだ使えない）
 - 秘密鍵だけは、リポジトリの Settings → Secrets and variables → Actions に `XSERVER_SSH_KEY` として登録する。登録するまでは、送らずに終わる。
 
 ## 出典の表示
