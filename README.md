@@ -29,7 +29,7 @@
 ## エックスサーバーへ送るための設定
 
 - 送り先（サーバー・サーバーID・フォルダ）は `.github/workflows/daily.yml` に書いてある。
-  - 試しの置き場：http://xs943201.xsrv.jp/tsuzuki-manga/ （データは data/master.json。https はまだ使えない）
+  - 試しの置き場：https://app.anotekonote-inc.com/tsuzuki-manga/ （データは data/master.json）
 - 秘密鍵だけは、リポジトリの Settings → Secrets and variables → Actions に `XSERVER_SSH_KEY` として登録する。登録するまでは、送らずに終わる。
 
 ## 出典の表示
