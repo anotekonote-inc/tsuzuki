@@ -29,7 +29,7 @@ if (GROUPS[siteId]) {
 // --mode memo：「URLメモ」タブのURLだけを読む
 if (mode === 'memo') {
   const { runMemo } = await import('./memo.mjs');
-  const adapters = await Promise.all(['manga-one', 'magapoke', ...GROUPS.giga].map(id => import(`./sites/${id}.mjs`)));
+  const adapters = await Promise.all(['manga-one', 'magapoke', ...GROUPS.giga, ...GROUPS.pixiv].map(id => import(`./sites/${id}.mjs`)));
   const n = await runMemo(adapters);
   console.log(`URLメモ：${n}件を読みました`);
   process.exit(0);

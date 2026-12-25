@@ -1,0 +1,1502 @@
+{
+ "site": {
+  "site_id": "pixiv-gene",
+  "name": "ジーンピクシブ",
+  "url": "https://comic.pixiv.net/magazines/88",
+  "host": "comic.pixiv.net",
+  "publisher": "KADOKAWA",
+  "minList": 1
+ },
+ "first_run_at": "2026-12-25T19:02:15+09:00",
+ "titles": {
+  "1223": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "飼い主獣人とペット女子高生",
+   "url": "https://comic.pixiv.net/works/1223",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1224": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "T-REXな彼女",
+   "url": "https://comic.pixiv.net/works/1224",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1225": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ナカノヒトゲノム【実況中】",
+   "url": "https://comic.pixiv.net/works/1225",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1226": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "煉獄のトリスアギオン",
+   "url": "https://comic.pixiv.net/works/1226",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1227": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "学生組―悪魔は隣の席―",
+   "url": "https://comic.pixiv.net/works/1227",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1228": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あしょんでよッ ～うちの犬ログ～",
+   "url": "https://comic.pixiv.net/works/1228",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1250": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "アフリカのサラリーマン",
+   "url": "https://comic.pixiv.net/works/1250",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1251": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "裏ジーンピクシブ",
+   "url": "https://comic.pixiv.net/works/1251",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1259": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "メミニッセ",
+   "url": "https://comic.pixiv.net/works/1259",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1260": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "月下ノ外レ外道",
+   "url": "https://comic.pixiv.net/works/1260",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1283": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "猫でも描ける!!! 漫画講座",
+   "url": "https://comic.pixiv.net/works/1283",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1294": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "常盤さんと井上くんの妄信",
+   "url": "https://comic.pixiv.net/works/1294",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1493": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "学生戦争～双極の運命（フェイト）～",
+   "url": "https://comic.pixiv.net/works/1493",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1564": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "獄都事変",
+   "url": "https://comic.pixiv.net/works/1564",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1749": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "大海原と大海原",
+   "url": "https://comic.pixiv.net/works/1749",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1763": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "そうしそうあい",
+   "url": "https://comic.pixiv.net/works/1763",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1764": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ガイコツ書店員 本田さん",
+   "url": "https://comic.pixiv.net/works/1764",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1765": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "結婚しても恋してる",
+   "url": "https://comic.pixiv.net/works/1765",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1766": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "居候の赤井さん",
+   "url": "https://comic.pixiv.net/works/1766",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1822": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "Wadanohara and the Great Blue Sea",
+   "url": "https://comic.pixiv.net/works/1822",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1823": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "大海原與大海原",
+   "url": "https://comic.pixiv.net/works/1823",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1891": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "そいね屋本舗",
+   "url": "https://comic.pixiv.net/works/1891",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1896": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "殺伐シェアライフ",
+   "url": "https://comic.pixiv.net/works/1896",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1901": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ピクにゃんの夏休み",
+   "url": "https://comic.pixiv.net/works/1901",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "1967": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "いつか、キミが隣で目覚めたら",
+   "url": "https://comic.pixiv.net/works/1967",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "2055": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "日刊ヤンデレ夫婦漫画",
+   "url": "https://comic.pixiv.net/works/2055",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "2093": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "佐々木と宮野",
+   "url": "https://comic.pixiv.net/works/2093",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "2148": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "午後五時四十六分 野干ツヅラ短編集",
+   "url": "https://comic.pixiv.net/works/2148",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "2288": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "芋虫少女とコミュ障男子",
+   "url": "https://comic.pixiv.net/works/2288",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "2347": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "描いてみてもいいのよ新人マンガコンテスト 受賞作特別掲載",
+   "url": "https://comic.pixiv.net/works/2347",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "2348": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "特別読み切り ジャックとマメな木下くん",
+   "url": "https://comic.pixiv.net/works/2348",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "2767": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "オークは望まない",
+   "url": "https://comic.pixiv.net/works/2767",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "2768": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ゴメスが見てる!?",
+   "url": "https://comic.pixiv.net/works/2768",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "2769": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "鴻池剛と猫のぽんたニャアアアン！",
+   "url": "https://comic.pixiv.net/works/2769",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "2863": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "きょうの横山家",
+   "url": "https://comic.pixiv.net/works/2863",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "2902": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "おとぎ話バトルロワイヤル",
+   "url": "https://comic.pixiv.net/works/2902",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "2903": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "いじめっ子といじめられっ子のビターな恋物語",
+   "url": "https://comic.pixiv.net/works/2903",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "2926": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "社畜に死神が憑く案件",
+   "url": "https://comic.pixiv.net/works/2926",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "2938": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "数学講師にメール誤爆したら結婚することになった件",
+   "url": "https://comic.pixiv.net/works/2938",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "2989": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "その攻キャラは、流行りません！",
+   "url": "https://comic.pixiv.net/works/2989",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "2990": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "お嬢様たちには秘密です。",
+   "url": "https://comic.pixiv.net/works/2990",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "3079": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "戦国コミケ",
+   "url": "https://comic.pixiv.net/works/3079",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "3120": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ジーンピクシブレジェンドマンガ賞 受賞作特別掲載",
+   "url": "https://comic.pixiv.net/works/3120",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "3220": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "殺戮の天使 Episode.0",
+   "url": "https://comic.pixiv.net/works/3220",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "3268": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "悔い改めよBANG☆",
+   "url": "https://comic.pixiv.net/works/3268",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "3405": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ミュージアムの女",
+   "url": "https://comic.pixiv.net/works/3405",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "3427": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "獄都新聞",
+   "url": "https://comic.pixiv.net/works/3427",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "3451": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ライバルポジでもわたくしは",
+   "url": "https://comic.pixiv.net/works/3451",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "3521": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "腐男子先生!!!!!",
+   "url": "https://comic.pixiv.net/works/3521",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "3559": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "台所のドラゴン",
+   "url": "https://comic.pixiv.net/works/3559",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "3578": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "おじさんと恋愛未経験女",
+   "url": "https://comic.pixiv.net/works/3578",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "3579": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "マキとマミ ～上司が衰退ジャンルのオタ仲間だった話～",
+   "url": "https://comic.pixiv.net/works/3579",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "3728": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "映画大好きポンポさん",
+   "url": "https://comic.pixiv.net/works/3728",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "3729": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "難解な腐女子 ～生命の数だけ性癖はある～",
+   "url": "https://comic.pixiv.net/works/3729",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "4128": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "愛してるって言いなさい。",
+   "url": "https://comic.pixiv.net/works/4128",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "4129": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "生まれ変わってもまた、私と結婚してくれますか",
+   "url": "https://comic.pixiv.net/works/4129",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "4234": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "とあるお姫さまのはなし",
+   "url": "https://comic.pixiv.net/works/4234",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "4596": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "うちタマ?!",
+   "url": "https://comic.pixiv.net/works/4596",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "4704": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "触手と社畜のアットホームな関係",
+   "url": "https://comic.pixiv.net/works/4704",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "4717": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "スタイリッシュチートBBAと貧乏JK",
+   "url": "https://comic.pixiv.net/works/4717",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "4911": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "蟻魔君は魔法使い",
+   "url": "https://comic.pixiv.net/works/4911",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "4955": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "乙ゲーにトリップした俺♂",
+   "url": "https://comic.pixiv.net/works/4955",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "4971": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "映画大好きフランちゃん NYALLYWOOD STUDIOS SERIES",
+   "url": "https://comic.pixiv.net/works/4971",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "5192": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "女流作家とユキ",
+   "url": "https://comic.pixiv.net/works/5192",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "5225": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "作者の画力が足りない。",
+   "url": "https://comic.pixiv.net/works/5225",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "5226": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "田舎に帰るとやけになついた褐色ポニテショタがいる",
+   "url": "https://comic.pixiv.net/works/5226",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "5290": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "進捗どうですか？～アラサー漫画家(♀)と17歳の編集者(♂)～",
+   "url": "https://comic.pixiv.net/works/5290",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "5306": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "君には届かない。",
+   "url": "https://comic.pixiv.net/works/5306",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "5443": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "キレップルの日常",
+   "url": "https://comic.pixiv.net/works/5443",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "5626": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "オレは男装女子じゃない！",
+   "url": "https://comic.pixiv.net/works/5626",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "5671": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "小児外科のゆうか先生",
+   "url": "https://comic.pixiv.net/works/5671",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "5694": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "疲れきった女が死ぬほど癒やされるために。",
+   "url": "https://comic.pixiv.net/works/5694",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "5793": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あなたのためなら女にでも",
+   "url": "https://comic.pixiv.net/works/5793",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "5794": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "僕達のファンになってください",
+   "url": "https://comic.pixiv.net/works/5794",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "5810": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "佐原先生と土岐くん",
+   "url": "https://comic.pixiv.net/works/5810",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "5858": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "祖母と猫",
+   "url": "https://comic.pixiv.net/works/5858",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "5942": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "Hush Hush ～ある日のリスとコヨーテ～",
+   "url": "https://comic.pixiv.net/works/5942",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "5943": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "となりの筋肉女子",
+   "url": "https://comic.pixiv.net/works/5943",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "5948": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "僕らは静河くんを愛でている",
+   "url": "https://comic.pixiv.net/works/5948",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "6070": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "恋する男子に星を投げろ！",
+   "url": "https://comic.pixiv.net/works/6070",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "6098": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "SNSの王子様と、シンデレラの靴",
+   "url": "https://comic.pixiv.net/works/6098",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "6099": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "厨病激発ボーイ ヒーロー部活動記録",
+   "url": "https://comic.pixiv.net/works/6099",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "6144": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "運命の人と出逢える恋するアプリ",
+   "url": "https://comic.pixiv.net/works/6144",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "6174": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "地獄から君を見ていた ～国民的アイドルに愛されてます～",
+   "url": "https://comic.pixiv.net/works/6174",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "6175": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "どうやら彼女は宇宙人らしい。",
+   "url": "https://comic.pixiv.net/works/6175",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "6194": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "弊社の上司は元勇者～私は新入社員で元魔法使い～",
+   "url": "https://comic.pixiv.net/works/6194",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "6227": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "すずねとひだりて",
+   "url": "https://comic.pixiv.net/works/6227",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "6246": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "みなと商事コインランドリー",
+   "url": "https://comic.pixiv.net/works/6246",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "6256": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "若と花屋と花束と",
+   "url": "https://comic.pixiv.net/works/6256",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "6411": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "映画大好きポンポさん the Omnibus",
+   "url": "https://comic.pixiv.net/works/6411",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "6543": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あなたと食べるしあわせをー槇と花澤－",
+   "url": "https://comic.pixiv.net/works/6543",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "6544": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "これはあくまでフィクションだから！",
+   "url": "https://comic.pixiv.net/works/6544",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "6602": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "怪物さんは見守りたい",
+   "url": "https://comic.pixiv.net/works/6602",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "6630": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "乙ゲーにトリップした俺♂リロード",
+   "url": "https://comic.pixiv.net/works/6630",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "6796": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "幼馴染みが還ってきました",
+   "url": "https://comic.pixiv.net/works/6796",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "6919": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "とんで火に入るゆりの犬",
+   "url": "https://comic.pixiv.net/works/6919",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "7241": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "久代くんはお憑かれ",
+   "url": "https://comic.pixiv.net/works/7241",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "7615": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "花紡ぐ、庇護ノ神",
+   "url": "https://comic.pixiv.net/works/7615",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "7856": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "雪と墨",
+   "url": "https://comic.pixiv.net/works/7856",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "7881": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "人生２周目はヤンデレ彼氏を甘やかしてハッピーエンドになります!!",
+   "url": "https://comic.pixiv.net/works/7881",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "8005": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "俺が主役なわけがない",
+   "url": "https://comic.pixiv.net/works/8005",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "8015": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "今日、不良を拾う",
+   "url": "https://comic.pixiv.net/works/8015",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "8168": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ところにより犬や猫が降るでしょう",
+   "url": "https://comic.pixiv.net/works/8168",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "8246": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "はむはむづくし",
+   "url": "https://comic.pixiv.net/works/8246",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "8275": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ぼくもいっしょ！",
+   "url": "https://comic.pixiv.net/works/8275",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "8388": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ニャリウッド！　NYALLYWOOD STUDIOS SERIES",
+   "url": "https://comic.pixiv.net/works/8388",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "8479": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "動物病院のおふたりさん",
+   "url": "https://comic.pixiv.net/works/8479",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "8547": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "イケメン男装レイヤーに恋してる!!",
+   "url": "https://comic.pixiv.net/works/8547",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "8548": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "お義母さんと相互",
+   "url": "https://comic.pixiv.net/works/8548",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "8582": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "たってはいけない男子寮",
+   "url": "https://comic.pixiv.net/works/8582",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "8663": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "お前なんか大嫌いだバーカ！",
+   "url": "https://comic.pixiv.net/works/8663",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "8757": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "十色くんは近づきたいからあきらめない",
+   "url": "https://comic.pixiv.net/works/8757",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "8819": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "俺が創造主になった世界で俺の推しカプだけがくっつかない",
+   "url": "https://comic.pixiv.net/works/8819",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "8893": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "イケメン様でも青春したい！",
+   "url": "https://comic.pixiv.net/works/8893",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "9097": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "MILGRAM 実験監獄と看守の少女",
+   "url": "https://comic.pixiv.net/works/9097",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "9219": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "オオカミ男とのらいぬ男",
+   "url": "https://comic.pixiv.net/works/9219",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "9419": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "恋の幽霊",
+   "url": "https://comic.pixiv.net/works/9419",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "9470": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "けやき商店街　桜ノ湯",
+   "url": "https://comic.pixiv.net/works/9470",
+   "last_listed_at": "2026-12-25T19:02:15+09:00",
+   "changed": true,
+   "list_date": "2026-12-25"
+  },
+  "9524": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "隣のアンチくん",
+   "url": "https://comic.pixiv.net/works/9524",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "9588": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "星の謳歌",
+   "url": "https://comic.pixiv.net/works/9588",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "9692": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ちあきくん見守り俱楽部",
+   "url": "https://comic.pixiv.net/works/9692",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "9934": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "龍と地下室",
+   "url": "https://comic.pixiv.net/works/9934",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "9935": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "先生、夜明けにそばにいたい",
+   "url": "https://comic.pixiv.net/works/9935",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "9936": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "世界の終わりも君といっしょに",
+   "url": "https://comic.pixiv.net/works/9936",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "10047": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ヘタレ召喚士の不本意な召喚",
+   "url": "https://comic.pixiv.net/works/10047",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "10048": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "見つめあった3秒後に",
+   "url": "https://comic.pixiv.net/works/10048",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "10150": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "泣きむしのポラリス",
+   "url": "https://comic.pixiv.net/works/10150",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "10189": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "恋愛漫画（仮）",
+   "url": "https://comic.pixiv.net/works/10189",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "10359": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "愛という名の",
+   "url": "https://comic.pixiv.net/works/10359",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "10360": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "春驟雨の誘い",
+   "url": "https://comic.pixiv.net/works/10360",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "10574": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "彼方の君の手",
+   "url": "https://comic.pixiv.net/works/10574",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "10594": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "針鼠とコントラスト",
+   "url": "https://comic.pixiv.net/works/10594",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "10641": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "おふたりさまパルタージュ",
+   "url": "https://comic.pixiv.net/works/10641",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "10697": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "1LDKとふたり",
+   "url": "https://comic.pixiv.net/works/10697",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "10865": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "嘘はひとつもついてません",
+   "url": "https://comic.pixiv.net/works/10865",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "10894": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "サトリ×コンプレックス",
+   "url": "https://comic.pixiv.net/works/10894",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "11022": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "猫目荘のまかないごはん",
+   "url": "https://comic.pixiv.net/works/11022",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "11023": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "波を辿った先に",
+   "url": "https://comic.pixiv.net/works/11023",
+   "last_listed_at": "2026-12-25T19:02:15+09:00",
+   "changed": true,
+   "list_date": "2026-12-25"
+  },
+  "11114": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ほぼニートな俺が司書の先生に恋をしました",
+   "url": "https://comic.pixiv.net/works/11114",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "11245": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "悪役令息に転生したけど幼馴染のママ♂になるぞ！",
+   "url": "https://comic.pixiv.net/works/11245",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "11246": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "服の魔法をあなたに。",
+   "url": "https://comic.pixiv.net/works/11246",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "11272": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "腐男子の伊縫くんにめちゃくちゃ推されるんだが",
+   "url": "https://comic.pixiv.net/works/11272",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "11309": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "配信者・ハケンOLと手芸屋メロ",
+   "url": "https://comic.pixiv.net/works/11309",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "11348": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "鱗星くんは宇宙人",
+   "url": "https://comic.pixiv.net/works/11348",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "11585": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "いかすぜ！ピース",
+   "url": "https://comic.pixiv.net/works/11585",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "11651": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "好きが溢れていいワケないだろ",
+   "url": "https://comic.pixiv.net/works/11651",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "11652": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ねえ、忘れていいよ。",
+   "url": "https://comic.pixiv.net/works/11652",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "11891": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "かわいい執事の作り方",
+   "url": "https://comic.pixiv.net/works/11891",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "12047": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "泣かせたがりの蓮ヶ谷くん",
+   "url": "https://comic.pixiv.net/works/12047",
+   "last_listed_at": "2026-12-25T19:02:15+09:00",
+   "changed": true,
+   "list_date": "2026-12-25"
+  },
+  "12069": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "不死鳴モシナの物怪録",
+   "url": "https://comic.pixiv.net/works/12069",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "12195": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "イチゲキリバーサルコール！",
+   "url": "https://comic.pixiv.net/works/12195",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "12221": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ド根暗少女が再生回数１億級のアイドル幽霊に憑依されました",
+   "url": "https://comic.pixiv.net/works/12221",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "12259": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "作家先生のおよめさん",
+   "url": "https://comic.pixiv.net/works/12259",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "12398": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "受田と攻原",
+   "url": "https://comic.pixiv.net/works/12398",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "12604": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ポメくんは母国語で愛を囁く",
+   "url": "https://comic.pixiv.net/works/12604",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "12689": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "君が言うには犬の恋",
+   "url": "https://comic.pixiv.net/works/12689",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "12690": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "十日間だけ無理してよ",
+   "url": "https://comic.pixiv.net/works/12690",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "12691": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "同級生に告白（？）された話",
+   "url": "https://comic.pixiv.net/works/12691",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "12959": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "今さら好きとか笑えへん",
+   "url": "https://comic.pixiv.net/works/12959",
+   "last_listed_at": "2026-12-25T19:02:15+09:00",
+   "changed": true,
+   "list_date": "2026-12-25"
+  },
+  "12971": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "悪役令嬢覇王伝　転生したら身長245cm体重210kgの恵体でした。だから無双します",
+   "url": "https://comic.pixiv.net/works/12971",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "12977": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "君のまにまに、鈴木くん。",
+   "url": "https://comic.pixiv.net/works/12977",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "12978": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "とって喰わないで常葉くん",
+   "url": "https://comic.pixiv.net/works/12978",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "12993": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "これはファンサじゃありません！",
+   "url": "https://comic.pixiv.net/works/12993",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "13140": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "昭和な君と令和な僕",
+   "url": "https://comic.pixiv.net/works/13140",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "13301": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "つめさきメルトメロウ",
+   "url": "https://comic.pixiv.net/works/13301",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "13341": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "距離感バグな双子に迫られて戸惑ってます",
+   "url": "https://comic.pixiv.net/works/13341",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "13342": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "僕は君とユメをみる。",
+   "url": "https://comic.pixiv.net/works/13342",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "13403": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "クソカス男と激メロ男",
+   "url": "https://comic.pixiv.net/works/13403",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "13634": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "きみにだけハートビート",
+   "url": "https://comic.pixiv.net/works/13634",
+   "last_listed_at": "2026-12-25T19:02:15+09:00",
+   "list_date": "2026-12-25",
+   "authors": [
+    "カラスマトリ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "246212",
+     "label": "第1話前編",
+     "subtitle": "勝手に興奮しないでください!!",
+     "date": "2026/08/28",
+     "badge": null
+    },
+    {
+     "cid": "246213",
+     "label": "第1話後編",
+     "subtitle": "勝手に興奮しないでください!!",
+     "date": "2026/08/28",
+     "badge": null
+    },
+    {
+     "cid": "257823",
+     "label": "最終話前編",
+     "subtitle": "幸せの青いコトリ",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "258976",
+     "label": "最終話後編",
+     "subtitle": "幸せの青いコトリ",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "258977",
+     "label": "番外編",
+     "subtitle": "どうやって誘えばいい？",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:02:15+09:00"
+  },
+  "13744": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "よつば陶芸教室へようこそ！",
+   "url": "https://comic.pixiv.net/works/13744",
+   "last_listed_at": "2026-12-25T19:02:15+09:00"
+  },
+  "13788": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "光の庭～調香師と失われた香り～",
+   "url": "https://comic.pixiv.net/works/13788",
+   "last_listed_at": "2026-12-25T19:02:15+09:00",
+   "changed": true,
+   "list_date": "2026-12-25"
+  },
+  "13945": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ニパ！",
+   "url": "https://comic.pixiv.net/works/13945",
+   "last_listed_at": "2026-12-25T19:02:15+09:00",
+   "list_date": "2026-12-25",
+   "authors": [
+    "らくだ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "253741",
+     "label": "第1話",
+     "subtitle": "日々、粛々と。",
+     "date": "2026/11/06",
+     "badge": null
+    },
+    {
+     "cid": "255338",
+     "label": "第2話前編",
+     "subtitle": "俺は、おじいちゃん",
+     "date": "2026/11/20",
+     "badge": null
+    },
+    {
+     "cid": "256024",
+     "label": "第2話後編",
+     "subtitle": "俺は、おじいちゃん",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "258975",
+     "label": "第3話前編",
+     "subtitle": "子供ってすごい",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:02:15+09:00"
+  },
+  "13991": {
+   "first_seen_at": "2026-12-25T19:02:15+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "鶴の花婿",
+   "url": "https://comic.pixiv.net/works/13991",
+   "last_listed_at": "2026-12-25T19:02:15+09:00",
+   "changed": true,
+   "list_date": "2026-12-25"
+  }
+ },
+ "last_run": {
+  "at": "2026-12-25T19:02:15+09:00",
+  "mode": "light",
+  "listed": 173,
+  "checked": 2,
+  "failed": 0,
+  "left": 171
+ }
+}

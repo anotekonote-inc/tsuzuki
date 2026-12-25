@@ -20,7 +20,7 @@ on:
         description: '巡回するサイト'
         default: all
         type: choice
-        options: [all, manga-one, magapoke, giga]
+        options: [all, manga-one, magapoke, giga, pixiv]
 
 permissions:
   contents: write   # 巡回の結果をリポジトリに保存するため
@@ -43,7 +43,7 @@ jobs:
           if [ "${{ inputs.mode }}" = "memo" ] || [ "${{ github.event.schedule }}" = "50 */3 * * *" ]; then
             echo 'sites=["memo"]' >> "$GITHUB_OUTPUT"
           elif [ "$SITE" = "all" ]; then
-            echo 'sites=["manga-one","magapoke","giga"]' >> "$GITHUB_OUTPUT"
+            echo 'sites=["manga-one","magapoke","giga","pixiv"]' >> "$GITHUB_OUTPUT"
           else
             echo "sites=[\"$SITE\"]" >> "$GITHUB_OUTPUT"
           fi
@@ -78,7 +78,7 @@ jobs:
           npm ci
           # URLメモの見回りでは、ブラウザは要るときだけ入れる（crawlers/memo.mjs）
           # ブラウザが要るのは、マンガワンとマガポケだけ（ジャンプ＋・うぇぶりはRSSを読むだけ。URLメモは要るときだけ入れる）
-          case "${{ matrix.site }}" in manga-one|magapoke) npx playwright install --with-deps chromium ;; esac
+          case "${{ matrix.site }}" in manga-one|magapoke|pixiv) npx playwright install --with-deps chromium ;; esac
       - name: 巡回する
         run: node crawlers/run.mjs --site "${{ matrix.site }}" --mode "$MODE"
       - name: 結果を保存する

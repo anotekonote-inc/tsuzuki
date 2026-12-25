@@ -34,7 +34,6 @@ export const BLOCKED = {
   'mangabox.me': '利用規約で、クローラなど自動化された手段でのアクセス・収集が禁じられています',
   'morning.kodansha.co.jp': '利用規約で、クローラなど自動化された手段でのアクセス・収集が禁じられています',
   'g-comi.jp': 'サイトが自動のアクセスを断っています（403）',
-  'comic.pixiv.net': '利用規約で、クローラーなどのプログラムでの作品の収集が禁じられています',
 };
 export function blockedReason(url) {
   const host = new URL(url).hostname.replace(/^www\./, '');
