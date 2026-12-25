@@ -919,7 +919,8 @@
     "#FFFFFF",
     "#BCBCBC"
    ],
-   "colors_from": "https://cdn.comic-walker.com/integration/cdpf/resources/021902/resized/dbb28a52-b97c-44d4-92cc-33d8d86f2883.jpg"
+   "colors_from": "https://cdn.comic-walker.com/integration/cdpf/resources/021902/resized/dbb28a52-b97c-44d4-92cc-33d8d86f2883.jpg",
+   "language": "en"
   },
   "KC_008633_S": {
    "first_seen_at": "2026-12-26T01:26:51+09:00",
@@ -1189,7 +1190,8 @@
     "#EBD2AC",
     "#8A755C"
    ],
-   "colors_from": "https://cdn.comic-walker.com/integration/cdpf/resources/021464/resized/84ffa9b7-4bf7-43de-81f0-f7f4ffc97ac0.jpg"
+   "colors_from": "https://cdn.comic-walker.com/integration/cdpf/resources/021464/resized/84ffa9b7-4bf7-43de-81f0-f7f4ffc97ac0.jpg",
+   "language": "en"
   },
   "KC_021473_S": {
    "first_seen_at": "2026-12-26T01:26:51+09:00",
@@ -1251,7 +1253,8 @@
     "#F3D4D4",
     "#A46B6C"
    ],
-   "colors_from": "https://cdn.comic-walker.com/integration/cdpf/resources/021473/resized/89811a74-da6f-4069-a476-e8eca2fb860d.jpg"
+   "colors_from": "https://cdn.comic-walker.com/integration/cdpf/resources/021473/resized/89811a74-da6f-4069-a476-e8eca2fb860d.jpg",
+   "language": "en"
   },
   "KC_021462_S": {
    "first_seen_at": "2026-12-26T01:26:51+09:00",
@@ -1321,7 +1324,8 @@
     "#8473B3",
     "#A42254"
    ],
-   "colors_from": "https://cdn.comic-walker.com/integration/cdpf/resources/021462/resized/22ba11c8-cf6c-47f0-b8a7-e061d5e4a54c.jpg"
+   "colors_from": "https://cdn.comic-walker.com/integration/cdpf/resources/021462/resized/22ba11c8-cf6c-47f0-b8a7-e061d5e4a54c.jpg",
+   "language": "en"
   },
   "KC_021461_S": {
    "first_seen_at": "2026-12-26T01:26:51+09:00",
@@ -1390,7 +1394,8 @@
     "#C48C3E",
     "#AA5C35"
    ],
-   "colors_from": "https://cdn.comic-walker.com/integration/cdpf/resources/021461/resized/83c05efd-bc0e-4058-b4f7-3769b07f9799.jpg"
+   "colors_from": "https://cdn.comic-walker.com/integration/cdpf/resources/021461/resized/83c05efd-bc0e-4058-b4f7-3769b07f9799.jpg",
+   "language": "en"
   },
   "KC_021831_S": {
    "first_seen_at": "2026-12-26T01:26:51+09:00",
@@ -1424,7 +1429,8 @@
     "#FEF12E",
     "#FBF484"
    ],
-   "colors_from": "https://cdn.comic-walker.com/integration/cdpf/resources/021831/resized/b23146f2-a738-49ee-b521-10ae5b9c437c.jpg"
+   "colors_from": "https://cdn.comic-walker.com/integration/cdpf/resources/021831/resized/b23146f2-a738-49ee-b521-10ae5b9c437c.jpg",
+   "language": "en"
   },
   "KC_021903_S": {
    "first_seen_at": "2026-12-26T01:26:51+09:00",
@@ -1458,7 +1464,8 @@
     "#FA6363",
     "#FC9C9C"
    ],
-   "colors_from": "https://cdn.comic-walker.com/integration/cdpf/resources/021903/resized/02113c76-5402-4c19-b29c-d515d3154eb6.jpg"
+   "colors_from": "https://cdn.comic-walker.com/integration/cdpf/resources/021903/resized/02113c76-5402-4c19-b29c-d515d3154eb6.jpg",
+   "language": "en"
   },
   "KC_003581_S": {
    "first_seen_at": "2026-12-26T01:26:51+09:00",

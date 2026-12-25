@@ -36,8 +36,10 @@ export function mergeCrawls(master, crawls, now = new Date()) {
       if (!chs.length || !t.title || SKIP_TITLE.test(t.title)) continue;
       // カドコミは作品数が非常に多いので、いまは連載中の作品だけ載せる（完結作品はデータが軽くなる仕組みができてから）
       if (site.site_id === 'kadocomi' && t.status !== 'ongoing') continue;
-      // 成人向けの作品は載せない（サイトが年齢の区分を示している場合）
-      if (t.rating && t.rating !== 'general') continue;
+      // 成人向け（R18）と示された作品は載せない。カドコミの「adult」は大人向け（青年向けなど）で、成人向けではないので載せる
+      if (t.rating && /r-?18|adult_only|x_rated/i.test(t.rating)) continue;
+      // 日本語以外の版（「English Ver.」など）は、元の作品と重なるので載せない
+      if (t.language && t.language !== 'ja') continue;
       const wid = `${site.site_id === 'manga-one' ? 'mo' : site.site_id}-${id}`;
       const author = (t.authors || []).join('、');
       if (t.kind === '読切' && chs.length <= 2) {

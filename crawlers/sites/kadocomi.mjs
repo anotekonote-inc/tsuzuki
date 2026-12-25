@@ -46,7 +46,7 @@ export async function readTitle(b, url) {
     title: decodeHtml(w.title || ''), authors: (w.authors || []).map(a => a.name).filter(Boolean),
     total: d.latestEpisodes?.total ?? d.firstEpisodes?.total ?? chapters.length,
     schedule: '', next_update: null, chapters, volumes: [],
-    status: w.serializationStatus || '', oneshot: !!w.isOneShot, rating: w.ratingLevel || '',
+    status: w.serializationStatus || '', oneshot: !!w.isOneShot, rating: w.ratingLevel || '', language: w.language || '',
     thumb: w.thumbnail || w.bookCover || undefined,
   };
 }

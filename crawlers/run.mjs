@@ -81,6 +81,7 @@ try {
         ...(d.thumb ? { thumb: d.thumb } : {}),
         ...(d.status ? { status: d.status } : {}),
         ...(d.rating ? { rating: d.rating } : {}),
+        ...(d.language ? { language: d.language } : {}),
         ...(d.oneshot ? { kind: '読切' } : {}),
         chapters: d.chapters, volumes: d.volumes, checked_at: now,
       });
