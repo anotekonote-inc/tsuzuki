@@ -68,10 +68,11 @@ export function openFetcher() {
     for (let i = 0; i < 4; i++) {
       try {
         const res = await fetch(url, { headers: { 'user-agent': USER_AGENT, 'accept-language': 'ja' }, signal: AbortSignal.timeout(30000) });
+        if (res.status === 404 || res.status === 410) { const e = new Error(`HTTP ${res.status}`); e.final = true; throw e; }
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return await res.text();
       } catch (e) {
-        if (i === 3) throw e;
+        if (i === 3 || e.final) throw e;
         // 混み合っている（503など）ときは、10秒・20秒・40秒と間をのばして試し直す
         await sleep(10000 * 2 ** i);
       }

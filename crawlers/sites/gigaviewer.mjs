@@ -8,24 +8,79 @@ export function makeGigaViewer(site) {
   const BASE = site.url.replace(/\/$/, "");
   const idFromUrl = () => null; // URLの話IDから作品IDは分からないので、URLメモではページを開いて調べる（下の readTitle）
 
-  // 連載一覧：「最初の話のURL」を作品のキーにする（作品IDはRSSを読むときに調べて覚えておく）
-  async function listSerials(b) {
-    const html = await b.get(`${BASE}/series`);
+  // 連載一覧。サイトごとに画面の作りが少しずつ違うので、どのサイトにもある「作品の画像のURLに入っている作品ID」で見分ける。
+  //   作品ID → 作品のRSS（/rss/series/<作品ID>）が分かるので、話のページを開かなくてよい。
+  //   「完結」「連載終了」「読切」の見出しの下は読まない（いまは連載中だけ）。
+  // 更新の見分け：サイト全体のRSS（/rss）に、最近更新された話と作品名が出る。そこに出た作品だけ、毎日読む。
+  async function listSerials(b, known = {}) {
+    const pages = [];
+    let html;
+    try { html = await b.get(`${BASE}/series`); pages.push(html); } catch { html = await b.get(`${BASE}/`); pages.push(html); }
+    // 曜日別などの一覧ページ（/series/friday など）も読む
+    const subs = [...new Set([...html.matchAll(/href="(?:https?:\/\/[^"/]+)?(\/series\/[a-z_]+)"/g)].map(m => m[1]))]
+      .filter(p => !/oneshot|finished|trial|ynjn|newcomer|kanketsu|complete/.test(p)).slice(0, 10);
+    for (const p of subs) { try { pages.push(await b.get(BASE + p)); } catch { /* なければ飛ばす */ } }
+
     const out = new Map();
-    let section = '';
-    const re = /<h[23][^>]*class="[^"]*(?:series-list-date-week|series-section-title)[^"]*"[^>]*>([^<]*)<|<li class="(?:series-list-item|webry-series-item[^"]*)">([\s\S]*?)<\/li>/g;
-    for (const m of html.matchAll(re)) {
-      if (m[1] !== undefined) { section = decodeHtml(m[1]); continue; }
-      const li = m[2];
-      if (/連載終了|読切/.test(section)) continue;
-      const href = (li.match(/href="(https?:\/\/[^"]+\/episode\/\d+)"/) || [])[1];
-      const title = decodeHtml((li.match(/class="[^"]*(?:series-list-title|series-title)[^"]*">([\s\S]*?)<\/h[24]>/) || [])[1]);
-      const author = decodeHtml((li.match(/class="(?:series-list-author|author)">([\s\S]*?)<\/(?:h3|p)>/) || [])[1]);
-      const updated = (li.match(/data-datetime="([^"]+)"/) || [])[1] || '';
-      if (!href || !title) continue;
-      const key = href.match(/episode\/(\d+)/)[1];
-      if (!out.has(key)) out.set(key, { title, url: href, author, schedule: section.replace(/の作品$/, '').replace(/^(.)曜日$/, '毎週$1曜'), list_date: updated });
+    const GENERIC = /^(|作品サムネイル|サムネイル|看板作品|thumbnail|新着|NEW|更新)$/i;
+    for (const page of pages) {
+      // 見出し（曜日・完結など）の位置
+      const heads = [...page.matchAll(/<h[1-4][^>]*>([\s\S]{0,120}?)<\/h[1-4]>/g)].map(m => [m.index, decodeHtml(m[1])]).filter(([, t]) => t && t.length < 40);
+      const sectionAt = i => { let t = ''; for (const [at, h] of heads) { if (at > i) break; if (/曜|完結|終了|読切|読み切り|連載|作品|月刊|短期|ほか/.test(h)) t = h; } return t; };
+      for (const m of page.matchAll(/series-[\w-]*thumbnail[\w-]*(?:%2F|\/)(\d+)-/g)) {
+        const sid = m[1];
+        if (out.has(sid)) continue;
+        const before = page.slice(Math.max(0, m.index - 3000), m.index);
+        // 先読みの <link rel="preload"> の中の画像は、作品の並びではないので飛ばす
+        if (/^<link\b/.test(before.slice(before.lastIndexOf('<')))) continue;
+        const imgStart = before.lastIndexOf('<img');
+        const tag = page.slice(m.index - (before.length - imgStart), page.indexOf('>', m.index) + 1);
+        const after = page.slice(m.index, m.index + 2500);
+        const hrefs = [...before.matchAll(/href="(https?:\/\/[^"]+\/episode\/\d+)"/g)];
+        const named = [...before.matchAll(/data-series-name="([^"]+)"|class="[^"]*series-title-([^"\s]+)/g)].map(x => [0, x[1] || x[2]]);
+        const alt = decodeHtml((tag.match(/alt="([^"]*)"/) || [])[1] || '');
+        const titled = decodeHtml((after.match(/class="[^"]*(?:series-list-title|series-title|item-series-title|title)[^"]*"[^>]*>([\s\S]{0,300}?)<\/(?:h\d|p|div|span)>/) || [])[1] || '');
+        const title = !GENERIC.test(alt) ? alt : named.length ? decodeHtml(named[named.length - 1][1]) : titled;
+        if (!title || GENERIC.test(title)) continue;
+        const section = sectionAt(m.index);
+        if (/完結|連載終了|読切|読み切り|終了作品/.test(section)) continue;
+        const day = section.match(/^([月火水木金土日])曜/);
+        out.set(sid, { title, url: hrefs.length ? hrefs[hrefs.length - 1][1] : `${BASE}/rss/series/${sid}`, schedule: day ? `毎週${day[1]}曜` : '', rss: `${BASE}/rss/series/${sid}` });
+      }
     }
+    // 画像のURLに作品IDが入っていない作品（特別な画像を使っている作品など）は、話のURLと作品名で拾う。
+    // 作品IDは前回までの結果から作品名で探し、なければ話のページを1回開いて調べる
+    const titles = new Set([...out.values()].map(v => v.title));
+    const byTitle = new Map(Object.entries(known).map(([k, t]) => [t.title, k]));
+    for (const page of pages) {
+      let section = '';
+      const re2 = /<h[23][^>]*>([^<]{0,80})<\/h[23]>|<a[^>]+href="(https?:\/\/[^"]+\/episode\/\d+)"[^>]*>([\s\S]{0,1800}?)<\/a>/g;
+      for (const m of page.matchAll(re2)) {
+        if (m[1] !== undefined) { const t = decodeHtml(m[1]); if (t) section = t; continue; }
+        if (/完結|連載終了|読切|読み切り|終了作品/.test(section)) continue;
+        const title = decodeHtml((m[3].match(/alt="([^"]+)"/) || [])[1] || '');
+        if (!title || titles.has(title) || /series-[\w-]*thumbnail[\w-]*(?:%2F|\/)\d+-/.test(m[3])) continue;
+        let sid = byTitle.get(title);
+        if (!sid) {
+          try { sid = ((await b.get(m[2])).match(/\/rss\/series\/(\d+)/) || [])[1]; } catch { sid = null; }
+        }
+        if (!sid || out.has(sid)) continue;
+        titles.add(title);
+        const day = section.match(/^([月火水木金土日])曜/);
+        out.set(sid, { title, url: m[2], schedule: day ? `毎週${day[1]}曜` : '', rss: `${BASE}/rss/series/${sid}` });
+      }
+    }
+    // サイト全体のRSSで、最近更新された作品を見分ける（作品名で照らし合わせる）
+    try {
+      const rss = await b.get(`${BASE}/rss`);
+      const latest = new Map();
+      for (const it of rss.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
+        const name = decodeHtml((it[1].match(/<description>([\s\S]*?)<\/description>/) || [])[1]);
+        const date = decodeHtml((it[1].match(/<pubDate>([\s\S]*?)<\/pubDate>/) || [])[1]);
+        if (name && !latest.has(name)) latest.set(name, date);
+      }
+      for (const v of out.values()) if (latest.has(v.title)) v.list_date = latest.get(v.title);
+    } catch { /* 全体のRSSがないサイトは、週1回の総点検だけで見直す */ }
     return out;
   }
 
@@ -69,5 +124,5 @@ export function makeGigaViewer(site) {
     return { title, authors: [...authors], chapters, volumes: [], total: chapters.length, rss, schedule: known.schedule || '', next_update: null };
   }
 
-  return { site: { ...site, browser: false, readsEveryDay: true }, idFromUrl, listSerials, readTitle };
+  return { site: { ...site, browser: false }, idFromUrl, listSerials, readTitle };
 }

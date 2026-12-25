@@ -12,10 +12,24 @@ if (siteId === 'memo') args.push('--mode', 'memo');
 const mode = siteId === 'memo' ? 'memo' : opt('--mode', 'light');
 const limit = Number(opt('--limit', 0)) || Infinity;
 
+// --site giga のようにまとめの名前なら、中のサイトを1つずつ順に回す（1つが失敗しても次へ進む）
+const { GROUPS } = await import('./groups.mjs');
+if (GROUPS[siteId]) {
+  const { spawnSync } = await import('node:child_process');
+  let bad = 0;
+  for (const id of GROUPS[siteId]) {
+    console.log(`\n=== ${id} ===`);
+    const r = spawnSync(process.execPath, [new URL(import.meta.url).pathname, '--site', id, '--mode', mode, ...(Number.isFinite(limit) ? ['--limit', String(limit)] : [])], { stdio: 'inherit' });
+    if (r.status !== 0) bad++;
+  }
+  console.log(`\nまとめ：${GROUPS[siteId].length}サイトのうち、失敗 ${bad}サイト`);
+  process.exit(bad === GROUPS[siteId].length ? 1 : 0);
+}
+
 // --mode memo：「URLメモ」タブのURLだけを読む
 if (mode === 'memo') {
   const { runMemo } = await import('./memo.mjs');
-  const adapters = [await import('./sites/manga-one.mjs'), await import('./sites/jump-plus.mjs'), await import('./sites/sunday-webry.mjs'), await import('./sites/magapoke.mjs')];
+  const adapters = await Promise.all(['manga-one', 'magapoke', ...GROUPS.giga].map(id => import(`./sites/${id}.mjs`)));
   const n = await runMemo(adapters);
   console.log(`URLメモ：${n}件を読みました`);
   process.exit(0);
@@ -32,7 +46,7 @@ const now = nowJst();
 const b = site.browser === false ? openFetcher() : await openBrowser(site.host);
 let checked = 0, failed = 0;
 try {
-  const serials = await mod.listSerials(b);
+  const serials = await mod.listSerials(b, state.titles);
   const oneshots = mod.listOneshots ? await mod.listOneshots(b) : new Map();
   if (serials.size < 10) throw new Error(`連載一覧が ${serials.size} 件しか読めませんでした。画面の作りが変わった可能性があります`);
   console.log(`連載 ${serials.size}件・読切 ${oneshots.size}件を一覧で見つけました`);
@@ -43,6 +57,7 @@ try {
     const t = old || { first_seen_at: now, baseline: firstRun };
     Object.assign(t, { kind: t.from_memo && t.kind === '読切' ? '読切' : kind, title: info.title, url: info.url, last_listed_at: now });
     if (info.schedule) t.list_schedule = info.schedule;
+    if (info.rss) t.rss = info.rss;
     if (info.author && !t.authors) t.authors = info.author.split(/[/／,、]/).map(s => s.trim()).filter(Boolean);
     if (info.list_date !== undefined) { t.changed = t.list_date !== info.list_date; t.list_date = info.list_date; }
     state.titles[id] = t;
