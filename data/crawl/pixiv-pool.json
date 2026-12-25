@@ -1,0 +1,9510 @@
+{
+ "site": {
+  "site_id": "pixiv-pool",
+  "name": "comic POOL",
+  "url": "https://comic.pixiv.net/magazines/113",
+  "host": "comic.pixiv.net",
+  "publisher": "",
+  "minList": 1
+ },
+ "first_run_at": "2026-12-25T19:19:07+09:00",
+ "titles": {
+  "1530": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ヲタクに恋は難しい",
+   "url": "https://comic.pixiv.net/works/1530",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "ふじた"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "7177",
+     "label": "コミックス試し読み",
+     "subtitle": "",
+     "date": "2015/04/30",
+     "badge": null
+    },
+    {
+     "cid": "9869",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2015/11/06",
+     "badge": null
+    },
+    {
+     "cid": "10665",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2015/12/18",
+     "badge": null
+    },
+    {
+     "cid": "11199",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2016/01/22",
+     "badge": null
+    },
+    {
+     "cid": "11676",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2016/02/19",
+     "badge": null
+    },
+    {
+     "cid": "12739",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2016/04/15",
+     "badge": null
+    },
+    {
+     "cid": "13521",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2016/05/27",
+     "badge": null
+    },
+    {
+     "cid": "13928",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2016/06/17",
+     "badge": null
+    },
+    {
+     "cid": "14669",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2016/07/15",
+     "badge": null
+    },
+    {
+     "cid": "15487",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2016/08/19",
+     "badge": null
+    },
+    {
+     "cid": "16290",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2016/09/16",
+     "badge": null
+    },
+    {
+     "cid": "17302",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2016/10/21",
+     "badge": null
+    },
+    {
+     "cid": "19148",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2016/12/16",
+     "badge": null
+    },
+    {
+     "cid": "20443",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2017/01/27",
+     "badge": null
+    },
+    {
+     "cid": "21130",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2017/02/17",
+     "badge": null
+    },
+    {
+     "cid": "22100",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2017/03/17",
+     "badge": null
+    },
+    {
+     "cid": "23399",
+     "label": "第16話",
+     "subtitle": "",
+     "date": "2017/04/21",
+     "badge": null
+    },
+    {
+     "cid": "24479",
+     "label": "第17話",
+     "subtitle": "",
+     "date": "2017/05/26",
+     "badge": null
+    },
+    {
+     "cid": "25287",
+     "label": "第18話",
+     "subtitle": "",
+     "date": "2017/06/16",
+     "badge": null
+    },
+    {
+     "cid": "26648",
+     "label": "第19話",
+     "subtitle": "",
+     "date": "2017/07/25",
+     "badge": null
+    },
+    {
+     "cid": "28174",
+     "label": "第20話",
+     "subtitle": "",
+     "date": "2017/08/25",
+     "badge": null
+    },
+    {
+     "cid": "29213",
+     "label": "第21話",
+     "subtitle": "",
+     "date": "2017/09/15",
+     "badge": null
+    },
+    {
+     "cid": "30870",
+     "label": "第22話",
+     "subtitle": "",
+     "date": "2017/10/20",
+     "badge": null
+    },
+    {
+     "cid": "32058",
+     "label": "第23話",
+     "subtitle": "",
+     "date": "2017/11/17",
+     "badge": null
+    },
+    {
+     "cid": "33461",
+     "label": "第24話",
+     "subtitle": "",
+     "date": "2017/12/15",
+     "badge": null
+    },
+    {
+     "cid": "34936",
+     "label": "第25話",
+     "subtitle": "",
+     "date": "2018/01/26",
+     "badge": null
+    },
+    {
+     "cid": "35796",
+     "label": "第26話",
+     "subtitle": "",
+     "date": "2018/02/16",
+     "badge": null
+    },
+    {
+     "cid": "37155",
+     "label": "第27話",
+     "subtitle": "",
+     "date": "2018/03/16",
+     "badge": null
+    },
+    {
+     "cid": "38605",
+     "label": "第28話",
+     "subtitle": "",
+     "date": "2018/04/20",
+     "badge": null
+    },
+    {
+     "cid": "40110",
+     "label": "第29話",
+     "subtitle": "",
+     "date": "2018/05/25",
+     "badge": null
+    },
+    {
+     "cid": "40973",
+     "label": "第30話",
+     "subtitle": "",
+     "date": "2018/06/15",
+     "badge": null
+    },
+    {
+     "cid": "42537",
+     "label": "第31話",
+     "subtitle": "",
+     "date": "2018/07/20",
+     "badge": null
+    },
+    {
+     "cid": "43847",
+     "label": "第32話",
+     "subtitle": "",
+     "date": "2018/08/17",
+     "badge": null
+    },
+    {
+     "cid": "46619",
+     "label": "第33話",
+     "subtitle": "",
+     "date": "2018/10/19",
+     "badge": null
+    },
+    {
+     "cid": "48065",
+     "label": "第34話",
+     "subtitle": "",
+     "date": "2018/11/16",
+     "badge": null
+    },
+    {
+     "cid": "50087",
+     "label": "第35話",
+     "subtitle": "",
+     "date": "2018/12/21",
+     "badge": null
+    },
+    {
+     "cid": "51354",
+     "label": "第36話",
+     "subtitle": "",
+     "date": "2019/01/25",
+     "badge": null
+    },
+    {
+     "cid": "54021",
+     "label": "第37話",
+     "subtitle": "",
+     "date": "2019/03/15",
+     "badge": null
+    },
+    {
+     "cid": "56091",
+     "label": "第38話",
+     "subtitle": "",
+     "date": "2019/04/19",
+     "badge": null
+    },
+    {
+     "cid": "57180",
+     "label": "第39話",
+     "subtitle": "",
+     "date": "2019/05/24",
+     "badge": null
+    },
+    {
+     "cid": "58486",
+     "label": "第40話",
+     "subtitle": "",
+     "date": "2019/06/21",
+     "badge": null
+    },
+    {
+     "cid": "59994",
+     "label": "第41話",
+     "subtitle": "",
+     "date": "2019/07/19",
+     "badge": null
+    },
+    {
+     "cid": "61745",
+     "label": "第42話",
+     "subtitle": "",
+     "date": "2019/08/23",
+     "badge": null
+    },
+    {
+     "cid": "63195",
+     "label": "第43話",
+     "subtitle": "",
+     "date": "2019/09/20",
+     "badge": null
+    },
+    {
+     "cid": "66135",
+     "label": "第44話",
+     "subtitle": "",
+     "date": "2019/11/15",
+     "badge": null
+    },
+    {
+     "cid": "68147",
+     "label": "第45話",
+     "subtitle": "",
+     "date": "2019/12/20",
+     "badge": null
+    },
+    {
+     "cid": "69266",
+     "label": "第46話",
+     "subtitle": "",
+     "date": "2020/01/24",
+     "badge": null
+    },
+    {
+     "cid": "70759",
+     "label": "第47話",
+     "subtitle": "",
+     "date": "2020/02/21",
+     "badge": null
+    },
+    {
+     "cid": "72145",
+     "label": "第48話",
+     "subtitle": "",
+     "date": "2020/03/20",
+     "badge": null
+    },
+    {
+     "cid": "73775",
+     "label": "第49話",
+     "subtitle": "",
+     "date": "2020/04/17",
+     "badge": null
+    },
+    {
+     "cid": "76768",
+     "label": "第50話",
+     "subtitle": "",
+     "date": "2020/06/19",
+     "badge": null
+    },
+    {
+     "cid": "78517",
+     "label": "第51話",
+     "subtitle": "",
+     "date": "2020/07/17",
+     "badge": null
+    },
+    {
+     "cid": "81888",
+     "label": "第52話",
+     "subtitle": "",
+     "date": "2020/09/18",
+     "badge": null
+    },
+    {
+     "cid": "83380",
+     "label": "第53話",
+     "subtitle": "",
+     "date": "2020/10/16",
+     "badge": null
+    },
+    {
+     "cid": "85187",
+     "label": "第54話",
+     "subtitle": "",
+     "date": "2020/11/20",
+     "badge": null
+    },
+    {
+     "cid": "89110",
+     "label": "第55話",
+     "subtitle": "",
+     "date": "2021/01/29",
+     "badge": null
+    },
+    {
+     "cid": "90394",
+     "label": "第56話",
+     "subtitle": "",
+     "date": "2021/02/19",
+     "badge": null
+    },
+    {
+     "cid": "92093",
+     "label": "第57話",
+     "subtitle": "",
+     "date": "2021/03/19",
+     "badge": null
+    },
+    {
+     "cid": "95772",
+     "label": "第58話",
+     "subtitle": "",
+     "date": "2021/05/21",
+     "badge": null
+    },
+    {
+     "cid": "97452",
+     "label": "第59話",
+     "subtitle": "",
+     "date": "2021/06/18",
+     "badge": null
+    },
+    {
+     "cid": "99391",
+     "label": "第60話",
+     "subtitle": "",
+     "date": "2021/07/16",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "1531": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "死にたがり少女と食人鬼さん",
+   "url": "https://comic.pixiv.net/works/1531",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "Oはぎ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "7178",
+     "label": "コミックス試し読み",
+     "subtitle": "",
+     "date": "2015/04/30",
+     "badge": null
+    },
+    {
+     "cid": "9842",
+     "label": "第19話",
+     "subtitle": "",
+     "date": "2015/11/06",
+     "badge": null
+    },
+    {
+     "cid": "10432",
+     "label": "第20話",
+     "subtitle": "",
+     "date": "2015/12/04",
+     "badge": null
+    },
+    {
+     "cid": "10956",
+     "label": "第21話",
+     "subtitle": "",
+     "date": "2016/01/08",
+     "badge": null
+    },
+    {
+     "cid": "11484",
+     "label": "第22話",
+     "subtitle": "",
+     "date": "2016/02/05",
+     "badge": null
+    },
+    {
+     "cid": "12478",
+     "label": "第23話",
+     "subtitle": "",
+     "date": "2016/04/01",
+     "badge": null
+    },
+    {
+     "cid": "13181",
+     "label": "第24話",
+     "subtitle": "",
+     "date": "2016/05/13",
+     "badge": null
+    },
+    {
+     "cid": "13657",
+     "label": "第25話",
+     "subtitle": "",
+     "date": "2016/06/03",
+     "badge": null
+    },
+    {
+     "cid": "14306",
+     "label": "第26話",
+     "subtitle": "",
+     "date": "2016/07/01",
+     "badge": null
+    },
+    {
+     "cid": "15135",
+     "label": "第27話",
+     "subtitle": "",
+     "date": "2016/08/05",
+     "badge": null
+    },
+    {
+     "cid": "17771",
+     "label": "第28話",
+     "subtitle": "",
+     "date": "2016/11/04",
+     "badge": null
+    },
+    {
+     "cid": "19988",
+     "label": "第29話",
+     "subtitle": "",
+     "date": "2017/01/13",
+     "badge": null
+    },
+    {
+     "cid": "32706",
+     "label": "第30話",
+     "subtitle": "",
+     "date": "2017/12/01",
+     "badge": null
+    },
+    {
+     "cid": "41975",
+     "label": "第31話",
+     "subtitle": "",
+     "date": "2018/07/06",
+     "badge": null
+    },
+    {
+     "cid": "44875",
+     "label": "第32話",
+     "subtitle": "",
+     "date": "2018/09/07",
+     "badge": null
+    },
+    {
+     "cid": "47420",
+     "label": "第33話",
+     "subtitle": "",
+     "date": "2018/11/02",
+     "badge": null
+    },
+    {
+     "cid": "50641",
+     "label": "第34話",
+     "subtitle": "",
+     "date": "2019/01/11",
+     "badge": null
+    },
+    {
+     "cid": "53331",
+     "label": "第35話",
+     "subtitle": "",
+     "date": "2019/03/01",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "1532": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "おじさんとマシュマロ",
+   "url": "https://comic.pixiv.net/works/1532",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "音井れこ丸"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "7179",
+     "label": "コミックス試し読み",
+     "subtitle": "",
+     "date": "2015/04/30",
+     "badge": null
+    },
+    {
+     "cid": "9870",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2015/11/06",
+     "badge": null
+    },
+    {
+     "cid": "10429",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2015/12/04",
+     "badge": null
+    },
+    {
+     "cid": "10430",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2015/12/04",
+     "badge": null
+    },
+    {
+     "cid": "10954",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2016/01/08",
+     "badge": null
+    },
+    {
+     "cid": "10955",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2016/01/08",
+     "badge": null
+    },
+    {
+     "cid": "11486",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2016/02/05",
+     "badge": null
+    },
+    {
+     "cid": "11946",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2016/03/04",
+     "badge": null
+    },
+    {
+     "cid": "12477",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2016/04/01",
+     "badge": null
+    },
+    {
+     "cid": "13179",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2016/05/13",
+     "badge": null
+    },
+    {
+     "cid": "13655",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2016/06/03",
+     "badge": null
+    },
+    {
+     "cid": "14308",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2016/07/01",
+     "badge": null
+    },
+    {
+     "cid": "15134",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2016/08/05",
+     "badge": null
+    },
+    {
+     "cid": "15893",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2016/09/02",
+     "badge": null
+    },
+    {
+     "cid": "16857",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2016/10/07",
+     "badge": null
+    },
+    {
+     "cid": "17766",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2016/11/04",
+     "badge": null
+    },
+    {
+     "cid": "18600",
+     "label": "第16話",
+     "subtitle": "",
+     "date": "2016/12/02",
+     "badge": null
+    },
+    {
+     "cid": "19987",
+     "label": "第17話",
+     "subtitle": "",
+     "date": "2017/01/13",
+     "badge": null
+    },
+    {
+     "cid": "20714",
+     "label": "第18話",
+     "subtitle": "",
+     "date": "2017/02/03",
+     "badge": null
+    },
+    {
+     "cid": "21680",
+     "label": "第19話",
+     "subtitle": "",
+     "date": "2017/03/03",
+     "badge": null
+    },
+    {
+     "cid": "22850",
+     "label": "第20話",
+     "subtitle": "",
+     "date": "2017/04/07",
+     "badge": null
+    },
+    {
+     "cid": "23991",
+     "label": "第21話",
+     "subtitle": "",
+     "date": "2017/05/12",
+     "badge": null
+    },
+    {
+     "cid": "24661",
+     "label": "第22話",
+     "subtitle": "",
+     "date": "2017/06/02",
+     "badge": null
+    },
+    {
+     "cid": "26194",
+     "label": "第23話",
+     "subtitle": "",
+     "date": "2017/07/07",
+     "badge": null
+    },
+    {
+     "cid": "27271",
+     "label": "第24話",
+     "subtitle": "",
+     "date": "2017/08/04",
+     "badge": null
+    },
+    {
+     "cid": "28567",
+     "label": "第25話",
+     "subtitle": "",
+     "date": "2017/09/01",
+     "badge": null
+    },
+    {
+     "cid": "30178",
+     "label": "第26話",
+     "subtitle": "",
+     "date": "2017/10/06",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "1910": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "三十路とレディ",
+   "url": "https://comic.pixiv.net/works/1910",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "りべるむ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "9840",
+     "label": "第29話",
+     "subtitle": "",
+     "date": "2015/11/06",
+     "badge": null
+    },
+    {
+     "cid": "9912",
+     "label": "コミックス試し読み",
+     "subtitle": "",
+     "date": "2015/11/06",
+     "badge": null
+    },
+    {
+     "cid": "10667",
+     "label": "第30話",
+     "subtitle": "",
+     "date": "2015/12/18",
+     "badge": null
+    },
+    {
+     "cid": "11201",
+     "label": "第31話",
+     "subtitle": "",
+     "date": "2016/01/22",
+     "badge": null
+    },
+    {
+     "cid": "11675",
+     "label": "第32話",
+     "subtitle": "",
+     "date": "2016/02/19",
+     "badge": null
+    },
+    {
+     "cid": "12146",
+     "label": "第33話",
+     "subtitle": "",
+     "date": "2016/03/18",
+     "badge": null
+    },
+    {
+     "cid": "12738",
+     "label": "第34話",
+     "subtitle": "",
+     "date": "2016/04/15",
+     "badge": null
+    },
+    {
+     "cid": "13522",
+     "label": "第35話",
+     "subtitle": "",
+     "date": "2016/05/27",
+     "badge": null
+    },
+    {
+     "cid": "13930",
+     "label": "第36話",
+     "subtitle": "",
+     "date": "2016/06/17",
+     "badge": null
+    },
+    {
+     "cid": "15486",
+     "label": "第38話",
+     "subtitle": "",
+     "date": "2016/08/19",
+     "badge": null
+    },
+    {
+     "cid": "16292",
+     "label": "第39話",
+     "subtitle": "",
+     "date": "2016/09/16",
+     "badge": null
+    },
+    {
+     "cid": "17300",
+     "label": "第40話",
+     "subtitle": "",
+     "date": "2016/10/21",
+     "badge": null
+    },
+    {
+     "cid": "18197",
+     "label": "第41話",
+     "subtitle": "",
+     "date": "2016/11/18",
+     "badge": null
+    },
+    {
+     "cid": "19155",
+     "label": "第42話",
+     "subtitle": "",
+     "date": "2016/12/16",
+     "badge": null
+    },
+    {
+     "cid": "20446",
+     "label": "第43話",
+     "subtitle": "",
+     "date": "2017/01/27",
+     "badge": null
+    },
+    {
+     "cid": "21133",
+     "label": "第44話",
+     "subtitle": "",
+     "date": "2017/02/17",
+     "badge": null
+    },
+    {
+     "cid": "22101",
+     "label": "第45話",
+     "subtitle": "",
+     "date": "2017/03/17",
+     "badge": null
+    },
+    {
+     "cid": "23367",
+     "label": "第46話",
+     "subtitle": "",
+     "date": "2017/04/21",
+     "badge": null
+    },
+    {
+     "cid": "24480",
+     "label": "第47話",
+     "subtitle": "",
+     "date": "2017/05/26",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "1911": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "イマドキ☆エジプト神",
+   "url": "https://comic.pixiv.net/works/1911",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "美影サカス"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "9841",
+     "label": "第1柱",
+     "subtitle": "",
+     "date": "2015/11/06",
+     "badge": null
+    },
+    {
+     "cid": "10666",
+     "label": "第2柱",
+     "subtitle": "",
+     "date": "2015/12/18",
+     "badge": null
+    },
+    {
+     "cid": "11200",
+     "label": "第3柱",
+     "subtitle": "",
+     "date": "2016/01/22",
+     "badge": null
+    },
+    {
+     "cid": "11677",
+     "label": "第4柱",
+     "subtitle": "",
+     "date": "2016/02/19",
+     "badge": null
+    },
+    {
+     "cid": "12145",
+     "label": "第5柱",
+     "subtitle": "",
+     "date": "2016/03/18",
+     "badge": null
+    },
+    {
+     "cid": "14670",
+     "label": "第6柱",
+     "subtitle": "",
+     "date": "2016/07/15",
+     "badge": null
+    },
+    {
+     "cid": "15484",
+     "label": "第7柱",
+     "subtitle": "",
+     "date": "2016/08/19",
+     "badge": null
+    },
+    {
+     "cid": "15632",
+     "label": "レポートマンガ",
+     "subtitle": "キングオブエジプト",
+     "date": "2016/08/29",
+     "badge": null
+    },
+    {
+     "cid": "16291",
+     "label": "第8柱",
+     "subtitle": "",
+     "date": "2016/09/16",
+     "badge": null
+    },
+    {
+     "cid": "18196",
+     "label": "第9柱",
+     "subtitle": "",
+     "date": "2016/11/18",
+     "badge": null
+    },
+    {
+     "cid": "19154",
+     "label": "第10柱",
+     "subtitle": "",
+     "date": "2016/12/16",
+     "badge": null
+    },
+    {
+     "cid": "20445",
+     "label": "第11柱",
+     "subtitle": "",
+     "date": "2017/01/27",
+     "badge": null
+    },
+    {
+     "cid": "21132",
+     "label": "第12柱",
+     "subtitle": "",
+     "date": "2017/02/17",
+     "badge": null
+    },
+    {
+     "cid": "22099",
+     "label": "第13柱",
+     "subtitle": "",
+     "date": "2017/03/17",
+     "badge": null
+    },
+    {
+     "cid": "23366",
+     "label": "第14柱",
+     "subtitle": "",
+     "date": "2017/04/21",
+     "badge": null
+    },
+    {
+     "cid": "24478",
+     "label": "第15柱",
+     "subtitle": "",
+     "date": "2017/05/26",
+     "badge": null
+    },
+    {
+     "cid": "25288",
+     "label": "第16柱",
+     "subtitle": "",
+     "date": "2017/06/16",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "1917": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "残念男子。",
+   "url": "https://comic.pixiv.net/works/1917",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "ヒメユリ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "9868",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2015/11/06",
+     "badge": null
+    },
+    {
+     "cid": "10431",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2015/12/04",
+     "badge": null
+    },
+    {
+     "cid": "15136",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2016/08/05",
+     "badge": null
+    },
+    {
+     "cid": "16858",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2016/10/07",
+     "badge": null
+    },
+    {
+     "cid": "18601",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2016/12/02",
+     "badge": null
+    },
+    {
+     "cid": "19989",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2017/01/13",
+     "badge": null
+    },
+    {
+     "cid": "20715",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2017/02/03",
+     "badge": null
+    },
+    {
+     "cid": "22851",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2017/04/07",
+     "badge": null
+    },
+    {
+     "cid": "23992",
+     "label": "第16話",
+     "subtitle": "",
+     "date": "2017/05/12",
+     "badge": null
+    },
+    {
+     "cid": "24660",
+     "label": "第17話",
+     "subtitle": "",
+     "date": "2017/06/02",
+     "badge": null
+    },
+    {
+     "cid": "24658",
+     "label": "第18話",
+     "subtitle": "",
+     "date": "2017/07/07",
+     "badge": null
+    },
+    {
+     "cid": "27274",
+     "label": "第19話",
+     "subtitle": "",
+     "date": "2017/08/04",
+     "badge": null
+    },
+    {
+     "cid": "28562",
+     "label": "第20話",
+     "subtitle": "",
+     "date": "2017/09/01",
+     "badge": null
+    },
+    {
+     "cid": "30180",
+     "label": "第21話",
+     "subtitle": "",
+     "date": "2017/10/06",
+     "badge": null
+    },
+    {
+     "cid": "31516",
+     "label": "第22話",
+     "subtitle": "",
+     "date": "2017/11/03",
+     "badge": null
+    },
+    {
+     "cid": "34261",
+     "label": "第23話",
+     "subtitle": "",
+     "date": "2018/01/12",
+     "badge": null
+    },
+    {
+     "cid": "35311",
+     "label": "第24話",
+     "subtitle": "",
+     "date": "2018/02/02",
+     "badge": null
+    },
+    {
+     "cid": "38074",
+     "label": "第25話",
+     "subtitle": "",
+     "date": "2018/04/06",
+     "badge": null
+    },
+    {
+     "cid": "39526",
+     "label": "第26話",
+     "subtitle": "",
+     "date": "2018/05/11",
+     "badge": null
+    },
+    {
+     "cid": "40471",
+     "label": "第27話",
+     "subtitle": "",
+     "date": "2018/06/01",
+     "badge": null
+    },
+    {
+     "cid": "41974",
+     "label": "第28話",
+     "subtitle": "",
+     "date": "2018/07/06",
+     "badge": null
+    },
+    {
+     "cid": "43347",
+     "label": "第29話",
+     "subtitle": "",
+     "date": "2018/08/03",
+     "badge": null
+    },
+    {
+     "cid": "44878",
+     "label": "第30話",
+     "subtitle": "",
+     "date": "2018/09/07",
+     "badge": null
+    },
+    {
+     "cid": "46182",
+     "label": "第31話",
+     "subtitle": "",
+     "date": "2018/10/05",
+     "badge": null
+    },
+    {
+     "cid": "49062",
+     "label": "第32話",
+     "subtitle": "",
+     "date": "2018/12/07",
+     "badge": null
+    },
+    {
+     "cid": "50640",
+     "label": "第33話",
+     "subtitle": "",
+     "date": "2019/01/11",
+     "badge": null
+    },
+    {
+     "cid": "51756",
+     "label": "第34話",
+     "subtitle": "",
+     "date": "2019/02/01",
+     "badge": null
+    },
+    {
+     "cid": "53330",
+     "label": "第35話",
+     "subtitle": "",
+     "date": "2019/03/01",
+     "badge": null
+    },
+    {
+     "cid": "55200",
+     "label": "第36話",
+     "subtitle": "",
+     "date": "2019/04/05",
+     "badge": null
+    },
+    {
+     "cid": "56503",
+     "label": "第37話",
+     "subtitle": "",
+     "date": "2019/05/10",
+     "badge": null
+    },
+    {
+     "cid": "58019",
+     "label": "第38話",
+     "subtitle": "",
+     "date": "2019/06/07",
+     "badge": null
+    },
+    {
+     "cid": "59374",
+     "label": "第39話",
+     "subtitle": "",
+     "date": "2019/07/05",
+     "badge": null
+    },
+    {
+     "cid": "61396",
+     "label": "第40話",
+     "subtitle": "",
+     "date": "2019/08/09",
+     "badge": null
+    },
+    {
+     "cid": "62658",
+     "label": "第41話",
+     "subtitle": "",
+     "date": "2019/09/06",
+     "badge": null
+    },
+    {
+     "cid": "64068",
+     "label": "第42話",
+     "subtitle": "",
+     "date": "2019/10/04",
+     "badge": null
+    },
+    {
+     "cid": "65347",
+     "label": "第43話",
+     "subtitle": "",
+     "date": "2019/11/01",
+     "badge": null
+    },
+    {
+     "cid": "67336",
+     "label": "第44話",
+     "subtitle": "",
+     "date": "2019/12/06",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "1932": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "プールサイド",
+   "url": "https://comic.pixiv.net/works/1932",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "comic POOL編集部"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "10024",
+     "label": "スペシャルコラボVol.1",
+     "subtitle": "おじさんとマシュマロ×イマドキ☆エジプト神",
+     "date": "2015/11/13",
+     "badge": null
+    },
+    {
+     "cid": "10161",
+     "label": "スペシャルコラボVol.2",
+     "subtitle": "死にたがり少女と食人鬼さん×三十路とレディ",
+     "date": "2015/11/20",
+     "badge": null
+    },
+    {
+     "cid": "10306",
+     "label": "スペシャルコラボVol.3",
+     "subtitle": "ヲタクに恋は難しい×残念男子。",
+     "date": "2015/11/27",
+     "badge": null
+    },
+    {
+     "cid": "13180",
+     "label": "試し読み",
+     "subtitle": "腐男子高校生活",
+     "date": "2016/05/13",
+     "badge": null
+    },
+    {
+     "cid": "14062",
+     "label": "おそ松×死にたがり少女と食人鬼さん",
+     "subtitle": "",
+     "date": "2016/06/24",
+     "badge": null
+    },
+    {
+     "cid": "14063",
+     "label": "カラ松×三十路とレディ",
+     "subtitle": "",
+     "date": "2016/06/24",
+     "badge": null
+    },
+    {
+     "cid": "14064",
+     "label": "チョロ松×おじさんとマシュマロ",
+     "subtitle": "",
+     "date": "2016/06/24",
+     "badge": null
+    },
+    {
+     "cid": "14065",
+     "label": "一松×イマドキ☆エジプト神",
+     "subtitle": "",
+     "date": "2016/06/24",
+     "badge": null
+    },
+    {
+     "cid": "14066",
+     "label": "十四松×残念男子。",
+     "subtitle": "",
+     "date": "2016/06/24",
+     "badge": null
+    },
+    {
+     "cid": "14067",
+     "label": "トド松×ヲタクに恋は難しい",
+     "subtitle": "",
+     "date": "2016/06/24",
+     "badge": null
+    },
+    {
+     "cid": "17301",
+     "label": "スペシャルコラボVol.4",
+     "subtitle": "恋と呼ぶには気持ち悪い×あかいろ交差点",
+     "date": "2016/10/21",
+     "badge": null
+    },
+    {
+     "cid": "42793",
+     "label": "美少女同人作家と若頭",
+     "subtitle": "",
+     "date": "2018/07/27",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "2381": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "恋と呼ぶには気持ち悪い",
+   "url": "https://comic.pixiv.net/works/2381",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "もぐす"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "82605",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2020/10/02",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "2438": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あかいろ交差点",
+   "url": "https://comic.pixiv.net/works/2438",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "ひのなつ海"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "13926",
+     "label": "1本目",
+     "subtitle": "",
+     "date": "2016/06/17",
+     "badge": null
+    },
+    {
+     "cid": "13927",
+     "label": "2本目",
+     "subtitle": "",
+     "date": "2016/06/17",
+     "badge": null
+    },
+    {
+     "cid": "14667",
+     "label": "4本目",
+     "subtitle": "",
+     "date": "2016/07/15",
+     "badge": null
+    },
+    {
+     "cid": "14668",
+     "label": "3本目",
+     "subtitle": "",
+     "date": "2016/07/15",
+     "badge": null
+    },
+    {
+     "cid": "15485",
+     "label": "5本目",
+     "subtitle": "",
+     "date": "2016/08/19",
+     "badge": null
+    },
+    {
+     "cid": "17299",
+     "label": "6.5本目",
+     "subtitle": "",
+     "date": "2016/10/21",
+     "badge": null
+    },
+    {
+     "cid": "18195",
+     "label": "7本目",
+     "subtitle": "",
+     "date": "2016/11/18",
+     "badge": null
+    },
+    {
+     "cid": "19153",
+     "label": "8本目",
+     "subtitle": "",
+     "date": "2016/12/16",
+     "badge": null
+    },
+    {
+     "cid": "20444",
+     "label": "9本目",
+     "subtitle": "",
+     "date": "2017/01/27",
+     "badge": null
+    },
+    {
+     "cid": "21131",
+     "label": "10本目",
+     "subtitle": "",
+     "date": "2017/02/17",
+     "badge": null
+    },
+    {
+     "cid": "22098",
+     "label": "11本目",
+     "subtitle": "",
+     "date": "2017/03/17",
+     "badge": null
+    },
+    {
+     "cid": "23365",
+     "label": "12本目",
+     "subtitle": "",
+     "date": "2017/04/21",
+     "badge": null
+    },
+    {
+     "cid": "26615",
+     "label": "14本目",
+     "subtitle": "",
+     "date": "2017/07/21",
+     "badge": null
+    },
+    {
+     "cid": "27804",
+     "label": "15本目",
+     "subtitle": "",
+     "date": "2017/08/18",
+     "badge": null
+    },
+    {
+     "cid": "29211",
+     "label": "16本目",
+     "subtitle": "",
+     "date": "2017/09/15",
+     "badge": null
+    },
+    {
+     "cid": "30871",
+     "label": "17本目",
+     "subtitle": "",
+     "date": "2017/10/20",
+     "badge": null
+    },
+    {
+     "cid": "32011",
+     "label": "17.5本目",
+     "subtitle": "",
+     "date": "2017/11/17",
+     "badge": null
+    },
+    {
+     "cid": "34932",
+     "label": "18本目",
+     "subtitle": "",
+     "date": "2018/01/26",
+     "badge": null
+    },
+    {
+     "cid": "35798",
+     "label": "19本目",
+     "subtitle": "",
+     "date": "2018/02/16",
+     "badge": null
+    },
+    {
+     "cid": "35799",
+     "label": "20本目",
+     "subtitle": "",
+     "date": "2018/02/16",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "3390": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "きょうのコロタマ",
+   "url": "https://comic.pixiv.net/works/3390",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "雨宮うり"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "19147",
+     "label": "きょうのコロタマ",
+     "subtitle": "",
+     "date": "2016/12/16",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "3391": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ずくだして！みみずくくん",
+   "url": "https://comic.pixiv.net/works/3391",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "井口病院"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "18389",
+     "label": "ずくだして！みみずくくん",
+     "subtitle": "",
+     "date": "2016/11/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "3421": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "うらみちお兄さん",
+   "url": "https://comic.pixiv.net/works/3421",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "久世 岳"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "23921",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2017/05/12",
+     "badge": null
+    },
+    {
+     "cid": "24659",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2017/06/02",
+     "badge": null
+    },
+    {
+     "cid": "26192",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2017/07/07",
+     "badge": null
+    },
+    {
+     "cid": "27273",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2017/08/04",
+     "badge": null
+    },
+    {
+     "cid": "28564",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2017/09/01",
+     "badge": null
+    },
+    {
+     "cid": "71588",
+     "label": "第41話",
+     "subtitle": "",
+     "date": "2020/03/06",
+     "badge": null
+    },
+    {
+     "cid": "73014",
+     "label": "第42話",
+     "subtitle": "",
+     "date": "2020/04/03",
+     "badge": null
+    },
+    {
+     "cid": "75599",
+     "label": "第46話",
+     "subtitle": "",
+     "date": "2020/05/29",
+     "badge": null
+    },
+    {
+     "cid": "77542",
+     "label": "第47話",
+     "subtitle": "",
+     "date": "2020/07/03",
+     "badge": null
+    },
+    {
+     "cid": "79674",
+     "label": "第48話",
+     "subtitle": "",
+     "date": "2020/08/07",
+     "badge": null
+    },
+    {
+     "cid": "81053",
+     "label": "第49話",
+     "subtitle": "",
+     "date": "2020/09/04",
+     "badge": null
+    },
+    {
+     "cid": "82603",
+     "label": "第50話",
+     "subtitle": "",
+     "date": "2020/10/02",
+     "badge": null
+    },
+    {
+     "cid": "84383",
+     "label": "第51話",
+     "subtitle": "",
+     "date": "2020/11/06",
+     "badge": null
+    },
+    {
+     "cid": "86160",
+     "label": "第52話",
+     "subtitle": "",
+     "date": "2020/12/04",
+     "badge": null
+    },
+    {
+     "cid": "89590",
+     "label": "第53話",
+     "subtitle": "",
+     "date": "2021/02/05",
+     "badge": null
+    },
+    {
+     "cid": "91720",
+     "label": "第54話",
+     "subtitle": "",
+     "date": "2021/03/12",
+     "badge": null
+    },
+    {
+     "cid": "92827",
+     "label": "第55話",
+     "subtitle": "",
+     "date": "2021/04/02",
+     "badge": null
+    },
+    {
+     "cid": "98356",
+     "label": "第56話",
+     "subtitle": "",
+     "date": "2021/07/02",
+     "badge": null
+    },
+    {
+     "cid": "100717",
+     "label": "第57話",
+     "subtitle": "",
+     "date": "2021/08/06",
+     "badge": null
+    },
+    {
+     "cid": "101902",
+     "label": "第58話",
+     "subtitle": "",
+     "date": "2021/09/03",
+     "badge": null
+    },
+    {
+     "cid": "103423",
+     "label": "第59話",
+     "subtitle": "",
+     "date": "2021/10/01",
+     "badge": null
+    },
+    {
+     "cid": "105768",
+     "label": "第60話",
+     "subtitle": "",
+     "date": "2021/11/05",
+     "badge": null
+    },
+    {
+     "cid": "111345",
+     "label": "第61話",
+     "subtitle": "",
+     "date": "2022/02/04",
+     "badge": null
+    },
+    {
+     "cid": "113236",
+     "label": "第62話",
+     "subtitle": "",
+     "date": "2022/03/04",
+     "badge": null
+    },
+    {
+     "cid": "114803",
+     "label": "第63話",
+     "subtitle": "猫田又彦の悩みごと",
+     "date": "2022/04/01",
+     "badge": null
+    },
+    {
+     "cid": "118062",
+     "label": "第64話",
+     "subtitle": "ウサクマ劇場",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "118916",
+     "label": "第65話",
+     "subtitle": "泣いてないもん",
+     "date": "2022/06/03",
+     "badge": null
+    },
+    {
+     "cid": "127622",
+     "label": "第66話",
+     "subtitle": "ハロウィンのヒーロー",
+     "date": "2022/10/07",
+     "badge": null
+    },
+    {
+     "cid": "130182",
+     "label": "第67話",
+     "subtitle": "",
+     "date": "2022/11/11",
+     "badge": null
+    },
+    {
+     "cid": "132215",
+     "label": "第68話",
+     "subtitle": "",
+     "date": "2022/12/09",
+     "badge": null
+    },
+    {
+     "cid": "134454",
+     "label": "第69話",
+     "subtitle": "",
+     "date": "2023/01/13",
+     "badge": null
+    },
+    {
+     "cid": "136670",
+     "label": "第70話",
+     "subtitle": "",
+     "date": "2023/02/10",
+     "badge": null
+    },
+    {
+     "cid": "148050",
+     "label": "9巻発売 特別編",
+     "subtitle": "",
+     "date": "2023/07/21",
+     "badge": null
+    },
+    {
+     "cid": "177628",
+     "label": "10巻発売 特別編",
+     "subtitle": "",
+     "date": "2024/07/31",
+     "badge": null
+    },
+    {
+     "cid": "228620",
+     "label": "12巻発売 特別編",
+     "subtitle": "",
+     "date": "2026/02/27",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "3546": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "放課後は喫茶店で",
+   "url": "https://comic.pixiv.net/works/3546",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "あずさきな"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "25286",
+     "label": "第1話",
+     "subtitle": "純喫茶アネモネ",
+     "date": "2017/06/16",
+     "badge": null
+    },
+    {
+     "cid": "26607",
+     "label": "第2話",
+     "subtitle": "伏見くん",
+     "date": "2017/07/21",
+     "badge": null
+    },
+    {
+     "cid": "27805",
+     "label": "第3話",
+     "subtitle": "フレンズ",
+     "date": "2017/08/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "3640": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "I'M STILL LAST ONE",
+   "url": "https://comic.pixiv.net/works/3640",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "鈴木佐藤"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "26195",
+     "label": "I`M STILL LAST ONE",
+     "subtitle": "",
+     "date": "2017/07/07",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "4130": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "お嬢様が護らせてくれない",
+   "url": "https://comic.pixiv.net/works/4130",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "白崎"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "30709",
+     "label": "第1話",
+     "subtitle": "お嬢様",
+     "date": "2017/10/20",
+     "badge": null
+    },
+    {
+     "cid": "32014",
+     "label": "第2話",
+     "subtitle": "心を護る",
+     "date": "2017/11/17",
+     "badge": null
+    },
+    {
+     "cid": "33451",
+     "label": "第3話",
+     "subtitle": "出会い",
+     "date": "2017/12/15",
+     "badge": null
+    },
+    {
+     "cid": "34933",
+     "label": "第4話",
+     "subtitle": "今宵は貴方と",
+     "date": "2018/01/26",
+     "badge": null
+    },
+    {
+     "cid": "35797",
+     "label": "第5話",
+     "subtitle": "恋するボディーガード",
+     "date": "2018/02/16",
+     "badge": null
+    },
+    {
+     "cid": "37154",
+     "label": "第6話",
+     "subtitle": "この想いは",
+     "date": "2018/03/16",
+     "badge": null
+    },
+    {
+     "cid": "38606",
+     "label": "第7話",
+     "subtitle": "あなたを慕う理由",
+     "date": "2018/04/20",
+     "badge": null
+    },
+    {
+     "cid": "40111",
+     "label": "第8話",
+     "subtitle": "憧れの王子様",
+     "date": "2018/05/25",
+     "badge": null
+    },
+    {
+     "cid": "40971",
+     "label": "番外編",
+     "subtitle": "",
+     "date": "2018/06/15",
+     "badge": null
+    },
+    {
+     "cid": "43843",
+     "label": "第11話",
+     "subtitle": "命の恩人",
+     "date": "2018/08/17",
+     "badge": null
+    },
+    {
+     "cid": "45307",
+     "label": "第12話",
+     "subtitle": "プライベート",
+     "date": "2018/09/21",
+     "badge": null
+    },
+    {
+     "cid": "46618",
+     "label": "第13話",
+     "subtitle": "違う世界",
+     "date": "2018/10/19",
+     "badge": null
+    },
+    {
+     "cid": "48063",
+     "label": "第14話",
+     "subtitle": "自分の力",
+     "date": "2018/11/16",
+     "badge": null
+    },
+    {
+     "cid": "50060",
+     "label": "第15話",
+     "subtitle": "優しい色",
+     "date": "2018/12/21",
+     "badge": null
+    },
+    {
+     "cid": "51290",
+     "label": "第16話",
+     "subtitle": "実らなくても",
+     "date": "2019/01/25",
+     "badge": null
+    },
+    {
+     "cid": "52500",
+     "label": "第17話",
+     "subtitle": "一番大切なこと",
+     "date": "2019/02/15",
+     "badge": null
+    },
+    {
+     "cid": "53960",
+     "label": "第18話",
+     "subtitle": "一輪の花",
+     "date": "2019/03/15",
+     "badge": null
+    },
+    {
+     "cid": "56089",
+     "label": "第19話",
+     "subtitle": "本当の心",
+     "date": "2019/04/19",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "4131": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "志木さんち",
+   "url": "https://comic.pixiv.net/works/4131",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "りべるむ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "30710",
+     "label": "第1話",
+     "subtitle": "春が来た",
+     "date": "2017/10/20",
+     "badge": null
+    },
+    {
+     "cid": "32016",
+     "label": "第2話",
+     "subtitle": "わたしのおうち",
+     "date": "2017/11/17",
+     "badge": null
+    },
+    {
+     "cid": "33452",
+     "label": "第3話",
+     "subtitle": "我が家の妹",
+     "date": "2017/12/15",
+     "badge": null
+    },
+    {
+     "cid": "34934",
+     "label": "第4話",
+     "subtitle": "お友達",
+     "date": "2018/01/26",
+     "badge": null
+    },
+    {
+     "cid": "35801",
+     "label": "第5話",
+     "subtitle": "新しい日々",
+     "date": "2018/02/16",
+     "badge": null
+    },
+    {
+     "cid": "37156",
+     "label": "第6話",
+     "subtitle": "そばにいるから",
+     "date": "2018/03/16",
+     "badge": null
+    },
+    {
+     "cid": "38607",
+     "label": "第7話",
+     "subtitle": "親と子",
+     "date": "2018/04/20",
+     "badge": null
+    },
+    {
+     "cid": "40969",
+     "label": "番外編",
+     "subtitle": "",
+     "date": "2018/06/15",
+     "badge": null
+    },
+    {
+     "cid": "42536",
+     "label": "第9話",
+     "subtitle": "ぞうさんときりんさん",
+     "date": "2018/07/20",
+     "badge": null
+    },
+    {
+     "cid": "43844",
+     "label": "第10話",
+     "subtitle": "あみこみ",
+     "date": "2018/08/17",
+     "badge": null
+    },
+    {
+     "cid": "45309",
+     "label": "第11話",
+     "subtitle": "かくしごと",
+     "date": "2018/09/21",
+     "badge": null
+    },
+    {
+     "cid": "46620",
+     "label": "第12話",
+     "subtitle": "はじめてのおつかい",
+     "date": "2018/10/19",
+     "badge": null
+    },
+    {
+     "cid": "48070",
+     "label": "第13話",
+     "subtitle": "さみしくても",
+     "date": "2018/11/16",
+     "badge": null
+    },
+    {
+     "cid": "50063",
+     "label": "第14話",
+     "subtitle": "かのじょ",
+     "date": "2018/12/21",
+     "badge": null
+    },
+    {
+     "cid": "51293",
+     "label": "第15話",
+     "subtitle": "さんかんび",
+     "date": "2019/01/25",
+     "badge": null
+    },
+    {
+     "cid": "52502",
+     "label": "第16話",
+     "subtitle": "おかあさん",
+     "date": "2019/02/15",
+     "badge": null
+    },
+    {
+     "cid": "53962",
+     "label": "第17話",
+     "subtitle": "おいちゃん",
+     "date": "2019/03/15",
+     "badge": null
+    },
+    {
+     "cid": "57178",
+     "label": "第18話",
+     "subtitle": "できること",
+     "date": "2019/05/24",
+     "badge": null
+    },
+    {
+     "cid": "58489",
+     "label": "第19話",
+     "subtitle": "よそもうちも",
+     "date": "2019/06/21",
+     "badge": null
+    },
+    {
+     "cid": "59992",
+     "label": "第20話",
+     "subtitle": "兄の日",
+     "date": "2019/07/19",
+     "badge": null
+    },
+    {
+     "cid": "61690",
+     "label": "第21話",
+     "subtitle": "志木さん",
+     "date": "2019/08/23",
+     "badge": null
+    },
+    {
+     "cid": "57330",
+     "label": "第22話",
+     "subtitle": "本心",
+     "date": "2019/09/20",
+     "badge": null
+    },
+    {
+     "cid": "64554",
+     "label": "第23話",
+     "subtitle": "仲良し",
+     "date": "2019/10/18",
+     "badge": null
+    },
+    {
+     "cid": "66078",
+     "label": "第24話",
+     "subtitle": "理由",
+     "date": "2019/11/15",
+     "badge": null
+    },
+    {
+     "cid": "68012",
+     "label": "第25話",
+     "subtitle": "お父さん",
+     "date": "2019/12/20",
+     "badge": null
+    },
+    {
+     "cid": "69246",
+     "label": "最終話",
+     "subtitle": "父帰る",
+     "date": "2020/01/24",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "4186": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "シバとラン",
+   "url": "https://comic.pixiv.net/works/4186",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "もぐす"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "31514",
+     "label": "シバとラン",
+     "subtitle": "",
+     "date": "2017/11/03",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "4187": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "とにもかくにも",
+   "url": "https://comic.pixiv.net/works/4187",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "奥前"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "31515",
+     "label": "とにもかくにも",
+     "subtitle": "",
+     "date": "2017/11/03",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "4376": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "シュガーなパパとソルトな娘",
+   "url": "https://comic.pixiv.net/works/4376",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "ミイコ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "34323",
+     "label": "第１話",
+     "subtitle": "",
+     "date": "2018/01/12",
+     "badge": null
+    },
+    {
+     "cid": "35310",
+     "label": "第２話",
+     "subtitle": "",
+     "date": "2018/02/02",
+     "badge": null
+    },
+    {
+     "cid": "36499",
+     "label": "第３話",
+     "subtitle": "",
+     "date": "2018/03/02",
+     "badge": null
+    },
+    {
+     "cid": "38073",
+     "label": "第４話",
+     "subtitle": "",
+     "date": "2018/04/06",
+     "badge": null
+    },
+    {
+     "cid": "39528",
+     "label": "第５話",
+     "subtitle": "",
+     "date": "2018/05/11",
+     "badge": null
+    },
+    {
+     "cid": "40470",
+     "label": "第６話",
+     "subtitle": "",
+     "date": "2018/06/01",
+     "badge": null
+    },
+    {
+     "cid": "41973",
+     "label": "第７話",
+     "subtitle": "",
+     "date": "2018/07/06",
+     "badge": null
+    },
+    {
+     "cid": "43346",
+     "label": "第８話",
+     "subtitle": "",
+     "date": "2018/08/03",
+     "badge": null
+    },
+    {
+     "cid": "44876",
+     "label": "第９話",
+     "subtitle": "",
+     "date": "2018/09/07",
+     "badge": null
+    },
+    {
+     "cid": "47421",
+     "label": "第１０話",
+     "subtitle": "",
+     "date": "2018/11/02",
+     "badge": null
+    },
+    {
+     "cid": "49061",
+     "label": "第１１話",
+     "subtitle": "",
+     "date": "2018/12/07",
+     "badge": null
+    },
+    {
+     "cid": "50639",
+     "label": "第１２話",
+     "subtitle": "",
+     "date": "2019/01/11",
+     "badge": null
+    },
+    {
+     "cid": "51755",
+     "label": "第１３話",
+     "subtitle": "",
+     "date": "2019/02/01",
+     "badge": null
+    },
+    {
+     "cid": "53329",
+     "label": "第１４話",
+     "subtitle": "",
+     "date": "2019/03/01",
+     "badge": null
+    },
+    {
+     "cid": "55197",
+     "label": "第１５話",
+     "subtitle": "",
+     "date": "2019/04/05",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "4502": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "おじさんとようじょとマシュマロ",
+   "url": "https://comic.pixiv.net/works/4502",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "音井れこ丸"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "35795",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2018/02/16",
+     "badge": null
+    },
+    {
+     "cid": "37153",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2018/03/16",
+     "badge": null
+    },
+    {
+     "cid": "38650",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2018/04/20",
+     "badge": null
+    },
+    {
+     "cid": "40109",
+     "label": "第4話・第5話",
+     "subtitle": "",
+     "date": "2018/05/25",
+     "badge": null
+    },
+    {
+     "cid": "40970",
+     "label": "第6話・第7話",
+     "subtitle": "",
+     "date": "2018/06/15",
+     "badge": null
+    },
+    {
+     "cid": "42535",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2018/07/20",
+     "badge": null
+    },
+    {
+     "cid": "43842",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2018/08/17",
+     "badge": null
+    },
+    {
+     "cid": "45306",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2018/09/21",
+     "badge": null
+    },
+    {
+     "cid": "46617",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2018/10/19",
+     "badge": null
+    },
+    {
+     "cid": "48062",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2018/11/16",
+     "badge": null
+    },
+    {
+     "cid": "50086",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2018/12/21",
+     "badge": null
+    },
+    {
+     "cid": "51291",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2019/01/25",
+     "badge": null
+    },
+    {
+     "cid": "52501",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2019/02/15",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "4663": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あたらしい家族ができました。",
+   "url": "https://comic.pixiv.net/works/4663",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "与田基俟"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "38072",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2018/04/06",
+     "badge": null
+    },
+    {
+     "cid": "39525",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2018/05/11",
+     "badge": null
+    },
+    {
+     "cid": "40468",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2018/06/01",
+     "badge": null
+    },
+    {
+     "cid": "44873",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2018/09/07",
+     "badge": null
+    },
+    {
+     "cid": "46177",
+     "label": "番外編",
+     "subtitle": "",
+     "date": "2018/10/05",
+     "badge": null
+    },
+    {
+     "cid": "50638",
+     "label": "第8.5話",
+     "subtitle": "",
+     "date": "2019/01/11",
+     "badge": null
+    },
+    {
+     "cid": "55194",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2019/04/05",
+     "badge": null
+    },
+    {
+     "cid": "56502",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2019/05/10",
+     "badge": null
+    },
+    {
+     "cid": "64065",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2019/10/04",
+     "badge": null
+    },
+    {
+     "cid": "69268",
+     "label": "最終話のおまけ",
+     "subtitle": "",
+     "date": "2020/01/24",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "4862": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "先輩がうざい後輩の話",
+   "url": "https://comic.pixiv.net/works/4862",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "しろまんた"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "41968",
+     "label": "POOL Vol.1",
+     "subtitle": "",
+     "date": "2018/07/06",
+     "badge": null
+    },
+    {
+     "cid": "43348",
+     "label": "POOL Vol.2",
+     "subtitle": "",
+     "date": "2018/08/03",
+     "badge": null
+    },
+    {
+     "cid": "46180",
+     "label": "POOL Vol.3",
+     "subtitle": "",
+     "date": "2018/10/05",
+     "badge": null
+    },
+    {
+     "cid": "49063",
+     "label": "POOL Vol.4",
+     "subtitle": "",
+     "date": "2018/12/07",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "4934": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "特別に可愛く見えるのです。",
+   "url": "https://comic.pixiv.net/works/4934",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "魚森タラ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "42534",
+     "label": "Episode1",
+     "subtitle": "小さな可愛さ",
+     "date": "2018/07/20",
+     "badge": null
+    },
+    {
+     "cid": "43845",
+     "label": "Episode2",
+     "subtitle": "その「可愛い」はキミのため。",
+     "date": "2018/08/17",
+     "badge": null
+    },
+    {
+     "cid": "45310",
+     "label": "Episode3",
+     "subtitle": "うちがわのおもい",
+     "date": "2018/09/21",
+     "badge": null
+    },
+    {
+     "cid": "48075",
+     "label": "Episode4",
+     "subtitle": "まずは、できることから",
+     "date": "2018/11/16",
+     "badge": null
+    },
+    {
+     "cid": "50088",
+     "label": "Episode5",
+     "subtitle": "はじめてのおふたりさま。",
+     "date": "2018/12/21",
+     "badge": null
+    },
+    {
+     "cid": "52503",
+     "label": "Episode6",
+     "subtitle": "同じものふたつ",
+     "date": "2019/02/15",
+     "badge": null
+    },
+    {
+     "cid": "54022",
+     "label": "Episode7",
+     "subtitle": "気付いたら、どうしよう。",
+     "date": "2019/03/15",
+     "badge": null
+    },
+    {
+     "cid": "56090",
+     "label": "Episode8",
+     "subtitle": "鼓動の正体",
+     "date": "2019/04/19",
+     "badge": null
+    },
+    {
+     "cid": "57179",
+     "label": "Episode9",
+     "subtitle": "まるで魔法使い【前編】",
+     "date": "2019/05/24",
+     "badge": null
+    },
+    {
+     "cid": "58487",
+     "label": "Episode10",
+     "subtitle": "まるで魔法使い【後編】",
+     "date": "2019/06/21",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "4952": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ゆみとくるみ",
+   "url": "https://comic.pixiv.net/works/4952",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "うるひこ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "42538",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2018/07/20",
+     "badge": null
+    },
+    {
+     "cid": "43846",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2018/08/17",
+     "badge": null
+    },
+    {
+     "cid": "45308",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2018/09/21",
+     "badge": null
+    },
+    {
+     "cid": "46621",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2018/10/19",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "5217": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "カタコトの庭",
+   "url": "https://comic.pixiv.net/works/5217",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "ゴリーマン"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "46623",
+     "label": "Episode.1",
+     "subtitle": "My Hero",
+     "date": "2018/10/19",
+     "badge": null
+    },
+    {
+     "cid": "48064",
+     "label": "Episode.2",
+     "subtitle": "偶然の出会い",
+     "date": "2018/11/16",
+     "badge": null
+    },
+    {
+     "cid": "50061",
+     "label": "Episode.3",
+     "subtitle": "Who Is the Girl?",
+     "date": "2018/12/21",
+     "badge": null
+    },
+    {
+     "cid": "51292",
+     "label": "Episode.4",
+     "subtitle": "園芸部",
+     "date": "2019/01/25",
+     "badge": null
+    },
+    {
+     "cid": "52498",
+     "label": "Episode.5",
+     "subtitle": "Let the Summer Begin",
+     "date": "2019/02/15",
+     "badge": null
+    },
+    {
+     "cid": "53961",
+     "label": "Episode.6",
+     "subtitle": "勇気を出して",
+     "date": "2019/03/15",
+     "badge": null
+    },
+    {
+     "cid": "56088",
+     "label": "Episode.7",
+     "subtitle": "Girl Talk",
+     "date": "2019/04/19",
+     "badge": null
+    },
+    {
+     "cid": "57177",
+     "label": "Episode.番外編",
+     "subtitle": "",
+     "date": "2019/05/24",
+     "badge": null
+    },
+    {
+     "cid": "59990",
+     "label": "Episode.9",
+     "subtitle": "Follow Your Heart",
+     "date": "2019/07/19",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "5404": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "箱庭エスケープ",
+   "url": "https://comic.pixiv.net/works/5404",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "ももせ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "50073",
+     "label": "箱庭エスケープ",
+     "subtitle": "",
+     "date": "2018/12/21",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "5734": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あくまで君の天使になりたい",
+   "url": "https://comic.pixiv.net/works/5734",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "みやこかっく"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "57175",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2019/05/24",
+     "badge": null
+    },
+    {
+     "cid": "58490",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2019/06/21",
+     "badge": null
+    },
+    {
+     "cid": "59991",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2019/07/19",
+     "badge": null
+    },
+    {
+     "cid": "61689",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2019/08/23",
+     "badge": null
+    },
+    {
+     "cid": "63196",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2019/09/20",
+     "badge": null
+    },
+    {
+     "cid": "64552",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2019/10/18",
+     "badge": null
+    },
+    {
+     "cid": "66121",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2019/11/15",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "5927": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "朝陽と皐月",
+   "url": "https://comic.pixiv.net/works/5927",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "ふじた"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "60703",
+     "label": "朝陽と皐月",
+     "subtitle": "",
+     "date": "2019/08/02",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "5928": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "雨上がりの僕らについて",
+   "url": "https://comic.pixiv.net/works/5928",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "らくたしょうこ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "60704",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2019/08/09",
+     "badge": null
+    },
+    {
+     "cid": "62584",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2019/09/06",
+     "badge": null
+    },
+    {
+     "cid": "64064",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2019/10/04",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "6087": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "潮騒の魔女",
+   "url": "https://comic.pixiv.net/works/6087",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "もぐす"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "64067",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2019/10/04",
+     "badge": null
+    },
+    {
+     "cid": "65349",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2019/11/01",
+     "badge": null
+    },
+    {
+     "cid": "67332",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2019/12/06",
+     "badge": null
+    },
+    {
+     "cid": "68753",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2020/01/10",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "6282": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "勇者は店主に恋してる。",
+   "url": "https://comic.pixiv.net/works/6282",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "鯨爺じん"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "68011",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2019/12/20",
+     "badge": null
+    },
+    {
+     "cid": "69247",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2020/01/24",
+     "badge": null
+    },
+    {
+     "cid": "72144",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2020/03/20",
+     "badge": null
+    },
+    {
+     "cid": "74965",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2020/05/15",
+     "badge": null
+    },
+    {
+     "cid": "78427",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2020/07/17",
+     "badge": null
+    },
+    {
+     "cid": "81889",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2020/09/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "6331": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "世界を敵に回してもねこを愛してる",
+   "url": "https://comic.pixiv.net/works/6331",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "せかねこ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "69253",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2020/01/24",
+     "badge": null
+    },
+    {
+     "cid": "70119",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2020/02/07",
+     "badge": null
+    },
+    {
+     "cid": "70472",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2020/02/14",
+     "badge": null
+    },
+    {
+     "cid": "70473",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2020/02/21",
+     "badge": null
+    },
+    {
+     "cid": "70474",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2020/02/28",
+     "badge": null
+    },
+    {
+     "cid": "71417",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2020/03/06",
+     "badge": null
+    },
+    {
+     "cid": "71418",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2020/03/13",
+     "badge": null
+    },
+    {
+     "cid": "71419",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2020/03/20",
+     "badge": null
+    },
+    {
+     "cid": "71420",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2020/03/27",
+     "badge": null
+    },
+    {
+     "cid": "72930",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2020/04/03",
+     "badge": null
+    },
+    {
+     "cid": "72931",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2020/04/10",
+     "badge": null
+    },
+    {
+     "cid": "72932",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2020/04/17",
+     "badge": null
+    },
+    {
+     "cid": "72933",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2020/04/24",
+     "badge": null
+    },
+    {
+     "cid": "74190",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2020/05/01",
+     "badge": null
+    },
+    {
+     "cid": "74191",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2020/05/08",
+     "badge": null
+    },
+    {
+     "cid": "74963",
+     "label": "第16話",
+     "subtitle": "",
+     "date": "2020/05/15",
+     "badge": null
+    },
+    {
+     "cid": "74964",
+     "label": "第17話",
+     "subtitle": "",
+     "date": "2020/05/22",
+     "badge": null
+    },
+    {
+     "cid": "75636",
+     "label": "第18話",
+     "subtitle": "",
+     "date": "2020/05/29",
+     "badge": null
+    },
+    {
+     "cid": "77543",
+     "label": "第19話",
+     "subtitle": "",
+     "date": "2020/07/03",
+     "badge": null
+    },
+    {
+     "cid": "77544",
+     "label": "第20話",
+     "subtitle": "",
+     "date": "2020/07/10",
+     "badge": null
+    },
+    {
+     "cid": "77545",
+     "label": "第21話",
+     "subtitle": "",
+     "date": "2020/07/17",
+     "badge": null
+    },
+    {
+     "cid": "77546",
+     "label": "第22話",
+     "subtitle": "",
+     "date": "2020/07/31",
+     "badge": null
+    },
+    {
+     "cid": "79664",
+     "label": "第23話",
+     "subtitle": "",
+     "date": "2020/08/07",
+     "badge": null
+    },
+    {
+     "cid": "79665",
+     "label": "第24話",
+     "subtitle": "",
+     "date": "2020/08/14",
+     "badge": null
+    },
+    {
+     "cid": "80082",
+     "label": "第25話",
+     "subtitle": "",
+     "date": "2020/08/21",
+     "badge": null
+    },
+    {
+     "cid": "80083",
+     "label": "第26話",
+     "subtitle": "",
+     "date": "2020/08/28",
+     "badge": null
+    },
+    {
+     "cid": "81048",
+     "label": "第27話",
+     "subtitle": "",
+     "date": "2020/09/04",
+     "badge": null
+    },
+    {
+     "cid": "81324",
+     "label": "第28話",
+     "subtitle": "",
+     "date": "2020/09/11",
+     "badge": null
+    },
+    {
+     "cid": "81326",
+     "label": "第29話",
+     "subtitle": "",
+     "date": "2020/09/18",
+     "badge": null
+    },
+    {
+     "cid": "81327",
+     "label": "第30話",
+     "subtitle": "",
+     "date": "2020/09/25",
+     "badge": null
+    },
+    {
+     "cid": "82620",
+     "label": "第31話",
+     "subtitle": "",
+     "date": "2020/10/02",
+     "badge": null
+    },
+    {
+     "cid": "82621",
+     "label": "第32話",
+     "subtitle": "",
+     "date": "2020/10/16",
+     "badge": null
+    },
+    {
+     "cid": "84381",
+     "label": "第33話",
+     "subtitle": "",
+     "date": "2020/11/06",
+     "badge": null
+    },
+    {
+     "cid": "84382",
+     "label": "第34話",
+     "subtitle": "",
+     "date": "2020/11/13",
+     "badge": null
+    },
+    {
+     "cid": "85116",
+     "label": "第35話",
+     "subtitle": "",
+     "date": "2020/11/20",
+     "badge": null
+    },
+    {
+     "cid": "85117",
+     "label": "第36話",
+     "subtitle": "",
+     "date": "2020/11/27",
+     "badge": null
+    },
+    {
+     "cid": "86166",
+     "label": "第37話",
+     "subtitle": "",
+     "date": "2020/12/04",
+     "badge": null
+    },
+    {
+     "cid": "86187",
+     "label": "第38話",
+     "subtitle": "",
+     "date": "2020/12/11",
+     "badge": null
+    },
+    {
+     "cid": "86193",
+     "label": "第39話",
+     "subtitle": "",
+     "date": "2020/12/18",
+     "badge": null
+    },
+    {
+     "cid": "86197",
+     "label": "第40話",
+     "subtitle": "",
+     "date": "2020/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "6333": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "土地神と、村で一番若い嫁",
+   "url": "https://comic.pixiv.net/works/6333",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "あらをか 青い"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "69257",
+     "label": "第一話",
+     "subtitle": "",
+     "date": "2020/01/24",
+     "badge": null
+    },
+    {
+     "cid": "69258",
+     "label": "第二話",
+     "subtitle": "",
+     "date": "2020/01/25",
+     "badge": null
+    },
+    {
+     "cid": "69259",
+     "label": "第三話",
+     "subtitle": "",
+     "date": "2020/01/26",
+     "badge": null
+    },
+    {
+     "cid": "69260",
+     "label": "第四話",
+     "subtitle": "",
+     "date": "2020/01/27",
+     "badge": null
+    },
+    {
+     "cid": "69261",
+     "label": "第五話",
+     "subtitle": "",
+     "date": "2020/01/28",
+     "badge": null
+    },
+    {
+     "cid": "69262",
+     "label": "第六話",
+     "subtitle": "",
+     "date": "2020/01/29",
+     "badge": null
+    },
+    {
+     "cid": "69263",
+     "label": "第七話",
+     "subtitle": "",
+     "date": "2020/01/30",
+     "badge": null
+    },
+    {
+     "cid": "72409",
+     "label": "第八話",
+     "subtitle": "",
+     "date": "2020/03/27",
+     "badge": null
+    },
+    {
+     "cid": "72410",
+     "label": "第九話",
+     "subtitle": "",
+     "date": "2020/04/03",
+     "badge": null
+    },
+    {
+     "cid": "72411",
+     "label": "第十話",
+     "subtitle": "",
+     "date": "2020/04/10",
+     "badge": null
+    },
+    {
+     "cid": "72412",
+     "label": "第十一話",
+     "subtitle": "",
+     "date": "2020/04/17",
+     "badge": null
+    },
+    {
+     "cid": "72413",
+     "label": "第十二話",
+     "subtitle": "",
+     "date": "2020/04/24",
+     "badge": null
+    },
+    {
+     "cid": "74406",
+     "label": "第十三話",
+     "subtitle": "",
+     "date": "2020/05/01",
+     "badge": null
+    },
+    {
+     "cid": "74413",
+     "label": "第十四話",
+     "subtitle": "",
+     "date": "2020/05/08",
+     "badge": null
+    },
+    {
+     "cid": "74414",
+     "label": "第十五話",
+     "subtitle": "",
+     "date": "2020/05/15",
+     "badge": null
+    },
+    {
+     "cid": "74415",
+     "label": "第十六話",
+     "subtitle": "",
+     "date": "2020/05/22",
+     "badge": null
+    },
+    {
+     "cid": "74416",
+     "label": "第十七話",
+     "subtitle": "",
+     "date": "2020/05/29",
+     "badge": null
+    },
+    {
+     "cid": "75600",
+     "label": "第十八話",
+     "subtitle": "",
+     "date": "2020/06/05",
+     "badge": null
+    },
+    {
+     "cid": "75601",
+     "label": "第十九話",
+     "subtitle": "",
+     "date": "2020/06/12",
+     "badge": null
+    },
+    {
+     "cid": "75602",
+     "label": "第二十話",
+     "subtitle": "",
+     "date": "2020/06/19",
+     "badge": null
+    },
+    {
+     "cid": "75603",
+     "label": "第二十一話",
+     "subtitle": "",
+     "date": "2020/06/26",
+     "badge": null
+    },
+    {
+     "cid": "79668",
+     "label": "第二十二話",
+     "subtitle": "",
+     "date": "2020/08/07",
+     "badge": null
+    },
+    {
+     "cid": "79669",
+     "label": "第二十三話",
+     "subtitle": "",
+     "date": "2020/08/14",
+     "badge": null
+    },
+    {
+     "cid": "79670",
+     "label": "第二十四話",
+     "subtitle": "",
+     "date": "2020/08/21",
+     "badge": null
+    },
+    {
+     "cid": "79671",
+     "label": "第二十五話",
+     "subtitle": "",
+     "date": "2020/08/28",
+     "badge": null
+    },
+    {
+     "cid": "81049",
+     "label": "第二十六話",
+     "subtitle": "",
+     "date": "2020/09/04",
+     "badge": null
+    },
+    {
+     "cid": "81050",
+     "label": "第二十七話",
+     "subtitle": "",
+     "date": "2020/09/11",
+     "badge": null
+    },
+    {
+     "cid": "81051",
+     "label": "第二十八話",
+     "subtitle": "",
+     "date": "2020/09/18",
+     "badge": null
+    },
+    {
+     "cid": "81052",
+     "label": "第二十九話",
+     "subtitle": "",
+     "date": "2020/09/25",
+     "badge": null
+    },
+    {
+     "cid": "82613",
+     "label": "第三十話",
+     "subtitle": "",
+     "date": "2020/10/02",
+     "badge": null
+    },
+    {
+     "cid": "82614",
+     "label": "第三十一話",
+     "subtitle": "",
+     "date": "2020/10/09",
+     "badge": null
+    },
+    {
+     "cid": "82615",
+     "label": "第三十二話",
+     "subtitle": "",
+     "date": "2020/10/16",
+     "badge": null
+    },
+    {
+     "cid": "82616",
+     "label": "第三十三話",
+     "subtitle": "",
+     "date": "2020/10/23",
+     "badge": null
+    },
+    {
+     "cid": "82618",
+     "label": "第三十四話",
+     "subtitle": "",
+     "date": "2020/10/30",
+     "badge": null
+    },
+    {
+     "cid": "84377",
+     "label": "第三十五話",
+     "subtitle": "",
+     "date": "2020/11/06",
+     "badge": null
+    },
+    {
+     "cid": "84378",
+     "label": "第三十六話",
+     "subtitle": "",
+     "date": "2020/11/13",
+     "badge": null
+    },
+    {
+     "cid": "84379",
+     "label": "第三十七話",
+     "subtitle": "",
+     "date": "2020/11/20",
+     "badge": null
+    },
+    {
+     "cid": "84380",
+     "label": "第三十八話",
+     "subtitle": "",
+     "date": "2020/11/27",
+     "badge": null
+    },
+    {
+     "cid": "86165",
+     "label": "第三十九話",
+     "subtitle": "",
+     "date": "2020/12/04",
+     "badge": null
+    },
+    {
+     "cid": "86186",
+     "label": "第四十話",
+     "subtitle": "",
+     "date": "2020/12/11",
+     "badge": null
+    },
+    {
+     "cid": "86192",
+     "label": "第四十一話",
+     "subtitle": "",
+     "date": "2020/12/18",
+     "badge": null
+    },
+    {
+     "cid": "86196",
+     "label": "第四十二話",
+     "subtitle": "",
+     "date": "2020/12/25",
+     "badge": null
+    },
+    {
+     "cid": "88060",
+     "label": "第四十三話",
+     "subtitle": "",
+     "date": "2021/01/08",
+     "badge": null
+    },
+    {
+     "cid": "88061",
+     "label": "第四十四話",
+     "subtitle": "",
+     "date": "2021/01/15",
+     "badge": null
+    },
+    {
+     "cid": "88062",
+     "label": "第四十五話",
+     "subtitle": "",
+     "date": "2021/01/22",
+     "badge": null
+    },
+    {
+     "cid": "88063",
+     "label": "第四十六話",
+     "subtitle": "",
+     "date": "2021/01/29",
+     "badge": null
+    },
+    {
+     "cid": "89587",
+     "label": "第四十七話",
+     "subtitle": "",
+     "date": "2021/02/05",
+     "badge": null
+    },
+    {
+     "cid": "89588",
+     "label": "第四十八話",
+     "subtitle": "",
+     "date": "2021/02/12",
+     "badge": null
+    },
+    {
+     "cid": "90395",
+     "label": "第四十九話",
+     "subtitle": "",
+     "date": "2021/02/19",
+     "badge": null
+    },
+    {
+     "cid": "90396",
+     "label": "第五十話",
+     "subtitle": "",
+     "date": "2021/02/26",
+     "badge": null
+    },
+    {
+     "cid": "91218",
+     "label": "第五十一話",
+     "subtitle": "",
+     "date": "2021/03/05",
+     "badge": null
+    },
+    {
+     "cid": "91719",
+     "label": "第五十二話",
+     "subtitle": "",
+     "date": "2021/03/12",
+     "badge": null
+    },
+    {
+     "cid": "92090",
+     "label": "第五十三話",
+     "subtitle": "",
+     "date": "2021/03/19",
+     "badge": null
+    },
+    {
+     "cid": "92166",
+     "label": "第五十四話",
+     "subtitle": "",
+     "date": "2021/03/26",
+     "badge": null
+    },
+    {
+     "cid": "92822",
+     "label": "第五十五話",
+     "subtitle": "",
+     "date": "2021/04/02",
+     "badge": null
+    },
+    {
+     "cid": "93465",
+     "label": "第五十六話",
+     "subtitle": "",
+     "date": "2021/04/09",
+     "badge": null
+    },
+    {
+     "cid": "93969",
+     "label": "第五十七話",
+     "subtitle": "",
+     "date": "2021/04/16",
+     "badge": null
+    },
+    {
+     "cid": "94332",
+     "label": "第五十八話",
+     "subtitle": "",
+     "date": "2021/04/23",
+     "badge": null
+    },
+    {
+     "cid": "94791",
+     "label": "第五十九話",
+     "subtitle": "",
+     "date": "2021/04/30",
+     "badge": null
+    },
+    {
+     "cid": "95097",
+     "label": "第六十話",
+     "subtitle": "",
+     "date": "2021/05/07",
+     "badge": null
+    },
+    {
+     "cid": "95394",
+     "label": "第六十一話",
+     "subtitle": "",
+     "date": "2021/05/14",
+     "badge": null
+    },
+    {
+     "cid": "95692",
+     "label": "第六十二話",
+     "subtitle": "",
+     "date": "2021/05/21",
+     "badge": null
+    },
+    {
+     "cid": "96255",
+     "label": "第六十三話",
+     "subtitle": "",
+     "date": "2021/05/28",
+     "badge": null
+    },
+    {
+     "cid": "96654",
+     "label": "第六十四話",
+     "subtitle": "",
+     "date": "2021/06/04",
+     "badge": null
+    },
+    {
+     "cid": "97029",
+     "label": "第六十五話",
+     "subtitle": "",
+     "date": "2021/06/11",
+     "badge": null
+    },
+    {
+     "cid": "107461",
+     "label": "第六十六話",
+     "subtitle": "",
+     "date": "2021/12/03",
+     "badge": null
+    },
+    {
+     "cid": "107948",
+     "label": "第六十七話",
+     "subtitle": "",
+     "date": "2021/12/10",
+     "badge": null
+    },
+    {
+     "cid": "108563",
+     "label": "第六十八話",
+     "subtitle": "",
+     "date": "2021/12/17",
+     "badge": null
+    },
+    {
+     "cid": "109033",
+     "label": "第六十九話",
+     "subtitle": "",
+     "date": "2021/12/24",
+     "badge": null
+    },
+    {
+     "cid": "109034",
+     "label": "第七十話",
+     "subtitle": "",
+     "date": "2021/12/31",
+     "badge": null
+    },
+    {
+     "cid": "109357",
+     "label": "第七十一話",
+     "subtitle": "",
+     "date": "2022/01/07",
+     "badge": null
+    },
+    {
+     "cid": "109936",
+     "label": "第七十二話",
+     "subtitle": "",
+     "date": "2022/01/14",
+     "badge": null
+    },
+    {
+     "cid": "110256",
+     "label": "第七十三話",
+     "subtitle": "",
+     "date": "2022/01/21",
+     "badge": null
+    },
+    {
+     "cid": "110778",
+     "label": "第七十四話",
+     "subtitle": "",
+     "date": "2022/01/28",
+     "badge": null
+    },
+    {
+     "cid": "111407",
+     "label": "第七十五話",
+     "subtitle": "",
+     "date": "2022/02/04",
+     "badge": null
+    },
+    {
+     "cid": "111899",
+     "label": "第七十六話",
+     "subtitle": "",
+     "date": "2022/02/11",
+     "badge": null
+    },
+    {
+     "cid": "112351",
+     "label": "第七十七話",
+     "subtitle": "",
+     "date": "2022/02/18",
+     "badge": null
+    },
+    {
+     "cid": "112726",
+     "label": "第七十八話",
+     "subtitle": "",
+     "date": "2022/02/25",
+     "badge": null
+    },
+    {
+     "cid": "113239",
+     "label": "第七十九話",
+     "subtitle": "",
+     "date": "2022/03/04",
+     "badge": null
+    },
+    {
+     "cid": "113841",
+     "label": "第八十話",
+     "subtitle": "",
+     "date": "2022/03/11",
+     "badge": null
+    },
+    {
+     "cid": "114301",
+     "label": "第八十一話",
+     "subtitle": "",
+     "date": "2022/03/18",
+     "badge": null
+    },
+    {
+     "cid": "114637",
+     "label": "第八十二話",
+     "subtitle": "",
+     "date": "2022/03/25",
+     "badge": null
+    },
+    {
+     "cid": "115470",
+     "label": "第八十三話",
+     "subtitle": "",
+     "date": "2022/04/08",
+     "badge": null
+    },
+    {
+     "cid": "115471",
+     "label": "第八十四話",
+     "subtitle": "",
+     "date": "2022/04/08",
+     "badge": null
+    },
+    {
+     "cid": "115994",
+     "label": "第八十五話",
+     "subtitle": "",
+     "date": "2022/04/15",
+     "badge": null
+    },
+    {
+     "cid": "115997",
+     "label": "第八十六話",
+     "subtitle": "",
+     "date": "2022/04/22",
+     "badge": null
+    },
+    {
+     "cid": "116734",
+     "label": "最終話",
+     "subtitle": "",
+     "date": "2022/04/29",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "6377": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "月光列車",
+   "url": "https://comic.pixiv.net/works/6377",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "○はぎ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "70132",
+     "label": "第１話",
+     "subtitle": "前編",
+     "date": "2020/02/07",
+     "badge": null
+    },
+    {
+     "cid": "70762",
+     "label": "第１話",
+     "subtitle": "後編",
+     "date": "2020/02/21",
+     "badge": null
+    },
+    {
+     "cid": "71585",
+     "label": "第２話",
+     "subtitle": "",
+     "date": "2020/03/06",
+     "badge": null
+    },
+    {
+     "cid": "73016",
+     "label": "第３話",
+     "subtitle": "",
+     "date": "2020/04/03",
+     "badge": null
+    },
+    {
+     "cid": "74408",
+     "label": "第４話",
+     "subtitle": "",
+     "date": "2020/05/01",
+     "badge": null
+    },
+    {
+     "cid": "76004",
+     "label": "第５話",
+     "subtitle": "",
+     "date": "2020/06/05",
+     "badge": null
+    },
+    {
+     "cid": "77429",
+     "label": "第６話",
+     "subtitle": "",
+     "date": "2020/07/03",
+     "badge": null
+    },
+    {
+     "cid": "81046",
+     "label": "第７話",
+     "subtitle": "",
+     "date": "2020/09/04",
+     "badge": null
+    },
+    {
+     "cid": "91286",
+     "label": "第８話",
+     "subtitle": "",
+     "date": "2021/03/05",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "6403": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "恋する(おとめ)の作り方",
+   "url": "https://comic.pixiv.net/works/6403",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "万丈梓"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "70760",
+     "label": "第0話①",
+     "subtitle": "",
+     "date": "2020/02/21",
+     "badge": null
+    },
+    {
+     "cid": "70761",
+     "label": "第0話②",
+     "subtitle": "",
+     "date": "2020/02/22",
+     "badge": null
+    },
+    {
+     "cid": "70815",
+     "label": "第0話③",
+     "subtitle": "",
+     "date": "2020/02/23",
+     "badge": null
+    },
+    {
+     "cid": "70816",
+     "label": "第0話④",
+     "subtitle": "",
+     "date": "2020/02/24",
+     "badge": null
+    },
+    {
+     "cid": "70817",
+     "label": "第0話⑤",
+     "subtitle": "",
+     "date": "2020/02/25",
+     "badge": null
+    },
+    {
+     "cid": "80275",
+     "label": "番外-御堂誕生日編",
+     "subtitle": "",
+     "date": "2020/08/28",
+     "badge": null
+    },
+    {
+     "cid": "81212",
+     "label": "番外-日浦誕生日編2",
+     "subtitle": "",
+     "date": "2020/09/11",
+     "badge": null
+    },
+    {
+     "cid": "106533",
+     "label": "第32話",
+     "subtitle": "",
+     "date": "2021/11/19",
+     "badge": null
+    },
+    {
+     "cid": "107446",
+     "label": "第33話",
+     "subtitle": "",
+     "date": "2021/12/03",
+     "badge": null
+    },
+    {
+     "cid": "108558",
+     "label": "第34話",
+     "subtitle": "",
+     "date": "2021/12/17",
+     "badge": null
+    },
+    {
+     "cid": "109354",
+     "label": "第35話",
+     "subtitle": "",
+     "date": "2022/01/07",
+     "badge": null
+    },
+    {
+     "cid": "110257",
+     "label": "第36話",
+     "subtitle": "",
+     "date": "2022/01/21",
+     "badge": null
+    },
+    {
+     "cid": "111346",
+     "label": "第37話",
+     "subtitle": "",
+     "date": "2022/02/04",
+     "badge": null
+    },
+    {
+     "cid": "112729",
+     "label": "第38話",
+     "subtitle": "",
+     "date": "2022/02/25",
+     "badge": null
+    },
+    {
+     "cid": "113845",
+     "label": "第39話",
+     "subtitle": "",
+     "date": "2022/03/11",
+     "badge": null
+    },
+    {
+     "cid": "114636",
+     "label": "番外-くちびるに君を",
+     "subtitle": "",
+     "date": "2022/03/25",
+     "badge": null
+    },
+    {
+     "cid": "115993",
+     "label": "第40話",
+     "subtitle": "",
+     "date": "2022/04/15",
+     "badge": null
+    },
+    {
+     "cid": "116428",
+     "label": "単行本4巻発売記念",
+     "subtitle": "",
+     "date": "2022/04/22",
+     "badge": null
+    },
+    {
+     "cid": "116735",
+     "label": "第41話",
+     "subtitle": "",
+     "date": "2022/04/29",
+     "badge": null
+    },
+    {
+     "cid": "118072",
+     "label": "第42話",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "118918",
+     "label": "第43話",
+     "subtitle": "",
+     "date": "2022/06/03",
+     "badge": null
+    },
+    {
+     "cid": "119913",
+     "label": "第44話",
+     "subtitle": "",
+     "date": "2022/06/17",
+     "badge": null
+    },
+    {
+     "cid": "121916",
+     "label": "第45話",
+     "subtitle": "",
+     "date": "2022/07/15",
+     "badge": null
+    },
+    {
+     "cid": "122791",
+     "label": "第46話",
+     "subtitle": "",
+     "date": "2022/07/29",
+     "badge": null
+    },
+    {
+     "cid": "123778",
+     "label": "第47話",
+     "subtitle": "",
+     "date": "2022/08/12",
+     "badge": null
+    },
+    {
+     "cid": "124754",
+     "label": "第48話",
+     "subtitle": "",
+     "date": "2022/08/26",
+     "badge": null
+    },
+    {
+     "cid": "126333",
+     "label": "第49話",
+     "subtitle": "",
+     "date": "2022/09/16",
+     "badge": null
+    },
+    {
+     "cid": "127103",
+     "label": "第50話",
+     "subtitle": "",
+     "date": "2022/09/30",
+     "badge": null
+    },
+    {
+     "cid": "128100",
+     "label": "第51話",
+     "subtitle": "",
+     "date": "2022/10/14",
+     "badge": null
+    },
+    {
+     "cid": "129146",
+     "label": "第52話",
+     "subtitle": "",
+     "date": "2022/10/28",
+     "badge": null
+    },
+    {
+     "cid": "130184",
+     "label": "第53話",
+     "subtitle": "",
+     "date": "2022/11/11",
+     "badge": null
+    },
+    {
+     "cid": "131049",
+     "label": "第54話",
+     "subtitle": "",
+     "date": "2022/11/25",
+     "badge": null
+    },
+    {
+     "cid": "132217",
+     "label": "第55話",
+     "subtitle": "",
+     "date": "2022/12/09",
+     "badge": null
+    },
+    {
+     "cid": "133547",
+     "label": "第56話",
+     "subtitle": "",
+     "date": "2022/12/23",
+     "badge": null
+    },
+    {
+     "cid": "134151",
+     "label": "年末年始番外編",
+     "subtitle": "",
+     "date": "2023/01/06",
+     "badge": null
+    },
+    {
+     "cid": "134499",
+     "label": "第57話",
+     "subtitle": "＆#御堂と日浦のデートが見たい イラスト結果発表",
+     "date": "2023/01/20",
+     "badge": null
+    },
+    {
+     "cid": "135869",
+     "label": "第58話",
+     "subtitle": "",
+     "date": "2023/02/03",
+     "badge": null
+    },
+    {
+     "cid": "137009",
+     "label": "第59話",
+     "subtitle": "",
+     "date": "2023/02/17",
+     "badge": null
+    },
+    {
+     "cid": "137319",
+     "label": "特別公開",
+     "subtitle": "special 1",
+     "date": "2023/02/23",
+     "badge": null
+    },
+    {
+     "cid": "137322",
+     "label": "特別公開",
+     "subtitle": "special 2",
+     "date": "2023/02/24",
+     "badge": null
+    },
+    {
+     "cid": "137323",
+     "label": "特別公開",
+     "subtitle": "special 3",
+     "date": "2023/02/25",
+     "badge": null
+    },
+    {
+     "cid": "137796",
+     "label": "第60話",
+     "subtitle": "",
+     "date": "2023/03/03",
+     "badge": null
+    },
+    {
+     "cid": "140030",
+     "label": "第61話",
+     "subtitle": "",
+     "date": "2023/03/31",
+     "badge": null
+    },
+    {
+     "cid": "141382",
+     "label": "第62話",
+     "subtitle": "",
+     "date": "2023/04/14",
+     "badge": null
+    },
+    {
+     "cid": "142515",
+     "label": "第63話",
+     "subtitle": "",
+     "date": "2023/04/28",
+     "badge": null
+    },
+    {
+     "cid": "143172",
+     "label": "第64話",
+     "subtitle": "",
+     "date": "2023/05/12",
+     "badge": null
+    },
+    {
+     "cid": "144496",
+     "label": "第65話",
+     "subtitle": "",
+     "date": "2023/06/02",
+     "badge": null
+    },
+    {
+     "cid": "145542",
+     "label": "第66話",
+     "subtitle": "",
+     "date": "2023/06/16",
+     "badge": null
+    },
+    {
+     "cid": "146678",
+     "label": "第67話",
+     "subtitle": "",
+     "date": "2023/06/30",
+     "badge": null
+    },
+    {
+     "cid": "147558",
+     "label": "第67話番外編",
+     "subtitle": "",
+     "date": "2023/07/14",
+     "badge": null
+    },
+    {
+     "cid": "148556",
+     "label": "第68話",
+     "subtitle": "",
+     "date": "2023/07/28",
+     "badge": null
+    },
+    {
+     "cid": "149879",
+     "label": "第69話",
+     "subtitle": "",
+     "date": "2023/08/11",
+     "badge": null
+    },
+    {
+     "cid": "150686",
+     "label": "第70話",
+     "subtitle": "",
+     "date": "2023/08/25",
+     "badge": null
+    },
+    {
+     "cid": "151880",
+     "label": "番外-ウィンク",
+     "subtitle": "",
+     "date": "2023/09/08",
+     "badge": null
+    },
+    {
+     "cid": "153216",
+     "label": "第71話",
+     "subtitle": "",
+     "date": "2023/09/29",
+     "badge": null
+    },
+    {
+     "cid": "154599",
+     "label": "第72話",
+     "subtitle": "",
+     "date": "2023/10/13",
+     "badge": null
+    },
+    {
+     "cid": "155506",
+     "label": "第73話",
+     "subtitle": "",
+     "date": "2023/10/27",
+     "badge": null
+    },
+    {
+     "cid": "156641",
+     "label": "第74話",
+     "subtitle": "",
+     "date": "2023/11/10",
+     "badge": null
+    },
+    {
+     "cid": "158439",
+     "label": "第75話",
+     "subtitle": "",
+     "date": "2023/12/01",
+     "badge": null
+    },
+    {
+     "cid": "160106",
+     "label": "第76話",
+     "subtitle": "",
+     "date": "2023/12/15",
+     "badge": null
+    },
+    {
+     "cid": "161204",
+     "label": "第77話",
+     "subtitle": "",
+     "date": "2024/01/05",
+     "badge": null
+    },
+    {
+     "cid": "162362",
+     "label": "第78話",
+     "subtitle": "",
+     "date": "2024/01/19",
+     "badge": null
+    },
+    {
+     "cid": "163509",
+     "label": "第79話",
+     "subtitle": "",
+     "date": "2024/02/02",
+     "badge": null
+    },
+    {
+     "cid": "164665",
+     "label": "第80話",
+     "subtitle": "",
+     "date": "2024/02/16",
+     "badge": null
+    },
+    {
+     "cid": "186584",
+     "label": "第90話番外編",
+     "subtitle": "ちゅー or ??",
+     "date": "2024/11/15",
+     "badge": null
+    },
+    {
+     "cid": "191160",
+     "label": "第92話番外編 日浦とハイソックス",
+     "subtitle": "",
+     "date": "2025/01/10",
+     "badge": null
+    },
+    {
+     "cid": "199431",
+     "label": "第98話番外編 僕だと思って…",
+     "subtitle": "",
+     "date": "2025/04/11",
+     "badge": null
+    },
+    {
+     "cid": "202927",
+     "label": "第99話番外編 もっとかわいくなる方法",
+     "subtitle": "",
+     "date": "2025/05/23",
+     "badge": null
+    },
+    {
+     "cid": "205466",
+     "label": "第100話番外編 トリート(!?)",
+     "subtitle": "",
+     "date": "2025/06/20",
+     "badge": null
+    },
+    {
+     "cid": "216961",
+     "label": "第106話番外編　日浦忍法帖",
+     "subtitle": "",
+     "date": "2025/10/17",
+     "badge": null
+    },
+    {
+     "cid": "220356",
+     "label": "11巻発売記念番外編 ずうっといっしょ！",
+     "subtitle": "",
+     "date": "2025/11/28",
+     "badge": null
+    },
+    {
+     "cid": "225853",
+     "label": "第112話",
+     "subtitle": "",
+     "date": "2026/01/30",
+     "badge": null
+    },
+    {
+     "cid": "227378",
+     "label": "第113話",
+     "subtitle": "",
+     "date": "2026/02/13",
+     "badge": null
+    },
+    {
+     "cid": "228617",
+     "label": "第114話",
+     "subtitle": "",
+     "date": "2026/02/27",
+     "badge": null
+    },
+    {
+     "cid": "229965",
+     "label": "第114話番外編 初夢",
+     "subtitle": "",
+     "date": "2026/03/13",
+     "badge": null
+    },
+    {
+     "cid": "231124",
+     "label": "第115話",
+     "subtitle": "",
+     "date": "2026/03/27",
+     "badge": null
+    },
+    {
+     "cid": "232593",
+     "label": "第116話",
+     "subtitle": "",
+     "date": "2026/04/10",
+     "badge": null
+    },
+    {
+     "cid": "235399",
+     "label": "第116話番外編 日浦の制服ランウェイ",
+     "subtitle": "",
+     "date": "2026/05/08",
+     "badge": null
+    },
+    {
+     "cid": "236616",
+     "label": "第117話",
+     "subtitle": "",
+     "date": "2026/05/22",
+     "badge": null
+    },
+    {
+     "cid": "238242",
+     "label": "第118話",
+     "subtitle": "",
+     "date": "2026/06/05",
+     "badge": null
+    },
+    {
+     "cid": "239402",
+     "label": "第119話",
+     "subtitle": "",
+     "date": "2026/06/19",
+     "badge": null
+    },
+    {
+     "cid": "239912",
+     "label": "アニメ化記念番外編",
+     "subtitle": "",
+     "date": "2026/06/26",
+     "badge": null
+    },
+    {
+     "cid": "246061",
+     "label": "番外編 鉄壁のガード",
+     "subtitle": "",
+     "date": "2026/08/28",
+     "badge": null
+    },
+    {
+     "cid": "247849",
+     "label": "第120話",
+     "subtitle": "",
+     "date": "2026/09/11",
+     "badge": null
+    },
+    {
+     "cid": "249938",
+     "label": "第121話",
+     "subtitle": "",
+     "date": "2026/10/02",
+     "badge": null
+    },
+    {
+     "cid": "251612",
+     "label": "第122話",
+     "subtitle": "",
+     "date": "2026/10/16",
+     "badge": null
+    },
+    {
+     "cid": "253070",
+     "label": "第123話",
+     "subtitle": "",
+     "date": "2026/10/30",
+     "badge": null
+    },
+    {
+     "cid": "256974",
+     "label": "第124話",
+     "subtitle": "",
+     "date": "2026/12/04",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "7047": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "一線こせないカテキョと生徒",
+   "url": "https://comic.pixiv.net/works/7047",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "地球のお魚ぽんちゃん"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "85110",
+     "label": "1話",
+     "subtitle": "",
+     "date": "2020/11/20",
+     "badge": null
+    },
+    {
+     "cid": "85111",
+     "label": "2話",
+     "subtitle": "",
+     "date": "2020/11/20",
+     "badge": null
+    },
+    {
+     "cid": "85112",
+     "label": "3話",
+     "subtitle": "",
+     "date": "2020/11/27",
+     "badge": null
+    },
+    {
+     "cid": "85113",
+     "label": "4話",
+     "subtitle": "",
+     "date": "2020/11/27",
+     "badge": null
+    },
+    {
+     "cid": "86182",
+     "label": "5話",
+     "subtitle": "",
+     "date": "2020/12/04",
+     "badge": null
+    },
+    {
+     "cid": "86183",
+     "label": "6話",
+     "subtitle": "",
+     "date": "2020/12/04",
+     "badge": null
+    },
+    {
+     "cid": "86189",
+     "label": "7話",
+     "subtitle": "",
+     "date": "2020/12/11",
+     "badge": null
+    },
+    {
+     "cid": "86190",
+     "label": "8話",
+     "subtitle": "",
+     "date": "2020/12/11",
+     "badge": null
+    },
+    {
+     "cid": "86194",
+     "label": "9話",
+     "subtitle": "",
+     "date": "2020/12/18",
+     "badge": null
+    },
+    {
+     "cid": "86195",
+     "label": "10話",
+     "subtitle": "",
+     "date": "2020/12/18",
+     "badge": null
+    },
+    {
+     "cid": "87348",
+     "label": "11話",
+     "subtitle": "",
+     "date": "2020/12/25",
+     "badge": null
+    },
+    {
+     "cid": "87349",
+     "label": "12話",
+     "subtitle": "",
+     "date": "2020/12/25",
+     "badge": null
+    },
+    {
+     "cid": "87350",
+     "label": "13話",
+     "subtitle": "",
+     "date": "2020/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "7048": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "いびってこない義母と義姉",
+   "url": "https://comic.pixiv.net/works/7048",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "おつじ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "85114",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2020/11/20",
+     "badge": null
+    },
+    {
+     "cid": "87162",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2020/12/18",
+     "badge": null
+    },
+    {
+     "cid": "88759",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2021/01/22",
+     "badge": null
+    },
+    {
+     "cid": "92091",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2021/03/19",
+     "badge": null
+    },
+    {
+     "cid": "95696",
+     "label": "番外編",
+     "subtitle": "",
+     "date": "2021/05/21",
+     "badge": null
+    },
+    {
+     "cid": "97389",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2021/06/18",
+     "badge": null
+    },
+    {
+     "cid": "108557",
+     "label": "番外編②",
+     "subtitle": "",
+     "date": "2021/12/17",
+     "badge": null
+    },
+    {
+     "cid": "122341",
+     "label": "番外編③",
+     "subtitle": "",
+     "date": "2022/07/22",
+     "badge": null
+    },
+    {
+     "cid": "124209",
+     "label": "第19話",
+     "subtitle": "",
+     "date": "2022/08/19",
+     "badge": null
+    },
+    {
+     "cid": "137006",
+     "label": "番外編④",
+     "subtitle": "",
+     "date": "2023/02/17",
+     "badge": null
+    },
+    {
+     "cid": "137320",
+     "label": "番外編⑤",
+     "subtitle": "",
+     "date": "2023/02/24",
+     "badge": null
+    },
+    {
+     "cid": "137787",
+     "label": "特別公開①",
+     "subtitle": "",
+     "date": "2023/03/03",
+     "badge": null
+    },
+    {
+     "cid": "137788",
+     "label": "特別公開②",
+     "subtitle": "",
+     "date": "2023/03/04",
+     "badge": null
+    },
+    {
+     "cid": "137790",
+     "label": "特別公開③",
+     "subtitle": "",
+     "date": "2023/03/05",
+     "badge": null
+    },
+    {
+     "cid": "139217",
+     "label": "第25話",
+     "subtitle": "",
+     "date": "2023/03/17",
+     "badge": null
+    },
+    {
+     "cid": "141121",
+     "label": "第26話",
+     "subtitle": "",
+     "date": "2023/04/21",
+     "badge": null
+    },
+    {
+     "cid": "143506",
+     "label": "第27話",
+     "subtitle": "",
+     "date": "2023/05/19",
+     "badge": null
+    },
+    {
+     "cid": "145541",
+     "label": "第28話",
+     "subtitle": "",
+     "date": "2023/06/16",
+     "badge": null
+    },
+    {
+     "cid": "146052",
+     "label": "第28話番外編",
+     "subtitle": "",
+     "date": "2023/06/23",
+     "badge": null
+    },
+    {
+     "cid": "148049",
+     "label": "第29話",
+     "subtitle": "",
+     "date": "2023/07/21",
+     "badge": null
+    },
+    {
+     "cid": "150237",
+     "label": "第30話",
+     "subtitle": "",
+     "date": "2023/08/18",
+     "badge": null
+    },
+    {
+     "cid": "152469",
+     "label": "番外編⑥",
+     "subtitle": "",
+     "date": "2023/09/15",
+     "badge": null
+    },
+    {
+     "cid": "154936",
+     "label": "第31話",
+     "subtitle": "",
+     "date": "2023/10/20",
+     "badge": null
+    },
+    {
+     "cid": "157363",
+     "label": "第32話",
+     "subtitle": "",
+     "date": "2023/11/17",
+     "badge": null
+    },
+    {
+     "cid": "160104",
+     "label": "第33話",
+     "subtitle": "",
+     "date": "2023/12/15",
+     "badge": null
+    },
+    {
+     "cid": "162360",
+     "label": "第34話",
+     "subtitle": "",
+     "date": "2024/01/19",
+     "badge": null
+    },
+    {
+     "cid": "164663",
+     "label": "第35話",
+     "subtitle": "",
+     "date": "2024/02/16",
+     "badge": null
+    },
+    {
+     "cid": "166917",
+     "label": "第36話",
+     "subtitle": "",
+     "date": "2024/03/15",
+     "badge": null
+    },
+    {
+     "cid": "169470",
+     "label": "番外編⑦",
+     "subtitle": "",
+     "date": "2024/04/19",
+     "badge": null
+    },
+    {
+     "cid": "172373",
+     "label": "第37話",
+     "subtitle": "",
+     "date": "2024/05/24",
+     "badge": null
+    },
+    {
+     "cid": "174567",
+     "label": "第38話",
+     "subtitle": "",
+     "date": "2024/06/21",
+     "badge": null
+    },
+    {
+     "cid": "176715",
+     "label": "第39話",
+     "subtitle": "",
+     "date": "2024/07/19",
+     "badge": null
+    },
+    {
+     "cid": "179251",
+     "label": "第40話①",
+     "subtitle": "",
+     "date": "2024/08/16",
+     "badge": null
+    },
+    {
+     "cid": "179799",
+     "label": "第40話②",
+     "subtitle": "",
+     "date": "2024/08/23",
+     "badge": null
+    },
+    {
+     "cid": "180267",
+     "label": "第40話③",
+     "subtitle": "",
+     "date": "2024/08/30",
+     "badge": null
+    },
+    {
+     "cid": "181926",
+     "label": "第41話",
+     "subtitle": "",
+     "date": "2024/09/20",
+     "badge": null
+    },
+    {
+     "cid": "186582",
+     "label": "番外編⑧",
+     "subtitle": "",
+     "date": "2024/11/15",
+     "badge": null
+    },
+    {
+     "cid": "190706",
+     "label": "第43話",
+     "subtitle": "",
+     "date": "2024/12/27",
+     "badge": null
+    },
+    {
+     "cid": "205460",
+     "label": "番外編⑨",
+     "subtitle": "",
+     "date": "2025/06/20",
+     "badge": null
+    },
+    {
+     "cid": "208507",
+     "label": "第49話",
+     "subtitle": "",
+     "date": "2025/07/25",
+     "badge": null
+    },
+    {
+     "cid": "225117",
+     "label": "番外編⑩",
+     "subtitle": "",
+     "date": "2026/01/23",
+     "badge": null
+    },
+    {
+     "cid": "228614",
+     "label": "第55話",
+     "subtitle": "",
+     "date": "2026/02/27",
+     "badge": null
+    },
+    {
+     "cid": "245402",
+     "label": "番外編⑪",
+     "subtitle": "",
+     "date": "2026/08/21",
+     "badge": null
+    },
+    {
+     "cid": "248609",
+     "label": "第61話",
+     "subtitle": "",
+     "date": "2026/09/18",
+     "badge": null
+    },
+    {
+     "cid": "251608",
+     "label": "第62話",
+     "subtitle": "",
+     "date": "2026/10/16",
+     "badge": null
+    },
+    {
+     "cid": "257875",
+     "label": "第63話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "7165": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ミツバチとレモンバーム",
+   "url": "https://comic.pixiv.net/works/7165",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "端倉ジル"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "88058",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2021/01/08",
+     "badge": null
+    },
+    {
+     "cid": "89591",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2021/02/05",
+     "badge": null
+    },
+    {
+     "cid": "91284",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2021/03/05",
+     "badge": null
+    },
+    {
+     "cid": "100695",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2021/08/06",
+     "badge": null
+    },
+    {
+     "cid": "101901",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2021/09/03",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "7226": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "今度は殺されたくないアザラシさん",
+   "url": "https://comic.pixiv.net/works/7226",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "原作：魚住ユキコ",
+    "作画：さんかく。"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "89583",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2021/02/05",
+     "badge": null
+    },
+    {
+     "cid": "91216",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2021/03/05",
+     "badge": null
+    },
+    {
+     "cid": "91217",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2021/03/05",
+     "badge": null
+    },
+    {
+     "cid": "92817",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2021/04/02",
+     "badge": null
+    },
+    {
+     "cid": "92819",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2021/04/02",
+     "badge": null
+    },
+    {
+     "cid": "95087",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2021/05/07",
+     "badge": null
+    },
+    {
+     "cid": "95088",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2021/05/07",
+     "badge": null
+    },
+    {
+     "cid": "96652",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2021/06/04",
+     "badge": null
+    },
+    {
+     "cid": "100694",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2021/08/06",
+     "badge": null
+    },
+    {
+     "cid": "101900",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2021/09/03",
+     "badge": null
+    },
+    {
+     "cid": "107452",
+     "label": "第19話前編",
+     "subtitle": "",
+     "date": "2021/12/03",
+     "badge": null
+    },
+    {
+     "cid": "109353",
+     "label": "第19話後編",
+     "subtitle": "",
+     "date": "2022/01/07",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "7261": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "初めて恋人ができました。",
+   "url": "https://comic.pixiv.net/works/7261",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "亀奈ゆう"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "90258",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2021/02/22",
+     "badge": null
+    },
+    {
+     "cid": "90261",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2021/02/23",
+     "badge": null
+    },
+    {
+     "cid": "90263",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2021/02/24",
+     "badge": null
+    },
+    {
+     "cid": "90265",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2021/02/25",
+     "badge": null
+    },
+    {
+     "cid": "90266",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2021/02/26",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "7378": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "雨上がりの僕らについて ―そのさき―",
+   "url": "https://comic.pixiv.net/works/7378",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "らくたしょうこ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "92836",
+     "label": "第1話（前編）",
+     "subtitle": "",
+     "date": "2021/04/02",
+     "badge": null
+    },
+    {
+     "cid": "96651",
+     "label": "第1話（後編）",
+     "subtitle": "",
+     "date": "2021/06/04",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "7466": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "お前、タヌキにならねーか？",
+   "url": "https://comic.pixiv.net/works/7466",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "奈川トモ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "94699",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2021/04/28",
+     "badge": null
+    },
+    {
+     "cid": "94700",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2021/04/28",
+     "badge": null
+    },
+    {
+     "cid": "94701",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2021/04/28",
+     "badge": null
+    },
+    {
+     "cid": "94702",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2021/04/29",
+     "badge": null
+    },
+    {
+     "cid": "94704",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2021/05/01",
+     "badge": null
+    },
+    {
+     "cid": "94705",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2021/05/02",
+     "badge": null
+    },
+    {
+     "cid": "127623",
+     "label": "第42話",
+     "subtitle": "",
+     "date": "2022/10/07",
+     "badge": null
+    },
+    {
+     "cid": "128866",
+     "label": "第43話",
+     "subtitle": "",
+     "date": "2022/10/24",
+     "badge": null
+    },
+    {
+     "cid": "130183",
+     "label": "第44話",
+     "subtitle": "",
+     "date": "2022/11/11",
+     "badge": null
+    },
+    {
+     "cid": "131553",
+     "label": "第45話",
+     "subtitle": "",
+     "date": "2022/12/02",
+     "badge": null
+    },
+    {
+     "cid": "131842",
+     "label": "第46話",
+     "subtitle": "",
+     "date": "2022/12/02",
+     "badge": null
+    },
+    {
+     "cid": "132216",
+     "label": "第47話",
+     "subtitle": "",
+     "date": "2022/12/09",
+     "badge": null
+    },
+    {
+     "cid": "133537",
+     "label": "番外編",
+     "subtitle": "",
+     "date": "2022/12/23",
+     "badge": null
+    },
+    {
+     "cid": "134498",
+     "label": "第48話",
+     "subtitle": "",
+     "date": "2023/01/13",
+     "badge": null
+    },
+    {
+     "cid": "135467",
+     "label": "第49話",
+     "subtitle": "",
+     "date": "2023/01/27",
+     "badge": null
+    },
+    {
+     "cid": "137007",
+     "label": "第50話",
+     "subtitle": "",
+     "date": "2023/02/17",
+     "badge": null
+    },
+    {
+     "cid": "137316",
+     "label": "特別公開",
+     "subtitle": "ひといき①",
+     "date": "2023/02/22",
+     "badge": null
+    },
+    {
+     "cid": "137317",
+     "label": "特別公開",
+     "subtitle": "ひといき②",
+     "date": "2023/02/23",
+     "badge": null
+    },
+    {
+     "cid": "137318",
+     "label": "特別公開",
+     "subtitle": "ひといき③",
+     "date": "2023/02/24",
+     "badge": null
+    },
+    {
+     "cid": "137792",
+     "label": "第51話",
+     "subtitle": "",
+     "date": "2023/03/03",
+     "badge": null
+    },
+    {
+     "cid": "139796",
+     "label": "第52話",
+     "subtitle": "",
+     "date": "2023/03/24",
+     "badge": null
+    },
+    {
+     "cid": "140810",
+     "label": "第53話",
+     "subtitle": "",
+     "date": "2023/04/07",
+     "badge": null
+    },
+    {
+     "cid": "142447",
+     "label": "第54話",
+     "subtitle": "",
+     "date": "2023/04/28",
+     "badge": null
+    },
+    {
+     "cid": "145167",
+     "label": "第55話",
+     "subtitle": "",
+     "date": "2023/06/09",
+     "badge": null
+    },
+    {
+     "cid": "146054",
+     "label": "第56話",
+     "subtitle": "",
+     "date": "2023/06/23",
+     "badge": null
+    },
+    {
+     "cid": "147113",
+     "label": "第57話",
+     "subtitle": "",
+     "date": "2023/07/07",
+     "badge": null
+    },
+    {
+     "cid": "149875",
+     "label": "第58話",
+     "subtitle": "",
+     "date": "2023/08/11",
+     "badge": null
+    },
+    {
+     "cid": "150684",
+     "label": "第59話",
+     "subtitle": "",
+     "date": "2023/08/25",
+     "badge": null
+    },
+    {
+     "cid": "151877",
+     "label": "第60話",
+     "subtitle": "",
+     "date": "2023/09/08",
+     "badge": null
+    },
+    {
+     "cid": "152807",
+     "label": "第61話",
+     "subtitle": "",
+     "date": "2023/09/22",
+     "badge": null
+    },
+    {
+     "cid": "155502",
+     "label": "第62話",
+     "subtitle": "",
+     "date": "2023/10/27",
+     "badge": null
+    },
+    {
+     "cid": "155504",
+     "label": "第63話",
+     "subtitle": "",
+     "date": "2023/10/28",
+     "badge": null
+    },
+    {
+     "cid": "155505",
+     "label": "第64話",
+     "subtitle": "",
+     "date": "2023/10/29",
+     "badge": null
+    },
+    {
+     "cid": "156640",
+     "label": "第65話",
+     "subtitle": "",
+     "date": "2023/11/10",
+     "badge": null
+    },
+    {
+     "cid": "157817",
+     "label": "第66話",
+     "subtitle": "",
+     "date": "2023/11/24",
+     "badge": null
+    },
+    {
+     "cid": "159188",
+     "label": "第67話",
+     "subtitle": "",
+     "date": "2023/12/08",
+     "badge": null
+    },
+    {
+     "cid": "161838",
+     "label": "第68話",
+     "subtitle": "",
+     "date": "2024/01/12",
+     "badge": null
+    },
+    {
+     "cid": "163039",
+     "label": "第69話",
+     "subtitle": "",
+     "date": "2024/01/26",
+     "badge": null
+    },
+    {
+     "cid": "164165",
+     "label": "第70話",
+     "subtitle": "",
+     "date": "2024/02/09",
+     "badge": null
+    },
+    {
+     "cid": "166490",
+     "label": "第71話",
+     "subtitle": "",
+     "date": "2024/03/08",
+     "badge": null
+    },
+    {
+     "cid": "168058",
+     "label": "第72話",
+     "subtitle": "",
+     "date": "2024/03/29",
+     "badge": null
+    },
+    {
+     "cid": "170203",
+     "label": "第73話",
+     "subtitle": "",
+     "date": "2024/04/26",
+     "badge": null
+    },
+    {
+     "cid": "171267",
+     "label": "第74話",
+     "subtitle": "",
+     "date": "2024/05/10",
+     "badge": null
+    },
+    {
+     "cid": "172375",
+     "label": "第75話",
+     "subtitle": "",
+     "date": "2024/05/24",
+     "badge": null
+    },
+    {
+     "cid": "173535",
+     "label": "第76話",
+     "subtitle": "",
+     "date": "2024/06/07",
+     "badge": null
+    },
+    {
+     "cid": "174569",
+     "label": "第77話",
+     "subtitle": "",
+     "date": "2024/06/21",
+     "badge": null
+    },
+    {
+     "cid": "179252",
+     "label": "番外編",
+     "subtitle": "",
+     "date": "2024/08/16",
+     "badge": null
+    },
+    {
+     "cid": "205467",
+     "label": "番外編 松ぼっくり",
+     "subtitle": "",
+     "date": "2025/06/20",
+     "badge": null
+    },
+    {
+     "cid": "210093",
+     "label": "番外編 カワイイを手に入れてしまった化けタヌキ",
+     "subtitle": "",
+     "date": "2025/08/01",
+     "badge": null
+    },
+    {
+     "cid": "213761",
+     "label": "番外編 思ってたのと違った",
+     "subtitle": "",
+     "date": "2025/09/12",
+     "badge": null
+    },
+    {
+     "cid": "222166",
+     "label": "第100話記念",
+     "subtitle": "",
+     "date": "2025/12/12",
+     "badge": null
+    },
+    {
+     "cid": "236615",
+     "label": "第107話",
+     "subtitle": "",
+     "date": "2026/05/22",
+     "badge": null
+    },
+    {
+     "cid": "241598",
+     "label": "番外編 薬湯堂の看板娘（タヌキ）",
+     "subtitle": "",
+     "date": "2026/07/10",
+     "badge": null
+    },
+    {
+     "cid": "242593",
+     "label": "第108話",
+     "subtitle": "",
+     "date": "2026/07/24",
+     "badge": null
+    },
+    {
+     "cid": "251614",
+     "label": "第113話",
+     "subtitle": "",
+     "date": "2026/10/16",
+     "badge": null
+    },
+    {
+     "cid": "253071",
+     "label": "第114話",
+     "subtitle": "",
+     "date": "2026/10/30",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "7548": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "やくざの推しごと",
+   "url": "https://comic.pixiv.net/works/7548",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "八田てき"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "97035",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2021/06/11",
+     "badge": null
+    },
+    {
+     "cid": "97637",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2021/06/25",
+     "badge": null
+    },
+    {
+     "cid": "98974",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2021/07/09",
+     "badge": null
+    },
+    {
+     "cid": "106544",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2021/11/25",
+     "badge": null
+    },
+    {
+     "cid": "107464",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2021/12/03",
+     "badge": null
+    },
+    {
+     "cid": "109035",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2021/12/31",
+     "badge": null
+    },
+    {
+     "cid": "111349",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2022/02/04",
+     "badge": null
+    },
+    {
+     "cid": "112725",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2022/02/25",
+     "badge": null
+    },
+    {
+     "cid": "114634",
+     "label": "第13話（前編）",
+     "subtitle": "",
+     "date": "2022/03/25",
+     "badge": null
+    },
+    {
+     "cid": "118077",
+     "label": "第13話（後編）",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "122569",
+     "label": "第1.5話",
+     "subtitle": "特別編",
+     "date": "2022/07/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "7561": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "風音先生は飛騨くんがわからない",
+   "url": "https://comic.pixiv.net/works/7561",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "朝日 夜"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "97385",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2021/06/18",
+     "badge": null
+    },
+    {
+     "cid": "99388",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2021/07/16",
+     "badge": null
+    },
+    {
+     "cid": "100969",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2021/08/20",
+     "badge": null
+    },
+    {
+     "cid": "102794",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2021/09/17",
+     "badge": null
+    },
+    {
+     "cid": "104452",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2021/10/15",
+     "badge": null
+    },
+    {
+     "cid": "109031",
+     "label": "第6.5話",
+     "subtitle": "特別編",
+     "date": "2021/12/24",
+     "badge": null
+    },
+    {
+     "cid": "110785",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2022/01/28",
+     "badge": null
+    },
+    {
+     "cid": "112337",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2022/02/18",
+     "badge": null
+    },
+    {
+     "cid": "114299",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2022/03/18",
+     "badge": null
+    },
+    {
+     "cid": "115992",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2022/04/15",
+     "badge": null
+    },
+    {
+     "cid": "118063",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "7562": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "紺野くん、コンティニュー",
+   "url": "https://comic.pixiv.net/works/7562",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "みずのもと"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "97382",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2021/06/18",
+     "badge": null
+    },
+    {
+     "cid": "99382",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2021/07/16",
+     "badge": null
+    },
+    {
+     "cid": "100972",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2021/08/20",
+     "badge": null
+    },
+    {
+     "cid": "102792",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2021/09/17",
+     "badge": null
+    },
+    {
+     "cid": "104489",
+     "label": "第5話（前編）",
+     "subtitle": "",
+     "date": "2021/10/15",
+     "badge": null
+    },
+    {
+     "cid": "106535",
+     "label": "第5話（後編）",
+     "subtitle": "",
+     "date": "2021/11/19",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "7736": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "恋するほたると暮らしてる",
+   "url": "https://comic.pixiv.net/works/7736",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "もぐす"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "101899",
+     "label": "第1話",
+     "subtitle": "クラスメイトは同居人",
+     "date": "2021/09/03",
+     "badge": null
+    },
+    {
+     "cid": "103424",
+     "label": "第2話",
+     "subtitle": "ようこそ我が家へ",
+     "date": "2021/10/01",
+     "badge": null
+    },
+    {
+     "cid": "105714",
+     "label": "第3話",
+     "subtitle": "ボーイズ＆ガールズ",
+     "date": "2021/11/05",
+     "badge": null
+    },
+    {
+     "cid": "107469",
+     "label": "第4話",
+     "subtitle": "友達の女の子",
+     "date": "2021/12/03",
+     "badge": null
+    },
+    {
+     "cid": "109933",
+     "label": "第5話",
+     "subtitle": "嫌いじゃない",
+     "date": "2022/01/14",
+     "badge": null
+    },
+    {
+     "cid": "113237",
+     "label": "第7話",
+     "subtitle": "期間限定",
+     "date": "2022/03/04",
+     "badge": null
+    },
+    {
+     "cid": "117486",
+     "label": "第8話",
+     "subtitle": "まぶしい人たち",
+     "date": "2022/05/13",
+     "badge": null
+    },
+    {
+     "cid": "120720",
+     "label": "第9話",
+     "subtitle": "付き合うフリ",
+     "date": "2022/07/01",
+     "badge": null
+    },
+    {
+     "cid": "127624",
+     "label": "第10話",
+     "subtitle": "何かあったら",
+     "date": "2022/10/07",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "7774": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "わたしの武器を仕込んだら",
+   "url": "https://comic.pixiv.net/works/7774",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "オガワサラ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "102797",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2021/09/17",
+     "badge": null
+    },
+    {
+     "cid": "104497",
+     "label": "第2話（前編）",
+     "subtitle": "",
+     "date": "2021/10/15",
+     "badge": null
+    },
+    {
+     "cid": "106543",
+     "label": "第2話（後編）",
+     "subtitle": "",
+     "date": "2021/11/19",
+     "badge": null
+    },
+    {
+     "cid": "120384",
+     "label": "番外編",
+     "subtitle": "",
+     "date": "2022/06/24",
+     "badge": null
+    },
+    {
+     "cid": "126335",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2022/09/16",
+     "badge": null
+    },
+    {
+     "cid": "150687",
+     "label": "特別番外編",
+     "subtitle": "",
+     "date": "2023/08/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "8072": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "BLドラマの主演になりました",
+   "url": "https://comic.pixiv.net/works/8072",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "すずり街"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "110462",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2022/01/24",
+     "badge": null
+    },
+    {
+     "cid": "110464",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2022/01/25",
+     "badge": null
+    },
+    {
+     "cid": "110465",
+     "label": "第3話①",
+     "subtitle": "",
+     "date": "2022/01/26",
+     "badge": null
+    },
+    {
+     "cid": "110466",
+     "label": "第3話②",
+     "subtitle": "",
+     "date": "2022/01/27",
+     "badge": null
+    },
+    {
+     "cid": "110467",
+     "label": "第4話①",
+     "subtitle": "",
+     "date": "2022/01/28",
+     "badge": null
+    },
+    {
+     "cid": "110468",
+     "label": "第4話②",
+     "subtitle": "",
+     "date": "2022/01/29",
+     "badge": null
+    },
+    {
+     "cid": "127621",
+     "label": "特別編",
+     "subtitle": "",
+     "date": "2022/10/07",
+     "badge": null
+    },
+    {
+     "cid": "128864",
+     "label": "第14話①",
+     "subtitle": "",
+     "date": "2022/10/21",
+     "badge": null
+    },
+    {
+     "cid": "129581",
+     "label": "第14話②",
+     "subtitle": "",
+     "date": "2022/11/04",
+     "badge": null
+    },
+    {
+     "cid": "130638",
+     "label": "第14話③",
+     "subtitle": "",
+     "date": "2022/11/18",
+     "badge": null
+    },
+    {
+     "cid": "131552",
+     "label": "第15話①",
+     "subtitle": "",
+     "date": "2022/12/02",
+     "badge": null
+    },
+    {
+     "cid": "132807",
+     "label": "第15話②",
+     "subtitle": "",
+     "date": "2022/12/16",
+     "badge": null
+    },
+    {
+     "cid": "133538",
+     "label": "第16話①",
+     "subtitle": "",
+     "date": "2023/01/06",
+     "badge": null
+    },
+    {
+     "cid": "134922",
+     "label": "第16話②",
+     "subtitle": "",
+     "date": "2023/01/20",
+     "badge": null
+    },
+    {
+     "cid": "135822",
+     "label": "第17話①",
+     "subtitle": "",
+     "date": "2023/02/03",
+     "badge": null
+    },
+    {
+     "cid": "137667",
+     "label": "第17話②",
+     "subtitle": "",
+     "date": "2023/02/24",
+     "badge": null
+    },
+    {
+     "cid": "139208",
+     "label": "第18話①",
+     "subtitle": "",
+     "date": "2023/03/17",
+     "badge": null
+    },
+    {
+     "cid": "140809",
+     "label": "第18話②",
+     "subtitle": "",
+     "date": "2023/04/07",
+     "badge": null
+    },
+    {
+     "cid": "142446",
+     "label": "第19話①",
+     "subtitle": "",
+     "date": "2023/04/28",
+     "badge": null
+    },
+    {
+     "cid": "143505",
+     "label": "第19話②",
+     "subtitle": "",
+     "date": "2023/05/19",
+     "badge": null
+    },
+    {
+     "cid": "144171",
+     "label": "第19話③",
+     "subtitle": "",
+     "date": "2023/05/26",
+     "badge": null
+    },
+    {
+     "cid": "145165",
+     "label": "第20話①",
+     "subtitle": "",
+     "date": "2023/06/09",
+     "badge": null
+    },
+    {
+     "cid": "146421",
+     "label": "第20話②",
+     "subtitle": "",
+     "date": "2023/06/30",
+     "badge": null
+    },
+    {
+     "cid": "148555",
+     "label": "特別編②",
+     "subtitle": "",
+     "date": "2023/07/28",
+     "badge": null
+    },
+    {
+     "cid": "149303",
+     "label": "特別編③",
+     "subtitle": "",
+     "date": "2023/08/04",
+     "badge": null
+    },
+    {
+     "cid": "150683",
+     "label": "第21話①",
+     "subtitle": "",
+     "date": "2023/08/25",
+     "badge": null
+    },
+    {
+     "cid": "151311",
+     "label": "第21話②",
+     "subtitle": "",
+     "date": "2023/09/01",
+     "badge": null
+    },
+    {
+     "cid": "152468",
+     "label": "第21話③",
+     "subtitle": "",
+     "date": "2023/09/15",
+     "badge": null
+    },
+    {
+     "cid": "153767",
+     "label": "第22話①",
+     "subtitle": "",
+     "date": "2023/10/06",
+     "badge": null
+    },
+    {
+     "cid": "154934",
+     "label": "第22話②",
+     "subtitle": "",
+     "date": "2023/10/20",
+     "badge": null
+    },
+    {
+     "cid": "157355",
+     "label": "第23話①",
+     "subtitle": "",
+     "date": "2023/11/17",
+     "badge": null
+    },
+    {
+     "cid": "160108",
+     "label": "特別編④",
+     "subtitle": "",
+     "date": "2023/12/22",
+     "badge": null
+    },
+    {
+     "cid": "161200",
+     "label": "特別編⑤",
+     "subtitle": "",
+     "date": "2024/01/05",
+     "badge": null
+    },
+    {
+     "cid": "172974",
+     "label": "特別編⑥",
+     "subtitle": "",
+     "date": "2024/05/31",
+     "badge": null
+    },
+    {
+     "cid": "183314",
+     "label": "第28話",
+     "subtitle": "",
+     "date": "2024/10/04",
+     "badge": null
+    },
+    {
+     "cid": "183406",
+     "label": "第28.5話",
+     "subtitle": "",
+     "date": "2024/10/11",
+     "badge": null
+    },
+    {
+     "cid": "204610",
+     "label": "特別編⑦",
+     "subtitle": "",
+     "date": "2025/06/13",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "8355": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "日曜日のいちごちゃん",
+   "url": "https://comic.pixiv.net/works/8355",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "チチカカ池"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "118074",
+     "label": "エピソード1",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "118075",
+     "label": "エピソード2",
+     "subtitle": "",
+     "date": "2022/05/21",
+     "badge": null
+    },
+    {
+     "cid": "118076",
+     "label": "エピソード3",
+     "subtitle": "",
+     "date": "2022/05/22",
+     "badge": null
+    },
+    {
+     "cid": "118428",
+     "label": "エピソード4",
+     "subtitle": "",
+     "date": "2022/05/27",
+     "badge": null
+    },
+    {
+     "cid": "118917",
+     "label": "エピソード5",
+     "subtitle": "",
+     "date": "2022/06/03",
+     "badge": null
+    },
+    {
+     "cid": "120724",
+     "label": "番外編1",
+     "subtitle": "",
+     "date": "2022/07/01",
+     "badge": null
+    },
+    {
+     "cid": "120725",
+     "label": "番外編2",
+     "subtitle": "",
+     "date": "2022/07/01",
+     "badge": null
+    },
+    {
+     "cid": "147210",
+     "label": "エピソード23",
+     "subtitle": "",
+     "date": "2023/07/07",
+     "badge": null
+    },
+    {
+     "cid": "148052",
+     "label": "エピソード24",
+     "subtitle": "",
+     "date": "2023/07/21",
+     "badge": null
+    },
+    {
+     "cid": "149309",
+     "label": "エピソード25",
+     "subtitle": "",
+     "date": "2023/08/04",
+     "badge": null
+    },
+    {
+     "cid": "150240",
+     "label": "エピソード26",
+     "subtitle": "",
+     "date": "2023/08/18",
+     "badge": null
+    },
+    {
+     "cid": "151317",
+     "label": "エピソード27",
+     "subtitle": "",
+     "date": "2023/09/01",
+     "badge": null
+    },
+    {
+     "cid": "152472",
+     "label": "エピソード28",
+     "subtitle": "",
+     "date": "2023/09/15",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "8611": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "さよなら嘘つき人魚姫",
+   "url": "https://comic.pixiv.net/works/8611",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "漫画：杏堂まい　原作：汐見夏衛"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "124212",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2022/08/19",
+     "badge": null
+    },
+    {
+     "cid": "126334",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2022/09/16",
+     "badge": null
+    },
+    {
+     "cid": "139244",
+     "label": "番外編",
+     "subtitle": "",
+     "date": "2023/03/17",
+     "badge": null
+    },
+    {
+     "cid": "141122",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2023/04/21",
+     "badge": null
+    },
+    {
+     "cid": "143507",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2023/05/19",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "8755": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "友達の姉ちゃんに恋した話",
+   "url": "https://comic.pixiv.net/works/8755",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "あずさきな"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "127625",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2022/10/07",
+     "badge": null
+    },
+    {
+     "cid": "244064",
+     "label": "第25話",
+     "subtitle": "",
+     "date": "2026/08/07",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "8789": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "楠木さんは高校デビューに失敗している",
+   "url": "https://comic.pixiv.net/works/8789",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "みいみつき"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "128904",
+     "label": "第1話",
+     "subtitle": "俺は美人とは二度と関わらないって決めたんだ",
+     "date": "2022/10/21",
+     "badge": null
+    },
+    {
+     "cid": "135413",
+     "label": "番外編",
+     "subtitle": "",
+     "date": "2023/01/27",
+     "badge": null
+    },
+    {
+     "cid": "137008",
+     "label": "番外編その2",
+     "subtitle": "",
+     "date": "2023/02/17",
+     "badge": null
+    },
+    {
+     "cid": "150238",
+     "label": "番外編その3",
+     "subtitle": "",
+     "date": "2023/08/18",
+     "badge": null
+    },
+    {
+     "cid": "161839",
+     "label": "番外編その4",
+     "subtitle": "",
+     "date": "2024/01/12",
+     "badge": null
+    },
+    {
+     "cid": "162361",
+     "label": "番外編その5",
+     "subtitle": "",
+     "date": "2024/01/19",
+     "badge": null
+    },
+    {
+     "cid": "211198",
+     "label": "文化祭番外編",
+     "subtitle": "",
+     "date": "2025/08/15",
+     "badge": null
+    },
+    {
+     "cid": "251617",
+     "label": "第59話",
+     "subtitle": "やっぱ今日の乙部、なんか変だ（前編）",
+     "date": "2026/10/16",
+     "badge": null
+    },
+    {
+     "cid": "256012",
+     "label": "第59話",
+     "subtitle": "やっぱ今日の乙部、なんか変だ（後編）",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "257886",
+     "label": "第60話",
+     "subtitle": "萌ちゃんのことが大好きだから",
+     "date": "2026/12/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "8791": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "正反対なわたしたち",
+   "url": "https://comic.pixiv.net/works/8791",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "夏奈ほの"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "128907",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2022/10/21",
+     "badge": null
+    },
+    {
+     "cid": "130185",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2022/11/11",
+     "badge": null
+    },
+    {
+     "cid": "130641",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2022/11/18",
+     "badge": null
+    },
+    {
+     "cid": "131050",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2022/11/25",
+     "badge": null
+    },
+    {
+     "cid": "145544",
+     "label": "第16話",
+     "subtitle": "",
+     "date": "2023/06/16",
+     "badge": null
+    },
+    {
+     "cid": "147022",
+     "label": "第17話",
+     "subtitle": "",
+     "date": "2023/07/07",
+     "badge": null
+    },
+    {
+     "cid": "149883",
+     "label": "第18話",
+     "subtitle": "",
+     "date": "2023/08/11",
+     "badge": null
+    },
+    {
+     "cid": "155508",
+     "label": "番外編1",
+     "subtitle": "",
+     "date": "2023/10/28",
+     "badge": null
+    },
+    {
+     "cid": "155509",
+     "label": "番外編2",
+     "subtitle": "",
+     "date": "2023/10/29",
+     "badge": null
+    },
+    {
+     "cid": "156027",
+     "label": "第21話",
+     "subtitle": "",
+     "date": "2023/11/03",
+     "badge": null
+    },
+    {
+     "cid": "156642",
+     "label": "番外編3",
+     "subtitle": "",
+     "date": "2023/11/10",
+     "badge": null
+    },
+    {
+     "cid": "158442",
+     "label": "第22話",
+     "subtitle": "",
+     "date": "2023/12/01",
+     "badge": null
+    },
+    {
+     "cid": "160113",
+     "label": "第23話",
+     "subtitle": "",
+     "date": "2023/12/22",
+     "badge": null
+    },
+    {
+     "cid": "160114",
+     "label": "第24話",
+     "subtitle": "",
+     "date": "2023/12/29",
+     "badge": null
+    },
+    {
+     "cid": "161205",
+     "label": "第25話",
+     "subtitle": "",
+     "date": "2024/01/05",
+     "badge": null
+    },
+    {
+     "cid": "163198",
+     "label": "番外編4",
+     "subtitle": "",
+     "date": "2024/01/26",
+     "badge": null
+    },
+    {
+     "cid": "164671",
+     "label": "第26話",
+     "subtitle": "",
+     "date": "2024/02/16",
+     "badge": null
+    },
+    {
+     "cid": "166488",
+     "label": "第27話",
+     "subtitle": "",
+     "date": "2024/03/08",
+     "badge": null
+    },
+    {
+     "cid": "168681",
+     "label": "第28話",
+     "subtitle": "",
+     "date": "2024/04/05",
+     "badge": null
+    },
+    {
+     "cid": "170740",
+     "label": "第30話",
+     "subtitle": "",
+     "date": "2024/05/03",
+     "badge": null
+    },
+    {
+     "cid": "173598",
+     "label": "第31話",
+     "subtitle": "",
+     "date": "2024/06/07",
+     "badge": null
+    },
+    {
+     "cid": "175612",
+     "label": "第32話",
+     "subtitle": "",
+     "date": "2024/07/05",
+     "badge": null
+    },
+    {
+     "cid": "178633",
+     "label": "第33話",
+     "subtitle": "",
+     "date": "2024/08/09",
+     "badge": null
+    },
+    {
+     "cid": "181028",
+     "label": "第34話",
+     "subtitle": "",
+     "date": "2024/09/06",
+     "badge": null
+    },
+    {
+     "cid": "181929",
+     "label": "第35話",
+     "subtitle": "",
+     "date": "2024/09/20",
+     "badge": null
+    },
+    {
+     "cid": "183319",
+     "label": "第36話",
+     "subtitle": "",
+     "date": "2024/10/04",
+     "badge": null
+    },
+    {
+     "cid": "185526",
+     "label": "第37話",
+     "subtitle": "",
+     "date": "2024/11/01",
+     "badge": null
+    },
+    {
+     "cid": "203715",
+     "label": "番外編5",
+     "subtitle": "",
+     "date": "2025/05/30",
+     "badge": null
+    },
+    {
+     "cid": "205465",
+     "label": "第45話",
+     "subtitle": "",
+     "date": "2025/06/20",
+     "badge": null
+    },
+    {
+     "cid": "207976",
+     "label": "第46話",
+     "subtitle": "",
+     "date": "2025/07/18",
+     "badge": null
+    },
+    {
+     "cid": "210086",
+     "label": "第48話",
+     "subtitle": "",
+     "date": "2025/08/01",
+     "badge": null
+    },
+    {
+     "cid": "213301",
+     "label": "第49話",
+     "subtitle": "",
+     "date": "2025/09/05",
+     "badge": null
+    },
+    {
+     "cid": "231993",
+     "label": "第56話",
+     "subtitle": "",
+     "date": "2026/04/03",
+     "badge": null
+    },
+    {
+     "cid": "234103",
+     "label": "第57話",
+     "subtitle": "",
+     "date": "2026/05/01",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "8792": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "姉ちゃんの友達がうざい話",
+   "url": "https://comic.pixiv.net/works/8792",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "あずさきな"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "128917",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2022/10/21",
+     "badge": null
+    },
+    {
+     "cid": "247032",
+     "label": "第25話",
+     "subtitle": "",
+     "date": "2026/09/04",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "8961": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "死ぬほど好きって言ったじゃん。",
+   "url": "https://comic.pixiv.net/works/8961",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "さんかく。"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "133540",
+     "label": "第1章",
+     "subtitle": "初恋",
+     "date": "2023/01/06",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "9471": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "同級生の奴隷になってみた",
+   "url": "https://comic.pixiv.net/works/9471",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "右野マコ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "147020",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2023/07/07",
+     "badge": null
+    },
+    {
+     "cid": "147067",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2023/07/08",
+     "badge": null
+    },
+    {
+     "cid": "147069",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2023/07/09",
+     "badge": null
+    },
+    {
+     "cid": "156041",
+     "label": "特別編",
+     "subtitle": "",
+     "date": "2023/11/03",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "9672": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "雨上がりの僕らについて ―ever after―",
+   "url": "https://comic.pixiv.net/works/9672",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "らくたしょうこ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "151313",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2023/09/01",
+     "badge": null
+    },
+    {
+     "cid": "153768",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2023/10/06",
+     "badge": null
+    },
+    {
+     "cid": "158422",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2023/12/01",
+     "badge": null
+    },
+    {
+     "cid": "161840",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2024/01/12",
+     "badge": null
+    },
+    {
+     "cid": "163512",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2024/02/02",
+     "badge": null
+    },
+    {
+     "cid": "168055",
+     "label": "特別編",
+     "subtitle": "",
+     "date": "2024/03/29",
+     "badge": null
+    },
+    {
+     "cid": "251605",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/10/16",
+     "badge": null
+    },
+    {
+     "cid": "257874",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "9750": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "妹はシスコン兄がめんどくさい",
+   "url": "https://comic.pixiv.net/works/9750",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "ヨシミズ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "154935",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2023/10/20",
+     "badge": null
+    },
+    {
+     "cid": "154940",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2023/10/21",
+     "badge": null
+    },
+    {
+     "cid": "154941",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2023/10/22",
+     "badge": null
+    },
+    {
+     "cid": "157360",
+     "label": "特別編",
+     "subtitle": "",
+     "date": "2023/11/17",
+     "badge": null
+    },
+    {
+     "cid": "171867",
+     "label": "特別編②",
+     "subtitle": "",
+     "date": "2024/05/17",
+     "badge": null
+    },
+    {
+     "cid": "187796",
+     "label": "特別編③",
+     "subtitle": "",
+     "date": "2024/11/29",
+     "badge": null
+    },
+    {
+     "cid": "191161",
+     "label": "特別編",
+     "subtitle": "PVアフレコレポ",
+     "date": "2025/01/10",
+     "badge": null
+    },
+    {
+     "cid": "205932",
+     "label": "特別編④",
+     "subtitle": "",
+     "date": "2025/06/27",
+     "badge": null
+    },
+    {
+     "cid": "225852",
+     "label": "特別編⑤",
+     "subtitle": "",
+     "date": "2026/01/30",
+     "badge": null
+    },
+    {
+     "cid": "246058",
+     "label": "特別編⑥",
+     "subtitle": "",
+     "date": "2026/08/28",
+     "badge": null
+    },
+    {
+     "cid": "252170",
+     "label": "第33話",
+     "subtitle": "",
+     "date": "2026/10/23",
+     "badge": null
+    },
+    {
+     "cid": "257881",
+     "label": "第34話",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "9831": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "大きな声では言えませんが。",
+   "url": "https://comic.pixiv.net/works/9831",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "皆月つなみ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "154937",
+     "label": "第1話",
+     "subtitle": "いちごみるくマシュマロ",
+     "date": "2023/10/20",
+     "badge": null
+    },
+    {
+     "cid": "167328",
+     "label": "第6話①",
+     "subtitle": "びーえる",
+     "date": "2024/03/22",
+     "badge": null
+    },
+    {
+     "cid": "168677",
+     "label": "第6話②",
+     "subtitle": "びーえる",
+     "date": "2024/04/05",
+     "badge": null
+    },
+    {
+     "cid": "172374",
+     "label": "第7話①",
+     "subtitle": "恋チョコ",
+     "date": "2024/05/24",
+     "badge": null
+    },
+    {
+     "cid": "173529",
+     "label": "第7話②",
+     "subtitle": "恋チョコ",
+     "date": "2024/06/07",
+     "badge": null
+    },
+    {
+     "cid": "192204",
+     "label": "第11話①",
+     "subtitle": "ギャップ理論",
+     "date": "2025/01/17",
+     "badge": null
+    },
+    {
+     "cid": "193833",
+     "label": "第11話②",
+     "subtitle": "ギャップ理論",
+     "date": "2025/02/07",
+     "badge": null
+    },
+    {
+     "cid": "195338",
+     "label": "第11話③",
+     "subtitle": "ギャップ理論",
+     "date": "2025/02/28",
+     "badge": null
+    },
+    {
+     "cid": "196899",
+     "label": "第12話①",
+     "subtitle": "秘密の恋",
+     "date": "2025/03/14",
+     "badge": null
+    },
+    {
+     "cid": "197977",
+     "label": "第12話②",
+     "subtitle": "秘密の恋",
+     "date": "2025/03/28",
+     "badge": null
+    },
+    {
+     "cid": "199429",
+     "label": "第12話③",
+     "subtitle": "秘密の恋",
+     "date": "2025/04/11",
+     "badge": null
+    },
+    {
+     "cid": "200712",
+     "label": "第12話④",
+     "subtitle": "秘密の恋",
+     "date": "2025/04/25",
+     "badge": null
+    },
+    {
+     "cid": "201879",
+     "label": "第13話①",
+     "subtitle": "なくはない",
+     "date": "2025/05/09",
+     "badge": null
+    },
+    {
+     "cid": "202906",
+     "label": "第13話②",
+     "subtitle": "なくはない",
+     "date": "2025/05/23",
+     "badge": null
+    },
+    {
+     "cid": "204383",
+     "label": "第13話③",
+     "subtitle": "なくはない",
+     "date": "2025/06/06",
+     "badge": null
+    },
+    {
+     "cid": "205461",
+     "label": "第13話④",
+     "subtitle": "なくはない",
+     "date": "2025/06/20",
+     "badge": null
+    },
+    {
+     "cid": "207981",
+     "label": "第14話①",
+     "subtitle": "好きな人",
+     "date": "2025/07/18",
+     "badge": null
+    },
+    {
+     "cid": "210082",
+     "label": "第14話②",
+     "subtitle": "好きな人",
+     "date": "2025/08/01",
+     "badge": null
+    },
+    {
+     "cid": "223083",
+     "label": "番外編",
+     "subtitle": "",
+     "date": "2025/12/26",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "9978": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "おとなしそうな男子のとんでもない秘密を知ってしまった",
+   "url": "https://comic.pixiv.net/works/9978",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "list_date": "2026-12-25",
+   "authors": [
+    "カシバ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "158431",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2023/12/01",
+     "badge": null
+    },
+    {
+     "cid": "158433",
+     "label": "第1.5話",
+     "subtitle": "",
+     "date": "2023/12/01",
+     "badge": null
+    },
+    {
+     "cid": "158435",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2023/12/01",
+     "badge": null
+    },
+    {
+     "cid": "160099",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2023/12/15",
+     "badge": null
+    },
+    {
+     "cid": "180268",
+     "label": "番外編",
+     "subtitle": "番外編＆お知らせ",
+     "date": "2024/08/30",
+     "badge": null
+    },
+    {
+     "cid": "181519",
+     "label": "第25話",
+     "subtitle": "",
+     "date": "2024/09/13",
+     "badge": null
+    },
+    {
+     "cid": "182432",
+     "label": "第26話",
+     "subtitle": "",
+     "date": "2024/09/27",
+     "badge": null
+    },
+    {
+     "cid": "183958",
+     "label": "第27話",
+     "subtitle": "",
+     "date": "2024/10/11",
+     "badge": null
+    },
+    {
+     "cid": "184874",
+     "label": "第28話",
+     "subtitle": "",
+     "date": "2024/10/25",
+     "badge": null
+    },
+    {
+     "cid": "186065",
+     "label": "第29話",
+     "subtitle": "",
+     "date": "2024/11/08",
+     "badge": null
+    },
+    {
+     "cid": "187177",
+     "label": "第30話",
+     "subtitle": "",
+     "date": "2024/11/22",
+     "badge": null
+    },
+    {
+     "cid": "188644",
+     "label": "第31話",
+     "subtitle": "",
+     "date": "2024/12/06",
+     "badge": null
+    },
+    {
+     "cid": "190300",
+     "label": "第32話",
+     "subtitle": "",
+     "date": "2024/12/20",
+     "badge": null
+    },
+    {
+     "cid": "190715",
+     "label": "第33話",
+     "subtitle": "",
+     "date": "2025/01/03",
+     "badge": null
+    },
+    {
+     "cid": "192206",
+     "label": "第34話",
+     "subtitle": "",
+     "date": "2025/01/17",
+     "badge": null
+    },
+    {
+     "cid": "193206",
+     "label": "番外編",
+     "subtitle": "",
+     "date": "2025/01/31",
+     "badge": null
+    },
+    {
+     "cid": "194249",
+     "label": "第35話",
+     "subtitle": "",
+     "date": "2025/02/14",
+     "badge": null
+    },
+    {
+     "cid": "195337",
+     "label": "第36話",
+     "subtitle": "",
+     "date": "2025/02/28",
+     "badge": null
+    },
+    {
+     "cid": "196897",
+     "label": "第37話",
+     "subtitle": "",
+     "date": "2025/03/14",
+     "badge": null
+    },
+    {
+     "cid": "197976",
+     "label": "第38話",
+     "subtitle": "",
+     "date": "2025/03/28",
+     "badge": null
+    },
+    {
+     "cid": "199428",
+     "label": "第39話",
+     "subtitle": "",
+     "date": "2025/04/11",
+     "badge": null
+    },
+    {
+     "cid": "200713",
+     "label": "第40話",
+     "subtitle": "",
+     "date": "2025/04/25",
+     "badge": null
+    },
+    {
+     "cid": "203716",
+     "label": "第41話",
+     "subtitle": "",
+     "date": "2025/05/30",
+     "badge": null
+    },
+    {
+     "cid": "204609",
+     "label": "第42話",
+     "subtitle": "",
+     "date": "2025/06/13",
+     "badge": null
+    },
+    {
+     "cid": "210081",
+     "label": "第43話",
+     "subtitle": "",
+     "date": "2025/08/01",
+     "badge": null
+    },
+    {
+     "cid": "211202",
+     "label": "第44話",
+     "subtitle": "",
+     "date": "2025/08/15",
+     "badge": null
+    },
+    {
+     "cid": "213287",
+     "label": "第45話",
+     "subtitle": "",
+     "date": "2025/09/05",
+     "badge": null
+    },
+    {
+     "cid": "214292",
+     "label": "第46話",
+     "subtitle": "",
+     "date": "2025/09/19",
+     "badge": null
+    },
+    {
+     "cid": "215627",
+     "label": "第47話",
+     "subtitle": "",
+     "date": "2025/10/03",
+     "badge": null
+    },
+    {
+     "cid": "216960",
+     "label": "第48話",
+     "subtitle": "",
+     "date": "2025/10/17",
+     "badge": null
+    },
+    {
+     "cid": "252175",
+     "label": "第72話",
+     "subtitle": "",
+     "date": "2026/10/23",
+     "badge": null
+    },
+    {
+     "cid": "256015",
+     "label": "第73話",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "257876",
+     "label": "第74話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "259021",
+     "label": "第75話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "9979": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ミツバチとレモンバーム sweet moment",
+   "url": "https://comic.pixiv.net/works/9979",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "端倉ジル"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "158445",
+     "label": "第1話",
+     "subtitle": "満たされた日",
+     "date": "2023/12/01",
+     "badge": null
+    },
+    {
+     "cid": "176719",
+     "label": "特別編",
+     "subtitle": "",
+     "date": "2024/07/19",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "10146": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "秘密のいばら",
+   "url": "https://comic.pixiv.net/works/10146",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "ちふゆ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "162364",
+     "label": "第1話（前編）",
+     "subtitle": "",
+     "date": "2024/01/19",
+     "badge": null
+    },
+    {
+     "cid": "162365",
+     "label": "第1話（中編）",
+     "subtitle": "",
+     "date": "2024/01/20",
+     "badge": null
+    },
+    {
+     "cid": "176717",
+     "label": "第7話（後編）",
+     "subtitle": "",
+     "date": "2024/07/19",
+     "badge": null
+    },
+    {
+     "cid": "178632",
+     "label": "第8話（前編）",
+     "subtitle": "",
+     "date": "2024/08/09",
+     "badge": null
+    },
+    {
+     "cid": "179803",
+     "label": "第8話（後編）",
+     "subtitle": "",
+     "date": "2024/08/23",
+     "badge": null
+    },
+    {
+     "cid": "181029",
+     "label": "第9話（前編）",
+     "subtitle": "",
+     "date": "2024/09/06",
+     "badge": null
+    },
+    {
+     "cid": "181930",
+     "label": "第9話（後編）",
+     "subtitle": "",
+     "date": "2024/09/20",
+     "badge": null
+    },
+    {
+     "cid": "183320",
+     "label": "第10話（前編）",
+     "subtitle": "",
+     "date": "2024/10/04",
+     "badge": null
+    },
+    {
+     "cid": "184434",
+     "label": "第10話（後編）",
+     "subtitle": "",
+     "date": "2024/10/18",
+     "badge": null
+    },
+    {
+     "cid": "185527",
+     "label": "第11話（前編）",
+     "subtitle": "",
+     "date": "2024/11/01",
+     "badge": null
+    },
+    {
+     "cid": "186579",
+     "label": "第11話（後編）",
+     "subtitle": "",
+     "date": "2024/11/15",
+     "badge": null
+    },
+    {
+     "cid": "188649",
+     "label": "第12話（前編）",
+     "subtitle": "",
+     "date": "2024/12/06",
+     "badge": null
+    },
+    {
+     "cid": "191159",
+     "label": "第12話（後編）",
+     "subtitle": "",
+     "date": "2025/01/10",
+     "badge": null
+    },
+    {
+     "cid": "193835",
+     "label": "第13話（前編）",
+     "subtitle": "",
+     "date": "2025/02/07",
+     "badge": null
+    },
+    {
+     "cid": "196413",
+     "label": "第13話（後編）",
+     "subtitle": "",
+     "date": "2025/03/07",
+     "badge": null
+    },
+    {
+     "cid": "198885",
+     "label": "第14話（前編）",
+     "subtitle": "",
+     "date": "2025/04/04",
+     "badge": null
+    },
+    {
+     "cid": "215635",
+     "label": "第17話（前編）",
+     "subtitle": "",
+     "date": "2025/10/03",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "10544": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "カワイイ恋は着飾らない",
+   "url": "https://comic.pixiv.net/works/10544",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "直正也"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "171959",
+     "label": "第1話",
+     "subtitle": "出会い",
+     "date": "2024/05/20",
+     "badge": null
+    },
+    {
+     "cid": "171960",
+     "label": "第2話",
+     "subtitle": "再会",
+     "date": "2024/05/21",
+     "badge": null
+    },
+    {
+     "cid": "171961",
+     "label": "第3話",
+     "subtitle": "連絡先交換",
+     "date": "2024/05/22",
+     "badge": null
+    },
+    {
+     "cid": "171962",
+     "label": "第4話",
+     "subtitle": "可愛いもの",
+     "date": "2024/05/23",
+     "badge": null
+    },
+    {
+     "cid": "172370",
+     "label": "第5話",
+     "subtitle": "君になら",
+     "date": "2024/05/24",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "10636": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "異形頭さんとニンゲンちゃん",
+   "url": "https://comic.pixiv.net/works/10636",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "三毛たま"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "174338",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2024/06/18",
+     "badge": null
+    },
+    {
+     "cid": "174339",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2024/06/19",
+     "badge": null
+    },
+    {
+     "cid": "174340",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2024/06/20",
+     "badge": null
+    },
+    {
+     "cid": "174341",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2024/06/21",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "10733": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "一日ごとにデレが増えてくツンツンツンツンツンデレちゃん",
+   "url": "https://comic.pixiv.net/works/10733",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "八木戸マト"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "176727",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2024/07/19",
+     "badge": null
+    },
+    {
+     "cid": "176758",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2024/07/20",
+     "badge": null
+    },
+    {
+     "cid": "176759",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2024/07/21",
+     "badge": null
+    },
+    {
+     "cid": "176760",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2024/07/22",
+     "badge": null
+    },
+    {
+     "cid": "177005",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2024/07/23",
+     "badge": null
+    },
+    {
+     "cid": "177006",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2024/07/24",
+     "badge": null
+    },
+    {
+     "cid": "177007",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2024/07/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "10987": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "男子校の姫",
+   "url": "https://comic.pixiv.net/works/10987",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "list_date": "2026-12-25",
+   "authors": [
+    "いくたはな"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "182629",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2024/09/27",
+     "badge": null
+    },
+    {
+     "cid": "182630",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2024/09/28",
+     "badge": null
+    },
+    {
+     "cid": "182631",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2024/09/29",
+     "badge": null
+    },
+    {
+     "cid": "183328",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2024/10/04",
+     "badge": null
+    },
+    {
+     "cid": "184435",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2024/10/18",
+     "badge": null
+    },
+    {
+     "cid": "199984",
+     "label": "第20話",
+     "subtitle": "",
+     "date": "2025/04/18",
+     "badge": null
+    },
+    {
+     "cid": "201878",
+     "label": "第21話",
+     "subtitle": "",
+     "date": "2025/05/09",
+     "badge": null
+    },
+    {
+     "cid": "204388",
+     "label": "第22話",
+     "subtitle": "",
+     "date": "2025/06/06",
+     "badge": null
+    },
+    {
+     "cid": "205468",
+     "label": "第23話",
+     "subtitle": "",
+     "date": "2025/06/20",
+     "badge": null
+    },
+    {
+     "cid": "207977",
+     "label": "第24話",
+     "subtitle": "",
+     "date": "2025/07/18",
+     "badge": null
+    },
+    {
+     "cid": "208508",
+     "label": "第25話",
+     "subtitle": "",
+     "date": "2025/07/25",
+     "badge": null
+    },
+    {
+     "cid": "210091",
+     "label": "第26話",
+     "subtitle": "",
+     "date": "2025/08/01",
+     "badge": null
+    },
+    {
+     "cid": "210802",
+     "label": "第27話",
+     "subtitle": "",
+     "date": "2025/08/08",
+     "badge": null
+    },
+    {
+     "cid": "211203",
+     "label": "第28話",
+     "subtitle": "",
+     "date": "2025/08/15",
+     "badge": null
+    },
+    {
+     "cid": "211765",
+     "label": "第29話",
+     "subtitle": "",
+     "date": "2025/08/22",
+     "badge": null
+    },
+    {
+     "cid": "212496",
+     "label": "第30話",
+     "subtitle": "",
+     "date": "2025/08/29",
+     "badge": null
+    },
+    {
+     "cid": "213303",
+     "label": "第31話",
+     "subtitle": "",
+     "date": "2025/09/05",
+     "badge": null
+    },
+    {
+     "cid": "214294",
+     "label": "第32話",
+     "subtitle": "",
+     "date": "2025/09/19",
+     "badge": null
+    },
+    {
+     "cid": "215632",
+     "label": "第33話",
+     "subtitle": "",
+     "date": "2025/10/03",
+     "badge": null
+    },
+    {
+     "cid": "216953",
+     "label": "第34話",
+     "subtitle": "",
+     "date": "2025/10/17",
+     "badge": null
+    },
+    {
+     "cid": "218565",
+     "label": "第35話",
+     "subtitle": "",
+     "date": "2025/11/07",
+     "badge": null
+    },
+    {
+     "cid": "219966",
+     "label": "第36話",
+     "subtitle": "",
+     "date": "2025/11/21",
+     "badge": null
+    },
+    {
+     "cid": "221545",
+     "label": "第37話",
+     "subtitle": "",
+     "date": "2025/12/05",
+     "badge": null
+    },
+    {
+     "cid": "229943",
+     "label": "第38話",
+     "subtitle": "",
+     "date": "2026/03/13",
+     "badge": null
+    },
+    {
+     "cid": "231102",
+     "label": "第39話",
+     "subtitle": "",
+     "date": "2026/03/27",
+     "badge": null
+    },
+    {
+     "cid": "231145",
+     "label": "第40話",
+     "subtitle": "",
+     "date": "2026/03/28",
+     "badge": null
+    },
+    {
+     "cid": "231998",
+     "label": "特別編",
+     "subtitle": "PVアフレコレポ",
+     "date": "2026/04/03",
+     "badge": null
+    },
+    {
+     "cid": "244836",
+     "label": "第51話",
+     "subtitle": "",
+     "date": "2026/08/14",
+     "badge": null
+    },
+    {
+     "cid": "246057",
+     "label": "第52話",
+     "subtitle": "",
+     "date": "2026/08/28",
+     "badge": null
+    },
+    {
+     "cid": "247829",
+     "label": "第53話",
+     "subtitle": "",
+     "date": "2026/09/11",
+     "badge": null
+    },
+    {
+     "cid": "252176",
+     "label": "第55話",
+     "subtitle": "",
+     "date": "2026/10/23",
+     "badge": null
+    },
+    {
+     "cid": "259028",
+     "label": "第56話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "11318": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "腐男子天使",
+   "url": "https://comic.pixiv.net/works/11318",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "次見やをら"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "190303",
+     "label": "第1話",
+     "subtitle": "男 or 男 !?",
+     "date": "2024/12/20",
+     "badge": null
+    },
+    {
+     "cid": "190718",
+     "label": "番外編①",
+     "subtitle": "ささやかなお願い",
+     "date": "2025/01/03",
+     "badge": null
+    },
+    {
+     "cid": "205934",
+     "label": "番外編②",
+     "subtitle": "こういう奴だった",
+     "date": "2025/06/27",
+     "badge": null
+    },
+    {
+     "cid": "207975",
+     "label": "番外編③",
+     "subtitle": "知らない道を歩まされてる",
+     "date": "2025/07/18",
+     "badge": null
+    },
+    {
+     "cid": "211199",
+     "label": "第8話",
+     "subtitle": "諦めがつきそうかも",
+     "date": "2025/08/15",
+     "badge": null
+    },
+    {
+     "cid": "225113",
+     "label": "番外編④",
+     "subtitle": "めでたいことじゃん",
+     "date": "2026/01/23",
+     "badge": null
+    },
+    {
+     "cid": "239903",
+     "label": "番外編⑤",
+     "subtitle": "えっちかも",
+     "date": "2026/06/26",
+     "badge": null
+    },
+    {
+     "cid": "242591",
+     "label": "番外編⑥",
+     "subtitle": "初耳すぎる夏の風物詩",
+     "date": "2026/07/24",
+     "badge": null
+    },
+    {
+     "cid": "246059",
+     "label": "第15話",
+     "subtitle": "秘密があるってのも悪くない",
+     "date": "2026/08/28",
+     "badge": null
+    },
+    {
+     "cid": "248876",
+     "label": "番外編⑦",
+     "subtitle": "早めのハロウィン",
+     "date": "2026/09/25",
+     "badge": null
+    },
+    {
+     "cid": "252172",
+     "label": "第16話",
+     "subtitle": "初デート",
+     "date": "2026/10/23",
+     "badge": null
+    },
+    {
+     "cid": "257882",
+     "label": "第17話",
+     "subtitle": "恋する者たち",
+     "date": "2026/12/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "11331": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "魔法少女、轢いた",
+   "url": "https://comic.pixiv.net/works/11331",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "長谷川シグリオ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "190676",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2024/12/22",
+     "badge": null
+    },
+    {
+     "cid": "190683",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2024/12/23",
+     "badge": null
+    },
+    {
+     "cid": "190699",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2024/12/24",
+     "badge": null
+    },
+    {
+     "cid": "190700",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2024/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "11533": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "口紅をつけて出社する新入社員が気になる",
+   "url": "https://comic.pixiv.net/works/11533",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "list_date": "2026-12-25",
+   "authors": [
+    "篠原とも"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "196405",
+     "label": "第1話（前編）",
+     "subtitle": "",
+     "date": "2025/03/07",
+     "badge": null
+    },
+    {
+     "cid": "196406",
+     "label": "第1話（後編）",
+     "subtitle": "",
+     "date": "2025/03/08",
+     "badge": null
+    },
+    {
+     "cid": "196407",
+     "label": "第2話（前編）",
+     "subtitle": "",
+     "date": "2025/03/09",
+     "badge": null
+    },
+    {
+     "cid": "197373",
+     "label": "第2話（後編）",
+     "subtitle": "",
+     "date": "2025/03/21",
+     "badge": null
+    },
+    {
+     "cid": "212489",
+     "label": "番外編①",
+     "subtitle": "",
+     "date": "2025/08/29",
+     "badge": null
+    },
+    {
+     "cid": "213280",
+     "label": "第8話（前編）",
+     "subtitle": "",
+     "date": "2025/09/05",
+     "badge": null
+    },
+    {
+     "cid": "214276",
+     "label": "第8話（後編）",
+     "subtitle": "",
+     "date": "2025/09/19",
+     "badge": null
+    },
+    {
+     "cid": "215624",
+     "label": "第9話（前編）",
+     "subtitle": "",
+     "date": "2025/10/03",
+     "badge": null
+    },
+    {
+     "cid": "216954",
+     "label": "第9話（後編）",
+     "subtitle": "",
+     "date": "2025/10/17",
+     "badge": null
+    },
+    {
+     "cid": "218552",
+     "label": "第10話（前編）",
+     "subtitle": "",
+     "date": "2025/11/07",
+     "badge": null
+    },
+    {
+     "cid": "219965",
+     "label": "第10話（後編）",
+     "subtitle": "",
+     "date": "2025/11/21",
+     "badge": null
+    },
+    {
+     "cid": "221547",
+     "label": "第11話（前編）",
+     "subtitle": "",
+     "date": "2025/12/05",
+     "badge": null
+    },
+    {
+     "cid": "223064",
+     "label": "第11話（後編）",
+     "subtitle": "",
+     "date": "2025/12/26",
+     "badge": null
+    },
+    {
+     "cid": "223939",
+     "label": "番外編②",
+     "subtitle": "",
+     "date": "2026/01/09",
+     "badge": null
+    },
+    {
+     "cid": "225112",
+     "label": "番外編③",
+     "subtitle": "",
+     "date": "2026/01/23",
+     "badge": null
+    },
+    {
+     "cid": "226621",
+     "label": "第12話（前編）",
+     "subtitle": "",
+     "date": "2026/02/06",
+     "badge": null
+    },
+    {
+     "cid": "227980",
+     "label": "第12話（後編）",
+     "subtitle": "",
+     "date": "2026/02/20",
+     "badge": null
+    },
+    {
+     "cid": "231101",
+     "label": "番外編④",
+     "subtitle": "",
+     "date": "2026/03/27",
+     "badge": null
+    },
+    {
+     "cid": "231992",
+     "label": "第13話（前編）",
+     "subtitle": "",
+     "date": "2026/04/03",
+     "badge": null
+    },
+    {
+     "cid": "234112",
+     "label": "番外編⑤",
+     "subtitle": "",
+     "date": "2026/05/01",
+     "badge": null
+    },
+    {
+     "cid": "251604",
+     "label": "番外編⑥",
+     "subtitle": "",
+     "date": "2026/10/16",
+     "badge": null
+    },
+    {
+     "cid": "253069",
+     "label": "番外編⑦",
+     "subtitle": "",
+     "date": "2026/10/30",
+     "badge": null
+    },
+    {
+     "cid": "256016",
+     "label": "番外編⑧",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "257878",
+     "label": "第18話（前編）",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "259024",
+     "label": "第18話（後編）",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "11688": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "犬又と猫又の一生",
+   "url": "https://comic.pixiv.net/works/11688",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "原作：魔木",
+    "漫画：はむはむ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "199993",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/04/22",
+     "badge": null
+    },
+    {
+     "cid": "199994",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2025/04/23",
+     "badge": null
+    },
+    {
+     "cid": "199995",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2025/04/24",
+     "badge": null
+    },
+    {
+     "cid": "200710",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2025/04/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "12290": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "きつねのうりくん",
+   "url": "https://comic.pixiv.net/works/12290",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "list_date": "2026-12-25",
+   "authors": [
+    "ねあ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "215665",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/10/04",
+     "badge": null
+    },
+    {
+     "cid": "215666",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2025/10/05",
+     "badge": null
+    },
+    {
+     "cid": "231099",
+     "label": "続・第1話",
+     "subtitle": "",
+     "date": "2026/03/27",
+     "badge": null
+    },
+    {
+     "cid": "259026",
+     "label": "続・第5話（前編）",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "12365": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "気持ち悪いと言ってくれ",
+   "url": "https://comic.pixiv.net/works/12365",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "山中灯里"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "216952",
+     "label": "第0話",
+     "subtitle": "",
+     "date": "2025/10/17",
+     "badge": null
+    },
+    {
+     "cid": "217326",
+     "label": "第0.5話",
+     "subtitle": "",
+     "date": "2025/10/24",
+     "badge": null
+    },
+    {
+     "cid": "217998",
+     "label": "第1話①",
+     "subtitle": "",
+     "date": "2025/10/31",
+     "badge": null
+    },
+    {
+     "cid": "218553",
+     "label": "第1話②",
+     "subtitle": "",
+     "date": "2025/11/07",
+     "badge": null
+    },
+    {
+     "cid": "219964",
+     "label": "第2話①",
+     "subtitle": "",
+     "date": "2025/11/21",
+     "badge": null
+    },
+    {
+     "cid": "221544",
+     "label": "第2話②",
+     "subtitle": "",
+     "date": "2025/12/05",
+     "badge": null
+    },
+    {
+     "cid": "222164",
+     "label": "第2話後日談",
+     "subtitle": "",
+     "date": "2025/12/12",
+     "badge": null
+    },
+    {
+     "cid": "222568",
+     "label": "第3話①",
+     "subtitle": "",
+     "date": "2025/12/19",
+     "badge": null
+    },
+    {
+     "cid": "223092",
+     "label": "第3話②",
+     "subtitle": "",
+     "date": "2026/01/02",
+     "badge": null
+    },
+    {
+     "cid": "227373",
+     "label": "バレンタイン特別編",
+     "subtitle": "",
+     "date": "2026/02/13",
+     "badge": null
+    },
+    {
+     "cid": "233272",
+     "label": "第5話後日談",
+     "subtitle": "",
+     "date": "2026/04/17",
+     "badge": null
+    },
+    {
+     "cid": "240727",
+     "label": "第7話①",
+     "subtitle": "",
+     "date": "2026/07/03",
+     "badge": null
+    },
+    {
+     "cid": "242091",
+     "label": "第7話②",
+     "subtitle": "",
+     "date": "2026/07/17",
+     "badge": null
+    },
+    {
+     "cid": "244058",
+     "label": "第8話①",
+     "subtitle": "",
+     "date": "2026/08/07",
+     "badge": null
+    },
+    {
+     "cid": "245400",
+     "label": "第8話②",
+     "subtitle": "",
+     "date": "2026/08/21",
+     "badge": null
+    },
+    {
+     "cid": "247020",
+     "label": "第8話③",
+     "subtitle": "",
+     "date": "2026/09/04",
+     "badge": null
+    },
+    {
+     "cid": "248586",
+     "label": "第8.5話",
+     "subtitle": "やちたかの距離感",
+     "date": "2026/09/18",
+     "badge": null
+    },
+    {
+     "cid": "251653",
+     "label": "第9話①",
+     "subtitle": "",
+     "date": "2026/10/16",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "12529": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "竜狩るおじに初恋",
+   "url": "https://comic.pixiv.net/works/12529",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "list_date": "2026-12-25",
+   "authors": [
+    "花乃軍"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "219961",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/11/21",
+     "badge": null
+    },
+    {
+     "cid": "239905",
+     "label": "特別編",
+     "subtitle": "",
+     "date": "2026/06/26",
+     "badge": null
+    },
+    {
+     "cid": "256014",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "259018",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "12668": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "推し合ってるふたり",
+   "url": "https://comic.pixiv.net/works/12668",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "みり"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "223935",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/01/09",
+     "badge": null
+    },
+    {
+     "cid": "223936",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/01/09",
+     "badge": null
+    },
+    {
+     "cid": "223938",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/01/09",
+     "badge": null
+    },
+    {
+     "cid": "227979",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/02/20",
+     "badge": null
+    },
+    {
+     "cid": "229653",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/03/06",
+     "badge": null
+    },
+    {
+     "cid": "234104",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/05/01",
+     "badge": null
+    },
+    {
+     "cid": "236617",
+     "label": "1巻発売記念 特別編",
+     "subtitle": "",
+     "date": "2026/05/22",
+     "badge": null
+    },
+    {
+     "cid": "238241",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2026/06/05",
+     "badge": null
+    },
+    {
+     "cid": "239397",
+     "label": "第13話 ①",
+     "subtitle": "",
+     "date": "2026/06/19",
+     "badge": null
+    },
+    {
+     "cid": "240734",
+     "label": "第13話 ②",
+     "subtitle": "",
+     "date": "2026/07/03",
+     "badge": null
+    },
+    {
+     "cid": "256973",
+     "label": "第17話 ①",
+     "subtitle": "",
+     "date": "2026/12/04",
+     "badge": null
+    },
+    {
+     "cid": "257884",
+     "label": "第17話 ②",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "12693": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "超常！未知との遭遇！？",
+   "url": "https://comic.pixiv.net/works/12693",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "石川チカ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "224650",
+     "label": "第1話（前編）",
+     "subtitle": "",
+     "date": "2026/01/16",
+     "badge": null
+    },
+    {
+     "cid": "224661",
+     "label": "第1話（中編）",
+     "subtitle": "",
+     "date": "2026/01/17",
+     "badge": null
+    },
+    {
+     "cid": "224664",
+     "label": "第1話（後編）",
+     "subtitle": "",
+     "date": "2026/01/18",
+     "badge": null
+    },
+    {
+     "cid": "224676",
+     "label": "第2話（前編）",
+     "subtitle": "",
+     "date": "2026/01/19",
+     "badge": null
+    },
+    {
+     "cid": "224678",
+     "label": "第2話（後編）",
+     "subtitle": "",
+     "date": "2026/01/20",
+     "badge": null
+    },
+    {
+     "cid": "224683",
+     "label": "第3話（前編）",
+     "subtitle": "",
+     "date": "2026/01/21",
+     "badge": null
+    },
+    {
+     "cid": "224684",
+     "label": "第3話（後編）",
+     "subtitle": "",
+     "date": "2026/01/22",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "12702": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "赤ずきんちゃんとオオカミさん",
+   "url": "https://comic.pixiv.net/works/12702",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "七星"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "225110",
+     "label": "第1話",
+     "subtitle": "頼れる存在",
+     "date": "2026/01/23",
+     "badge": null
+    },
+    {
+     "cid": "243435",
+     "label": "特別編",
+     "subtitle": "",
+     "date": "2026/07/31",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "13363": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "隣人のお兄さん。",
+   "url": "https://comic.pixiv.net/works/13363",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "authors": [
+    "さんかく。"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "239899",
+     "label": "第1話",
+     "subtitle": "隣人のお兄さん。",
+     "date": "2026/06/26",
+     "badge": null
+    },
+    {
+     "cid": "239906",
+     "label": "第2話",
+     "subtitle": "出会い",
+     "date": "2026/06/27",
+     "badge": null
+    },
+    {
+     "cid": "239907",
+     "label": "第3話",
+     "subtitle": "お隣さんが気になる",
+     "date": "2026/06/28",
+     "badge": null
+    },
+    {
+     "cid": "249940",
+     "label": "第24話",
+     "subtitle": "お出かけ①",
+     "date": "2026/10/02",
+     "badge": null
+    },
+    {
+     "cid": "251615",
+     "label": "第25話",
+     "subtitle": "お出かけ②",
+     "date": "2026/10/16",
+     "badge": null
+    },
+    {
+     "cid": "257879",
+     "label": "第26話",
+     "subtitle": "カップル限定",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "257885",
+     "label": "第27話",
+     "subtitle": "怖いもの",
+     "date": "2026/12/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "13721": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "隣のチャラ男くんが一途すぎて心臓に悪い。",
+   "url": "https://comic.pixiv.net/works/13721",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "list_date": "2026-12-25",
+   "authors": [
+    "白野まる"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "247839",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/09/11",
+     "badge": null
+    },
+    {
+     "cid": "250858",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/10/09",
+     "badge": null
+    },
+    {
+     "cid": "256972",
+     "label": "第3話①",
+     "subtitle": "",
+     "date": "2026/12/04",
+     "badge": null
+    },
+    {
+     "cid": "257877",
+     "label": "第3話②",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "257883",
+     "label": "第3話③",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    },
+    {
+     "cid": "259016",
+     "label": "第4話①",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  },
+  "14010": {
+   "first_seen_at": "2026-12-25T19:19:07+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "エセ執事さんのことが憎めない",
+   "url": "https://comic.pixiv.net/works/14010",
+   "last_listed_at": "2026-12-25T19:19:07+09:00",
+   "list_date": "2026-12-25",
+   "authors": [
+    "西島世那",
+    "スクラップ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "256010",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "256011",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "256971",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/12/04",
+     "badge": null
+    },
+    {
+     "cid": "257873",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "257880",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    },
+    {
+     "cid": "259025",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:19:07+09:00"
+  }
+ },
+ "last_run": {
+  "at": "2026-12-25T19:19:07+09:00",
+  "mode": "light",
+  "listed": 79,
+  "checked": 79,
+  "failed": 0,
+  "left": 0
+ }
+}

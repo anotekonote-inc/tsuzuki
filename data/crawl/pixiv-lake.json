@@ -1,0 +1,3742 @@
+{
+ "site": {
+  "site_id": "pixiv-lake",
+  "name": "comic LAKE",
+  "url": "https://comic.pixiv.net/magazines/302",
+  "host": "comic.pixiv.net",
+  "publisher": "",
+  "minList": 1
+ },
+ "first_run_at": "2026-12-25T19:15:18+09:00",
+ "titles": {
+  "7227": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "龍鎖のオリ ー心の中の“こころ”ー",
+   "url": "https://comic.pixiv.net/works/7227",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：アンティーク",
+    "原作：cadet",
+    "キャラクターデザイン：sime"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "89586",
+     "label": "第1話 前編",
+     "subtitle": "",
+     "date": "2021/02/05",
+     "badge": null
+    },
+    {
+     "cid": "91285",
+     "label": "第1話 後編",
+     "subtitle": "",
+     "date": "2021/03/05",
+     "badge": null
+    },
+    {
+     "cid": "92832",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2021/04/02",
+     "badge": null
+    },
+    {
+     "cid": "95096",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2021/05/07",
+     "badge": null
+    },
+    {
+     "cid": "96655",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2021/06/04",
+     "badge": null
+    },
+    {
+     "cid": "98355",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2021/07/02",
+     "badge": null
+    },
+    {
+     "cid": "100697",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2021/08/06",
+     "badge": null
+    },
+    {
+     "cid": "103470",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2021/10/01",
+     "badge": null
+    },
+    {
+     "cid": "105713",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2021/11/05",
+     "badge": null
+    },
+    {
+     "cid": "107475",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2021/12/03",
+     "badge": null
+    },
+    {
+     "cid": "109935",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2022/01/14",
+     "badge": null
+    },
+    {
+     "cid": "111350",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2022/02/04",
+     "badge": null
+    },
+    {
+     "cid": "114790",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2022/04/01",
+     "badge": null
+    },
+    {
+     "cid": "117476",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2022/05/13",
+     "badge": null
+    },
+    {
+     "cid": "118920",
+     "label": "第16話",
+     "subtitle": "",
+     "date": "2022/06/03",
+     "badge": null
+    },
+    {
+     "cid": "120733",
+     "label": "第17話",
+     "subtitle": "",
+     "date": "2022/07/01",
+     "badge": null
+    },
+    {
+     "cid": "123313",
+     "label": "第18話",
+     "subtitle": "",
+     "date": "2022/08/05",
+     "badge": null
+    },
+    {
+     "cid": "127626",
+     "label": "第19話",
+     "subtitle": "",
+     "date": "2022/10/07",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "7469": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ウィッチ・ハンド・クラフト～追放された王女ですが雑貨屋さん始めました～",
+   "url": "https://comic.pixiv.net/works/7469",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：おちゃ芥",
+    "原作：富士伸太",
+    "キャラクターデザイン：珠梨やすゆき"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "94790",
+     "label": "第1話①",
+     "subtitle": "",
+     "date": "2021/04/30",
+     "badge": null
+    },
+    {
+     "cid": "95099",
+     "label": "第1話②",
+     "subtitle": "",
+     "date": "2021/05/07",
+     "badge": null
+    },
+    {
+     "cid": "96254",
+     "label": "第1話③",
+     "subtitle": "",
+     "date": "2021/05/28",
+     "badge": null
+    },
+    {
+     "cid": "97390",
+     "label": "第1話④",
+     "subtitle": "",
+     "date": "2021/06/18",
+     "badge": null
+    },
+    {
+     "cid": "98357",
+     "label": "第2話①",
+     "subtitle": "",
+     "date": "2021/07/02",
+     "badge": null
+    },
+    {
+     "cid": "98975",
+     "label": "第2話②",
+     "subtitle": "",
+     "date": "2021/07/09",
+     "badge": null
+    },
+    {
+     "cid": "102785",
+     "label": "第3話（前編）①",
+     "subtitle": "",
+     "date": "2021/09/17",
+     "badge": null
+    },
+    {
+     "cid": "102786",
+     "label": "第3話（前編）②",
+     "subtitle": "",
+     "date": "2021/09/17",
+     "badge": null
+    },
+    {
+     "cid": "103422",
+     "label": "第3話（前編）③",
+     "subtitle": "",
+     "date": "2021/10/01",
+     "badge": null
+    },
+    {
+     "cid": "103469",
+     "label": "第3話（前編）④",
+     "subtitle": "",
+     "date": "2021/10/01",
+     "badge": null
+    },
+    {
+     "cid": "109030",
+     "label": "番外編",
+     "subtitle": "",
+     "date": "2021/12/24",
+     "badge": null
+    },
+    {
+     "cid": "111902",
+     "label": "第4話（前編）①",
+     "subtitle": "",
+     "date": "2022/02/11",
+     "badge": null
+    },
+    {
+     "cid": "112336",
+     "label": "第4話（前編）②",
+     "subtitle": "",
+     "date": "2022/02/18",
+     "badge": null
+    },
+    {
+     "cid": "112723",
+     "label": "第4話（前編）③",
+     "subtitle": "",
+     "date": "2022/02/25",
+     "badge": null
+    },
+    {
+     "cid": "114234",
+     "label": "第4話（前編）④",
+     "subtitle": "",
+     "date": "2022/03/18",
+     "badge": null
+    },
+    {
+     "cid": "119477",
+     "label": "第5話（前編）①",
+     "subtitle": "",
+     "date": "2022/06/10",
+     "badge": null
+    },
+    {
+     "cid": "120401",
+     "label": "第5話（前編）②",
+     "subtitle": "",
+     "date": "2022/06/24",
+     "badge": null
+    },
+    {
+     "cid": "121359",
+     "label": "第5話（前編）③",
+     "subtitle": "",
+     "date": "2022/07/08",
+     "badge": null
+    },
+    {
+     "cid": "123762",
+     "label": "第5話（前編）④",
+     "subtitle": "",
+     "date": "2022/08/12",
+     "badge": null
+    },
+    {
+     "cid": "126346",
+     "label": "第5話（中編）①",
+     "subtitle": "",
+     "date": "2022/09/16",
+     "badge": null
+    },
+    {
+     "cid": "128097",
+     "label": "第5話（中編）②",
+     "subtitle": "",
+     "date": "2022/10/14",
+     "badge": null
+    },
+    {
+     "cid": "129580",
+     "label": "第5話（中編）③",
+     "subtitle": "",
+     "date": "2022/11/04",
+     "badge": null
+    },
+    {
+     "cid": "130636",
+     "label": "第5話（中編）④",
+     "subtitle": "",
+     "date": "2022/11/18",
+     "badge": null
+    },
+    {
+     "cid": "133473",
+     "label": "第5話（後編）①",
+     "subtitle": "",
+     "date": "2022/12/30",
+     "badge": null
+    },
+    {
+     "cid": "134342",
+     "label": "第5話（後編）②",
+     "subtitle": "",
+     "date": "2023/01/13",
+     "badge": null
+    },
+    {
+     "cid": "134962",
+     "label": "第5話（後編）③",
+     "subtitle": "",
+     "date": "2023/01/20",
+     "badge": null
+    },
+    {
+     "cid": "135820",
+     "label": "第5話（後編）④",
+     "subtitle": "",
+     "date": "2023/02/03",
+     "badge": null
+    },
+    {
+     "cid": "141771",
+     "label": "幕間小話①",
+     "subtitle": "",
+     "date": "2023/04/25",
+     "badge": null
+    },
+    {
+     "cid": "143519",
+     "label": "第6話（前編）①",
+     "subtitle": "",
+     "date": "2023/05/19",
+     "badge": null
+    },
+    {
+     "cid": "143874",
+     "label": "第6話（前編）②",
+     "subtitle": "",
+     "date": "2023/05/26",
+     "badge": null
+    },
+    {
+     "cid": "144499",
+     "label": "第6話（前編）③",
+     "subtitle": "",
+     "date": "2023/06/02",
+     "badge": null
+    },
+    {
+     "cid": "145068",
+     "label": "第6話（前編）④",
+     "subtitle": "",
+     "date": "2023/06/09",
+     "badge": null
+    },
+    {
+     "cid": "146409",
+     "label": "第6話（中編）①",
+     "subtitle": "",
+     "date": "2023/06/30",
+     "badge": null
+    },
+    {
+     "cid": "147533",
+     "label": "第6話（中編）②",
+     "subtitle": "",
+     "date": "2023/07/14",
+     "badge": null
+    },
+    {
+     "cid": "148045",
+     "label": "第6話（中編）③",
+     "subtitle": "",
+     "date": "2023/07/21",
+     "badge": null
+    },
+    {
+     "cid": "149130",
+     "label": "第6話（中編）④",
+     "subtitle": "",
+     "date": "2023/08/04",
+     "badge": null
+    },
+    {
+     "cid": "151781",
+     "label": "第6話（後編）①",
+     "subtitle": "",
+     "date": "2023/09/08",
+     "badge": null
+    },
+    {
+     "cid": "153215",
+     "label": "第6話（後編）②",
+     "subtitle": "",
+     "date": "2023/09/29",
+     "badge": null
+    },
+    {
+     "cid": "155405",
+     "label": "第6話（後編）③",
+     "subtitle": "",
+     "date": "2023/10/27",
+     "badge": null
+    },
+    {
+     "cid": "157849",
+     "label": "第6話（後編）④",
+     "subtitle": "",
+     "date": "2023/11/24",
+     "badge": null
+    },
+    {
+     "cid": "160048",
+     "label": "幕間小話②",
+     "subtitle": "",
+     "date": "2023/12/15",
+     "badge": null
+    },
+    {
+     "cid": "161061",
+     "label": "第6話（後編）⑤",
+     "subtitle": "",
+     "date": "2023/12/29",
+     "badge": null
+    },
+    {
+     "cid": "161632",
+     "label": "第6話（後編）⑥",
+     "subtitle": "",
+     "date": "2024/01/12",
+     "badge": null
+    },
+    {
+     "cid": "165175",
+     "label": "第7話①",
+     "subtitle": "",
+     "date": "2024/02/23",
+     "badge": null
+    },
+    {
+     "cid": "166157",
+     "label": "第7話②",
+     "subtitle": "",
+     "date": "2024/03/08",
+     "badge": null
+    },
+    {
+     "cid": "167324",
+     "label": "第7話③",
+     "subtitle": "",
+     "date": "2024/03/22",
+     "badge": null
+    },
+    {
+     "cid": "168699",
+     "label": "第7話④",
+     "subtitle": "",
+     "date": "2024/04/05",
+     "badge": null
+    },
+    {
+     "cid": "195413",
+     "label": "第11話①",
+     "subtitle": "",
+     "date": "2025/02/28",
+     "badge": null
+    },
+    {
+     "cid": "196192",
+     "label": "第11話②",
+     "subtitle": "",
+     "date": "2025/03/07",
+     "badge": null
+    },
+    {
+     "cid": "198874",
+     "label": "第11話③",
+     "subtitle": "",
+     "date": "2025/04/04",
+     "badge": null
+    },
+    {
+     "cid": "204330",
+     "label": "第12話①",
+     "subtitle": "",
+     "date": "2025/06/06",
+     "badge": null
+    },
+    {
+     "cid": "213317",
+     "label": "第12話②",
+     "subtitle": "",
+     "date": "2025/09/05",
+     "badge": null
+    },
+    {
+     "cid": "216781",
+     "label": "第12話③",
+     "subtitle": "",
+     "date": "2025/10/17",
+     "badge": null
+    },
+    {
+     "cid": "217880",
+     "label": "第13話①",
+     "subtitle": "",
+     "date": "2025/10/31",
+     "badge": null
+    },
+    {
+     "cid": "222011",
+     "label": "第13話②",
+     "subtitle": "",
+     "date": "2025/12/12",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "7600": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ごめんあそばせ、殿方様！～100人のイケメンとのフラグはすべて折らせていただきます～",
+   "url": "https://comic.pixiv.net/works/7600",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：セロタ　原作：マキムラK"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "98352",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2021/07/02",
+     "badge": null
+    },
+    {
+     "cid": "100693",
+     "label": "第2話（前編）",
+     "subtitle": "",
+     "date": "2021/08/06",
+     "badge": null
+    },
+    {
+     "cid": "100970",
+     "label": "第2話（後編）",
+     "subtitle": "",
+     "date": "2021/08/20",
+     "badge": null
+    },
+    {
+     "cid": "101898",
+     "label": "第3話（前編）",
+     "subtitle": "",
+     "date": "2021/09/03",
+     "badge": null
+    },
+    {
+     "cid": "116738",
+     "label": "第10話（前編）",
+     "subtitle": "",
+     "date": "2022/04/29",
+     "badge": null
+    },
+    {
+     "cid": "118919",
+     "label": "第10話（後編）",
+     "subtitle": "",
+     "date": "2022/06/03",
+     "badge": null
+    },
+    {
+     "cid": "120400",
+     "label": "第11話（前編）",
+     "subtitle": "",
+     "date": "2022/06/24",
+     "badge": null
+    },
+    {
+     "cid": "121905",
+     "label": "第11話（後編）",
+     "subtitle": "",
+     "date": "2022/07/15",
+     "badge": null
+    },
+    {
+     "cid": "126341",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2022/09/16",
+     "badge": null
+    },
+    {
+     "cid": "130635",
+     "label": "第14話（前編）",
+     "subtitle": "",
+     "date": "2022/11/18",
+     "badge": null
+    },
+    {
+     "cid": "131542",
+     "label": "第14話（後編）",
+     "subtitle": "",
+     "date": "2022/12/02",
+     "badge": null
+    },
+    {
+     "cid": "143514",
+     "label": "第18話",
+     "subtitle": "",
+     "date": "2023/05/19",
+     "badge": null
+    },
+    {
+     "cid": "144498",
+     "label": "特別編",
+     "subtitle": "",
+     "date": "2023/06/02",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "7862": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "魔王の庭の白い花",
+   "url": "https://comic.pixiv.net/works/7862",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "原作：瑠璃森しき花　作画：十屋つぐみ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "104451",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2021/10/15",
+     "badge": null
+    },
+    {
+     "cid": "106541",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2021/11/19",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "7926": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "悪役令嬢の中の人～断罪された転生者のため嘘つきヒロインに復讐いたします～",
+   "url": "https://comic.pixiv.net/works/7926",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：白梅ナズナ",
+    "原作：まきぶろ",
+    "キャラクターデザイン：紫 真依"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "106531",
+     "label": "第1話（前編）",
+     "subtitle": "",
+     "date": "2021/11/19",
+     "badge": null
+    },
+    {
+     "cid": "107438",
+     "label": "第1話（後編）",
+     "subtitle": "",
+     "date": "2021/12/03",
+     "badge": null
+    },
+    {
+     "cid": "108562",
+     "label": "第2話（前編）",
+     "subtitle": "",
+     "date": "2021/12/17",
+     "badge": null
+    },
+    {
+     "cid": "109930",
+     "label": "第2話（後編）",
+     "subtitle": "",
+     "date": "2022/01/14",
+     "badge": null
+    },
+    {
+     "cid": "115995",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2022/04/15",
+     "badge": null
+    },
+    {
+     "cid": "117474",
+     "label": "第5話（前編）",
+     "subtitle": "",
+     "date": "2022/05/13",
+     "badge": null
+    },
+    {
+     "cid": "145531",
+     "label": "第13話（前編）",
+     "subtitle": "",
+     "date": "2023/06/16",
+     "badge": null
+    },
+    {
+     "cid": "146969",
+     "label": "第13話（後編）",
+     "subtitle": "",
+     "date": "2023/07/07",
+     "badge": null
+    },
+    {
+     "cid": "165174",
+     "label": "番外編",
+     "subtitle": "街の人",
+     "date": "2024/02/23",
+     "badge": null
+    },
+    {
+     "cid": "167987",
+     "label": "第19話",
+     "subtitle": "",
+     "date": "2024/03/29",
+     "badge": null
+    },
+    {
+     "cid": "184871",
+     "label": "第24話",
+     "subtitle": "",
+     "date": "2024/10/25",
+     "badge": null
+    },
+    {
+     "cid": "192512",
+     "label": "番外編",
+     "subtitle": "君がくれたもの",
+     "date": "2025/01/24",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "8809": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "奇病娘と鳥人の秘薬",
+   "url": "https://comic.pixiv.net/works/8809",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "もぐす"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "129578",
+     "label": "前編",
+     "subtitle": "",
+     "date": "2022/11/04",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "8888": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "殿下、あなたが捨てた女が本物の聖女です",
+   "url": "https://comic.pixiv.net/works/8888",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "list_date": "2026-12-25",
+   "authors": [
+    "漫画:さっちゃん 原作:狭山ひびき キャラクターデザイン:紫藤むらさき"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "131545",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2022/12/02",
+     "badge": null
+    },
+    {
+     "cid": "133743",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2023/01/06",
+     "badge": null
+    },
+    {
+     "cid": "135821",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2023/02/03",
+     "badge": null
+    },
+    {
+     "cid": "150575",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2023/08/25",
+     "badge": null
+    },
+    {
+     "cid": "168689",
+     "label": "第16話",
+     "subtitle": "",
+     "date": "2024/04/05",
+     "badge": null
+    },
+    {
+     "cid": "185441",
+     "label": "第23話",
+     "subtitle": "",
+     "date": "2024/11/01",
+     "badge": null
+    },
+    {
+     "cid": "209913",
+     "label": "第31話",
+     "subtitle": "",
+     "date": "2025/08/01",
+     "badge": null
+    },
+    {
+     "cid": "235779",
+     "label": "第39話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "259139",
+     "label": "第46話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "9074": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "養蜂家と蜜薬師の花嫁",
+   "url": "https://comic.pixiv.net/works/9074",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：しゃるもん",
+    "原作：江本マシメサ",
+    "キャラクターデザイン：笹原亜美"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "136917",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2023/02/17",
+     "badge": null
+    },
+    {
+     "cid": "143875",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2023/05/26",
+     "badge": null
+    },
+    {
+     "cid": "148046",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2023/07/21",
+     "badge": null
+    },
+    {
+     "cid": "150220",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2023/08/18",
+     "badge": null
+    },
+    {
+     "cid": "152809",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2023/09/22",
+     "badge": null
+    },
+    {
+     "cid": "155406",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2023/10/27",
+     "badge": null
+    },
+    {
+     "cid": "162355",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2024/01/19",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "9176": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "聖森聖女～婚約破棄された追放聖女ですが、狼王子の呪いを解いて溺愛されてます～今さら国に戻れって言われても遅いですっ！",
+   "url": "https://comic.pixiv.net/works/9176",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "原作：山口じゅり",
+    "漫画：四季ムツコ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "139626",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2023/03/24",
+     "badge": null
+    },
+    {
+     "cid": "230809",
+     "label": "第26話",
+     "subtitle": "",
+     "date": "2026/03/20",
+     "badge": null
+    },
+    {
+     "cid": "235777",
+     "label": "第27話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "242090",
+     "label": "第28話",
+     "subtitle": "",
+     "date": "2026/07/17",
+     "badge": null
+    },
+    {
+     "cid": "245392",
+     "label": "第29話",
+     "subtitle": "",
+     "date": "2026/08/21",
+     "badge": null
+    },
+    {
+     "cid": "248537",
+     "label": "第30話",
+     "subtitle": "",
+     "date": "2026/09/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "9528": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ルベウスの魔女とアルスマグナ 〜最恐最悪のアンチヒロインに転生したので世界の滅亡を回避したい〜",
+   "url": "https://comic.pixiv.net/works/9528",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "原作：阪美黎 漫画：文月マロ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "148048",
+     "label": "第1話 前編",
+     "subtitle": "",
+     "date": "2023/07/21",
+     "badge": null
+    },
+    {
+     "cid": "149133",
+     "label": "第1話 後編",
+     "subtitle": "",
+     "date": "2023/08/04",
+     "badge": null
+    },
+    {
+     "cid": "150223",
+     "label": "第2話 前編",
+     "subtitle": "",
+     "date": "2023/08/18",
+     "badge": null
+    },
+    {
+     "cid": "162357",
+     "label": "第4話 前編",
+     "subtitle": "",
+     "date": "2024/01/19",
+     "badge": null
+    },
+    {
+     "cid": "169719",
+     "label": "第4話 後編",
+     "subtitle": "",
+     "date": "2024/04/19",
+     "badge": null
+    },
+    {
+     "cid": "198876",
+     "label": "第9話 前編",
+     "subtitle": "",
+     "date": "2025/04/04",
+     "badge": null
+    },
+    {
+     "cid": "198877",
+     "label": "第9話 後編",
+     "subtitle": "",
+     "date": "2025/04/04",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "10321": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "青藍に推しが散るのは許さない！～転生官女のやり直し後宮奇譚～",
+   "url": "https://comic.pixiv.net/works/10321",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "原作：乙嶋かさね　漫画：斉木マキコ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "167032",
+     "label": "第1話 ①",
+     "subtitle": "",
+     "date": "2024/03/15",
+     "badge": null
+    },
+    {
+     "cid": "167034",
+     "label": "第1話 ②",
+     "subtitle": "",
+     "date": "2024/03/15",
+     "badge": null
+    },
+    {
+     "cid": "177387",
+     "label": "1巻発売 特別編",
+     "subtitle": "",
+     "date": "2024/07/26",
+     "badge": null
+    },
+    {
+     "cid": "197389",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2025/03/21",
+     "badge": null
+    },
+    {
+     "cid": "212487",
+     "label": "第9話 ①",
+     "subtitle": "",
+     "date": "2025/08/29",
+     "badge": null
+    },
+    {
+     "cid": "216246",
+     "label": "第9話 ②",
+     "subtitle": "",
+     "date": "2025/10/10",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "10357": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "おひとり様には慣れましたので。婚約者放置中！",
+   "url": "https://comic.pixiv.net/works/10357",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "原作：荒瀬ヤヒロ",
+    "漫画：晴田　巡"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "167986",
+     "label": "第1話前編",
+     "subtitle": "もう期待しない",
+     "date": "2024/03/29",
+     "badge": null
+    },
+    {
+     "cid": "168694",
+     "label": "第1話後編",
+     "subtitle": "もう期待しない",
+     "date": "2024/04/05",
+     "badge": null
+    },
+    {
+     "cid": "177386",
+     "label": "特別編",
+     "subtitle": "素敵なおひとり様ライフ",
+     "date": "2024/07/26",
+     "badge": null
+    },
+    {
+     "cid": "193013",
+     "label": "特別編",
+     "subtitle": "どんな姿でも",
+     "date": "2025/01/31",
+     "badge": null
+    },
+    {
+     "cid": "214811",
+     "label": "特別編",
+     "subtitle": "夢見る少女の密かな楽しみ",
+     "date": "2025/09/26",
+     "badge": null
+    },
+    {
+     "cid": "237084",
+     "label": "特別編",
+     "subtitle": "レディの心構え",
+     "date": "2026/05/29",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "10455": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "気弱な令嬢と追放殿下のイチャイチャ領地経営！～一途で可愛い婚約者を、わたしが一流の領主にしてみせます！～",
+   "url": "https://comic.pixiv.net/works/10455",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：水野マリィ",
+    "原作：軽井広",
+    "キャラクターデザイン：南々瀬なつ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "169722",
+     "label": "第1話前編①",
+     "subtitle": "",
+     "date": "2024/04/19",
+     "badge": null
+    },
+    {
+     "cid": "170169",
+     "label": "第1話前編②",
+     "subtitle": "",
+     "date": "2024/04/26",
+     "badge": null
+    },
+    {
+     "cid": "170734",
+     "label": "第1話後編①",
+     "subtitle": "",
+     "date": "2024/05/03",
+     "badge": null
+    },
+    {
+     "cid": "171187",
+     "label": "第1話後編②",
+     "subtitle": "",
+     "date": "2024/05/10",
+     "badge": null
+    },
+    {
+     "cid": "182411",
+     "label": "第5話①",
+     "subtitle": "",
+     "date": "2024/09/25",
+     "badge": null
+    },
+    {
+     "cid": "182414",
+     "label": "第5話②",
+     "subtitle": "",
+     "date": "2024/09/26",
+     "badge": null
+    },
+    {
+     "cid": "182416",
+     "label": "第5話③",
+     "subtitle": "",
+     "date": "2024/09/27",
+     "badge": null
+    },
+    {
+     "cid": "210669",
+     "label": "第8話①",
+     "subtitle": "",
+     "date": "2025/08/08",
+     "badge": null
+    },
+    {
+     "cid": "211850",
+     "label": "第8話②",
+     "subtitle": "",
+     "date": "2025/08/22",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "10456": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "最強の魔導書は黒歴史ノート！？～召喚されたオタクが異世界で無双したらなぜか敵将軍から溺愛されています～",
+   "url": "https://comic.pixiv.net/works/10456",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：華乃木ひな",
+    "原作：藤村灯"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "169725",
+     "label": "第1話①",
+     "subtitle": "",
+     "date": "2024/04/19",
+     "badge": null
+    },
+    {
+     "cid": "170735",
+     "label": "第1話②",
+     "subtitle": "",
+     "date": "2024/05/03",
+     "badge": null
+    },
+    {
+     "cid": "177829",
+     "label": "第4話①",
+     "subtitle": "",
+     "date": "2024/08/02",
+     "badge": null
+    },
+    {
+     "cid": "179260",
+     "label": "第4話②",
+     "subtitle": "",
+     "date": "2024/08/16",
+     "badge": null
+    },
+    {
+     "cid": "180916",
+     "label": "第4話③",
+     "subtitle": "",
+     "date": "2024/09/06",
+     "badge": null
+    },
+    {
+     "cid": "181949",
+     "label": "第4話④",
+     "subtitle": "",
+     "date": "2024/09/20",
+     "badge": null
+    },
+    {
+     "cid": "193756",
+     "label": "第5話①",
+     "subtitle": "",
+     "date": "2025/02/07",
+     "badge": null
+    },
+    {
+     "cid": "194662",
+     "label": "第5話②",
+     "subtitle": "",
+     "date": "2025/02/21",
+     "badge": null
+    },
+    {
+     "cid": "196193",
+     "label": "第5話③",
+     "subtitle": "",
+     "date": "2025/03/07",
+     "badge": null
+    },
+    {
+     "cid": "197390",
+     "label": "第5話④",
+     "subtitle": "",
+     "date": "2025/03/21",
+     "badge": null
+    },
+    {
+     "cid": "205952",
+     "label": "第6話①",
+     "subtitle": "",
+     "date": "2025/06/27",
+     "badge": null
+    },
+    {
+     "cid": "207042",
+     "label": "第6話②",
+     "subtitle": "",
+     "date": "2025/07/11",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "10457": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "この度、聖花術師から第一王子の臨時(？)婚約者になりました ～この溺愛は必要ですか！？～",
+   "url": "https://comic.pixiv.net/works/10457",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：水埜なつ",
+    "原作：真咲いろは"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "169726",
+     "label": "第1話①",
+     "subtitle": "",
+     "date": "2024/04/19",
+     "badge": null
+    },
+    {
+     "cid": "169727",
+     "label": "第1話②",
+     "subtitle": "",
+     "date": "2024/04/20",
+     "badge": null
+    },
+    {
+     "cid": "169728",
+     "label": "第1話③",
+     "subtitle": "",
+     "date": "2024/04/21",
+     "badge": null
+    },
+    {
+     "cid": "216779",
+     "label": "第6話⑤",
+     "subtitle": "",
+     "date": "2025/10/17",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "11153": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "イチャつくのに邪魔だからとパーティ追放されました！～それなら不労所得目指して賃貸経営いたします～",
+   "url": "https://comic.pixiv.net/works/11153",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "原作：桃月とと　漫画：しゃるもん　キャラクターデザイン：桧野ひなこ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "186646",
+     "label": "第1話前編",
+     "subtitle": "目指せ不労所得！",
+     "date": "2024/11/15",
+     "badge": null
+    },
+    {
+     "cid": "187273",
+     "label": "第1話後編",
+     "subtitle": "目指せ不労所得！",
+     "date": "2024/11/22",
+     "badge": null
+    },
+    {
+     "cid": "194237",
+     "label": "番外編①",
+     "subtitle": "",
+     "date": "2025/02/14",
+     "badge": null
+    },
+    {
+     "cid": "196591",
+     "label": "番外編②",
+     "subtitle": "",
+     "date": "2025/03/14",
+     "badge": null
+    },
+    {
+     "cid": "214809",
+     "label": "番外編③",
+     "subtitle": "",
+     "date": "2025/09/26",
+     "badge": null
+    },
+    {
+     "cid": "223159",
+     "label": "番外編④",
+     "subtitle": "",
+     "date": "2026/01/02",
+     "badge": null
+    },
+    {
+     "cid": "227895",
+     "label": "第15話前編",
+     "subtitle": "レッツゴー王都！",
+     "date": "2026/02/20",
+     "badge": null
+    },
+    {
+     "cid": "229316",
+     "label": "第15話後編",
+     "subtitle": "レッツゴー王都！",
+     "date": "2026/03/06",
+     "badge": null
+    },
+    {
+     "cid": "230802",
+     "label": "第16話前編",
+     "subtitle": "冒険者の帰る場所",
+     "date": "2026/03/20",
+     "badge": null
+    },
+    {
+     "cid": "231964",
+     "label": "第16話後編",
+     "subtitle": "冒険者の帰る場所",
+     "date": "2026/04/03",
+     "badge": null
+    },
+    {
+     "cid": "234099",
+     "label": "番外編⑤",
+     "subtitle": "",
+     "date": "2026/04/24",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "11183": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "今宵、狼神様と契約夫婦になりまして",
+   "url": "https://comic.pixiv.net/works/11183",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：丹野しろ，原作：三沢ケイ，キャラクター原案：條"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "187274",
+     "label": "第1夜 ①",
+     "subtitle": "",
+     "date": "2024/11/22",
+     "badge": null
+    },
+    {
+     "cid": "188001",
+     "label": "第1夜 ②",
+     "subtitle": "",
+     "date": "2024/11/29",
+     "badge": null
+    },
+    {
+     "cid": "188557",
+     "label": "第1夜 ③",
+     "subtitle": "",
+     "date": "2024/12/06",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "11280": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "末端将軍の希なる花嫁 没落した姫君との幸せな政略結婚",
+   "url": "https://comic.pixiv.net/works/11280",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：百迦にごう",
+    "原作：雨咲はな",
+    "キャラクターデザイン：whimhalooo"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "189278",
+     "label": "第1話①",
+     "subtitle": "噂の花嫁",
+     "date": "2024/12/13",
+     "badge": null
+    },
+    {
+     "cid": "190360",
+     "label": "第1話②",
+     "subtitle": "噂の花嫁",
+     "date": "2024/12/20",
+     "badge": null
+    },
+    {
+     "cid": "190869",
+     "label": "第1話③",
+     "subtitle": "噂の花嫁",
+     "date": "2025/01/03",
+     "badge": null
+    },
+    {
+     "cid": "192018",
+     "label": "第2話①",
+     "subtitle": "イアルの血筋",
+     "date": "2025/01/17",
+     "badge": null
+    },
+    {
+     "cid": "193017",
+     "label": "第2話②",
+     "subtitle": "イアルの血筋",
+     "date": "2025/01/31",
+     "badge": null
+    },
+    {
+     "cid": "193758",
+     "label": "第2話③",
+     "subtitle": "イアルの血筋",
+     "date": "2025/02/07",
+     "badge": null
+    },
+    {
+     "cid": "195410",
+     "label": "第3話",
+     "subtitle": "リーフェの夢",
+     "date": "2025/02/28",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "11323": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "追放薬師アメリー ～婚約破棄されたら、ウワサの残虐王子と溺愛ルートに入りました！？～",
+   "url": "https://comic.pixiv.net/works/11323",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "原作：末松 樹",
+    "漫画：はんそで"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "190404",
+     "label": "第1話 前編",
+     "subtitle": "",
+     "date": "2024/12/20",
+     "badge": null
+    },
+    {
+     "cid": "190405",
+     "label": "第1話 中編",
+     "subtitle": "",
+     "date": "2024/12/21",
+     "badge": null
+    },
+    {
+     "cid": "190406",
+     "label": "第1話 後編",
+     "subtitle": "",
+     "date": "2024/12/22",
+     "badge": null
+    },
+    {
+     "cid": "197394",
+     "label": "第4話 後編",
+     "subtitle": "",
+     "date": "2025/03/21",
+     "badge": null
+    },
+    {
+     "cid": "201291",
+     "label": "第5話 前編",
+     "subtitle": "",
+     "date": "2025/05/02",
+     "badge": null
+    },
+    {
+     "cid": "201681",
+     "label": "第5話 後編",
+     "subtitle": "",
+     "date": "2025/05/09",
+     "badge": null
+    },
+    {
+     "cid": "208540",
+     "label": "第6話 前編",
+     "subtitle": "",
+     "date": "2025/07/25",
+     "badge": null
+    },
+    {
+     "cid": "209911",
+     "label": "第6話 後編",
+     "subtitle": "",
+     "date": "2025/08/01",
+     "badge": null
+    },
+    {
+     "cid": "212490",
+     "label": "第7話 前編",
+     "subtitle": "",
+     "date": "2025/08/29",
+     "badge": null
+    },
+    {
+     "cid": "213320",
+     "label": "第7話 後編",
+     "subtitle": "",
+     "date": "2025/09/05",
+     "badge": null
+    },
+    {
+     "cid": "215547",
+     "label": "第8話 前編",
+     "subtitle": "",
+     "date": "2025/10/03",
+     "badge": null
+    },
+    {
+     "cid": "217419",
+     "label": "第8話 後編",
+     "subtitle": "",
+     "date": "2025/10/24",
+     "badge": null
+    },
+    {
+     "cid": "223921",
+     "label": "第9話 前編",
+     "subtitle": "",
+     "date": "2026/01/09",
+     "badge": null
+    },
+    {
+     "cid": "230803",
+     "label": "第10話 前編",
+     "subtitle": "",
+     "date": "2026/03/20",
+     "badge": null
+    },
+    {
+     "cid": "231175",
+     "label": "第10話 後編",
+     "subtitle": "",
+     "date": "2026/03/27",
+     "badge": null
+    },
+    {
+     "cid": "237086",
+     "label": "第11話 前編",
+     "subtitle": "",
+     "date": "2026/05/29",
+     "badge": null
+    },
+    {
+     "cid": "238018",
+     "label": "第11話 後編",
+     "subtitle": "",
+     "date": "2026/06/05",
+     "badge": null
+    },
+    {
+     "cid": "243204",
+     "label": "第12話 前編",
+     "subtitle": "",
+     "date": "2026/07/31",
+     "badge": null
+    },
+    {
+     "cid": "244195",
+     "label": "第12話 後編",
+     "subtitle": "",
+     "date": "2026/08/07",
+     "badge": null
+    },
+    {
+     "cid": "249004",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2026/09/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "11324": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "生贄の聖女は生まれ変わっても魔王様に愛を捧ぐ",
+   "url": "https://comic.pixiv.net/works/11324",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画:天倉ふゆ 原作:架月はるか"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "190407",
+     "label": "第1話(前編)",
+     "subtitle": "",
+     "date": "2024/12/20",
+     "badge": null
+    },
+    {
+     "cid": "190411",
+     "label": "第1話(後編)",
+     "subtitle": "",
+     "date": "2024/12/21",
+     "badge": null
+    },
+    {
+     "cid": "211856",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2025/08/22",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "11325": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "俺、異世界でとろとろに愛されちゃってます アンソロジー",
+   "url": "https://comic.pixiv.net/works/11325",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "190412",
+     "label": "漫画：群青町,原作：東院さち",
+     "subtitle": "文官Aは王子に美味しく食べられました 【前編】",
+     "date": "2024/12/23",
+     "badge": null
+    },
+    {
+     "cid": "190424",
+     "label": "漫画：群青町,原作：東院さち",
+     "subtitle": "文官Aは王子に美味しく食べられました 【中編】",
+     "date": "2024/12/24",
+     "badge": null
+    },
+    {
+     "cid": "190426",
+     "label": "漫画：天月テノ,原作：深凪雪花",
+     "subtitle": "捨てられ王婿の溺愛再婚【前編】",
+     "date": "2024/12/26",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "11413": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "愛する人は他にいると言った夫が、私を離してくれません",
+   "url": "https://comic.pixiv.net/works/11413",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：武桐千",
+    "原作：春日部こみと",
+    "キャラクターデザイン：炎かりよ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "192523",
+     "label": "第1話①",
+     "subtitle": "",
+     "date": "2025/01/24",
+     "badge": null
+    },
+    {
+     "cid": "192524",
+     "label": "第1話②",
+     "subtitle": "",
+     "date": "2025/01/25",
+     "badge": null
+    },
+    {
+     "cid": "193759",
+     "label": "第1話③",
+     "subtitle": "",
+     "date": "2025/02/07",
+     "badge": null
+    },
+    {
+     "cid": "195412",
+     "label": "第2話①",
+     "subtitle": "",
+     "date": "2025/02/28",
+     "badge": null
+    },
+    {
+     "cid": "196195",
+     "label": "第2話②",
+     "subtitle": "",
+     "date": "2025/03/07",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "11635": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "心の中が見える王子と心の中は真っ黒令嬢",
+   "url": "https://comic.pixiv.net/works/11635",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "list_date": "2026-12-25",
+   "authors": [
+    "原作：衣裕生",
+    "漫画：まるかわもにこ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "198870",
+     "label": "第1話",
+     "subtitle": "女神が降臨？",
+     "date": "2025/04/04",
+     "badge": null
+    },
+    {
+     "cid": "208536",
+     "label": "番外編１",
+     "subtitle": "レナートと母",
+     "date": "2025/07/25",
+     "badge": null
+    },
+    {
+     "cid": "226026",
+     "label": "番外編２",
+     "subtitle": "どきってなんだ？",
+     "date": "2026/01/30",
+     "badge": null
+    },
+    {
+     "cid": "243201",
+     "label": "番外編３",
+     "subtitle": "それが恋というもの",
+     "date": "2026/07/31",
+     "badge": null
+    },
+    {
+     "cid": "245391",
+     "label": "番外編４",
+     "subtitle": "うれしい報告",
+     "date": "2026/08/21",
+     "badge": null
+    },
+    {
+     "cid": "248534",
+     "label": "第16話",
+     "subtitle": "ロイヤルブルーの威力（前編）",
+     "date": "2026/09/18",
+     "badge": null
+    },
+    {
+     "cid": "251662",
+     "label": "第16話",
+     "subtitle": "ロイヤルブルーの威力（後編）",
+     "date": "2026/10/16",
+     "badge": null
+    },
+    {
+     "cid": "256000",
+     "label": "第17話",
+     "subtitle": "なんて素敵な…（前編）",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "257911",
+     "label": "第17話",
+     "subtitle": "なんて素敵な…（後編）",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "259145",
+     "label": "第18話",
+     "subtitle": "喉のつかえが治らない（前編）",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "11799": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "つまらない女ですので、愛さなくても結構です。",
+   "url": "https://comic.pixiv.net/works/11799",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：ふゆきここの，原作：quiet"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "203001",
+     "label": "プロローグ",
+     "subtitle": "",
+     "date": "2025/05/23",
+     "badge": null
+    },
+    {
+     "cid": "203543",
+     "label": "第1話前編",
+     "subtitle": "春の夜",
+     "date": "2025/05/30",
+     "badge": null
+    },
+    {
+     "cid": "204329",
+     "label": "第1話後編",
+     "subtitle": "春の夜",
+     "date": "2025/06/06",
+     "badge": null
+    },
+    {
+     "cid": "204608",
+     "label": "第2話",
+     "subtitle": "隣の席",
+     "date": "2025/06/13",
+     "badge": null
+    },
+    {
+     "cid": "206913",
+     "label": "第3話前編",
+     "subtitle": "贈り物",
+     "date": "2025/07/04",
+     "badge": null
+    },
+    {
+     "cid": "207900",
+     "label": "第3話中編",
+     "subtitle": "贈り物",
+     "date": "2025/07/18",
+     "badge": null
+    },
+    {
+     "cid": "216776",
+     "label": "番外編③",
+     "subtitle": "",
+     "date": "2025/10/17",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "11981": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "囚われた王女は二度、幸せな夢を見る",
+   "url": "https://comic.pixiv.net/works/11981",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：央川みはら，原作：三沢ケイ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "207041",
+     "label": "第1話 前編",
+     "subtitle": "",
+     "date": "2025/07/11",
+     "badge": null
+    },
+    {
+     "cid": "207899",
+     "label": "第1話 後編",
+     "subtitle": "",
+     "date": "2025/07/18",
+     "badge": null
+    },
+    {
+     "cid": "236610",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/05/22",
+     "badge": null
+    },
+    {
+     "cid": "239893",
+     "label": "番外編",
+     "subtitle": "",
+     "date": "2026/06/26",
+     "badge": null
+    },
+    {
+     "cid": "244647",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/08/14",
+     "badge": null
+    },
+    {
+     "cid": "250823",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/10/09",
+     "badge": null
+    },
+    {
+     "cid": "257924",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "11990": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "傷だらけ聖女より報復をこめて",
+   "url": "https://comic.pixiv.net/works/11990",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "原作：編乃肌，漫画：SORAJIMA"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "207399",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/07/15",
+     "badge": null
+    },
+    {
+     "cid": "207400",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2025/07/16",
+     "badge": null
+    },
+    {
+     "cid": "207401",
+     "label": "第3話 前編",
+     "subtitle": "",
+     "date": "2025/07/17",
+     "badge": null
+    },
+    {
+     "cid": "207402",
+     "label": "第3話 後編",
+     "subtitle": "",
+     "date": "2025/07/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "12022": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "俺、異世界でとろとろに愛されちゃってます アンソロジー ～執着えっち～",
+   "url": "https://comic.pixiv.net/works/12022",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "208377",
+     "label": "漫画：不治ノマンシン,原作：はかまる",
+     "subtitle": "この世界がBLゲームだと自覚している脇役の俺はゲームの主人公に翻弄されている【前編】",
+     "date": "2025/07/23",
+     "badge": null
+    },
+    {
+     "cid": "208378",
+     "label": "漫画：不治ノマンシン,原作：はかまる",
+     "subtitle": "この世界がBLゲームだと自覚している脇役の俺はゲームの主人公に翻弄されている【中編】",
+     "date": "2025/07/24",
+     "badge": null
+    },
+    {
+     "cid": "208533",
+     "label": "漫画：獏千真広,原作：七瀬おむ",
+     "subtitle": "転生したら執着幼馴染キャラが離してくれない【前編】",
+     "date": "2025/07/26",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "12051": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "奥様に捨てられた伯爵様～虐げられてきた奥様は、思い切りよく第二の人生に向かいます！～",
+   "url": "https://comic.pixiv.net/works/12051",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "list_date": "2026-12-25",
+   "authors": [
+    "漫画：セメント食べ太郎",
+    "原作：三輪有利佳"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "209910",
+     "label": "第0話",
+     "subtitle": "プロローグ",
+     "date": "2025/08/01",
+     "badge": null
+    },
+    {
+     "cid": "223155",
+     "label": "番外編１",
+     "subtitle": "ローガンの秘めたる恋",
+     "date": "2025/12/26",
+     "badge": null
+    },
+    {
+     "cid": "223913",
+     "label": "番外編２",
+     "subtitle": "なんにも考えていない",
+     "date": "2026/01/09",
+     "badge": null
+    },
+    {
+     "cid": "243200",
+     "label": "番外編３",
+     "subtitle": "ただの強がり",
+     "date": "2026/07/31",
+     "badge": null
+    },
+    {
+     "cid": "250808",
+     "label": "第12話",
+     "subtitle": "奥様、愛人と対時する（前編）",
+     "date": "2026/10/09",
+     "badge": null
+    },
+    {
+     "cid": "252210",
+     "label": "第12話",
+     "subtitle": "奥様、愛人と対時する（後編）",
+     "date": "2026/10/23",
+     "badge": null
+    },
+    {
+     "cid": "257910",
+     "label": "第13話",
+     "subtitle": "ローズの答弁開始（前編）",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "259144",
+     "label": "第13話",
+     "subtitle": "ローズの答弁開始（後編）",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "12106": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "思い上がりも程々に。地味令嬢アメリアの幸せな婚約",
+   "url": "https://comic.pixiv.net/works/12106",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：ヒビキ　原作：ごろごろみかん。"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "211209",
+     "label": "第1話 前編",
+     "subtitle": "",
+     "date": "2025/08/15",
+     "badge": null
+    },
+    {
+     "cid": "211214",
+     "label": "第1話 後編",
+     "subtitle": "",
+     "date": "2025/08/16",
+     "badge": null
+    },
+    {
+     "cid": "219997",
+     "label": "第5話 前編",
+     "subtitle": "",
+     "date": "2025/11/21",
+     "badge": null
+    },
+    {
+     "cid": "221170",
+     "label": "第5話 後編",
+     "subtitle": "",
+     "date": "2025/12/05",
+     "badge": null
+    },
+    {
+     "cid": "223157",
+     "label": "1巻発売記念　特別編",
+     "subtitle": "",
+     "date": "2025/12/26",
+     "badge": null
+    },
+    {
+     "cid": "229327",
+     "label": "第6話 前編",
+     "subtitle": "",
+     "date": "2026/03/06",
+     "badge": null
+    },
+    {
+     "cid": "230804",
+     "label": "第6話 中編",
+     "subtitle": "",
+     "date": "2026/03/20",
+     "badge": null
+    },
+    {
+     "cid": "231958",
+     "label": "第6話 後編",
+     "subtitle": "",
+     "date": "2026/04/03",
+     "badge": null
+    },
+    {
+     "cid": "233284",
+     "label": "第7話 前編",
+     "subtitle": "",
+     "date": "2026/04/17",
+     "badge": null
+    },
+    {
+     "cid": "234909",
+     "label": "第7話 後編",
+     "subtitle": "",
+     "date": "2026/05/08",
+     "badge": null
+    },
+    {
+     "cid": "243202",
+     "label": "2巻発売記念 特別編",
+     "subtitle": "",
+     "date": "2026/07/31",
+     "badge": null
+    },
+    {
+     "cid": "256052",
+     "label": "第12話 前編",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "257917",
+     "label": "第12話 後編",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "12110": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "身代わり花嫁ですが、なぜか婚約者からの求愛が止まりません！コミックアンソロジー",
+   "url": "https://comic.pixiv.net/works/12110",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "211211",
+     "label": "漫画：藤野まんち,原作：花菱ななみ",
+     "subtitle": "魔王様の運命のつがいは私でした！？ ～ナカまで愛に満たされて～【前編】",
+     "date": "2025/08/15",
+     "badge": null
+    },
+    {
+     "cid": "212478",
+     "label": "漫画：小原ゆり,原作：浅見",
+     "subtitle": "身代わり王女は望まれない花嫁 ～冷徹な皇帝は、醜い痣持ちの王女しか愛せない～【前編】",
+     "date": "2025/08/29",
+     "badge": null
+    },
+    {
+     "cid": "213741",
+     "label": "漫画：ポリー,原作：千賀つづら",
+     "subtitle": "信じていたイケメン騎士に国を奪われたお姫様は彼のえっちなお嫁さんにされちゃいました♥【前編】",
+     "date": "2025/09/12",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "12127": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "婚約破棄された悪辣オメガは義兄公爵に執着される",
+   "url": "https://comic.pixiv.net/works/12127",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：吉見キヨ",
+    "原作：滝沢晴",
+    "キャラクター原案：奈良千春"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "211787",
+     "label": "第1話①",
+     "subtitle": "",
+     "date": "2025/08/22",
+     "badge": null
+    },
+    {
+     "cid": "212477",
+     "label": "第1話②",
+     "subtitle": "",
+     "date": "2025/08/29",
+     "badge": null
+    },
+    {
+     "cid": "228562",
+     "label": "番外編①",
+     "subtitle": "婚活男子 ユリウス",
+     "date": "2026/02/27",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "12129": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "身代わり花嫁ですが、なぜか婚約者からの求愛が止まりません！コミックアンソロジー２",
+   "url": "https://comic.pixiv.net/works/12129",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "211790",
+     "label": "漫画：種田サエ,原作：栢野すばる",
+     "subtitle": "身代わり皇妃は、愛されなくてもそばにいる【前編】",
+     "date": "2025/08/22",
+     "badge": null
+    },
+    {
+     "cid": "211865",
+     "label": "漫画：らん千夜,原作：千賀つづら",
+     "subtitle": "食べられるはずだった私は吸血鬼伯爵に見初められてらぶとろえっちで溺愛されています【前編】",
+     "date": "2025/08/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "12185": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "末永くよろしくどうぞ魔王様！ ～さらわれ姫は魔王の最愛～",
+   "url": "https://comic.pixiv.net/works/12185",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "原作：餡子",
+    "漫画：よもも"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "213318",
+     "label": "第1話 前編",
+     "subtitle": "私をさらいにきたひと",
+     "date": "2025/09/05",
+     "badge": null
+    },
+    {
+     "cid": "213321",
+     "label": "第1話 後編",
+     "subtitle": "私をさらいにきたひと",
+     "date": "2025/09/06",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "12403": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "白豚王子をプロデュース！～もしかして私、チョロインですか？～",
+   "url": "https://comic.pixiv.net/works/12403",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：盧む　原作：ゆいレギナ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "217876",
+     "label": "第1話①",
+     "subtitle": "",
+     "date": "2025/10/31",
+     "badge": null
+    },
+    {
+     "cid": "217881",
+     "label": "第1話②",
+     "subtitle": "",
+     "date": "2025/11/01",
+     "badge": null
+    },
+    {
+     "cid": "217882",
+     "label": "第2話①",
+     "subtitle": "",
+     "date": "2025/11/02",
+     "badge": null
+    },
+    {
+     "cid": "223161",
+     "label": "第3話②",
+     "subtitle": "",
+     "date": "2026/01/02",
+     "badge": null
+    },
+    {
+     "cid": "224583",
+     "label": "第3話③",
+     "subtitle": "",
+     "date": "2026/01/16",
+     "badge": null
+    },
+    {
+     "cid": "227902",
+     "label": "第4話①",
+     "subtitle": "",
+     "date": "2026/02/20",
+     "badge": null
+    },
+    {
+     "cid": "229303",
+     "label": "第4話②",
+     "subtitle": "",
+     "date": "2026/03/06",
+     "badge": null
+    },
+    {
+     "cid": "230805",
+     "label": "第4話③",
+     "subtitle": "",
+     "date": "2026/03/20",
+     "badge": null
+    },
+    {
+     "cid": "234100",
+     "label": "第5話①",
+     "subtitle": "",
+     "date": "2026/04/24",
+     "badge": null
+    },
+    {
+     "cid": "242106",
+     "label": "番外編①",
+     "subtitle": "俺とエドワード殿下",
+     "date": "2026/07/17",
+     "badge": null
+    },
+    {
+     "cid": "242590",
+     "label": "番外編②",
+     "subtitle": "ショウの災難(？)",
+     "date": "2026/07/24",
+     "badge": null
+    },
+    {
+     "cid": "256062",
+     "label": "第7話①",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "12438": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "私の近衛騎士が女装をする（オネエな）理由",
+   "url": "https://comic.pixiv.net/works/12438",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：颯一郎，原作：日車メレ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "217873",
+     "label": "第1話前編",
+     "subtitle": "",
+     "date": "2025/10/31",
+     "badge": null
+    },
+    {
+     "cid": "217888",
+     "label": "第1話後編",
+     "subtitle": "",
+     "date": "2025/10/31",
+     "badge": null
+    },
+    {
+     "cid": "252207",
+     "label": "第12話前編",
+     "subtitle": "",
+     "date": "2026/10/23",
+     "badge": null
+    },
+    {
+     "cid": "256930",
+     "label": "第12話後編",
+     "subtitle": "",
+     "date": "2026/12/04",
+     "badge": null
+    },
+    {
+     "cid": "257923",
+     "label": "第13話前編",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "12601": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ヴァレリアン公爵夫人の穏やかな復讐",
+   "url": "https://comic.pixiv.net/works/12601",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：西宮瑠花，原作： 丹空舞"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "222006",
+     "label": "第1話①",
+     "subtitle": "",
+     "date": "2025/12/12",
+     "badge": null
+    },
+    {
+     "cid": "222007",
+     "label": "第1話②",
+     "subtitle": "",
+     "date": "2025/12/12",
+     "badge": null
+    },
+    {
+     "cid": "252204",
+     "label": "第8話①",
+     "subtitle": "",
+     "date": "2026/10/23",
+     "badge": null
+    },
+    {
+     "cid": "256933",
+     "label": "第8話②",
+     "subtitle": "",
+     "date": "2026/12/04",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "12626": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "異世界の執着攻めが俺をどろどろに愛し尽くす アンソロジー",
+   "url": "https://comic.pixiv.net/works/12626",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "223106",
+     "label": "漫画：松基羊,原作：深凪雪花",
+     "subtitle": "半魔なカレの執愛【前編】",
+     "date": "2025/12/23",
+     "badge": null
+    },
+    {
+     "cid": "223134",
+     "label": "漫画：獏千真広",
+     "subtitle": "夜明けの檻 ～異世界で双子に愛を注がれて～【前編】",
+     "date": "2025/12/25",
+     "badge": null
+    },
+    {
+     "cid": "223139",
+     "label": "漫画：獏千真広",
+     "subtitle": "夜明けの檻 ～異世界で双子に愛を注がれて～【中編】",
+     "date": "2025/12/26",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "12628": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "「白い結婚」の旦那様と紡ぐ、最後の一ヵ月",
+   "url": "https://comic.pixiv.net/works/12628",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：きちょむ",
+    "原作：甘夏みみ子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "223156",
+     "label": "第1話",
+     "subtitle": "真実の愛なんてないですよね",
+     "date": "2025/12/26",
+     "badge": null
+    },
+    {
+     "cid": "236609",
+     "label": "番外編①",
+     "subtitle": "騎士団の日常",
+     "date": "2026/05/22",
+     "badge": null
+    },
+    {
+     "cid": "239892",
+     "label": "番外編②",
+     "subtitle": "似たもの同士",
+     "date": "2026/06/26",
+     "badge": null
+    },
+    {
+     "cid": "252209",
+     "label": "第8話前編",
+     "subtitle": "閉じ込められて、ポットパイ",
+     "date": "2026/10/23",
+     "badge": null
+    },
+    {
+     "cid": "252827",
+     "label": "第8話後編",
+     "subtitle": "閉じ込められて、ポットパイ",
+     "date": "2026/10/30",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "12834": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "女王陛下（実は女装男子）の可愛い金糸雀（カナリア）",
+   "url": "https://comic.pixiv.net/works/12834",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：花まるこ",
+    "原作：クレイン"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "228561",
+     "label": "第1話前編",
+     "subtitle": "",
+     "date": "2026/02/27",
+     "badge": null
+    },
+    {
+     "cid": "229301",
+     "label": "第1話後編",
+     "subtitle": "",
+     "date": "2026/03/06",
+     "badge": null
+    },
+    {
+     "cid": "251664",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/10/16",
+     "badge": null
+    },
+    {
+     "cid": "257914",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "12840": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "元カウンセラー聖女は奇跡の代わりにパワーと心理でなんとかします！",
+   "url": "https://comic.pixiv.net/works/12840",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：さしみすめし 原作：のんべんだらり"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "229324",
+     "label": "第1話前編",
+     "subtitle": "",
+     "date": "2026/03/06",
+     "badge": null
+    },
+    {
+     "cid": "229329",
+     "label": "第1話後編",
+     "subtitle": "",
+     "date": "2026/03/07",
+     "badge": null
+    },
+    {
+     "cid": "239891",
+     "label": "特別編①",
+     "subtitle": "",
+     "date": "2026/06/26",
+     "badge": null
+    },
+    {
+     "cid": "251665",
+     "label": "第7話前編",
+     "subtitle": "",
+     "date": "2026/10/16",
+     "badge": null
+    },
+    {
+     "cid": "252828",
+     "label": "第7話後編",
+     "subtitle": "",
+     "date": "2026/10/30",
+     "badge": null
+    },
+    {
+     "cid": "257915",
+     "label": "第8話前編",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "12929": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "皇帝陛下の寵愛は契約外につき～偽寵妃後宮奮闘記～",
+   "url": "https://comic.pixiv.net/works/12929",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "原作：若松だんご",
+    "漫画：隅川とおる"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "230800",
+     "label": "第1話前編",
+     "subtitle": "",
+     "date": "2026/03/20",
+     "badge": null
+    },
+    {
+     "cid": "230811",
+     "label": "第1話後編",
+     "subtitle": "",
+     "date": "2026/03/21",
+     "badge": null
+    },
+    {
+     "cid": "230813",
+     "label": "第2話前編",
+     "subtitle": "",
+     "date": "2026/03/22",
+     "badge": null
+    },
+    {
+     "cid": "241500",
+     "label": "番外編①",
+     "subtitle": "",
+     "date": "2026/07/10",
+     "badge": null
+    },
+    {
+     "cid": "248535",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/09/18",
+     "badge": null
+    },
+    {
+     "cid": "251688",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/10/16",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "12967": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "わたくしの可愛い旦那さまへの愛が今宵も止まりませんっ 異世界令嬢攻めコミックアンソロジー",
+   "url": "https://comic.pixiv.net/works/12967",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "カバーイラスト：すめらぎ琥珀",
+    "漫画：眞山",
+    "かづき",
+    "四つ葉ねこ",
+    "ねじがなめた"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "230810",
+     "label": "漫画：四つ葉ねこ",
+     "subtitle": "闇一族の天才クラスメイトが突然女の子になった件～第三王子の俺が責任を取ることになりました～①",
+     "date": "2026/03/20",
+     "badge": null
+    },
+    {
+     "cid": "230812",
+     "label": "漫画：四つ葉ねこ",
+     "subtitle": "闇一族の天才クラスメイトが突然女の子になった件～第三王子の俺が責任を取ることになりました～②",
+     "date": "2026/03/21",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "12968": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ヤンデレご主人様の甘い支配に今宵も私は抗えない。コミックアンソロジー",
+   "url": "https://comic.pixiv.net/works/12968",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "230817",
+     "label": "漫画：井野之せち",
+     "subtitle": "愛と死は甘い檻の中で（前編）",
+     "date": "2026/03/23",
+     "badge": null
+    },
+    {
+     "cid": "230867",
+     "label": "漫画：お牛／原作：鈴木かなえ",
+     "subtitle": "胡蝶は蜘蛛に囚われる～ただの地味女なのに、美形な魔術師団長に囲われてしまいました～（前編）",
+     "date": "2026/03/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "12969": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "俺、異世界でとろとろに愛されちゃってます アンソロジー ～寵愛えっち～",
+   "url": "https://comic.pixiv.net/works/12969",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "230818",
+     "label": "漫画：ハヅキハチ,原作：朝陽天満",
+     "subtitle": "専属護衛は僕のもの【前編】",
+     "date": "2026/03/23",
+     "badge": null
+    },
+    {
+     "cid": "230820",
+     "label": "漫画：ハヅキハチ,原作：朝陽天満",
+     "subtitle": "専属護衛は僕のもの【中編】",
+     "date": "2026/03/24",
+     "badge": null
+    },
+    {
+     "cid": "230870",
+     "label": "漫画：ほじゃな",
+     "subtitle": "転生執事、坊ちゃんを立派な当主に育てます！【前編】",
+     "date": "2026/03/26",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "13020": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "旦那様、離縁はOKですがスローライフは継続希望です! 身代わり王女は毒使いの力で人生を謳歌する",
+   "url": "https://comic.pixiv.net/works/13020",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "list_date": "2026-12-25",
+   "authors": [
+    "漫画：香月あこ",
+    "原作：優月アカネ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "231967",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/04/03",
+     "badge": null
+    },
+    {
+     "cid": "243203",
+     "label": "番外編①",
+     "subtitle": "",
+     "date": "2026/07/31",
+     "badge": null
+    },
+    {
+     "cid": "249002",
+     "label": "第6話前編",
+     "subtitle": "",
+     "date": "2026/09/25",
+     "badge": null
+    },
+    {
+     "cid": "250813",
+     "label": "第6話後編",
+     "subtitle": "",
+     "date": "2026/10/09",
+     "badge": null
+    },
+    {
+     "cid": "252829",
+     "label": "第7話前編",
+     "subtitle": "",
+     "date": "2026/10/30",
+     "badge": null
+    },
+    {
+     "cid": "255148",
+     "label": "第7話後編",
+     "subtitle": "",
+     "date": "2026/11/20",
+     "badge": null
+    },
+    {
+     "cid": "259141",
+     "label": "第8話前編",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "13053": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "月の兎の溺愛婚 ～最強退魔師は「石ころの目」を恋い慕う～",
+   "url": "https://comic.pixiv.net/works/13053",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "原作：雨宮いろり　漫画：マエコウ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "232716",
+     "label": "第1話 前編",
+     "subtitle": "石ころの目",
+     "date": "2026/04/10",
+     "badge": null
+    },
+    {
+     "cid": "233278",
+     "label": "第1話 後編",
+     "subtitle": "石ころの目",
+     "date": "2026/04/17",
+     "badge": null
+    },
+    {
+     "cid": "242589",
+     "label": "第5話 前編",
+     "subtitle": "お前を許さない",
+     "date": "2026/07/24",
+     "badge": null
+    },
+    {
+     "cid": "244646",
+     "label": "第5話 後編",
+     "subtitle": "お前を許さない",
+     "date": "2026/08/14",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "13075": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "わたくしの可愛い旦那さまへの愛が今宵も止まりませんっ 異世界令嬢攻めコミックアンソロジー2",
+   "url": "https://comic.pixiv.net/works/13075",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "カバーイラスト：すめらぎ琥珀",
+    "漫画：化野そとば",
+    "いちい",
+    "おにぎり",
+    "墓野コドナ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "233298",
+     "label": "漫画：化野そとば",
+     "subtitle": "旦那様、その鉄面皮めちゃくちゃにしてさしあげます①",
+     "date": "2026/04/20",
+     "badge": null
+    },
+    {
+     "cid": "233303",
+     "label": "漫画：化野そとば",
+     "subtitle": "旦那様、その鉄面皮めちゃくちゃにしてさしあげます②",
+     "date": "2026/04/21",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "13076": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "えっちなおとぎ話アンソロジー キスより先の秘密ごと",
+   "url": "https://comic.pixiv.net/works/13076",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "カバーイラスト：佐倉リコ",
+    "漫画：ぽつねんじん",
+    "山冨",
+    "鹿島こたる",
+    "ヤマト蛍",
+    "東京遊星"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "233301",
+     "label": "東京遊星",
+     "subtitle": "砂漠の王の寵愛契約 【前編】",
+     "date": "2026/04/21",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "13304": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "一石二寵～後宮の不遇姫はおしりが光る皇帝に寵愛される～",
+   "url": "https://comic.pixiv.net/works/13304",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "list_date": "2026-12-25",
+   "authors": [
+    "原作：西根羽南",
+    "漫画：米谷たかね"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "238626",
+     "label": "第1話（前編）",
+     "subtitle": "",
+     "date": "2026/06/12",
+     "badge": null
+    },
+    {
+     "cid": "249000",
+     "label": "第6話（前編）",
+     "subtitle": "",
+     "date": "2026/09/25",
+     "badge": null
+    },
+    {
+     "cid": "249723",
+     "label": "第6話（後編）",
+     "subtitle": "",
+     "date": "2026/10/02",
+     "badge": null
+    },
+    {
+     "cid": "251668",
+     "label": "第7話（前編）",
+     "subtitle": "",
+     "date": "2026/10/16",
+     "badge": null
+    },
+    {
+     "cid": "256001",
+     "label": "第7話（後編）",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "257912",
+     "label": "第8話（前編）",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "259146",
+     "label": "第8話（後編）",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "13415": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "私ですか？しがない脇役なのでお気になさらず。アンソロジー ～悪役令嬢編～",
+   "url": "https://comic.pixiv.net/works/13415",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "241002",
+     "label": "陰の者ですので、あなたは眩しすぎます ①",
+     "subtitle": "",
+     "date": "2026/07/03",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "13546": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "配達屋セデルのお仕事記録～「収納」で想いと荷物を運びます～",
+   "url": "https://comic.pixiv.net/works/13546",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "list_date": "2026-12-25",
+   "authors": [
+    "漫画：やまだかれん",
+    "原作：港瀬つかさ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "244188",
+     "label": "第1話",
+     "subtitle": "娘から両親へのフルーツケーキ（前編）",
+     "date": "2026/08/07",
+     "badge": null
+    },
+    {
+     "cid": "244642",
+     "label": "第1話",
+     "subtitle": "娘から両親へのフルーツケーキ（後編）",
+     "date": "2026/08/14",
+     "badge": null
+    },
+    {
+     "cid": "245390",
+     "label": "第1話閑話",
+     "subtitle": "",
+     "date": "2026/08/21",
+     "badge": null
+    },
+    {
+     "cid": "246107",
+     "label": "第2話",
+     "subtitle": "両親からの故郷の味（前編）",
+     "date": "2026/08/28",
+     "badge": null
+    },
+    {
+     "cid": "246857",
+     "label": "第2話",
+     "subtitle": "両親からの故郷の味（後編）",
+     "date": "2026/09/04",
+     "badge": null
+    },
+    {
+     "cid": "248519",
+     "label": "第2話閑話",
+     "subtitle": "",
+     "date": "2026/09/18",
+     "badge": null
+    },
+    {
+     "cid": "249724",
+     "label": "第3話",
+     "subtitle": "プロポーズの月光花（前編）",
+     "date": "2026/10/02",
+     "badge": null
+    },
+    {
+     "cid": "251661",
+     "label": "第3話",
+     "subtitle": "プロポーズの月光花（後編）",
+     "date": "2026/10/16",
+     "badge": null
+    },
+    {
+     "cid": "252826",
+     "label": "第3話閑話",
+     "subtitle": "",
+     "date": "2026/10/30",
+     "badge": null
+    },
+    {
+     "cid": "256002",
+     "label": "第4話",
+     "subtitle": "引っ越しの補助、承ります（前編）",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "257913",
+     "label": "第4話",
+     "subtitle": "引っ越しの補助、承ります（後編）",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "259140",
+     "label": "第4話閑話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "13600": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "異世界の執着攻めが俺をとろとろに愛し尽くす アンソロジー",
+   "url": "https://comic.pixiv.net/works/13600",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "245616",
+     "label": "漫画：みぞおちユキ,原作：しぐれ",
+     "subtitle": "お前の瞳を見せてくれ！ ～目隠し侯爵令息の秘密～【前編】",
+     "date": "2026/08/24",
+     "badge": null
+    },
+    {
+     "cid": "245617",
+     "label": "漫画：みぞおちユキ,原作：しぐれ",
+     "subtitle": "お前の瞳を見せてくれ！ ～目隠し侯爵令息の秘密～【中編】",
+     "date": "2026/08/25",
+     "badge": null
+    },
+    {
+     "cid": "245619",
+     "label": "漫画：つきづきよし",
+     "subtitle": "窓佇むは君がため【前編】",
+     "date": "2026/08/27",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "13670": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ド天然令嬢の穏やかな日常",
+   "url": "https://comic.pixiv.net/works/13670",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "list_date": "2026-12-25",
+   "authors": [
+    "漫画：あびー　原作：文月コタ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "246863",
+     "label": "第1話 ①",
+     "subtitle": "ド天然令嬢はふさわしくない",
+     "date": "2026/09/04",
+     "badge": null
+    },
+    {
+     "cid": "246869",
+     "label": "第1話 ②",
+     "subtitle": "ド天然令嬢はふさわしくない",
+     "date": "2026/09/04",
+     "badge": null
+    },
+    {
+     "cid": "247691",
+     "label": "第1話 ③",
+     "subtitle": "ド天然令嬢はふさわしくない",
+     "date": "2026/09/11",
+     "badge": null
+    },
+    {
+     "cid": "257918",
+     "label": "第5話 ①",
+     "subtitle": "ド天然令嬢は思いやりを示す",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "259143",
+     "label": "第5話 ②",
+     "subtitle": "ド天然令嬢は思いやりを示す",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "13671": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ヤンデレご主人様の甘い支配に今宵も私は抗えない。コミックアンソロジー2",
+   "url": "https://comic.pixiv.net/works/13671",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "246886",
+     "label": "漫画：雨世雨子",
+     "subtitle": "オオカミちゃんは月夜のHで罠に堕ちる（前編）",
+     "date": "2026/09/04",
+     "badge": null
+    },
+    {
+     "cid": "248536",
+     "label": "漫画：井野之せち",
+     "subtitle": "飲み友達の正体がラスボス魔王（予定）でした（前編）",
+     "date": "2026/09/18",
+     "badge": null
+    },
+    {
+     "cid": "249727",
+     "label": "漫画：清成",
+     "subtitle": "無口なセディオと祝福の花～優しい彼に隠されていたのは狂気的な独占欲でした～（前編）",
+     "date": "2026/10/02",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "13878": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "裏の裏の裏を読む伯爵令息と、裏のない公爵令息",
+   "url": "https://comic.pixiv.net/works/13878",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "漫画：白井うに",
+    "原作：卯藤ローレン"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "252203",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/10/23",
+     "badge": null
+    },
+    {
+     "cid": "256021",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "256033",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  },
+  "14105": {
+   "first_seen_at": "2026-12-25T19:15:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "娘がめちゃくちゃすごい魔法使いみたいです！～再会した夫と築く幸せな家庭～",
+   "url": "https://comic.pixiv.net/works/14105",
+   "last_listed_at": "2026-12-25T19:15:18+09:00",
+   "authors": [
+    "原作：野本ひかる",
+    "漫画：百迦にごう"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [
+    {
+     "cid": "257921",
+     "label": "第1話（前編）",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    },
+    {
+     "cid": "257922",
+     "label": "第1話（後編）",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T19:15:18+09:00"
+  }
+ },
+ "last_run": {
+  "at": "2026-12-25T19:15:18+09:00",
+  "mode": "light",
+  "listed": 56,
+  "checked": 56,
+  "failed": 0,
+  "left": 0
+ }
+}
