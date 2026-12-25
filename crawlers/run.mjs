@@ -48,7 +48,7 @@ let checked = 0, failed = 0;
 try {
   const serials = await mod.listSerials(b, state.titles);
   const oneshots = mod.listOneshots ? await mod.listOneshots(b) : new Map();
-  if (serials.size < 10) throw new Error(`連載一覧が ${serials.size} 件しか読めませんでした。画面の作りが変わった可能性があります`);
+  if (serials.size < (site.minList ?? 10)) throw new Error(`連載一覧が ${serials.size} 件しか読めませんでした。画面の作りが変わった可能性があります`);
   console.log(`連載 ${serials.size}件・読切 ${oneshots.size}件を一覧で見つけました`);
 
   const todo = [];

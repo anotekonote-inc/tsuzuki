@@ -47,5 +47,5 @@ export function makeNico(label, site) {
     return { title: '', authors, total, schedule: '', next_update: null, chapters: chapters.map(({ n, ...c }) => c), volumes: [] };
   }
 
-  return { site: { ...site, browser: false }, idFromUrl, listSerials, readTitle };
+  return { site: { ...site, browser: false, minList: 1 }, idFromUrl, listSerials, readTitle };
 }
