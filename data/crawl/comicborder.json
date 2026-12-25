@@ -15,7 +15,7 @@
    "kind": "連載",
    "title": "侵略のプリマステラ！",
    "url": "https://comicborder.com/rss/series/12207421983750427652",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/12207421983750427652",
    "authors": [
     "藤崎ろと"
@@ -62,7 +62,7 @@
    "kind": "連載",
    "title": "グレニマルの処刑人",
    "url": "https://comicborder.com/episode/12207421984669763509",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/4856001361157628020",
    "list_date": "Fri, 25 Dec 2026 02:30:00 +0000",
    "authors": [
@@ -111,7 +111,7 @@
    "kind": "連載",
    "title": "最底辺の少女は龍神の最愛花嫁",
    "url": "https://comicborder.com/episode/12207421984701765827",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/12207421984285209265",
    "authors": [
     "から",
@@ -145,7 +145,7 @@
    "kind": "連載",
    "title": "慶次",
    "url": "https://comicborder.com/episode/12207421984285213350",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/12207421983939420379",
    "authors": [
     "あまね周",
@@ -192,7 +192,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/12207421983939420379-840f1243c7eeb6b3848c7fec69478816?1786498218",
+   "colors": [
+    "#7BD2FE",
+    "#BCF4FC"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/12207421983939420379-840f1243c7eeb6b3848c7fec69478816"
   },
   "2551460909751203802": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -200,7 +206,7 @@
    "kind": "連載",
    "title": "アリア・カートレット",
    "url": "https://comicborder.com/rss/series/2551460909751203802",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/2551460909751203802",
    "authors": [
     "洋介犬"
@@ -309,7 +315,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/2551460909751203802-213bebb706fad69cff40a195e3c876c2?1795143225",
+   "colors": [
+    "#621D62",
+    "#FF8384"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/2551460909751203802-213bebb706fad69cff40a195e3c876c2"
   },
   "12207421984051462852": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -317,7 +329,7 @@
    "kind": "連載",
    "title": "皮肉屋魔神と死にたがりの少女　1　シン・悪魔の辞典 (ボーダーコミックス)",
    "url": "https://comicborder.com/episode/2551460909751211416",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/12207421984051462852",
    "authors": [
     "橋本孤蔵",
@@ -854,7 +866,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/12207421984051462852-62827e22d74134efd5882845498c1ba4?1785914414",
+   "colors": [
+    "#EDDD7C",
+    "#E4CBAA"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/12207421984051462852-62827e22d74134efd5882845498c1ba4"
   },
   "12207421983437805229": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -862,7 +880,7 @@
    "kind": "連載",
    "title": "串部六郎太",
    "url": "https://comicborder.com/episode/12207421984051465488",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/12207421983437805229",
    "authors": [
     "神影龍之介",
@@ -909,7 +927,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/12207421983437805229-641b495a34db231b38b26a6c8dde19ac?1784012177",
+   "colors": [
+    "#FFCE5D",
+    "#C5433A"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/12207421983437805229-641b495a34db231b38b26a6c8dde19ac"
   },
   "2550912964458140785": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -917,7 +941,7 @@
    "kind": "連載",
    "title": "メイヴ",
    "url": "https://comicborder.com/episode/12207421983437812169",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/2550912964458140785",
    "authors": [
     "端坂梨海"
@@ -984,7 +1008,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/2550912964458140785-e632504467d1ac241fb5f59c30f436e3?1777602555",
+   "colors": [
+    "#649C5B",
+    "#8B8E32"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/2550912964458140785-e632504467d1ac241fb5f59c30f436e3"
   },
   "3270375685374334717": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -992,7 +1022,7 @@
    "kind": "連載",
    "title": "バイクが趣味の地味子の日常　2 (ボーダーコミックス)",
    "url": "https://comicborder.com/episode/2550912964458142344",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/3270375685374334717",
    "authors": [
     "杉作",
@@ -1102,7 +1132,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/3270375685374334717-4a1bb9b3f7f5d6d0ccadbbe8a59f31f2?1784090657",
+   "colors": [
+    "#E3BC9A",
+    "#B96A9D"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/3270375685374334717-4a1bb9b3f7f5d6d0ccadbbe8a59f31f2"
   },
   "316190247000686936": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -1110,7 +1146,7 @@
    "kind": "連載",
    "title": "ボクとおば～のフシギな話　3 (ボーダーコミックス)",
    "url": "https://comicborder.com/rss/series/316190247000686936",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/316190247000686936",
    "authors": [
     "ベニー松山",
@@ -1199,7 +1235,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/316190247000686936-57fc76984d54f111cf055492fe2fcc39?1758095304",
+   "colors": [
+    "#0B1B2B",
+    "#D3D3D3"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/316190247000686936-57fc76984d54f111cf055492fe2fcc39"
   },
   "2550912965726546064": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -1207,7 +1249,7 @@
    "kind": "連載",
    "title": "魔境斬刻録　隣り合わせの灰と青春　4 (ボーダーコミックス)",
    "url": "https://comicborder.com/rss/series/2550912965726546064",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/2550912965726546064",
    "authors": [
     "山口譲司",
@@ -1289,7 +1331,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/2550912965726546064-3ad7290df13b3a51393e24695d251397?1773714431",
+   "colors": [
+    "#625434",
+    "#FE0101"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/2550912965726546064-3ad7290df13b3a51393e24695d251397"
   },
   "3269754496603909542": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -1297,7 +1345,7 @@
    "kind": "連載",
    "title": "私、見ての通りの不動産屋なんですが・・・　1 (SPコミックス　ボーダーコミックス)",
    "url": "https://comicborder.com/rss/series/3269754496603909542",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/3269754496603909542",
    "authors": [
     "森秀樹"
@@ -2218,7 +2266,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/3269754496603909542-0cb39e975990e75d69f40385028affab?1654165818",
+   "colors": [
+    "#C47B4D",
+    "#FFE300"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/3269754496603909542-0cb39e975990e75d69f40385028affab"
   },
   "2550689798547483562": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -2226,7 +2280,7 @@
    "kind": "連載",
    "title": "ビジャの女王　11（完） (SPコミックス)",
    "url": "https://comicborder.com/rss/series/2550689798547483562",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/2550689798547483562",
    "authors": [
     "かどたひろし",
@@ -3344,7 +3398,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/2550689798547483562-4caf8338301db4f9ef8e3b8d1c736b71?1715223005",
+   "colors": [
+    "#ACAB93",
+    "#741D15"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/2550689798547483562-4caf8338301db4f9ef8e3b8d1c736b71"
   },
   "2551460909600158399": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -3352,7 +3412,7 @@
    "kind": "連載",
    "title": "そば屋　幻庵　19 (SPコミックス)",
    "url": "https://comicborder.com/rss/series/2551460909600158399",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/2551460909600158399",
    "authors": [
     "オズノらいおん",
@@ -3581,7 +3641,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/2551460909600158399-55c36ccbc490a7dd3df2cf1709ab484d?1778755145",
+   "colors": [
+    "#D5D4E2",
+    "#EABCA3"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/2551460909600158399-55c36ccbc490a7dd3df2cf1709ab484d"
   },
   "12207421983850878382": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -3589,7 +3655,7 @@
    "kind": "連載",
    "title": "寿司銀捕物帖 （1） (SPコミックス)",
    "url": "https://comicborder.com/episode/2551460909600168795",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/12207421983850878382",
    "authors": [
     "碧也ぴんく"
@@ -3642,7 +3708,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/12207421983850878382-24906f84e561da8d1898d6ae6cc8b02a?1782285490",
+   "colors": [
+    "#FFFFFF",
+    "#757373"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/12207421983850878382-24906f84e561da8d1898d6ae6cc8b02a"
   },
   "3269754496402020044": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -3650,7 +3722,7 @@
    "kind": "連載",
    "title": "おこま",
    "url": "https://comicborder.com/episode/12207421983850881693",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/3269754496402020044",
    "authors": [
     "重野なおき"
@@ -4116,7 +4188,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/3269754496402020044-8b44b3bd78adee2a752d51bb7a06cc91?1781001839",
+   "colors": [
+    "#530245",
+    "#E3D3B3"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/3269754496402020044-8b44b3bd78adee2a752d51bb7a06cc91"
   },
   "12207421983618496264": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -4124,7 +4202,7 @@
    "kind": "連載",
    "title": "殺っちゃえ！！ 宇喜多さん　2 (SPコミックス)",
    "url": "https://comicborder.com/episode/3269754496402020253",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/12207421983618496264",
    "authors": [
     "夏目りく"
@@ -4177,7 +4255,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/12207421983618496264-e207917bdaed7ee2260bb1b6b7d4171c?1792488615",
+   "colors": [
+    "#FEE101",
+    "#CB727B"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/12207421983618496264-e207917bdaed7ee2260bb1b6b7d4171c"
   },
   "3269632237287058666": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -4185,7 +4269,7 @@
    "kind": "連載",
    "title": "債務魔法少女クレカリボカ",
    "url": "https://comicborder.com/episode/12207421983618498508",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/3269632237287058666",
    "authors": [
     "艶々"
@@ -4252,7 +4336,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/3269632237287058666-67682a32867c65a664776b2ec001f17d?1762399496",
+   "colors": [
+    "#C29C00",
+    "#FFF301"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/3269632237287058666-67682a32867c65a664776b2ec001f17d"
   },
   "2551460909739705894": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -4260,7 +4350,7 @@
    "kind": "連載",
    "title": "はる",
    "url": "https://comicborder.com/episode/3269632237287061913",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/2551460909739705894",
    "authors": [
     "青木雄二プロダクション　コヤマサトシ　秋月戸市"
@@ -4376,7 +4466,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/2551460909739705894-cec8f6a85773b16e855341e5af403c94?1764132184",
+   "colors": [
+    "#749355",
+    "#FE2C24"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/2551460909739705894-cec8f6a85773b16e855341e5af403c94"
   },
   "2551460909575802779": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -4384,7 +4480,7 @@
    "kind": "連載",
    "title": "和板信助",
    "url": "https://comicborder.com/episode/2551460909739716467",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/2551460909575802779",
    "authors": [
     "金城薫",
@@ -4445,7 +4541,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/2551460909575802779-1a6606f314fb24fb3a7e8c18f4070902?1757655760",
+   "colors": [
+    "#FC733C",
+    "#FCA32C"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/2551460909575802779-1a6606f314fb24fb3a7e8c18f4070902"
   },
   "14079602755245770253": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -4453,7 +4555,7 @@
    "kind": "連載",
    "title": "渋谷泰志（しぶや・やすゆき）",
    "url": "https://comicborder.com/episode/2551460909575807962",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/14079602755245770253",
    "authors": [
     "SUEY"
@@ -4478,7 +4580,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/14079602755245770253-1cf355c719cb612faa196eaace93bca7?1695624631",
+   "colors": [
+    "#FEFFFF",
+    "#7CD2FE"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/14079602755245770253-1cf355c719cb612faa196eaace93bca7"
   },
   "2550912964570939947": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -4486,7 +4594,7 @@
    "kind": "連載",
    "title": "アレテー",
    "url": "https://comicborder.com/episode/14079602755245782910",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/2550912964570939947",
    "authors": [
     "日高建男",
@@ -4778,7 +4886,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/2550912964570939947-02d66bf5c857629a278447592560a331?1725418455",
+   "colors": [
+    "#CB8C5C",
+    "#4388F2"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/2550912964570939947-02d66bf5c857629a278447592560a331"
   },
   "3269754496726486512": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -4786,7 +4900,7 @@
    "kind": "連載",
    "title": "前巷説百物語　一 (乱コミックス)",
    "url": "https://comicborder.com/rss/series/3269754496726486512",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/3269754496726486512",
    "authors": [
     "ナカシマ723",
@@ -4868,7 +4982,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/3269754496726486512-372fd32178955ba11870a37ac28307d2?1654520744",
+   "colors": [
+    "#FEFEFE",
+    "#C2927B"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/3269754496726486512-372fd32178955ba11870a37ac28307d2"
   },
   "2550912965023994626": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -4876,7 +4996,7 @@
    "kind": "連載",
    "title": "勇者のクズ　9 (ボーダーコミックス)",
    "url": "https://comicborder.com/rss/series/2550912965023994626",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/2550912965023994626",
    "authors": [
     "室井まさね　協力：金澤友哉(アニマン)"
@@ -4915,7 +5035,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/2550912965023994626-5f5354b4db4035aa0acb08dae44da579?1734331078",
+   "colors": [
+    "#EBD5AC",
+    "#A4945E"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/2550912965023994626-5f5354b4db4035aa0acb08dae44da579"
   },
   "2551460909471168114": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -4923,7 +5049,7 @@
    "kind": "連載",
    "title": "ユキナ",
    "url": "https://comicborder.com/episode/2550912965024001939",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/2551460909471168114",
    "authors": [
     "柴田真秋"
@@ -4983,7 +5109,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/2551460909471168114-739e0485b65ec7371e13d3d53ffb5e7d?1756454971",
+   "colors": [
+    "#938473",
+    "#534A42"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/2551460909471168114-739e0485b65ec7371e13d3d53ffb5e7d"
   },
   "10044607041220118374": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -4991,7 +5123,7 @@
    "kind": "連載",
    "title": "古怪蒐むる人 ～さかさま～ (SPコミックス)",
    "url": "https://comicborder.com/episode/2551460909471170451",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/10044607041220118374",
    "authors": [
     "山口譲司"
@@ -5268,7 +5400,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/10044607041220118374-cf97343cc1e00f87a9b4b91bac9667a3?1749465867",
+   "colors": [
+    "#FEFEFE",
+    "#930102"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/10044607041220118374-cf97343cc1e00f87a9b4b91bac9667a3"
   },
   "14079602755169791310": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -5276,7 +5414,7 @@
    "kind": "連載",
    "title": "江戸の不倫は死の香り　5 (SPコミックス)",
    "url": "https://comicborder.com/rss/series/14079602755169791310",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/14079602755169791310",
    "authors": [
     "髙田慎一郎"
@@ -5322,7 +5460,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/14079602755169791310-1f3ad04a203705bf5273ca0864a37823?1693788259",
+   "colors": [
+    "#4B2C33",
+    "#5B86CC"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/14079602755169791310-1f3ad04a203705bf5273ca0864a37823"
   },
   "10834108156639230065": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -5330,7 +5474,7 @@
    "kind": "連載",
    "title": "ゾーイ",
    "url": "https://comicborder.com/episode/14079602755169791873",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/10834108156639230065",
    "authors": [
     "久正人"
@@ -5523,7 +5667,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/10834108156639230065-8120bfe29eab1c12387a9cf4ad267378?1610795199",
+   "colors": [
+    "#E5E3E3",
+    "#742E48"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/10834108156639230065-8120bfe29eab1c12387a9cf4ad267378"
   },
   "2550912965060323740": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -5531,7 +5681,7 @@
    "kind": "連載",
    "title": "カムヤライド (1)",
    "url": "https://comicborder.com/rss/series/2550912965060323740",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/2550912965060323740",
    "authors": [
     "日高建男",
@@ -5564,7 +5714,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/2550912965060323740-5238c274d38c3c0a04ae2ab2ddb78907?1735094882",
+   "colors": [
+    "#231815",
+    "#E4C57C"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/2550912965060323740-5238c274d38c3c0a04ae2ab2ddb78907"
   },
   "2550912965689489663": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -5572,7 +5728,7 @@
    "kind": "連載",
    "title": "又市",
    "url": "https://comicborder.com/rss/series/2550912965689489663",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/2550912965689489663",
    "authors": [
     "芳家圭三"
@@ -5688,7 +5844,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/2550912965689489663-bdf3cea6e2a6b1583bff1850ffea0960?1747027824",
+   "colors": [
+    "#F9AE24",
+    "#FCDC4D"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/2550912965689489663-bdf3cea6e2a6b1583bff1850ffea0960"
   },
   "14079602755146832854": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -5696,7 +5858,7 @@
    "kind": "連載",
    "title": "江戸ヤバ寺 裏日鑑 (SPコミックス)",
    "url": "https://comicborder.com/episode/2550912965689493227",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/14079602755146832854",
    "authors": [
     "吉尾きくよし",
@@ -5806,7 +5968,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/14079602755146832854-eba528527c408aff6ff2f9a31a6314e3?1693463282",
+   "colors": [
+    "#CCA1C9",
+    "#FDFEFD"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/14079602755146832854-eba528527c408aff6ff2f9a31a6314e3"
   },
   "2550689798719697212": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -5814,7 +5982,7 @@
    "kind": "連載",
    "title": "一ノ瀬舞子",
    "url": "https://comicborder.com/episode/2550912965369153408",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/2550689798719697212",
    "authors": [
     "鈴木あつむ"
@@ -5993,7 +6161,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/2550689798719697212-fede19028d330f570fec709ed9ca1465?1722843462",
+   "colors": [
+    "#B3933B",
+    "#B4C48C"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/2550689798719697212-fede19028d330f570fec709ed9ca1465"
   },
   "4856001361184015858": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -6001,7 +6175,7 @@
    "kind": "連載",
    "title": "口八丁堀　2 (SPコミックス)",
    "url": "https://comicborder.com/episode/2550689798719733224",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/4856001361184015858",
    "authors": [
     "伊賀智輝"
@@ -6047,7 +6221,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/4856001361184015858-69ee0ad97dff13933e66bd2814a4dca5?1724379997",
+   "colors": [
+    "#AC1B22",
+    "#FE1D25"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/4856001361184015858-69ee0ad97dff13933e66bd2814a4dca5"
   },
   "2550912965060319551": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -6055,7 +6235,7 @@
    "kind": "連載",
    "title": "BULLET BALLET BAD GIRLS 【電子特装版】 （3） (ボーダーコミックス)",
    "url": "https://comicborder.com/rss/series/2550912965060319551",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/2550912965060319551",
    "authors": [
     "日高建男",
@@ -6088,7 +6268,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/2550912965060319551-c1bdb151093cb6287e21f2fb4295bf76?1735094956",
+   "colors": [
+    "#FCC48C",
+    "#FB933E"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/2550912965060319551-c1bdb151093cb6287e21f2fb4295bf76"
   },
   "14079602755368457701": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -6096,7 +6282,7 @@
    "kind": "連載",
    "title": "治平",
    "url": "https://comicborder.com/rss/series/14079602755368457701",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/14079602755368457701",
    "authors": [
     "吉尾きくよし",
@@ -6136,7 +6322,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/14079602755368457701-4ed127a5efedbac4fad5089125feb61c?1698202056",
+   "colors": [
+    "#FFF2A2",
+    "#DC5D3C"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/14079602755368457701-4ed127a5efedbac4fad5089125feb61c"
   },
   "2550689798846127691": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -6144,7 +6336,7 @@
    "kind": "連載",
    "title": "半端なエリートの外山と申します。　2 (ボーダーコミックス)",
    "url": "https://comicborder.com/rss/series/2550689798846127691",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/2550689798846127691",
    "authors": [
     "はしもとみつお",
@@ -6240,7 +6432,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/2550689798846127691-e2a6cf9fcf67611b06d48d8dd85cc67f?1721108607",
+   "colors": [
+    "#BBBDBB",
+    "#EC4956"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/2550689798846127691-e2a6cf9fcf67611b06d48d8dd85cc67f"
   },
   "3270375685434599418": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -6248,7 +6446,7 @@
    "kind": "連載",
    "title": "会沢竜馬",
    "url": "https://comicborder.com/episode/2550689798846132498",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/3270375685434599418",
    "authors": [
     "あまいろ"
@@ -6350,7 +6548,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/3270375685434599418-7dea2a1086d0e4ba2680ea6069c390d4?1660714389",
+   "colors": [
+    "#FFFFFF",
+    "#F5B2DE"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/3270375685434599418-7dea2a1086d0e4ba2680ea6069c390d4"
   },
   "4856001361074855515": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -6358,7 +6562,7 @@
    "kind": "連載",
    "title": "花",
    "url": "https://comicborder.com/episode/3270375685434605726",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/4856001361074855515",
    "authors": [
     "かどたひろし",
@@ -6391,7 +6595,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/4856001361074855515-2bac84f2dcd5b9e19e5eea17fe503547?1680768857",
+   "colors": [
+    "#EAC4A4",
+    "#6BABD6"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/4856001361074855515-2bac84f2dcd5b9e19e5eea17fe503547"
   },
   "10834108156640931672": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -6399,7 +6609,7 @@
    "kind": "連載",
    "title": "玄馬（げんば）",
    "url": "https://comicborder.com/episode/4856001361074857546",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/10834108156640931672",
    "authors": [
     "KENT"
@@ -6438,7 +6648,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/10834108156640931672-30accbed32a95e6276e69ed5ee730c90?1652416596",
+   "colors": [
+    "#EAECED",
+    "#545A5C"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/10834108156640931672-30accbed32a95e6276e69ed5ee730c90"
   },
   "3269754496840340282": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -6446,7 +6662,7 @@
    "kind": "連載",
    "title": "カラーレス　7（完） (ボーダーコミックス)",
    "url": "https://comicborder.com/rss/series/3269754496840340282",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/3269754496840340282",
    "authors": [
     "猫オルガン"
@@ -6674,7 +6890,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/3269754496840340282-a1fd5510f1790d6ec04f1a89c77b6975?1674192481",
+   "colors": [
+    "#010101",
+    "#FFFF92"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/3269754496840340282-a1fd5510f1790d6ec04f1a89c77b6975"
   },
   "316112896948735460": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -6682,7 +6904,7 @@
    "kind": "連載",
    "title": "シュネ・ブラドベリィ",
    "url": "https://comicborder.com/episode/3269754496840343447",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/316112896948735460",
    "authors": [
     "松本次郎",
@@ -6750,7 +6972,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/316112896948735460-66a08b44e0d0c52faa3268a3f128b946?1667964456",
+   "colors": [
+    "#FEFFFE",
+    "#BB9E82"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/316112896948735460-66a08b44e0d0c52faa3268a3f128b946"
   },
   "10834108156639230069": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -6758,7 +6986,7 @@
    "kind": "連載",
    "title": "伊牟田",
    "url": "https://comicborder.com/episode/316112896948752478",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/10834108156639230069",
    "authors": [
     "五十嵐晃",
@@ -6840,7 +7068,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/10834108156639230069-43d52cea0657ea8ba07d040ceb260985?1652785909",
+   "colors": [
+    "#FEFEFE",
+    "#FEA3A3"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/10834108156639230069-43d52cea0657ea8ba07d040ceb260985"
   },
   "3269754496325184358": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -6848,7 +7082,7 @@
    "kind": "連載",
    "title": "山怪 壱 阿仁マタギの山 (ボーダーコミックス)",
    "url": "https://comicborder.com/rss/series/3269754496325184358",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/3269754496325184358",
    "authors": [
     "青木雄二プロダクション"
@@ -6887,7 +7121,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/3269754496325184358-9e17f32a7162647ea143f4fd474d90f0?1653621784",
+   "colors": [
+    "#FD5353",
+    "#D2D2D2"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/3269754496325184358-9e17f32a7162647ea143f4fd474d90f0"
   },
   "13933686331796721179": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -6895,7 +7135,7 @@
    "kind": "連載",
    "title": "桑田澄男",
    "url": "https://comicborder.com/episode/3269754496325192116",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/13933686331796721179",
    "authors": [
     "柴田真秋"
@@ -6955,7 +7195,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/13933686331796721179-a68e3079f0769bdf65114d592001f4a0?1654158044",
+   "colors": [
+    "#FFFFFF",
+    "#848484"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/13933686331796721179-a68e3079f0769bdf65114d592001f4a0"
   },
   "10834108156660893573": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -6963,7 +7209,7 @@
    "kind": "連載",
    "title": "野盗",
    "url": "https://comicborder.com/episode/13933686331805182721",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/10834108156660893573",
    "authors": [
     "五辻みどろ"
@@ -7051,7 +7297,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/10834108156660893573-e09a6608790031be17146b2372d103bd?1640000188",
+   "colors": [
+    "#A48D75",
+    "#D61C1B"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/10834108156660893573-e09a6608790031be17146b2372d103bd"
   },
   "10834108156743816614": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -7059,7 +7311,7 @@
    "kind": "連載",
    "title": "綴れのレグホーン (3) (ボーダーコミックス)",
    "url": "https://comicborder.com/rss/series/10834108156743816614",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/10834108156743816614",
    "authors": [
     "稲田晃司"
@@ -7126,7 +7378,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/10834108156743816614-3592449336712f4e4c83cf16f72c1066?1650361266",
+   "colors": [
+    "#D47422",
+    "#FD6C6B"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/10834108156743816614-3592449336712f4e4c83cf16f72c1066"
   },
   "10834108156662359769": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -7134,7 +7392,7 @@
    "kind": "連載",
    "title": "トマシュ卿",
    "url": "https://comicborder.com/episode/10834108156763131608",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/10834108156662359769",
    "authors": [
     "杉山惇氏"
@@ -7201,7 +7459,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/10834108156662359769-ed83d1262cb3d32fddbf930739bf691d?1639140194",
+   "colors": [
+    "#AA3335",
+    "#86E46F"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/10834108156662359769-ed83d1262cb3d32fddbf930739bf691d"
   },
   "10834108156662359767": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -7209,7 +7473,7 @@
    "kind": "連載",
    "title": "メイヤー・オブ・ヘルランド 2 (ボーダーコミックス)",
    "url": "https://comicborder.com/rss/series/10834108156662359767",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/10834108156662359767",
    "authors": [
     "新井英樹"
@@ -7255,7 +7519,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/10834108156662359767-097014d9ec6e3e7ca4b1e35292ad556b?1640000548",
+   "colors": [
+    "#FC7D83",
+    "#651B1B"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/10834108156662359767-097014d9ec6e3e7ca4b1e35292ad556b"
   },
   "10834108156743822620": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -7263,7 +7533,7 @@
    "kind": "連載",
    "title": "石破裕太 （いしばゆうた）",
    "url": "https://comicborder.com/episode/10834108156662360464",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/10834108156743822620",
    "authors": [
     "艶々"
@@ -7302,7 +7572,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/10834108156743822620-fa9abefc855c9f44cb2d25e68212ded8?1631159275",
+   "colors": [
+    "#7CB5E3",
+    "#F3D4BB"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/10834108156743822620-fa9abefc855c9f44cb2d25e68212ded8"
   },
   "10834108156639230067": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -7310,7 +7586,7 @@
    "kind": "連載",
    "title": "あゆむ",
    "url": "https://comicborder.com/episode/10834108156751958682",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/10834108156639230067",
    "authors": [
     "許辰"
@@ -7377,7 +7653,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:07:24+09:00"
+   "checked_at": "2026-12-25T14:07:24+09:00",
+   "thumb": "https://cdn-img.comicborder.com/public/series-thumbnail/10834108156639230067-ad62bfc87df13fcddaa7194bf0831203?1610795199",
+   "colors": [
+    "#CB241C",
+    "#6C1414"
+   ],
+   "colors_from": "https://cdn-img.comicborder.com/public/series-thumbnail/10834108156639230067-ad62bfc87df13fcddaa7194bf0831203"
   },
   "4856001361361818913": {
    "first_seen_at": "2026-12-25T14:07:24+09:00",
@@ -7385,7 +7667,7 @@
    "kind": "連載",
    "title": "無料試し読みスタート！",
    "url": "https://comicborder.com/episode/4856001361361832453",
-   "last_listed_at": "2026-12-25T15:38:41+09:00",
+   "last_listed_at": "2026-12-25T23:50:41+09:00",
    "rss": "https://comicborder.com/rss/series/4856001361361818913",
    "authors": [
     "盛田賢司 　 河端ジュン一・西岡拓哉",
@@ -7408,11 +7690,16 @@
   }
  },
  "last_run": {
-  "at": "2026-12-25T15:38:41+09:00",
+  "at": "2026-12-25T23:50:41+09:00",
   "mode": "light",
   "listed": 51,
   "checked": 0,
   "failed": 0,
+  "left": 0
+ },
+ "colors_run": {
+  "ok": 47,
+  "bad": 0,
   "left": 0
  }
 }

@@ -15,7 +15,7 @@
    "kind": "連載",
    "title": "打ち切られ漫画家と同人女",
    "url": "https://shonenjumpplus.com/episode/17107094915405394153",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週月曜",
    "authors": [
     "澄ヒビト"
@@ -182,7 +182,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/558d46e9afeed7495181fe3e3efa70673823bc4c/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094915405001773-a4f5fef4c93c80138aad5c3a3b3f05b4%3F1797906545",
+   "colors": [
+    "#BBB36C",
+    "#01BDF3"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/558d46e9afeed7495181fe3e3efa70673823bc4c/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094915405001773-a4f5fef4c93c80138aad5c3a3b3f05b4%3F1797906545"
   },
   "17106371852950196659": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -190,7 +196,7 @@
    "kind": "連載",
    "title": "ケントゥリア",
    "url": "https://shonenjumpplus.com/episode/17106371852950440097",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週月曜",
    "authors": [
     "暗森透"
@@ -987,7 +993,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/a75d5752f4ffafa0e1d6c9bd78926580084aee75/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106371852950196659-77adc6b52c2e96c4c3a952147b90e050%3F1797906545",
+   "colors": [
+    "#FF0002",
+    "#6B6902"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/a75d5752f4ffafa0e1d6c9bd78926580084aee75/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106371852950196659-77adc6b52c2e96c4c3a952147b90e050%3F1797906545"
   },
   "9253191258425758046": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -995,7 +1007,7 @@
    "kind": "連載",
    "title": "この恋はファンファーレ",
    "url": "https://shonenjumpplus.com/episode/9253191258425836485",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週月曜",
    "authors": [
     "マポロ3号"
@@ -1023,7 +1035,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T12:28:42+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/eac7c3e96b2efaa44ab29eb8b1d20b314880e3c7/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191258425758046-2b05b142deccf8dede5419b9661c5c89%3F1797906545",
+   "colors": [
+    "#FEFEFE",
+    "#03055B"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/eac7c3e96b2efaa44ab29eb8b1d20b314880e3c7/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191258425758046-2b05b142deccf8dede5419b9661c5c89%3F1797906545"
   },
   "10834108156648240732": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -1031,7 +1049,7 @@
    "kind": "連載",
    "title": "SPY×FAMILY",
    "url": "https://shonenjumpplus.com/episode/10834108156648240735",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週月曜",
    "authors": [
     "遠藤達哉"
@@ -2362,7 +2380,7 @@
    "kind": "連載",
    "title": "ドウグマ",
    "url": "https://shonenjumpplus.com/episode/9253191258174207173",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週月曜",
    "authors": [
     "ワイルドモンキー"
@@ -2404,7 +2422,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/fac5050a15a9a5ed0ab6a836c2f9c7187a84599c/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191258174106758-a8e8f19eeebcfa3ab698df63173304cb%3F1797778507",
+   "colors": [
+    "#BC2B6E",
+    "#020101"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/fac5050a15a9a5ed0ab6a836c2f9c7187a84599c/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191258174106758-a8e8f19eeebcfa3ab698df63173304cb%3F1797778507"
   },
   "17106567261425153050": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -2412,7 +2436,7 @@
    "kind": "連載",
    "title": "ドラマクイン",
    "url": "https://shonenjumpplus.com/episode/17106567261425734624",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週月曜",
    "authors": [
     "市川苦楽"
@@ -2971,7 +2995,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/2d8bf1fedfdf424d51358dedc855576113616f70/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106567261425153050-e7acbd2f7582f66143db5379da63532f%3F1797173705",
+   "colors": [
+    "#FE9701",
+    "#B48383"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/2d8bf1fedfdf424d51358dedc855576113616f70/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106567261425153050-e7acbd2f7582f66143db5379da63532f%3F1797173705"
   },
   "9253191257069489677": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -2979,7 +3009,7 @@
    "kind": "連載",
    "title": "のろのろぷくぷく",
    "url": "https://shonenjumpplus.com/episode/9253191257069547292",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週月曜",
    "authors": [
     "茶んた"
@@ -3049,7 +3079,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/07f4010abaac24365e07aed40f6bc5966f0725a3/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257069489677-2571cd42deeda44e6e3bceee04411344%3F1797906545",
+   "colors": [
+    "#D50101",
+    "#FEFE5C"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/07f4010abaac24365e07aed40f6bc5966f0725a3/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257069489677-2571cd42deeda44e6e3bceee04411344%3F1797906545"
   },
   "9253191257689593180": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -3057,7 +3093,7 @@
    "kind": "連載",
    "title": "BARTLET FAIRY BASSLET",
    "url": "https://shonenjumpplus.com/episode/9253191257689745083",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週月曜",
    "authors": [
     "八木教広"
@@ -3119,7 +3155,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/46c51fb7fde72cf11028171da9cbef0fcab17545/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257689593180-c805b25d080d8be92ebe94f118b49a6a%3F1797906545",
+   "colors": [
+    "#75C6BE",
+    "#7B947A"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/46c51fb7fde72cf11028171da9cbef0fcab17545/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257689593180-c805b25d080d8be92ebe94f118b49a6a%3F1797906545"
   },
   "9253191255890757173": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -3127,7 +3169,7 @@
    "kind": "連載",
    "title": "魔寄りの学校",
    "url": "https://shonenjumpplus.com/episode/9253191255890793890",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週月曜",
    "authors": [
     "村越達"
@@ -3224,7 +3266,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/36624dc298073ff2a9da9350d706f5fee464be82/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191255890757173-b080c7e46a6fb1ad6747aecdae5db4f9%3F1797924681",
+   "colors": [
+    "#85FFFE",
+    "#8C7B7A"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/36624dc298073ff2a9da9350d706f5fee464be82/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191255890757173-b080c7e46a6fb1ad6747aecdae5db4f9%3F1797924681"
   },
   "316112896905499392": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -3232,7 +3280,7 @@
    "kind": "連載",
    "title": "ラーメン赤猫",
    "url": "https://shonenjumpplus.com/episode/316112896905504410",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週月曜",
    "authors": [
     "アンギャマン"
@@ -4982,7 +5030,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/fa235e120318404330d58a11dbbe2a776bd51fe5/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F316112896905499392-f6cccdc0e0d8fde0e0ae919fce49496b%3F1797906067",
+   "colors": [
+    "#F22225",
+    "#FDD454"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/fa235e120318404330d58a11dbbe2a776bd51fe5/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F316112896905499392-f6cccdc0e0d8fde0e0ae919fce49496b%3F1797906067"
   },
   "17106371853091411447": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -4990,7 +5044,7 @@
    "kind": "連載",
    "title": "ルリドラゴン",
    "url": "https://shonenjumpplus.com/episode/17106371853091617526",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週月曜",
    "authors": [
     "眞藤雅興"
@@ -5409,7 +5463,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/c2c5b267546f313f51d1bf9269faf3644ce2d296/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106371853091411447-7082c4b9a6b51081460a26347fee6c78%3F1796304609",
+   "colors": [
+    "#FEC502",
+    "#EC243C"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/c2c5b267546f313f51d1bf9269faf3644ce2d296/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106371853091411447-7082c4b9a6b51081460a26347fee6c78%3F1796304609"
   },
   "10833497643049550206": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -5417,7 +5477,7 @@
    "kind": "連載",
    "title": "猫田びより",
    "url": "https://shonenjumpplus.com/episode/10833497643049550207",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週月曜",
    "authors": [
     "久楽"
@@ -36812,7 +36872,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/5babe1752a38ae0c0319fba99dfa0c68b1d9b497/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833497643049550206-00e6ee049e401f468b607e0686c4797f%3F1797906545",
+   "colors": [
+    "#F5A479",
+    "#3C1B0C"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/5babe1752a38ae0c0319fba99dfa0c68b1d9b497/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833497643049550206-00e6ee049e401f468b607e0686c4797f%3F1797906545"
   },
   "13932016480028928802": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -36820,7 +36886,7 @@
    "kind": "連載",
    "title": "キン肉マン",
    "url": "https://shonenjumpplus.com/episode/13932016480028928803",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週月曜",
    "authors": [
     "ゆでたまご"
@@ -40732,7 +40798,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/071befcb365b614fbf0e9e5bcd055f99c7919972/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F13932016480028928802-b575f77be379ecf7cad75893763c86c0%3F1772675202",
+   "colors": [
+    "#636CA3",
+    "#EA010B"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/071befcb365b614fbf0e9e5bcd055f99c7919972/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F13932016480028928802-b575f77be379ecf7cad75893763c86c0%3F1772675202"
   },
   "14079602755321519783": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -40740,7 +40812,7 @@
    "kind": "連載",
    "title": "氷の城壁",
    "url": "https://shonenjumpplus.com/episode/14079602755350023318",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週月曜",
    "authors": [
     "阿賀沢紅茶"
@@ -41580,7 +41652,7 @@
    "kind": "連載",
    "title": "クロヌマという男",
    "url": "https://shonenjumpplus.com/episode/17107419589536396065",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週火曜",
    "authors": [
     "くさか"
@@ -41635,7 +41707,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/ddb4ad9a5c945a021f828eb113ae003c37007e7e/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107419589536330227-5c7f387c4423a556993852a474e78265%3F1782718763",
+   "colors": [
+    "#E5DD6A",
+    "#C3B44B"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/ddb4ad9a5c945a021f828eb113ae003c37007e7e/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107419589536330227-5c7f387c4423a556993852a474e78265%3F1782718763"
   },
   "17107094914454229573": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -41643,7 +41721,7 @@
    "kind": "連載",
    "title": "限界OL霧切ギリ子",
    "url": "https://shonenjumpplus.com/episode/17107094914454529037",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週火曜",
    "authors": [
     "ミートスパ土本"
@@ -42483,7 +42561,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/1b82329505e7072f258d7c487a012b2944f6742f/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094914454229573-68b14ea8013106092f9e92a3cc8e357c%3F1797906545",
+   "colors": [
+    "#AA8343",
+    "#FDDE02"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/1b82329505e7072f258d7c487a012b2944f6742f/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094914454229573-68b14ea8013106092f9e92a3cc8e357c%3F1797906545"
   },
   "13933686331679018619": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -42491,7 +42575,7 @@
    "kind": "連載",
    "title": "GHOST GIRL　ゴーストガール",
    "url": "https://shonenjumpplus.com/episode/13933686331679018626",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週火曜",
    "authors": [
     "紗池晃久"
@@ -42847,7 +42931,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/0addc9cc92fb3b8c33aa48d02f19d4c47b835dec/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F13933686331679018619-7e495dedc69ed564362eba25501db297%3F1795591267",
+   "colors": [
+    "#9B9BA2",
+    "#6BC2DA"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/0addc9cc92fb3b8c33aa48d02f19d4c47b835dec/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F13933686331679018619-7e495dedc69ed564362eba25501db297%3F1795591267"
   },
   "17106567254627040784": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -42855,7 +42945,7 @@
    "kind": "連載",
    "title": "サンキューピッチ",
    "url": "https://shonenjumpplus.com/episode/17106567254627463963",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週火曜",
    "authors": [
     "住吉九"
@@ -43303,7 +43393,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/b81e13cd565f62990748c6f9edc1b708e786e868/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106567254627040784-3671080e46f869adc94e7de7d207f4fe%3F1797906545",
+   "colors": [
+    "#13131B",
+    "#E91E29"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/b81e13cd565f62990748c6f9edc1b708e786e868/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106567254627040784-3671080e46f869adc94e7de7d207f4fe%3F1797906545"
   },
   "17107094913048724971": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -43311,7 +43407,7 @@
    "kind": "連載",
    "title": "島ロック",
    "url": "https://shonenjumpplus.com/episode/17107094913049139528",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週火曜",
    "authors": [
     "まの瀬",
@@ -43522,7 +43618,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/ef371c6f7545718d22dc4469e30f2aa0303f522c/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094913048724971-b38cfb4915eed10d6c2f0e76020dcade%3F1797906545",
+   "colors": [
+    "#73E5FC",
+    "#0272EC"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/ef371c6f7545718d22dc4469e30f2aa0303f522c/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094913048724971-b38cfb4915eed10d6c2f0e76020dcade%3F1797906545"
   },
   "9253191256784054666": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -43530,7 +43632,7 @@
    "kind": "連載",
    "title": "スラップショットガールズ",
    "url": "https://shonenjumpplus.com/episode/9253191256784141548",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週火曜",
    "authors": [
     "有波"
@@ -43614,7 +43716,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/83c2ccf6df2d1c75478ce9af3fbaef921de660c9/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191256784054666-24ac130e07bda05f227b0fcaefcfd044%3F1797924763",
+   "colors": [
+    "#FE8263",
+    "#E33462"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/83c2ccf6df2d1c75478ce9af3fbaef921de660c9/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191256784054666-24ac130e07bda05f227b0fcaefcfd044%3F1797924763"
   },
   "8603475606554199516": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -43622,7 +43730,7 @@
    "kind": "連載",
    "title": "続テルマエ・ロマエ",
    "url": "https://shonenjumpplus.com/episode/8603475606561483665",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週火曜",
    "authors": [
     "ヤマザキマリ"
@@ -43754,7 +43862,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/4adf785825b7d5e455cddfc1c636598592c46d6b/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F8603475606554199516-ebcd06c83a372b35d3a6b1a647188759%3F1795591267",
+   "colors": [
+    "#94918C",
+    "#FEFEFD"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/4adf785825b7d5e455cddfc1c636598592c46d6b/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F8603475606554199516-ebcd06c83a372b35d3a6b1a647188759%3F1795591267"
   },
   "3269632237310729745": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -43762,7 +43876,7 @@
    "kind": "連載",
    "title": "ダンダダン",
    "url": "https://shonenjumpplus.com/episode/3269632237310729754",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週火曜",
    "authors": [
     "龍幸伸"
@@ -45625,7 +45739,7 @@
    "kind": "連載",
    "title": "ドーロ☆スター",
    "url": "https://shonenjumpplus.com/episode/17107094914615393019",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週火曜",
    "authors": [
     "原克玄"
@@ -45792,7 +45906,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/2cc0f8a880b6e96afc70b51e719a54d20a0ddf88/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094914615374316-d1b15db045c3b56a122b527c71412940%3F1797906545",
+   "colors": [
+    "#E20102",
+    "#C4A48C"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/2cc0f8a880b6e96afc70b51e719a54d20a0ddf88/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094914615374316-d1b15db045c3b56a122b527c71412940%3F1797906545"
   },
   "17107094912912919681": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -45800,7 +45920,7 @@
    "kind": "連載",
    "title": ".A-ドットアリス-",
    "url": "https://shonenjumpplus.com/episode/17107094912913090482",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週火曜",
    "authors": [
     "西尾拓也"
@@ -46030,7 +46150,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/b051e64b53982046f1c814a56976b218c4df04d5/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094912912919681-4c50ea3018f5ae69c3b9e19c991d9180%3F1797864904",
+   "colors": [
+    "#FD3503",
+    "#E4A483"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/b051e64b53982046f1c814a56976b218c4df04d5/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094912912919681-4c50ea3018f5ae69c3b9e19c991d9180%3F1797864904"
   },
   "9253191256340442491": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -46038,7 +46164,7 @@
    "kind": "連載",
    "title": "ノイズリング",
    "url": "https://shonenjumpplus.com/episode/9253191256340472382",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週火曜",
    "authors": [
     "安芸勘谷",
@@ -46158,7 +46284,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/b579dfa23e5c275fd2f60a849e9f958dcd7b49c4/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191256340442491-921e7f6d7fbd7cb1ff69f1a437765fd2%3F1797906545",
+   "colors": [
+    "#1C5C6B",
+    "#248C9D"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/b579dfa23e5c275fd2f60a849e9f958dcd7b49c4/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191256340442491-921e7f6d7fbd7cb1ff69f1a437765fd2%3F1797906545"
   },
   "17106371875013423642": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -46166,7 +46298,7 @@
    "kind": "連載",
    "title": "MAD",
    "url": "https://shonenjumpplus.com/episode/17106371875032400936",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週火曜",
    "authors": [
     "大鳥雄介"
@@ -46648,7 +46780,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/99383d238a12b72a43f310b50a92d7f22f8c1fd1/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106371875013423642-9e5d8bd78c3881ea0848997b6f58571e%3F1797906545",
+   "colors": [
+    "#ED4B21",
+    "#BB593D"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/99383d238a12b72a43f310b50a92d7f22f8c1fd1/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106371875013423642-9e5d8bd78c3881ea0848997b6f58571e%3F1797906545"
   },
   "9253191255607239361": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -46656,7 +46794,7 @@
    "kind": "連載",
    "title": "みことはこ",
    "url": "https://shonenjumpplus.com/episode/9253191255607512555",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週火曜",
    "authors": [
     "天願真太郎"
@@ -46753,7 +46891,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/01750239739f82fde859933a96c0e2211051e97d/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191255607239361-69c5a250d3089b31a7b6f691fdf25398%3F1797906545",
+   "colors": [
+    "#F30505",
+    "#B30304"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/01750239739f82fde859933a96c0e2211051e97d/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191255607239361-69c5a250d3089b31a7b6f691fdf25398%3F1797906545"
   },
   "10833519556325021943": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -46761,7 +46905,7 @@
    "kind": "連載",
    "title": "SKET DANCE",
    "url": "https://shonenjumpplus.com/episode/10833519556325021944",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週火曜",
    "authors": [
     "篠原健太"
@@ -48839,7 +48983,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/cd94c9b79e9cac87a50b7221714b4d79a747c4ca/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833519556325021943-23b2fc14beac2eae95c8ecb74cc87c61%3F1773822611",
+   "colors": [
+    "#D30D23",
+    "#FEB501"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/cd94c9b79e9cac87a50b7221714b4d79a747c4ca/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833519556325021943-23b2fc14beac2eae95c8ecb74cc87c61%3F1773822611"
   },
   "10833497643049551729": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -48847,7 +48997,7 @@
    "kind": "連載",
    "title": "ONE PIECE",
    "url": "https://shonenjumpplus.com/episode/10833519556325021794",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週火曜",
    "authors": [
     "尾田栄一郎"
@@ -57129,7 +57279,7 @@
    "kind": "連載",
    "title": "あわいの焔刃",
    "url": "https://shonenjumpplus.com/episode/9253191254350319417",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週水曜",
    "authors": [
     "丸梅千代子",
@@ -57291,7 +57441,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/8edbecdf65933812cb942b9b8a0c7eb3f30f74af/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191254350208366-71d46f2433d8cd61c4a49011ea7f981d%3F1797906545",
+   "colors": [
+    "#FBC43B",
+    "#FD5C0C"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/8edbecdf65933812cb942b9b8a0c7eb3f30f74af/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191254350208366-71d46f2433d8cd61c4a49011ea7f981d%3F1797906545"
   },
   "3269754496649675670": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -57299,7 +57455,7 @@
    "kind": "連載",
    "title": "エクソシストを堕とせない",
    "url": "https://shonenjumpplus.com/episode/3269754496649675685",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週水曜",
    "authors": [
     "有馬あるま",
@@ -58238,7 +58394,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/5da039e158a9010cf8210f9bf05b8a50c7766bdc/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F3269754496649675670-936a358a77edbfb293db5006a8be9a65%3F1797906545",
+   "colors": [
+    "#FCF19A",
+    "#FD8C43"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/5da039e158a9010cf8210f9bf05b8a50c7766bdc/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F3269754496649675670-936a358a77edbfb293db5006a8be9a65%3F1797906545"
   },
   "9253191256637592489": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -58246,7 +58408,7 @@
    "kind": "連載",
    "title": "エヴァンジェリンは靴を履く",
    "url": "https://shonenjumpplus.com/episode/9253191256637716071",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週水曜",
    "authors": [
     "朝倉亮介"
@@ -58365,7 +58527,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/90447edd0f8522b8ea8e478ce62cec22a0b89805/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191256637592489-f49166220b173e6d3243c9a0afb34b7c%3F1797924828",
+   "colors": [
+    "#FE0002",
+    "#220665"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/90447edd0f8522b8ea8e478ce62cec22a0b89805/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191256637592489-f49166220b173e6d3243c9a0afb34b7c%3F1797924828"
   },
   "9253191257537918678": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -58373,7 +58541,7 @@
    "kind": "連載",
    "title": "オヴェハネグラ号の悪夢",
    "url": "https://shonenjumpplus.com/episode/9253191257538010166",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週水曜",
    "authors": [
     "河野将太"
@@ -58429,7 +58597,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/0cc7c2612d74ee945cdb887ec0aa0e287b5ed92e/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257537918678-012e72e957534bec0a411a962b7cedf9%3F1797906545",
+   "colors": [
+    "#032C2B",
+    "#B40303"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/0cc7c2612d74ee945cdb887ec0aa0e287b5ed92e/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257537918678-012e72e957534bec0a411a962b7cedf9%3F1797906545"
   },
   "9253191256194886028": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -58437,7 +58611,7 @@
    "kind": "連載",
    "title": "科科科科",
    "url": "https://shonenjumpplus.com/episode/9253191256195089698",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週水曜",
    "authors": [
     "牧野ムカデ"
@@ -58535,7 +58709,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/d7185e2cb889d7b3a0a239af4e8d784ffb0cb256/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191256194886028-720b0e1dc237cd49447f6cf6ac0f244e%3F1797924584",
+   "colors": [
+    "#124184",
+    "#D22323"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/d7185e2cb889d7b3a0a239af4e8d784ffb0cb256/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191256194886028-720b0e1dc237cd49447f6cf6ac0f244e%3F1797924584"
   },
   "17106567266627400434": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -58543,7 +58723,7 @@
    "kind": "連載",
    "title": "群脳教室",
    "url": "https://shonenjumpplus.com/episode/17106567266627682434",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週水曜",
    "authors": [
     "市真ケンジ"
@@ -58822,7 +59002,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/17be86349cff536cd97a2020fffed70a53ca1d3c/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106567266627400434-bf507b746b25e980d84a96390a267636%3F1797906545",
+   "colors": [
+    "#539453",
+    "#6D0263"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/17be86349cff536cd97a2020fffed70a53ca1d3c/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106567266627400434-bf507b746b25e980d84a96390a267636%3F1797906545"
   },
   "3269754496840031505": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -58830,7 +59016,7 @@
    "kind": "連載",
    "title": "ジャンケットバンク",
    "url": "https://shonenjumpplus.com/episode/3269754496840031515",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週水曜",
    "authors": [
     "田中一行"
@@ -61000,7 +61186,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/66e61d0c59ea7d601a9ce546f1ed3e247ed0efb8/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F3269754496840031505-418ba64947120e8719c390c4d58aad4c%3F1791344467",
+   "colors": [
+    "#AB2629",
+    "#826A4B"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/66e61d0c59ea7d601a9ce546f1ed3e247ed0efb8/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F3269754496840031505-418ba64947120e8719c390c4d58aad4c%3F1791344467"
   },
   "9253191257982298078": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -61008,7 +61200,7 @@
    "kind": "連載",
    "title": "少女奴隷商のおっさん",
    "url": "https://shonenjumpplus.com/episode/9253191257982514560",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週水曜",
    "authors": [
     "大和ケイスケ"
@@ -61057,7 +61249,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/94b6ac2e0cc842b150191f239b8a3fe16cfa6f8c/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257982298078-b6ac98fd0a8ba51327d171eb92077360%3F1797951608",
+   "colors": [
+    "#FDFCFC",
+    "#6A4B46"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/94b6ac2e0cc842b150191f239b8a3fe16cfa6f8c/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257982298078-b6ac98fd0a8ba51327d171eb92077360%3F1797951608"
   },
   "9253191258174106883": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -61065,7 +61263,7 @@
    "kind": "連載",
    "title": "地球は楽しいおもちゃ箱",
    "url": "https://shonenjumpplus.com/episode/9253191258174208273",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週水曜",
    "authors": [
     "田鵺功空"
@@ -61093,7 +61291,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/db3278455d5342f6d63cb6b13642d446ebadab65/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191258174106883-8a63e0659315747925c003a272508a46%3F1796615487",
+   "colors": [
+    "#AD1A43",
+    "#83A5DE"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/db3278455d5342f6d63cb6b13642d446ebadab65/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191258174106883-8a63e0659315747925c003a272508a46%3F1796615487"
   },
   "17107419589536330256": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -61101,7 +61305,7 @@
    "kind": "連載",
    "title": "ヒトナー",
    "url": "https://shonenjumpplus.com/episode/17107419589536396171",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週水曜",
    "authors": [
     "屋宜知宏"
@@ -61240,7 +61444,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/cde55ed5dfda2f39fb29f3c707c682ff8d26ceac/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107419589536330256-b9397cd973902bcf56b59386e32abb34%3F1797906545",
+   "colors": [
+    "#042C44",
+    "#5B7D9C"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/cde55ed5dfda2f39fb29f3c707c682ff8d26ceac/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107419589536330256-b9397cd973902bcf56b59386e32abb34%3F1797906545"
   },
   "3269754496881854342": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -61248,7 +61458,7 @@
    "kind": "連載",
    "title": "マリッジトキシン",
    "url": "https://shonenjumpplus.com/episode/3269754496881854355",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週水曜",
    "authors": [
     "静脈",
@@ -62929,7 +63139,7 @@
    "kind": "連載",
    "title": "銀座裏通り交番の日月さん／週刊少年ジャンプ新連載試し読み",
    "url": "https://shonenjumpplus.com/episode/9253191257982514652",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週水曜",
    "authors": [
     "権平ひつじ"
@@ -62963,7 +63173,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/07a0aa1fea7eac3a2050aa1a67dfa91ec57bba49/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257982298100-83bdb6cd7c217cbd164fe0f833ac3e46%3F1795484642",
+   "colors": [
+    "#151C33",
+    "#C4C3C4"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/07a0aa1fea7eac3a2050aa1a67dfa91ec57bba49/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257982298100-83bdb6cd7c217cbd164fe0f833ac3e46%3F1795484642"
   },
   "9253191258174106800": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -62971,7 +63187,7 @@
    "kind": "連載",
    "title": "となりのテニス部のキミと。／週刊少年ジャンプ新連載試し読み",
    "url": "https://shonenjumpplus.com/episode/9253191258174207555",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週水曜",
    "authors": [
     "笠屋忍"
@@ -63005,7 +63221,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/a2d6c1b9e0faff619b67ba940053a8cfdbfba0a8/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191258174106800-76c133e582b5f2349380991b3dae0e4e%3F1796091797",
+   "colors": [
+    "#8BEAFC",
+    "#E32B7B"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/a2d6c1b9e0faff619b67ba940053a8cfdbfba0a8/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191258174106800-76c133e582b5f2349380991b3dae0e4e%3F1796091797"
   },
   "17106567261425153061": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -63013,7 +63235,7 @@
    "kind": "連載",
    "title": "アスラの沙汰",
    "url": "https://shonenjumpplus.com/episode/17106567261425739175",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週木曜",
    "authors": [
     "宇乃花空樹"
@@ -63390,7 +63612,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/680636f541a4a3306dc0c0c5848f9c0e3cdfd234/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106567261425153061-f6981e25c2f2f02423aeef60f7e7c70b%3F1797906545",
+   "colors": [
+    "#D00010",
+    "#BB8473"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/680636f541a4a3306dc0c0c5848f9c0e3cdfd234/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106567261425153061-f6981e25c2f2f02423aeef60f7e7c70b%3F1797906545"
   },
   "17107094911495081270": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -63398,7 +63626,7 @@
    "kind": "連載",
    "title": "WITCHRIV",
    "url": "https://shonenjumpplus.com/episode/17107094911495282262",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週木曜",
    "authors": [
     "はくり"
@@ -63776,7 +64004,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/be61501c06e4fbc570e332928b494427f5acba2b/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094911495081270-cc5aa71d484fd7461431feb27b6739b1%3F1798038011",
+   "colors": [
+    "#ACABBB",
+    "#CB85C9"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/be61501c06e4fbc570e332928b494427f5acba2b/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094911495081270-cc5aa71d484fd7461431feb27b6739b1%3F1798038011"
   },
   "17107094915098788794": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -63784,7 +64018,7 @@
    "kind": "連載",
    "title": "神ヨムふたり",
    "url": "https://shonenjumpplus.com/episode/17107094915098861056",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週木曜",
    "authors": [
     "フィビ鳥"
@@ -63986,7 +64220,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/bc749202b7d8d1c13287e171ea70e4274b651c43/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094915098788794-1dd085483c83ca98212a7bc0d49f105e%3F1797906545",
+   "colors": [
+    "#DBC433",
+    "#B20102"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/bc749202b7d8d1c13287e171ea70e4274b651c43/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094915098788794-1dd085483c83ca98212a7bc0d49f105e%3F1797906545"
   },
   "13933686331623812153": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -63994,7 +64234,7 @@
    "kind": "連載",
    "title": "君のことが大大大大大好きな100人の彼女",
    "url": "https://shonenjumpplus.com/episode/13933686331623812157",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週木曜",
    "authors": [
     "中村力斗",
@@ -66432,7 +66672,7 @@
    "kind": "連載",
    "title": "シバつき物件",
    "url": "https://shonenjumpplus.com/episode/17106371883871893205",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週木曜",
    "authors": [
     "大森えす"
@@ -66957,7 +67197,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/7d4e0464a91d88fbc70b97b51c1c9af2546522d9/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106371883858751588-12116505dbfb46ce73eee2a46b2776e5%3F1797906545",
+   "colors": [
+    "#FDC402",
+    "#FA9304"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/7d4e0464a91d88fbc70b97b51c1c9af2546522d9/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106371883858751588-12116505dbfb46ce73eee2a46b2776e5%3F1797906545"
   },
   "9253191257069489738": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -66965,7 +67211,7 @@
    "kind": "連載",
    "title": "終劇のシエル",
    "url": "https://shonenjumpplus.com/episode/9253191257069547988",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週木曜",
    "authors": [
     "第２ベアコーポ"
@@ -67049,7 +67295,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/77739de806eb32a45b6fbdf4bbb582ae9c9c2fc9/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257069489738-65fcc2b4647c143817393a536e4355c1%3F1795618505",
+   "colors": [
+    "#B32C4B",
+    "#0C7BCC"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/77739de806eb32a45b6fbdf4bbb582ae9c9c2fc9/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257069489738-65fcc2b4647c143817393a536e4355c1%3F1795618505"
   },
   "9253191255607239389": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -67057,7 +67309,7 @@
    "kind": "連載",
    "title": "七等星をみつけて",
    "url": "https://shonenjumpplus.com/episode/9253191255607513028",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週木曜",
    "authors": [
     "本田三五"
@@ -67155,7 +67407,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/fde4ec1e2f4a243e2c3b29a49705bb4f41e283a4/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191255607239389-41b20f6592e9b569d07f482369d5e4d1%3F1797906545",
+   "colors": [
+    "#3B84DC",
+    "#8CBCEC"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/fde4ec1e2f4a243e2c3b29a49705bb4f41e283a4/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191255607239389-41b20f6592e9b569d07f482369d5e4d1%3F1797906545"
   },
   "17107094913048725110": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -67163,7 +67421,7 @@
    "kind": "連載",
    "title": "プリズム輪舞曲",
    "url": "https://shonenjumpplus.com/episode/17107094913049140459",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週木曜",
    "authors": [
     "神尾葉子",
@@ -67353,7 +67611,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/89f124b4268fac3f273f7261fb6b0abdfda7c43a/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094913048725110-f05e411344329ec36c9350b620f907d1%3F1791345775",
+   "colors": [
+    "#ABA27B",
+    "#7DDA7C"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/89f124b4268fac3f273f7261fb6b0abdfda7c43a/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094913048725110-f05e411344329ec36c9350b620f907d1%3F1791345775"
   },
   "10834108156630506431": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -67361,7 +67625,7 @@
    "kind": "連載",
    "title": "忘却バッテリー",
    "url": "https://shonenjumpplus.com/episode/10834108156630506434",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週木曜",
    "authors": [
     "みかわ絵子"
@@ -68915,7 +69179,7 @@
    "kind": "連載",
    "title": "幼稚園WARS",
    "url": "https://shonenjumpplus.com/episode/4855956445109234830",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週木曜",
    "authors": [
     "千葉侑生"
@@ -70211,7 +70475,7 @@
    "kind": "連載",
    "title": "ピューと吹く！ジャガー",
    "url": "https://shonenjumpplus.com/episode/10833519556325021849",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週木曜",
    "authors": [
     "うすた京介"
@@ -73298,7 +73562,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/641f45f9033f40e2304a38adcf65bd08aae0b778/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833519556325021848-143855418bb678bd7186cba0f16274dc%3F1773822611",
+   "colors": [
+    "#FFFFFF",
+    "#FD2302"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/641f45f9033f40e2304a38adcf65bd08aae0b778/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833519556325021848-143855418bb678bd7186cba0f16274dc%3F1773822611"
   },
   "17106567265435566469": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -73306,7 +73576,7 @@
    "kind": "連載",
    "title": "あらばけ！荒吐グングンパーク",
    "url": "https://shonenjumpplus.com/episode/17106567265435708583",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週金曜",
    "authors": [
     "うすた京介"
@@ -73571,7 +73841,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/2b2a6abf702a88c6de2a79075e6c2531e61cd00f/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106567265435566469-19e25d4a94c48de93bbec4a43a395e61%3F1798124106",
+   "colors": [
+    "#FDFE9B",
+    "#FD9BDD"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/2b2a6abf702a88c6de2a79075e6c2531e61cd00f/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106567265435566469-19e25d4a94c48de93bbec4a43a395e61%3F1798124106"
   },
   "9253191257537918713": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -73579,7 +73855,7 @@
    "kind": "連載",
    "title": "うつろうカノジョたち",
    "url": "https://shonenjumpplus.com/episode/9253191257538010369",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週金曜",
    "authors": [
     "大豆田"
@@ -73656,7 +73932,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/799841605651df975ff84125396d705298c1f27a/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257537918713-7896938bb2d93d357abd03fb044dbae0%3F1797906545",
+   "colors": [
+    "#E268A3",
+    "#F2A4BA"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/799841605651df975ff84125396d705298c1f27a/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257537918713-7896938bb2d93d357abd03fb044dbae0%3F1797906545"
   },
   "9253191258174106902": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -73664,7 +73946,7 @@
    "kind": "連載",
    "title": "岡ラブ～岡野蓮奈のラブリーライフ～",
    "url": "https://shonenjumpplus.com/episode/9253191258174208609",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週金曜",
    "authors": [
     "ふせでぃ"
@@ -73699,7 +73981,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/7cf62d823b8415cb0598035522588363f8915b0b/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191258174106902-0c3f03e3ee1f311eb06d7df53095b7d7%3F1797906545",
+   "colors": [
+    "#FDFDFD",
+    "#F4A19E"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/7cf62d823b8415cb0598035522588363f8915b0b/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191258174106902-0c3f03e3ee1f311eb06d7df53095b7d7%3F1797906545"
   },
   "17106371867622096869": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -73707,7 +73995,7 @@
    "kind": "連載",
    "title": "怪獣８号 RELAX",
    "url": "https://shonenjumpplus.com/episode/17106371867628670343",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週金曜",
    "authors": [
     "マンガ　渡邉築",
@@ -74155,7 +74443,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/a2bd28426d80bd135512a7e6b9a8a1c6eb12af64/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106371867622096869-d7ab0bfd4b327495b1327a5daf9010ee%3F1797906545",
+   "colors": [
+    "#FEF202",
+    "#FBAD04"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/a2bd28426d80bd135512a7e6b9a8a1c6eb12af64/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106371867622096869-d7ab0bfd4b327495b1327a5daf9010ee%3F1797906545"
   },
   "17107419589371816409": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -74163,7 +74457,7 @@
    "kind": "連載",
    "title": "サナギの心臓",
    "url": "https://shonenjumpplus.com/episode/17107419589372004107",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週金曜",
    "authors": [
     "梶本あかり"
@@ -74352,7 +74646,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/84dd6440ece1eb4c0bb1cd04a40effb85f2dc6f5/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107419589371816409-81b20c59a295660842a06809feacc910%3F1797906545",
+   "colors": [
+    "#44455A",
+    "#EA357A"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/84dd6440ece1eb4c0bb1cd04a40effb85f2dc6f5/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107419589371816409-81b20c59a295660842a06809feacc910%3F1797906545"
   },
   "17107094912912919707": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -74360,7 +74660,7 @@
    "kind": "連載",
    "title": "春雷卓球",
    "url": "https://shonenjumpplus.com/episode/17107094912913096422",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週金曜",
    "authors": [
     "平方昌宏"
@@ -74745,7 +75045,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/98cef10711d18268ea1a22ebedb402c8caa7f0e3/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094912912919707-39f6dec062d4bff6187b2a46d9909738%3F1797906545",
+   "colors": [
+    "#53CED2",
+    "#F9739B"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/98cef10711d18268ea1a22ebedb402c8caa7f0e3/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094912912919707-39f6dec062d4bff6187b2a46d9909738%3F1797906545"
   },
   "9253191254046896605": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -74753,7 +75059,7 @@
    "kind": "連載",
    "title": "世界を繋ぎ尽くすインターネット巫女",
    "url": "https://shonenjumpplus.com/episode/9253191254047172549",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週金曜",
    "authors": [
     "コガッツオ",
@@ -74943,7 +75249,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/8d73bd7fdde38683fe94b2b2dccd885587489e98/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191254046896605-c9284fb80e546170835b40a9240660b3%3F1797906545",
+   "colors": [
+    "#D29D5C",
+    "#CB5A73"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/8d73bd7fdde38683fe94b2b2dccd885587489e98/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191254046896605-c9284fb80e546170835b40a9240660b3%3F1797906545"
   },
   "17106371892804232067": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -74951,7 +75263,7 @@
    "kind": "連載",
    "title": "天傍台閣",
    "url": "https://shonenjumpplus.com/episode/17106371892805347520",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週金曜",
    "authors": [
     "弓庭史路"
@@ -75174,7 +75486,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/303396c4739e2a6ad5bf22c87d1fd787da66be8f/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106371892804232067-101af8496e268d2191b8042f523f9f7c%3F1797906545",
+   "colors": [
+    "#DCDBE3",
+    "#FDE30D"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/303396c4739e2a6ad5bf22c87d1fd787da66be8f/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106371892804232067-101af8496e268d2191b8042f523f9f7c%3F1797906545"
   },
   "17107094913779528534": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -75182,7 +75500,7 @@
    "kind": "連載",
    "title": "にこにこ元気☆ハッピーちゃん",
    "url": "https://shonenjumpplus.com/episode/17107094913779622058",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週金曜",
    "authors": [
     "犬嶋乃介"
@@ -75363,7 +75681,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/4552b9e72699c61f03a1f3b3d914c31af4b28bce/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094913779528534-ed820e160e423ef0583c03e37af462cd%3F1797906545",
+   "colors": [
+    "#F3C3DA",
+    "#8A8483"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/4552b9e72699c61f03a1f3b3d914c31af4b28bce/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094913779528534-ed820e160e423ef0583c03e37af462cd%3F1797906545"
   },
   "17106567263957536541": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -75371,7 +75695,7 @@
    "kind": "連載",
    "title": "人喰いマンションと大家のメゾン",
    "url": "https://shonenjumpplus.com/episode/17106567263957917249",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週金曜",
    "authors": [
     "田中空",
@@ -75728,7 +76052,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/70c495bc0e5fa85e562e2f3b65667fbdb33081af/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106567263957536541-a94434c30184f2203da49d2027024068%3F1798124106",
+   "colors": [
+    "#D2C4A4",
+    "#CD6222"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/70c495bc0e5fa85e562e2f3b65667fbdb33081af/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106567263957536541-a94434c30184f2203da49d2027024068%3F1798124106"
   },
   "3269754496842971397": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -75736,7 +76066,7 @@
    "kind": "連載",
    "title": "ONE PIECE学園",
    "url": "https://shonenjumpplus.com/episode/3269754496842971420",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週金曜",
    "authors": [
     "小路壮平",
@@ -76702,7 +77032,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/95163199da112bfd054b7f27a085b681eb2ac0f3/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F3269754496842971397-efdfe3903a0cd95b81b257a72db4e201%3F1791344467",
+   "colors": [
+    "#B29D7A",
+    "#CCBD5C"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/95163199da112bfd054b7f27a085b681eb2ac0f3/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F3269754496842971397-efdfe3903a0cd95b81b257a72db4e201%3F1791344467"
   },
   "10833519556325021792": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -76710,7 +77046,7 @@
    "kind": "連載",
    "title": "トリコ",
    "url": "https://shonenjumpplus.com/episode/10833519556325021793",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週金曜",
    "authors": [
     "島袋光年"
@@ -79496,7 +79832,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/acdc063501085271b0a320a6d149463986f3a4ca/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833519556325021792-3bd4f015d82e6c57e6059f825ede75d7%3F1773822611",
+   "colors": [
+    "#BFFFFF",
+    "#EB1A15"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/acdc063501085271b0a320a6d149463986f3a4ca/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833519556325021792-3bd4f015d82e6c57e6059f825ede75d7%3F1773822611"
   },
   "9253191254199570463": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -79504,7 +79846,7 @@
    "kind": "連載",
    "title": "あっ、悪魔ちゃん",
    "url": "https://shonenjumpplus.com/episode/9253191254199645867",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週土曜",
    "authors": [
     "深津ザオウ"
@@ -79700,7 +80042,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/cc8432b7dbcd5320d469f0e156c57d7e90a2904c/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191254199570463-f26cfe49cbf048e49ef7db58761cbf4d%3F1797906545",
+   "colors": [
+    "#33A19C",
+    "#DB646B"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/cc8432b7dbcd5320d469f0e156c57d7e90a2904c/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191254199570463-f26cfe49cbf048e49ef7db58761cbf4d%3F1797906545"
   },
   "17106567264648152072": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -79708,7 +80056,7 @@
    "kind": "連載",
    "title": "大人大戦",
    "url": "https://shonenjumpplus.com/episode/17106567264648207234",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週土曜",
    "authors": [
     "かっぴー",
@@ -80353,7 +80701,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/b90ceb98748eeced52abf4a9dc3ed29e8afd5a98/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106567264648152072-92ef44ba351388e3b198eb919436e07c%3F1797906545",
+   "colors": [
+    "#AC9A44",
+    "#D40102"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/b90ceb98748eeced52abf4a9dc3ed29e8afd5a98/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106567264648152072-92ef44ba351388e3b198eb919436e07c%3F1797906545"
   },
   "9253191258174106921": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -80361,7 +80715,7 @@
    "kind": "連載",
    "title": "極東魔導戦区",
    "url": "https://shonenjumpplus.com/episode/9253191258174208725",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週土曜",
    "authors": [
     "宮田大介"
@@ -80389,7 +80743,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/5b5ae49754464b3cf180dee8a65b198aeb837fbc/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191258174106921-d846fcf66b8a9554ed15ee31cb5f89dd%3F1797906545",
+   "colors": [
+    "#8D2225",
+    "#BC844B"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/5b5ae49754464b3cf180dee8a65b198aeb837fbc/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191258174106921-d846fcf66b8a9554ed15ee31cb5f89dd%3F1797906545"
   },
   "17107094910082311864": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -80397,7 +80757,7 @@
    "kind": "連載",
    "title": "来見沢善彦の愚行",
    "url": "https://shonenjumpplus.com/episode/17107094910082447458",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週土曜",
    "authors": [
     "ときわ四葩"
@@ -80670,7 +81030,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/411f5bcb962ae821a5965f3604776701a7af6b28/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094910082311864-df6d9d7174ca0dadee6f8bf3f29d3189%3F1797906545",
+   "colors": [
+    "#FEAD9B",
+    "#3C639B"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/411f5bcb962ae821a5965f3604776701a7af6b28/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094910082311864-df6d9d7174ca0dadee6f8bf3f29d3189%3F1797906545"
   },
   "17107419589695933516": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -80678,7 +81044,7 @@
    "kind": "連載",
    "title": "SATANICA",
    "url": "https://shonenjumpplus.com/episode/17107419589696005422",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週土曜",
    "authors": [
     "くろは"
@@ -80824,7 +81190,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/a83c33103a47275236e616f4840255d68feef3c5/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107419589695933516-682d582b522418daaadceb4df0c1ca3d%3F1796698551",
+   "colors": [
+    "#FED100",
+    "#F20095"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/a83c33103a47275236e616f4840255d68feef3c5/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107419589695933516-682d582b522418daaadceb4df0c1ca3d%3F1796698551"
   },
   "17107094912731745089": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -80832,7 +81204,7 @@
    "kind": "連載",
    "title": "羽鳥と古田の非日常茶飯事",
    "url": "https://shonenjumpplus.com/episode/17107094912731880261",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週土曜",
    "authors": [
     "野々上大二郎"
@@ -81034,7 +81406,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/31eb3f023e0ebc362f94c556ce12fda0dabe4838/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094912731745089-81dc3eb19da1587186255b19be4abac0%3F1797906545",
+   "colors": [
+    "#4689E4",
+    "#B4534D"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/31eb3f023e0ebc362f94c556ce12fda0dabe4838/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094912731745089-81dc3eb19da1587186255b19be4abac0%3F1797906545"
   },
   "9253191257982298018": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -81042,7 +81420,7 @@
    "kind": "連載",
    "title": "ハーレム勇者伝説",
    "url": "https://shonenjumpplus.com/episode/9253191257982514218",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週土曜",
    "authors": [
     "津夏なつな",
@@ -81092,7 +81470,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/29496e9db2f7f969c0238a6b171eab50660f8cac/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257982298018-94858a1ea5b3308d5276ebba3afeacc9%3F1796367786",
+   "colors": [
+    "#FFD2AB",
+    "#FCD21C"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/29496e9db2f7f969c0238a6b171eab50660f8cac/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257982298018-94858a1ea5b3308d5276ebba3afeacc9%3F1796367786"
   },
   "10834108156641784251": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -81100,7 +81484,7 @@
    "kind": "連載",
    "title": "魔都精兵のスレイブ",
    "url": "https://shonenjumpplus.com/episode/10834108156641784254",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週土曜",
    "authors": [
     "タカヒロ",
@@ -82529,7 +82913,7 @@
    "kind": "連載",
    "title": "闇捨て穴",
    "url": "https://shonenjumpplus.com/episode/9253191257382361538",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週土曜",
    "authors": [
     "花林ソラ",
@@ -82593,7 +82977,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/24b188f52d6b2e012d1033d33a8846f0bffb55c0/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257382258065-b256f1b0846307df8d10fb1cfc9d086d%3F1797906545",
+   "colors": [
+    "#FDCACD",
+    "#0363AB"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/24b188f52d6b2e012d1033d33a8846f0bffb55c0/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257382258065-b256f1b0846307df8d10fb1cfc9d086d%3F1797906545"
   },
   "316190247029489792": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -82601,7 +82991,7 @@
    "kind": "連載",
    "title": "奴隷遊戯DIDI",
    "url": "https://shonenjumpplus.com/episode/316190247054743810",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週土曜",
    "authors": [
     "井深みつ",
@@ -82769,7 +83159,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/ff017465ee29357bf1f1d1154f610f20db4627d5/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F316190247029489792-4842c3788ccdccdd0b8ed2292d4af422%3F1795591267",
+   "colors": [
+    "#5C6C79",
+    "#7B906A"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/ff017465ee29357bf1f1d1154f610f20db4627d5/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F316190247029489792-4842c3788ccdccdd0b8ed2292d4af422%3F1795591267"
   },
   "10833519556325021804": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -82777,7 +83173,7 @@
    "kind": "連載",
    "title": "銀魂",
    "url": "https://shonenjumpplus.com/episode/10833519556325021805",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週土曜",
    "authors": [
     "空知英秋"
@@ -87753,7 +88149,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/ff73d85d22c1386372cea9c57fa11004afe932b0/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833519556325021804-1f403bc440f94879b2689b7f1cb71834%3F1773822611",
+   "colors": [
+    "#FEFEFE",
+    "#BC7379"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/ff73d85d22c1386372cea9c57fa11004afe932b0/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833519556325021804-1f403bc440f94879b2689b7f1cb71834%3F1773822611"
   },
   "10833519556325021853": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -87761,7 +88163,7 @@
    "kind": "連載",
    "title": "NARUTO—ナルト—",
    "url": "https://shonenjumpplus.com/episode/10833519556325021854",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週土曜",
    "authors": [
     "岸本斉史"
@@ -92674,7 +93076,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/cc9c68c7c3967401db46bf2b2ca49fb632255d11/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833519556325021853-84c0dbccc6b51dbff40781c7a6621ae1%3F1773822611",
+   "colors": [
+    "#742B13",
+    "#9D3C1A"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/cc9c68c7c3967401db46bf2b2ca49fb632255d11/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833519556325021853-84c0dbccc6b51dbff40781c7a6621ae1%3F1773822611"
   },
   "9253191256479706037": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -92682,7 +93090,7 @@
    "kind": "連載",
    "title": "イッピツアヤル",
    "url": "https://shonenjumpplus.com/episode/9253191256479734438",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週日曜",
    "authors": [
     "横山左"
@@ -92765,7 +93173,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/2940a008c6b4e42099c305a9ac709567f6ac4137/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191256479706037-d58e07119b67013ca3eff1206a2d4b43%3F1797906545",
+   "colors": [
+    "#FE642C",
+    "#BB7C73"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/2940a008c6b4e42099c305a9ac709567f6ac4137/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191256479706037-d58e07119b67013ca3eff1206a2d4b43%3F1797906545"
   },
   "17106567254826529090": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -92773,7 +93187,7 @@
    "kind": "連載",
    "title": "英雄機関",
    "url": "https://shonenjumpplus.com/episode/17106567255068949457",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週日曜",
    "authors": [
     "蔡河ケイ",
@@ -93340,7 +93754,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/93ca7d8c2eeb25acd6aaaee87d3c8b0b0cb5ddec/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106567254826529090-977ee0cea9b68ad6501f8439b97c696f%3F1797906545",
+   "colors": [
+    "#25EAD2",
+    "#B3ACFD"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/93ca7d8c2eeb25acd6aaaee87d3c8b0b0cb5ddec/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106567254826529090-977ee0cea9b68ad6501f8439b97c696f%3F1797906545"
   },
   "17106567264307712995": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -93348,7 +93768,7 @@
    "kind": "連載",
    "title": "おかえり水平線",
    "url": "https://shonenjumpplus.com/episode/17106567264307963664",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週日曜",
    "authors": [
     "渡部大羊"
@@ -93698,7 +94118,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/e1c808fa62587118dd4672c016b5179dc840bf21/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106567264307712995-62080b05a3001d01f546dfd675591960%3F1797906545",
+   "colors": [
+    "#6BE4E2",
+    "#FDF354"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/e1c808fa62587118dd4672c016b5179dc840bf21/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106567264307712995-62080b05a3001d01f546dfd675591960%3F1797906545"
   },
   "9253191257737616409": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -93706,7 +94132,7 @@
    "kind": "連載",
    "title": "ファンタズマリリィ",
    "url": "https://shonenjumpplus.com/episode/9253191257737711313",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週日曜",
    "authors": [
     "岡山のごみ",
@@ -93749,7 +94175,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/feb74de09449436a6ebab2e0fb0ffd5a03ffd125/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257737616409-f5e996fda01ac9090229dd0d61720017%3F1797906545",
+   "colors": [
+    "#1C4A7C",
+    "#E50162"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/feb74de09449436a6ebab2e0fb0ffd5a03ffd125/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257737616409-f5e996fda01ac9090229dd0d61720017%3F1797906545"
   },
   "14079602755590623793": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -93757,7 +94189,7 @@
    "kind": "連載",
    "title": "ふつうの軽音部",
    "url": "https://shonenjumpplus.com/episode/16457717013869519536",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週日曜",
    "authors": [
     "クワハリ",
@@ -94739,7 +95171,7 @@
    "kind": "連載",
    "title": "僕の武器は攻撃力１の針しかない",
    "url": "https://shonenjumpplus.com/episode/316112896822202816",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週日曜",
    "authors": [
     "上之心々",
@@ -95999,7 +96431,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/b6beb740c04c035784fbd3f5cf8be36b3662629a/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F3270375685468934082-ef69cda5ed833227d911291dc3c49213%3F1782718763",
+   "colors": [
+    "#956985",
+    "#849DBC"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/b6beb740c04c035784fbd3f5cf8be36b3662629a/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F3270375685468934082-ef69cda5ed833227d911291dc3c49213%3F1782718763"
   },
   "17107419589191699611": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -96007,7 +96445,7 @@
    "kind": "連載",
    "title": "無敵のスバル",
    "url": "https://shonenjumpplus.com/episode/17107419589191808095",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週日曜",
    "authors": [
     "成田成哲"
@@ -96245,7 +96683,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/5f3990ad8db4f33bda507ce97be111c58ec690d7/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107419589191699611-1466a3a53b79bfca52c622a6257adc98%3F1797906545",
+   "colors": [
+    "#030C24",
+    "#FDC4BC"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/5f3990ad8db4f33bda507ce97be111c58ec690d7/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107419589191699611-1466a3a53b79bfca52c622a6257adc98%3F1797906545"
   },
   "9253191254046896629": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -96253,7 +96697,7 @@
    "kind": "連載",
    "title": "ルノリータ",
    "url": "https://shonenjumpplus.com/episode/9253191254047172892",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週日曜",
    "authors": [
     "棉きのし"
@@ -96449,7 +96893,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/6fa7aca58a04b2cb3ad947632ee1a50713921314/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191254046896629-007a7a5d933296e6e0661f66a89574e3%3F1797906545",
+   "colors": [
+    "#35343B",
+    "#9592BA"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/6fa7aca58a04b2cb3ad947632ee1a50713921314/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191254046896629-007a7a5d933296e6e0661f66a89574e3%3F1797906545"
   },
   "10834108156763543090": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -96457,7 +96907,7 @@
    "kind": "連載",
    "title": "きるる KILL ME",
    "url": "https://shonenjumpplus.com/episode/10834108156763543098",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週日曜",
    "authors": [
     "叶恭弘"
@@ -96897,7 +97347,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/7f8785a140ed86da98988b8322e86c20a24b7bce/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10834108156763543090-3c483863ebbb8be26db8d3ef038cad76%3F1795591267",
+   "colors": [
+    "#FCDBF2",
+    "#E5002D"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/7f8785a140ed86da98988b8322e86c20a24b7bce/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10834108156763543090-3c483863ebbb8be26db8d3ef038cad76%3F1795591267"
   },
   "13932016480028804705": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -96905,7 +97361,7 @@
    "kind": "連載",
    "title": "すすめ！ジャンプへっぽこ探検隊！",
    "url": "https://shonenjumpplus.com/episode/13932016480028804706",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週日曜",
    "authors": [
     "サクライタケシ"
@@ -97842,7 +98298,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/ecafb1d14bffd549ab9e11a3ed96190f4fcf0053/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F13932016480028804705-472d00a916f48bd2c5f915d4f896d973%3F1797906545",
+   "colors": [
+    "#E9514A",
+    "#7C2422"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/ecafb1d14bffd549ab9e11a3ed96190f4fcf0053/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F13932016480028804705-472d00a916f48bd2c5f915d4f896d973%3F1797906545"
   },
   "3269754496819320007": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -97850,7 +98312,7 @@
    "kind": "連載",
    "title": "ドラゴンクエスト ダイの大冒険 勇者アバンと獄炎の魔王",
    "url": "https://shonenjumpplus.com/episode/3269754496819320015",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週日曜",
    "authors": [
     "三条陸",
@@ -98369,7 +98831,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T10:10:32+09:00",
-   "changed": false
+   "changed": false,
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/6431439d280328622f1879e8fe5b805fae562d7d/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F3269754496819320007-bff0c9f7043a63f782931281c6360cfb%3F1797778507",
+   "colors": [
+    "#BC313B",
+    "#FE2412"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/6431439d280328622f1879e8fe5b805fae562d7d/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F3269754496819320007-bff0c9f7043a63f782931281c6360cfb%3F1797778507"
   },
   "9253191256340442515": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -98377,7 +98845,7 @@
    "kind": "連載",
    "title": "ファイアーエムブレム 万紫千紅",
    "url": "https://shonenjumpplus.com/episode/9253191256340472616",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週日曜",
    "authors": [
     "今日和老"
@@ -98418,7 +98886,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/062297ad433ebfd03f81a1e9ec8ff41897bfec5b/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191256340442515-961edcd97c7fdffc74dffec4bdcc3502%3F1788411052",
+   "colors": [
+    "#B29483",
+    "#21275D"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/062297ad433ebfd03f81a1e9ec8ff41897bfec5b/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191256340442515-961edcd97c7fdffc74dffec4bdcc3502%3F1788411052"
   },
   "10834108156632735344": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -98426,7 +98900,7 @@
    "kind": "連載",
    "title": "さよならミニスカート",
    "url": "https://shonenjumpplus.com/episode/10834108156632735347",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週日曜",
    "authors": [
     "牧野あおい"
@@ -98614,7 +99088,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/5d30dc7c269d80fe8d012ed3e310f900f88fd597/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10834108156632735344-ec33fe81e273f8f3042908588f5f0561%3F1773822611",
+   "colors": [
+    "#A8C9FF",
+    "#4C2B1D"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/5d30dc7c269d80fe8d012ed3e310f900f88fd597/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10834108156632735344-ec33fe81e273f8f3042908588f5f0561%3F1773822611"
   },
   "10833497643049550168": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -98622,7 +99102,7 @@
    "kind": "連載",
    "title": "群青のマグメル",
    "url": "https://shonenjumpplus.com/episode/10833497643049550169",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週日曜",
    "authors": [
     "第年秒"
@@ -99321,7 +99801,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/4432e834c4be8846a8138ac77e5838aef42731e6/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833497643049550168-5c1a1bda07ae64c3b28decb361197a72%3F1795591267",
+   "colors": [
+    "#013694",
+    "#F4E3B9"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/4432e834c4be8846a8138ac77e5838aef42731e6/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833497643049550168-5c1a1bda07ae64c3b28decb361197a72%3F1795591267"
   },
   "10834108156629383547": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -99329,7 +99815,7 @@
    "kind": "連載",
    "title": "第二模式 MODEⅡ",
    "url": "https://shonenjumpplus.com/episode/10834108156629383550",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週日曜",
    "authors": [
     "王雨辰",
@@ -99756,7 +100242,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/a1ef78f042cf15648fb1fc4dd02ccf96e26b00a6/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10834108156629383547-b90a87f8d76a197e3238a469a6eea028%3F1795591267",
+   "colors": [
+    "#531414",
+    "#FA3C31"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/a1ef78f042cf15648fb1fc4dd02ccf96e26b00a6/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10834108156629383547-b90a87f8d76a197e3238a469a6eea028%3F1795591267"
   },
   "13932016480029236440": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -99764,7 +100256,7 @@
    "kind": "連載",
    "title": "一人之下",
    "url": "https://shonenjumpplus.com/episode/13932016480029236443",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週日曜",
    "authors": [
     "米二"
@@ -100638,7 +101130,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/9bc2f8e24c1c166e87f126e2424e1e437eba5d98/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F13932016480029236440-1cf115db0cb05b9bb9b94ee115330793%3F1795591267",
+   "colors": [
+    "#DBE535",
+    "#330574"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/9bc2f8e24c1c166e87f126e2424e1e437eba5d98/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F13932016480029236440-1cf115db0cb05b9bb9b94ee115330793%3F1795591267"
   },
   "13932016480028984276": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -100646,7 +101144,7 @@
    "kind": "連載",
    "title": "兄に付ける薬はない！",
    "url": "https://shonenjumpplus.com/episode/13932016480028984277",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週日曜",
    "authors": [
     "幽・霊"
@@ -101086,7 +101584,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/f8f2fdaebdff9e4e5af6485c80c951cd3d91f70a/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F13932016480028984276-11b5f76568e4f5ae403d398e7a114fe0%3F1795591267",
+   "colors": [
+    "#FEF101",
+    "#446AA4"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/f8f2fdaebdff9e4e5af6485c80c951cd3d91f70a/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F13932016480028984276-11b5f76568e4f5ae403d398e7a114fe0%3F1795591267"
   },
   "10833497643049550163": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -101094,7 +101598,7 @@
    "kind": "連載",
    "title": "ジャンプの正しい作り方！",
    "url": "https://shonenjumpplus.com/episode/10833497643049550164",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週日曜",
    "authors": [
     "サクライタケシ"
@@ -101380,7 +101884,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/7d538b0401d32dcf08b5d0d2af29841becbe5dc7/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833497643049550163-bf7603d766f7d2ea8b17e7adf481c9f7%3F1773822611",
+   "colors": [
+    "#FB4264",
+    "#02B553"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/7d538b0401d32dcf08b5d0d2af29841becbe5dc7/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833497643049550163-bf7603d766f7d2ea8b17e7adf481c9f7%3F1773822611"
   },
   "10833497643049550128": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -101388,7 +101898,7 @@
    "kind": "連載",
    "title": "アナノムジナ",
    "url": "https://shonenjumpplus.com/episode/10833497643049550129",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週日曜",
    "authors": [
     "天野洋一"
@@ -101681,7 +102191,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/a1127874936f5f09b2b0b656cc7b56c0d6763fd8/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833497643049550128-585bf100e516f50de85ede1f6ccf44fa%3F1795591267",
+   "colors": [
+    "#ECD3AB",
+    "#D4020D"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/a1127874936f5f09b2b0b656cc7b56c0d6763fd8/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833497643049550128-585bf100e516f50de85ede1f6ccf44fa%3F1795591267"
   },
   "10833497643049550191": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -101689,7 +102205,7 @@
    "kind": "連載",
    "title": "神様、キサマを殺したい。",
    "url": "https://shonenjumpplus.com/episode/10833497643049550192",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週日曜",
    "authors": [
     "松橋犬輔"
@@ -101919,7 +102435,13 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/ec7aa383fe30feb9404bae59867f15403e87a093/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833497643049550191-129949bc3a80b10664ecd6cef316f54b%3F1795591267",
+   "colors": [
+    "#25011B",
+    "#D13AA5"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/ec7aa383fe30feb9404bae59867f15403e87a093/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833497643049550191-129949bc3a80b10664ecd6cef316f54b%3F1795591267"
   },
   "10833497643049550353": {
    "first_seen_at": "2026-12-25T10:04:52+09:00",
@@ -101927,7 +102449,7 @@
    "kind": "連載",
    "title": "ドラゴンボール外伝　転生したらヤムチャだった件",
    "url": "https://shonenjumpplus.com/episode/10833497643049550354",
-   "last_listed_at": "2026-12-25T15:05:18+09:00",
+   "last_listed_at": "2026-12-25T23:00:48+09:00",
    "list_schedule": "毎週日曜",
    "authors": [
     "ドラゴン画廊・リー",
@@ -101962,15 +102484,26 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T10:10:32+09:00"
+   "checked_at": "2026-12-25T10:10:32+09:00",
+   "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/cf8c8bafc022b272e0d39ae2553fb865b983a006/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833497643049550353-81ea74349a1f736333eab6b9449adeab%3F1772684737",
+   "colors": [
+    "#000000",
+    "#FEFEFE"
+   ],
+   "colors_from": "https://cdn-scissors.gigaviewer.com/image/scale/cf8c8bafc022b272e0d39ae2553fb865b983a006/enlarge=0;height=216;no_unsharpmask=1;quality=90;version=1;width=216/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833497643049550353-81ea74349a1f736333eab6b9449adeab%3F1772684737"
   }
  },
  "last_run": {
-  "at": "2026-12-25T15:05:18+09:00",
+  "at": "2026-12-25T23:00:48+09:00",
   "mode": "light",
   "listed": 98,
   "checked": 0,
   "failed": 0,
+  "left": 0
+ },
+ "colors_run": {
+  "ok": 88,
+  "bad": 0,
   "left": 0
  }
 }

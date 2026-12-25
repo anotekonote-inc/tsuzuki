@@ -5,8 +5,464 @@
   "url": "https://manga.nicovideo.jp/official/dangan_c",
   "host": "manga.nicovideo.jp",
   "publisher": "",
-  "browser": false
+  "browser": false,
+  "minList": 1
  },
- "first_run_at": null,
- "titles": {}
+ "first_run_at": "2026-12-26T00:02:31+09:00",
+ "titles": {
+  "77093": {
+   "first_seen_at": "2026-12-26T00:02:31+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "グリムコネクト 赤ずきんの章",
+   "url": "https://manga.nicovideo.jp/comic/77093",
+   "last_listed_at": "2026-12-26T00:02:31+09:00",
+   "thumb": "https://deliver.cdn.nicomanga.jp/material/26c135/18006460qa?1781667075",
+   "authors": [
+    "漫画：芥子カズ 原作：十利ハレ キャラ原案：にゃんぽ"
+   ],
+   "list_date": "12/16更新",
+   "schedule": "",
+   "next_update": null,
+   "total": 17,
+   "chapters": [
+    {
+     "cid": "mg1008358",
+     "label": "第1話",
+     "subtitle": "開幕①",
+     "date": "2026/03/25",
+     "badge": null
+    },
+    {
+     "cid": "mg1008367",
+     "label": "第1話",
+     "subtitle": "開幕②",
+     "date": "2026/03/25",
+     "badge": null
+    },
+    {
+     "cid": "mg1008368",
+     "label": "第2話",
+     "subtitle": "白ずきんの少女①",
+     "date": "2026/04/08",
+     "badge": null
+    },
+    {
+     "cid": "mg1008370",
+     "label": "第2話",
+     "subtitle": "白ずきんの少女②",
+     "date": "2026/04/22",
+     "badge": null
+    },
+    {
+     "cid": "mg1010371",
+     "label": "第3話",
+     "subtitle": "水車小屋の魔女①",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1010375",
+     "label": "第3話",
+     "subtitle": "水車小屋の魔女②",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1010953",
+     "label": "第4話",
+     "subtitle": "老婆の料理①",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1010954",
+     "label": "第4話",
+     "subtitle": "老婆の料理②",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1046319",
+     "label": "無料公開対象外のお知らせとお詫び",
+     "subtitle": "",
+     "date": "2026/05/26",
+     "badge": null
+    },
+    {
+     "cid": "mg1016895",
+     "label": "第5話",
+     "subtitle": "偽りの老婆①",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1016899",
+     "label": "第5話",
+     "subtitle": "偽りの老婆②",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1118035",
+     "label": "第6話",
+     "subtitle": "赤ずきんの少女①",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1118037",
+     "label": "第6話",
+     "subtitle": "赤ずきんの少女②",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1130907",
+     "label": "第7話",
+     "subtitle": "決別①",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1130908",
+     "label": "第7話",
+     "subtitle": "決別②",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1179670",
+     "label": "第8話",
+     "subtitle": "腹ペコオオカミ①",
+     "date": "2026/12/16",
+     "badge": null
+    },
+    {
+     "cid": "mg1179673",
+     "label": "第8話",
+     "subtitle": "腹ペコオオカミ②",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-26T00:02:31+09:00",
+   "colors": [
+    "#990012",
+    "#E25C73"
+   ],
+   "colors_from": "https://deliver.cdn.nicomanga.jp/material/26c135/18006460qa"
+  },
+  "77094": {
+   "first_seen_at": "2026-12-26T00:02:31+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "赤々黒々、パラダイス地獄劇",
+   "url": "https://manga.nicovideo.jp/comic/77094",
+   "last_listed_at": "2026-12-26T00:02:31+09:00",
+   "thumb": "https://deliver.cdn.nicomanga.jp/material/b6a740/18046022qa?1774434152",
+   "authors": [
+    "漫画：福原蓮士 原作：雪村勝久 キャラ原案：メ脳",
+    "Lard"
+   ],
+   "list_date": "11/18更新",
+   "schedule": "",
+   "next_update": null,
+   "total": 16,
+   "chapters": [
+    {
+     "cid": "mg1008371",
+     "label": "#1",
+     "subtitle": "ようこそ地獄町へ！①",
+     "date": "2026/03/25",
+     "badge": null
+    },
+    {
+     "cid": "mg1008373",
+     "label": "#1",
+     "subtitle": "ようこそ地獄町へ！②",
+     "date": "2026/04/08",
+     "badge": null
+    },
+    {
+     "cid": "mg1010353",
+     "label": "#2",
+     "subtitle": "記憶①",
+     "date": "2026/04/22",
+     "badge": null
+    },
+    {
+     "cid": "mg1010358",
+     "label": "#2",
+     "subtitle": "記憶②",
+     "date": "2026/05/06",
+     "badge": null
+    },
+    {
+     "cid": "mg1016916",
+     "label": "#3",
+     "subtitle": "嘘つき①",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1016919",
+     "label": "#3",
+     "subtitle": "嘘つき②",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1038806",
+     "label": "#4",
+     "subtitle": "アグレッシブ亡者①",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1038823",
+     "label": "#4",
+     "subtitle": "アグレッシブ亡者②",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1095835",
+     "label": "#5",
+     "subtitle": "小料理屋の女将 黒花①",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1095837",
+     "label": "#5",
+     "subtitle": "小料理屋の女将 黒花②",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1117438",
+     "label": "#6",
+     "subtitle": "八丁目①",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1117444",
+     "label": "#6",
+     "subtitle": "八丁目②",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1163801",
+     "label": "#7",
+     "subtitle": "霊能①",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1163815",
+     "label": "#7",
+     "subtitle": "霊能②",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1172946",
+     "label": "#8",
+     "subtitle": "再会①",
+     "date": "2026/11/18",
+     "badge": null
+    },
+    {
+     "cid": "mg1172948",
+     "label": "#8",
+     "subtitle": "再会②",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-26T00:02:31+09:00",
+   "colors": [
+    "#5C252A",
+    "#F2B5D2"
+   ],
+   "colors_from": "https://deliver.cdn.nicomanga.jp/material/b6a740/18046022qa"
+  },
+  "77095": {
+   "first_seen_at": "2026-12-26T00:02:31+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "戦国涅槃・異聞",
+   "url": "https://manga.nicovideo.jp/comic/77095",
+   "last_listed_at": "2026-12-26T00:02:31+09:00",
+   "thumb": "https://deliver.cdn.nicomanga.jp/material/964ef9/18046008qa?1774434071",
+   "authors": [
+    "漫画：吉野彫 原作：十文字青 キャラ原案：ニジハヤシ",
+    "増田幹生"
+   ],
+   "list_date": "12/24更新",
+   "schedule": "",
+   "next_update": null,
+   "total": 19,
+   "chapters": [
+    {
+     "cid": "mg1010834",
+     "label": "第1話",
+     "subtitle": "わやんだれ ①",
+     "date": "2026/03/25",
+     "badge": null
+    },
+    {
+     "cid": "mg1010836",
+     "label": "第1話",
+     "subtitle": "わやんだれ ②",
+     "date": "2026/04/08",
+     "badge": null
+    },
+    {
+     "cid": "mg1010837",
+     "label": "第1話",
+     "subtitle": "わやんだれ ③",
+     "date": "2026/04/22",
+     "badge": null
+    },
+    {
+     "cid": "mg1016932",
+     "label": "第2話",
+     "subtitle": "倅（せがれ）①",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1016936",
+     "label": "第2話",
+     "subtitle": "倅（せがれ）②",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1038910",
+     "label": "第3話",
+     "subtitle": "修羅党①",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1038918",
+     "label": "第3話",
+     "subtitle": "修羅党②",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1074826",
+     "label": "第4話",
+     "subtitle": "十一郎①",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1074827",
+     "label": "第4話",
+     "subtitle": "十一郎②",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1100697",
+     "label": "第5話",
+     "subtitle": "首領①",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1100727",
+     "label": "第5話",
+     "subtitle": "首領②",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1123951",
+     "label": "第6話",
+     "subtitle": "蜻蛉①",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1123954",
+     "label": "第6話",
+     "subtitle": "蜻蛉②",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1168374",
+     "label": "第7話",
+     "subtitle": "一言①",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1168379",
+     "label": "第7話",
+     "subtitle": "一言②",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1168387",
+     "label": "第8話",
+     "subtitle": "兄貴①",
+     "date": "2026/11/18",
+     "badge": null
+    },
+    {
+     "cid": "mg1168392",
+     "label": "第8話",
+     "subtitle": "兄貴②",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1189866",
+     "label": "第9話",
+     "subtitle": "帰巣①",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1189868",
+     "label": "第9話",
+     "subtitle": "帰巣②",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-26T00:02:31+09:00",
+   "colors": [
+    "#2A241A",
+    "#7C5C34"
+   ],
+   "colors_from": "https://deliver.cdn.nicomanga.jp/material/964ef9/18046008qa"
+  }
+ },
+ "colors_run": {
+  "ok": 3,
+  "bad": 0,
+  "left": 0
+ },
+ "last_run": {
+  "at": "2026-12-26T00:02:31+09:00",
+  "mode": "light",
+  "listed": 3,
+  "checked": 3,
+  "failed": 0,
+  "left": 0
+ }
 }
