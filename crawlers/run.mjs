@@ -57,7 +57,7 @@ try {
     const t = old || { first_seen_at: now, baseline: firstRun };
     Object.assign(t, { kind: t.from_memo && t.kind === '読切' ? '読切' : kind, title: info.title, url: info.url, last_listed_at: now });
     if (info.schedule) t.list_schedule = info.schedule;
-    if (info.rss) t.rss = info.rss;
+    if (info.rss && !t.rss) t.rss = info.rss; // 一度調べ直したRSSの場所は上書きしない
     if (info.author && !t.authors) t.authors = info.author.split(/[/／,、]/).map(s => s.trim()).filter(Boolean);
     if (info.list_date !== undefined) { t.changed = t.list_date !== info.list_date; t.list_date = info.list_date; }
     state.titles[id] = t;

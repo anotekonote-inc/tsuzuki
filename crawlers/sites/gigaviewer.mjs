@@ -45,7 +45,10 @@ export function makeGigaViewer(site) {
         const section = sectionAt(m.index);
         if (/完結|連載終了|読切|読み切り|終了作品/.test(section)) continue;
         const day = section.match(/^([月火水木金土日])曜/);
-        out.set(sid, { title, url: hrefs.length ? hrefs[hrefs.length - 1][1] : `${BASE}/rss/series/${sid}`, schedule: day ? `毎週${day[1]}曜` : '', rss: `${BASE}/rss/series/${sid}` });
+        const url = hrefs.length ? hrefs[hrefs.length - 1][1] : null;
+        // 話が別のサイトに置かれている作品（例：コミックバンチKaiの作品はくらげバンチにある）は、そのサイトのRSSを読む
+        const origin = url ? new URL(url).origin : BASE;
+        out.set(sid, { title, url: url || `${BASE}/rss/series/${sid}`, schedule: day ? `毎週${day[1]}曜` : '', rss: `${origin}/rss/series/${sid}` });
       }
     }
     // 画像のURLに作品IDが入っていない作品（特別な画像を使っている作品など）は、話のURLと作品名で拾う。
@@ -67,7 +70,7 @@ export function makeGigaViewer(site) {
         if (!sid || out.has(sid)) continue;
         titles.add(title);
         const day = section.match(/^([月火水木金土日])曜/);
-        out.set(sid, { title, url: m[2], schedule: day ? `毎週${day[1]}曜` : '', rss: `${BASE}/rss/series/${sid}` });
+        out.set(sid, { title, url: m[2], schedule: day ? `毎週${day[1]}曜` : '', rss: `${new URL(m[2]).origin}/rss/series/${sid}` });
       }
     }
     // サイト全体のRSSで、最近更新された作品を見分ける（作品名で照らし合わせる）
@@ -86,13 +89,18 @@ export function makeGigaViewer(site) {
 
   // 作品のRSSを読む。作品IDが分からなければ、話のページを1回開いてRSSの場所を調べる
   async function readTitle(b, url, known = {}) {
-    let rss = known.rss;
-    if (!rss) {
+    // 一覧から推した作品IDのRSSが見つからないとき（画像のIDと作品IDが違う作品がある）は、話のページでRSSの場所を調べ直す
+    const findRss = async () => {
+      if (!/\/episode\/\d+/.test(url)) throw new Error('RSSの場所が見つかりませんでした');
       const page = await b.get(url);
-      rss = (page.match(/href="([^"]*\/rss\/series\/\d+)"/) || [])[1];
-      if (!rss) throw new Error('RSSの場所が見つかりませんでした');
-    }
-    const xml = await b.get(rss);
+      const r = (page.match(/href="([^"]*\/rss\/series\/\d+)"/) || [])[1];
+      if (!r) throw new Error('RSSの場所が見つかりませんでした');
+      return r;
+    };
+    let rss = known.rss || await findRss();
+    let xml;
+    try { xml = await b.get(rss); }
+    catch (e) { if (!/HTTP 404/.test(e.message)) throw e; rss = await findRss(); xml = await b.get(rss); }
     const chTitle = decodeHtml((xml.match(/<channel>\s*<title>([\s\S]*?)<\/title>/) || [])[1]);
     const title = (chTitle.match(/（(.+)）$/) || [])[1] || chTitle;
     const now = Date.now();
