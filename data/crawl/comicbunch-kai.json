@@ -1,0 +1,421 @@
+{
+ "site": {
+  "site_id": "comicbunch-kai",
+  "name": "コミックバンチKai",
+  "url": "https://comicbunch-kai.com/",
+  "host": "comicbunch-kai.com",
+  "publisher": "新潮社",
+  "browser": false
+ },
+ "first_run_at": "2026-12-25T13:41:57+09:00",
+ "titles": {
+  "12207421984698618987": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "カクテルとヴァンパイア",
+   "url": "https://comicbunch-kai.com/rss/series/12207421984698618987",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/12207421984698618987",
+   "error": "HTTP 404"
+  },
+  "12207421984059352938": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "聖女の、遺産",
+   "url": "https://comicbunch-kai.com/rss/series/12207421984059352938",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/12207421984059352938",
+   "error": "HTTP 404"
+  },
+  "12207421984030241994": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "友達からでもいいですか",
+   "url": "https://comicbunch-kai.com/rss/series/12207421984030241994",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/12207421984030241994",
+   "error": "HTTP 404"
+  },
+  "12207421984000330486": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "文豪の花嫁",
+   "url": "https://comicbunch-kai.com/rss/series/12207421984000330486",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/12207421984000330486",
+   "error": "HTTP 404"
+  },
+  "13933686331620142994": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "GANGSTA.",
+   "url": "https://comicbunch-kai.com/rss/series/13933686331620142994",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/13933686331620142994",
+   "error": "HTTP 404"
+  },
+  "2550912965978097431": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "GANGSTA：CURSED．EP_MARCO ADRIANO",
+   "url": "https://comicbunch-kai.com/rss/series/2550912965978097431",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/2550912965978097431",
+   "error": "HTTP 404"
+  },
+  "2550689798358811260": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "成瀬は天下を取りにいく",
+   "url": "https://comicbunch-kai.com/rss/series/2550689798358811260",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/2550689798358811260",
+   "error": "HTTP 404"
+  },
+  "12207421983742548315": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ルシファーさんの堕落ごはん",
+   "url": "https://comicbunch-kai.com/rss/series/12207421983742548315",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/12207421983742548315",
+   "error": "HTTP 404"
+  },
+  "12207421983721910894": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "羆嵐",
+   "url": "https://comicbunch-kai.com/rss/series/12207421983721910894",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/12207421983721910894",
+   "error": "HTTP 404"
+  },
+  "12207421983657000996": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "Code;OSINT コードオシント 引きこもり探偵と彼女の猟犬",
+   "url": "https://comicbunch-kai.com/rss/series/12207421983657000996",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/12207421983657000996",
+   "error": "HTTP 404"
+  },
+  "2551460909938660353": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "先輩と後輩、大暴れの日々",
+   "url": "https://comicbunch-kai.com/rss/series/2551460909938660353",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/2551460909938660353",
+   "error": "HTTP 404"
+  },
+  "2551460909881131922": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "JKハルは異世界で娼婦になった Winter",
+   "url": "https://comicbunch-kai.com/rss/series/2551460909881131922",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/2551460909881131922",
+   "error": "HTTP 404"
+  },
+  "2551460909859038761": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "かわたれ、かたわれ",
+   "url": "https://comicbunch-kai.com/rss/series/2551460909859038761",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/2551460909859038761",
+   "error": "HTTP 404"
+  },
+  "2550912965888816368": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "コンビニ兄弟　テンダネス門司港こがね村店",
+   "url": "https://comicbunch-kai.com/rss/series/2550912965888816368",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/2550912965888816368",
+   "error": "HTTP 404"
+  },
+  "2550912965848591389": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "三日月の国　オスマン千夜一夜",
+   "url": "https://comicbunch-kai.com/rss/series/2550912965848591389",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/2550912965848591389",
+   "error": "HTTP 404"
+  },
+  "2550912965601682870": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "不動産斜路の冒険",
+   "url": "https://comicbunch-kai.com/rss/series/2550912965601682870",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/2550912965601682870",
+   "error": "HTTP 404"
+  },
+  "2550912965593676450": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "三国志凶漢伝　暴喰の董卓",
+   "url": "https://comicbunch-kai.com/rss/series/2550912965593676450",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/2550912965593676450",
+   "error": "HTTP 404"
+  },
+  "13933686331620098971": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "「子供を殺してください」という親たち",
+   "url": "https://comicbunch-kai.com/rss/series/13933686331620098971",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/13933686331620098971",
+   "error": "HTTP 404"
+  },
+  "2550912965593627551": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ネノ國の結ビノ巫女",
+   "url": "https://comicbunch-kai.com/rss/series/2550912965593627551",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/2550912965593627551",
+   "error": "HTTP 404"
+  },
+  "2550912965573905555": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "空五倍子先生の書けない生活",
+   "url": "https://comicbunch-kai.com/rss/series/2550912965573905555",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/2550912965573905555",
+   "error": "HTTP 404"
+  },
+  "4856001361246237357": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ポンコツ魔王の田舎暮らし",
+   "url": "https://comicbunch-kai.com/rss/series/4856001361246237357",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/4856001361246237357",
+   "error": "HTTP 404"
+  },
+  "13933686331620078272": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "鹿楓堂よついろ日和",
+   "url": "https://comicbunch-kai.com/rss/series/13933686331620078272",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/13933686331620078272",
+   "error": "HTTP 404"
+  },
+  "13933686331619745620": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "死役所",
+   "url": "https://comicbunch-kai.com/rss/series/13933686331619745620",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/13933686331619745620",
+   "error": "HTTP 404"
+  },
+  "13933686331620138638": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "応天の門",
+   "url": "https://comicbunch-kai.com/rss/series/13933686331620138638",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/13933686331620138638",
+   "error": "HTTP 404"
+  },
+  "316112896932129516": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ディノサン",
+   "url": "https://comicbunch-kai.com/rss/series/316112896932129516",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/316112896932129516",
+   "error": "HTTP 404"
+  },
+  "4856001361588484657": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "133cmの景色",
+   "url": "https://comicbunch-kai.com/rss/series/4856001361588484657",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/4856001361588484657",
+   "error": "HTTP 404"
+  },
+  "316112896932126183": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "おひとりさまホテル",
+   "url": "https://comicbunch-kai.com/rss/series/316112896932126183",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/316112896932126183",
+   "error": "HTTP 404"
+  },
+  "13933686331620162833": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "怪獣自衛隊",
+   "url": "https://comicbunch-kai.com/rss/series/13933686331620162833",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/13933686331620162833",
+   "error": "HTTP 404"
+  },
+  "10834108156630825848": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "売国機関",
+   "url": "https://comicbunch-kai.com/rss/series/10834108156630825848",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/10834108156630825848",
+   "error": "HTTP 404"
+  },
+  "4855956445093692902": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ドルおじ　#ドールに沼ったおじさんの話",
+   "url": "https://comicbunch-kai.com/rss/series/4855956445093692902",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/4855956445093692902",
+   "error": "HTTP 404"
+  },
+  "2550689798358796703": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "最後のレストラン Dante",
+   "url": "https://comicbunch-kai.com/rss/series/2550689798358796703",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/2550689798358796703",
+   "error": "HTTP 404"
+  },
+  "316112896932123550": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ならずもの恋慕",
+   "url": "https://comicbunch-kai.com/rss/series/316112896932123550",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/316112896932123550",
+   "error": "HTTP 404"
+  },
+  "13933686331620137502": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "傾国の仕立て屋 ローズ・ベルタン",
+   "url": "https://comicbunch-kai.com/rss/series/13933686331620137502",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/13933686331620137502",
+   "error": "HTTP 404"
+  },
+  "2550689798358826719": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "教育虐待　―子供を壊す「教育熱心」な親たち",
+   "url": "https://comicbunch-kai.com/rss/series/2550689798358826719",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/2550689798358826719",
+   "error": "HTTP 404"
+  },
+  "10834108156629370787": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "極主夫道",
+   "url": "https://comicbunch-kai.com/rss/series/10834108156629370787",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/10834108156629370787",
+   "error": "HTTP 404"
+  },
+  "13933686331620097051": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "最後のレストラン",
+   "url": "https://comicbunch-kai.com/rss/series/13933686331620097051",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/13933686331620097051",
+   "error": "HTTP 404"
+  },
+  "2550689798288067912": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "いつかティファニーで朝食を",
+   "url": "https://comicbunch-kai.com/rss/series/2550689798288067912",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/2550689798288067912",
+   "error": "HTTP 404"
+  },
+  "2550689798288070884": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ウロボロス―警察ヲ裁クハ我ニアリ―",
+   "url": "https://comicbunch-kai.com/rss/series/2550689798288070884",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/2550689798288070884",
+   "error": "HTTP 404"
+  },
+  "13933686331620146458": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "チェンジザワールド-今日から殺人鬼-",
+   "url": "https://comicbunch-kai.com/rss/series/13933686331620146458",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/13933686331620146458",
+   "error": "HTTP 404"
+  },
+  "2550689798288072086": {
+   "first_seen_at": "2026-12-25T13:41:57+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "BTOOOM！",
+   "url": "https://comicbunch-kai.com/rss/series/2550689798288072086",
+   "last_listed_at": "2026-12-25T13:41:57+09:00",
+   "rss": "https://comicbunch-kai.com/rss/series/2550689798288072086",
+   "error": "HTTP 404"
+  }
+ },
+ "last_run": {
+  "at": "2026-12-25T13:41:57+09:00",
+  "mode": "light",
+  "listed": 40,
+  "checked": 0,
+  "failed": 40,
+  "left": 0
+ }
+}

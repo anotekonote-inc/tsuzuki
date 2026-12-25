@@ -1,0 +1,2189 @@
+{
+ "site": {
+  "site_id": "mangatime-square",
+  "name": "まんがタイムSquare",
+  "url": "https://mangatime-square.com/",
+  "host": "mangatime-square.com",
+  "publisher": "",
+  "browser": false
+ },
+ "first_run_at": "2026-12-25T14:03:46+09:00",
+ "titles": {
+  "12207421983667237919": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "星月夜工業高校ルナ同好会～38万キロの奇跡～",
+   "url": "https://mangatime-square.com/episode/12207421983699843592",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983667237919",
+   "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
+   "authors": [
+    "みこさわめぐみ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 10,
+   "chapters": [
+    {
+     "cid": "12207421983699843592",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/06/05",
+     "badge": null
+    },
+    {
+     "cid": "12207421983699843596",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/06/05",
+     "badge": null
+    },
+    {
+     "cid": "12207421983699843602",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/06/05",
+     "badge": null
+    },
+    {
+     "cid": "12207421983699843628",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/11/06",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715353714",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/12/04",
+     "badge": null
+    },
+    {
+     "cid": "12207421983699843612",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983699843616",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983699843620",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983699843624",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715353718",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421984289785793": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "夜の缶詰",
+   "url": "https://mangatime-square.com/episode/12207421984289830557",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421984289785793",
+   "authors": [
+    "メノタ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 5,
+   "chapters": [
+    {
+     "cid": "12207421984289830557",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/10/16",
+     "badge": null
+    },
+    {
+     "cid": "12207421984289830561",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/10/16",
+     "badge": null
+    },
+    {
+     "cid": "12207421984289830567",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/10/16",
+     "badge": null
+    },
+    {
+     "cid": "12207421984289830571",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/11/20",
+     "badge": null
+    },
+    {
+     "cid": "12207421984289830575",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421984001570933": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ニセアイホンアイ",
+   "url": "https://mangatime-square.com/episode/12207421984001577937",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421984001570933",
+   "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
+   "authors": [
+    "いくたはな"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 5,
+   "chapters": [
+    {
+     "cid": "12207421984001577937",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/07/24",
+     "badge": null
+    },
+    {
+     "cid": "12207421984001577941",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/07/24",
+     "badge": null
+    },
+    {
+     "cid": "12207421984001577945",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/07/24",
+     "badge": null
+    },
+    {
+     "cid": "12207421984001577962",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421984001577969",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983530024757": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "跳べないウサギと神の島",
+   "url": "https://mangatime-square.com/episode/12207421983656614849",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983530024757",
+   "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
+   "authors": [
+    "森永まさと"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 5,
+   "chapters": [
+    {
+     "cid": "12207421983656614849",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656614852",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656614855",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656614881",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656614884",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983530024760": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ローカル女子の遠吠え",
+   "url": "https://mangatime-square.com/episode/12207421983656617120",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983530024760",
+   "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
+   "authors": [
+    "瀬戸口みづき"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 13,
+   "chapters": [
+    {
+     "cid": "12207421983656617120",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656617123",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656617126",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656617204",
+     "label": "第26話",
+     "subtitle": "",
+     "date": "2026/10/23",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656617207",
+     "label": "第27話",
+     "subtitle": "",
+     "date": "2026/10/30",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656617210",
+     "label": "第28話",
+     "subtitle": "",
+     "date": "2026/11/06",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656617215",
+     "label": "第29話",
+     "subtitle": "",
+     "date": "2026/11/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656617218",
+     "label": "第30話",
+     "subtitle": "特別編",
+     "date": "2026/11/20",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656617221",
+     "label": "第31話",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656617224",
+     "label": "第32話",
+     "subtitle": "特別編",
+     "date": "2026/12/04",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656617230",
+     "label": "第33話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "12207421984022358899",
+     "label": "第34話",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    },
+    {
+     "cid": "12207421984022358912",
+     "label": "第35話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983530024788": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "大家さんは思春期！",
+   "url": "https://mangatime-square.com/episode/12207421983656617593",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983530024788",
+   "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
+   "authors": [
+    "水瀬るるう"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 13,
+   "chapters": [
+    {
+     "cid": "12207421983656617593",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656617598",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656617601",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656617695",
+     "label": "第26話",
+     "subtitle": "",
+     "date": "2026/10/23",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656617699",
+     "label": "第27話",
+     "subtitle": "",
+     "date": "2026/10/30",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656617704",
+     "label": "第28話",
+     "subtitle": "",
+     "date": "2026/11/06",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656617708",
+     "label": "第29話",
+     "subtitle": "",
+     "date": "2026/11/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656617712",
+     "label": "第30話",
+     "subtitle": "",
+     "date": "2026/11/20",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656617717",
+     "label": "第31話",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656617720",
+     "label": "第32話",
+     "subtitle": "",
+     "date": "2026/12/04",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656617725",
+     "label": "第33話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "12207421984022360168",
+     "label": "第34話",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    },
+    {
+     "cid": "12207421984022360179",
+     "label": "第35話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983530024794": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "帰りませんか長田さん～世話焼き後輩は社内泊先輩が気になる～",
+   "url": "https://mangatime-square.com/episode/12207421983656610411",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983530024794",
+   "authors": [
+    "春待うろ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 10,
+   "chapters": [
+    {
+     "cid": "12207421983656610411",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656610417",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656610420",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656610425",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/06/12",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656610428",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/07/10",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656610431",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/08/14",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656610434",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/09/11",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715354018",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/10/09",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715354024",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/11/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715354029",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983530024806": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "オフィスにラブコメはいりません！",
+   "url": "https://mangatime-square.com/episode/12207421983656612495",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983530024806",
+   "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
+   "authors": [
+    "りゅーたい"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 10,
+   "chapters": [
+    {
+     "cid": "12207421983656612495",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656612498",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656612501",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722162434",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/11/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722162438",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656612504",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656612507",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656612510",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722162442",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722162446",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983530024812": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "腹割るウチらの秘密ごと！",
+   "url": "https://mangatime-square.com/episode/12207421983656607506",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983530024812",
+   "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
+   "authors": [
+    "夏村東和"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 10,
+   "chapters": [
+    {
+     "cid": "12207421983656607506",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656607509",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656607512",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715352428",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/11/06",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715352435",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/04",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656607515",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656607518",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656607521",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715352414",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715352419",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983530024790": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ハルと雪の番台",
+   "url": "https://mangatime-square.com/episode/12207421983656608604",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983530024790",
+   "authors": [
+    "竹取のこ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 5,
+   "chapters": [
+    {
+     "cid": "12207421983656608604",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656608607",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656608610",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715352684",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/11/06",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715352688",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/04",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983530024796": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "孔明のヨメ。",
+   "url": "https://mangatime-square.com/episode/12207421983656616570",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983530024796",
+   "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
+   "authors": [
+    "杜康　潤"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 18,
+   "chapters": [
+    {
+     "cid": "12207421983656616570",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656616576",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656616579",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656616586",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/05/22",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656616589",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/05/29",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656616592",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/06/05",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656616597",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/06/12",
+     "badge": null
+    },
+    {
+     "cid": "12207421984242359108",
+     "label": "【コミックス告知】第19巻",
+     "subtitle": "",
+     "date": "2026/09/18",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656616660",
+     "label": "第26話",
+     "subtitle": "",
+     "date": "2026/10/23",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656616664",
+     "label": "第27話",
+     "subtitle": "",
+     "date": "2026/10/30",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656616670",
+     "label": "第28話",
+     "subtitle": "",
+     "date": "2026/11/06",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656616673",
+     "label": "第29話",
+     "subtitle": "",
+     "date": "2026/11/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656616676",
+     "label": "第30話",
+     "subtitle": "",
+     "date": "2026/11/20",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656616679",
+     "label": "第31話",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656616682",
+     "label": "第32話",
+     "subtitle": "",
+     "date": "2026/12/04",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656616685",
+     "label": "第33話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "12207421984022346700",
+     "label": "第34話",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    },
+    {
+     "cid": "12207421984022357801",
+     "label": "第35話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983530024798": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "へなちょこお嬢さん世話焼きオネェさん",
+   "url": "https://mangatime-square.com/episode/12207421983656614368",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983530024798",
+   "authors": [
+    "なつふじ雲"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 5,
+   "chapters": [
+    {
+     "cid": "12207421983656614368",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656614371",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656614374",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715356006",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/11/20",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715356012",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983530024800": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "農大女子は億万長者の夢を見る",
+   "url": "https://mangatime-square.com/episode/12207421983656616121",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983530024800",
+   "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
+   "authors": [
+    "羽鳥まりえ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 8,
+   "chapters": [
+    {
+     "cid": "12207421983656616121",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656616124",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656616130",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983793534427",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421983793534433",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983793534445",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983793534455",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983793534458",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983530024814": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "スター・それから・モンスター！",
+   "url": "https://mangatime-square.com/episode/12207421983656611167",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983530024814",
+   "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
+   "authors": [
+    "宮成樂"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 10,
+   "chapters": [
+    {
+     "cid": "12207421983656611167",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656611170",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656611173",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722161660",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/11/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722161664",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656611176",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656611180",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656611183",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656611186",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722161656",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421984388488463": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "エルフの歌い手",
+   "url": "https://mangatime-square.com/episode/12207421984405931322",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421984388488463",
+   "authors": [
+    "九石三羽"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 3,
+   "chapters": [
+    {
+     "cid": "12207421984405931322",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    },
+    {
+     "cid": "12207421984405931328",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    },
+    {
+     "cid": "12207421984405931332",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983530024755": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "となりのフィギュア原型師",
+   "url": "https://mangatime-square.com/episode/12207421983656612974",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983530024755",
+   "authors": [
+    "丸井まお"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 5,
+   "chapters": [
+    {
+     "cid": "12207421983656612974",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656612977",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656612980",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656613005",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/11/20",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656613008",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983530024762": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ムクカノ：無垢で無口な職人彼女と、静かでにぎやかなふたり暮らし",
+   "url": "https://mangatime-square.com/episode/12207421983656609217",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983530024762",
+   "authors": [
+    "原田　繭"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 5,
+   "chapters": [
+    {
+     "cid": "12207421983656609217",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656609220",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656609223",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715353056",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/11/06",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715353061",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/04",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983530024764": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "沖浪荘202号の漫研部",
+   "url": "https://mangatime-square.com/episode/12207421983656611526",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983530024764",
+   "authors": [
+    "ぎんもく"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 5,
+   "chapters": [
+    {
+     "cid": "12207421983656611526",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656611529",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656611532",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722161955",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/11/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722161960",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983530024772": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "うちこもり妻はコスプレ配信者",
+   "url": "https://mangatime-square.com/episode/12207421983656613346",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983530024772",
+   "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
+   "authors": [
+    "ねぎし匠美"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 11,
+   "chapters": [
+    {
+     "cid": "12207421983656613346",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656613349",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656613352",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715355416",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/11/20",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715355421",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656613355",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656613358",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656613361",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656613364",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656613367",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715355412",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983530024776": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "クールな氷上さんは迫りたい",
+   "url": "https://mangatime-square.com/episode/12207421983656615246",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983530024776",
+   "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
+   "authors": [
+    "にゃけ彦"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 11,
+   "chapters": [
+    {
+     "cid": "12207421983656615246",
+     "label": "Ep.1",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656615251",
+     "label": "Ep.2",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656615255",
+     "label": "Ep.3",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656615278",
+     "label": "Ep.10",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656615258",
+     "label": "Ep.4",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656615261",
+     "label": "Ep.5",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656615264",
+     "label": "Ep.6",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656615267",
+     "label": "Ep.7",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656615270",
+     "label": "Ep.8",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656615275",
+     "label": "Ep.9",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656615281",
+     "label": "Ep.11",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983530024778": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "もどかしコンプレックス",
+   "url": "https://mangatime-square.com/episode/12207421983656609885",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983530024778",
+   "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
+   "authors": [
+    "三本コヨリ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 10,
+   "chapters": [
+    {
+     "cid": "12207421983656609885",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656609888",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656609894",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715353437",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/04",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656609897",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656609900",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656609903",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715353423",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715353429",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715353433",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983530024782": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "はらぺこ母娘と元カレ家主",
+   "url": "https://mangatime-square.com/episode/12207421983656613733",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983530024782",
+   "authors": [
+    "りおり"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 5,
+   "chapters": [
+    {
+     "cid": "12207421983656613733",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656613737",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656613742",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715355701",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/11/20",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715355708",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983530024780": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "どうにも不器用な夫婦でして。",
+   "url": "https://mangatime-square.com/episode/12207421983656612063",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983530024780",
+   "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
+   "authors": [
+    "うみんちゅ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 11,
+   "chapters": [
+    {
+     "cid": "12207421983656612063",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656612066",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656612069",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722162208",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/11/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722162212",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656612072",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656612075",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656612078",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656612081",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722162204",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722162216",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983530024785": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "かつては最強無敵の勇者様　～姫には内緒のレベルダウン生活～",
+   "url": "https://mangatime-square.com/episode/12207421983656615710",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983530024785",
+   "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
+   "authors": [
+    "高津ケイタ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 5,
+   "chapters": [
+    {
+     "cid": "12207421983656615710",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656615713",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656615716",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656615739",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656615742",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983530024802": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ふたりの距離の10年後",
+   "url": "https://mangatime-square.com/episode/12207421983656601022",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983530024802",
+   "authors": [
+    "小日向　麦"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 5,
+   "chapters": [
+    {
+     "cid": "12207421983656601022",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656601026",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656601030",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715352050",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/11/06",
+     "badge": null
+    },
+    {
+     "cid": "12207421983715352054",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/04",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  },
+  "12207421983667722335": {
+   "first_seen_at": "2026-12-25T14:03:46+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "まんがタイムコミックス",
+   "url": "https://mangatime-square.com/episode/12207421983667738694",
+   "last_listed_at": "2026-12-25T14:03:46+09:00",
+   "rss": "https://mangatime-square.com/rss/series/12207421983667722335",
+   "authors": [
+    "複数作家"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 34,
+   "chapters": [
+    {
+     "cid": "12207421983667738694",
+     "label": "元アイドルのハロー！ワーク 第3巻（雨水汐）",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983667738703",
+     "label": "坊ちゃん、困ります！第2巻（峠乃あかり）",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983667738708",
+     "label": "星月夜工業高校ルナ同好会～38万キロの奇跡～第1巻（みこさわめぐみ）",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983667738717",
+     "label": "もどかしコンプレックス第1巻（三本コヨリ）",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983667738745",
+     "label": "独りじゃない一人暮らし第3巻（おぐりイコ）",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983667738748",
+     "label": "となりのフィギュア原型師第8巻（丸井まお）",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983667738752",
+     "label": "跳べないウサギと神の島第3巻（森永まさと）",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983667738756",
+     "label": "新コボちゃん第61巻（植田まさし）",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722376536",
+     "label": "ニセアイホンアイ第2巻（いくたはな）",
+     "subtitle": "",
+     "date": "2026/06/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722376553",
+     "label": "へなちょこお嬢さん世話焼きオネェさん第2巻（なつふじ雲）",
+     "subtitle": "",
+     "date": "2026/06/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722376577",
+     "label": "うちこもり妻はコスプレ配信者第2巻（ねぎし匠美）",
+     "subtitle": "",
+     "date": "2026/06/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722376598",
+     "label": "クールな氷上さんは迫りたい第2巻（にゃけ彦）",
+     "subtitle": "",
+     "date": "2026/06/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722376609",
+     "label": "大家さんは思春期！ 第21巻（水瀬るるう）",
+     "subtitle": "",
+     "date": "2026/07/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722376628",
+     "label": "オフィスにラブコメはいりません！　第1巻（りゅーたい）",
+     "subtitle": "",
+     "date": "2026/07/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722376637",
+     "label": "はなまるゲーセン飯!!　第3巻（茜りう）",
+     "subtitle": "",
+     "date": "2026/07/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722376649",
+     "label": "沖浪荘202号の漫研部　第3巻（ぎんもく）",
+     "subtitle": "",
+     "date": "2026/07/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722376664",
+     "label": "孔明のヨメ。　第19巻（杜康潤）",
+     "subtitle": "",
+     "date": "2026/08/01",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722376681",
+     "label": "どうにも不器用な夫婦でして。　第2巻（うみんちゅ）",
+     "subtitle": "",
+     "date": "2026/08/01",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722376689",
+     "label": "星月夜工業高校ルナ同好会～38万キロの奇跡～第2巻（みこさわめぐみ）",
+     "subtitle": "",
+     "date": "2026/08/01",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722376702",
+     "label": "ムクカノ：無垢で無口な職人彼女と、静かでにぎやかなふたり暮らし　第3巻（原田繭）",
+     "subtitle": "",
+     "date": "2026/08/01",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722376719",
+     "label": "ラディカル・ホスピタル　第43巻（ひらのあゆ）",
+     "subtitle": "",
+     "date": "2026/09/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722376738",
+     "label": "はらぺこ母娘と元カレ家主　第3巻（りおり）",
+     "subtitle": "",
+     "date": "2026/09/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722376760",
+     "label": "新コボちゃん　第62巻（植田まさし）",
+     "subtitle": "",
+     "date": "2026/09/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421983804697837",
+     "label": "跳べないウサギと神の島　第4巻（森永まさと）",
+     "subtitle": "",
+     "date": "2026/09/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722376773",
+     "label": "ローカル女子の遠吠え　第13巻（瀬戸口みづき）",
+     "subtitle": "",
+     "date": "2026/10/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722376784",
+     "label": "年下の酒先輩が可愛い　第3巻（上嶋ハルキ）",
+     "subtitle": "",
+     "date": "2026/10/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421983722376789",
+     "label": "農大女子は億万長者の夢を見る　第1巻（羽鳥まりえ）",
+     "subtitle": "",
+     "date": "2026/10/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421983804697841",
+     "label": "もどかしコンプレックス　第２巻（三本コヨリ）",
+     "subtitle": "",
+     "date": "2026/10/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421983804697845",
+     "label": "かつては最強無敵の勇者様～姫には内緒のレベルダウン生活～第4巻（高津ケイタ）",
+     "subtitle": "",
+     "date": "2026/11/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421984191503188",
+     "label": "おとぼけ部長代理　第6巻（植田まさし）",
+     "subtitle": "",
+     "date": "2026/11/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421984191503195",
+     "label": "彼女たちのツモる話　第2巻（安堂ミキオ）",
+     "subtitle": "",
+     "date": "2026/11/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421984191503199",
+     "label": "サレ妻お江戸リコカツ録　第3巻（梶井スパナ）",
+     "subtitle": "",
+     "date": "2026/12/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421984191503204",
+     "label": "遠恋カノジョとおとなり上司！　第2巻（イチョウヨワシ）",
+     "subtitle": "",
+     "date": "2026/12/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421984191503210",
+     "label": "ハルと雪の番台　第1巻（竹取のこ）",
+     "subtitle": "",
+     "date": "2026/12/02",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:03:46+09:00"
+  }
+ },
+ "last_run": {
+  "at": "2026-12-25T14:03:46+09:00",
+  "mode": "light",
+  "listed": 26,
+  "checked": 26,
+  "failed": 0,
+  "left": 0
+ }
+}

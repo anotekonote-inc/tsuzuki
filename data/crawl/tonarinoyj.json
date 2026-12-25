@@ -15,7 +15,7 @@
    "kind": "連載",
    "title": "田舎者のおっさんは無自覚に無双する～たった一人で門番をしてたら、いつの間にか最強になっていた～",
    "url": "https://tonarinoyj.jp/episode/12207421984480485123",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421984480439052",
    "authors": [
     "kimimaro",
@@ -56,7 +56,7 @@
    "kind": "連載",
    "title": "魔王さまの金曜日",
    "url": "https://tonarinoyj.jp/episode/12207421984093802437",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421984080772880",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -131,7 +131,8 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T12:53:28+09:00"
+   "checked_at": "2026-12-25T12:53:28+09:00",
+   "changed": false
   },
   "12207421983906084148": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -139,7 +140,7 @@
    "kind": "連載",
    "title": "シュガーハイに放課後",
    "url": "https://tonarinoyj.jp/episode/12207421983906108939",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421983906084148",
    "authors": [
     "ふじさちこ"
@@ -249,7 +250,7 @@
    "kind": "連載",
    "title": "ワンパンマン",
    "url": "https://tonarinoyj.jp/episode/13932016480028985383",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/13932016480028984490",
    "authors": [
     "ＯＮＥ",
@@ -2285,9 +2286,9 @@
    "kind": "連載",
    "title": "都市伝説解体センター Another Record",
    "url": "https://tonarinoyj.jp/episode/12207421983946900881",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421984597598583",
-   "changed": true,
+   "changed": false,
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "error": "HTTP 404"
   },
@@ -2297,7 +2298,7 @@
    "kind": "連載",
    "title": "都市伝説解体センター Another Record 特別版",
    "url": "https://tonarinoyj.jp/episode/12207421983962547846",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421983962534338",
    "authors": [
     "月並きら",
@@ -2326,7 +2327,7 @@
    "kind": "連載",
    "title": "高みの鷹見さん",
    "url": "https://tonarinoyj.jp/episode/2551460909675347886",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421984597602877",
    "error": "HTTP 404"
   },
@@ -2336,7 +2337,7 @@
    "kind": "連載",
    "title": "二周目賢者の英雄譚 ～生まれ変わった最強、前世で鍛えた魔法で学園無双する～",
    "url": "https://tonarinoyj.jp/episode/2550912965688787058",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421984665902886",
    "error": "HTTP 404"
   },
@@ -2346,7 +2347,7 @@
    "kind": "連載",
    "title": "左遷された第三王女は『辺境改革』を始めます!!",
    "url": "https://tonarinoyj.jp/episode/2550912965213704319",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421984665899894",
    "error": "HTTP 404"
   },
@@ -2356,9 +2357,9 @@
    "kind": "連載",
    "title": "東京KINOKO〜世界ランキング1位のコミュ力最弱JK〜",
    "url": "https://tonarinoyj.jp/episode/2550912966036144156",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421984113134519",
-   "changed": true,
+   "changed": false,
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "error": "HTTP 404"
   },
@@ -2368,9 +2369,9 @@
    "kind": "連載",
    "title": "勇者遺族",
    "url": "https://tonarinoyj.jp/episode/2551460910093823813",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421984247721187",
-   "changed": true,
+   "changed": false,
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "error": "HTTP 404"
   },
@@ -2380,7 +2381,7 @@
    "kind": "連載",
    "title": "異世界ひろゆき",
    "url": "https://tonarinoyj.jp/episode/3270296674422740684",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421984665891416",
    "error": "HTTP 404"
   },
@@ -2390,9 +2391,9 @@
    "kind": "連載",
    "title": "バグエゴ",
    "url": "https://tonarinoyj.jp/episode/10044607041215065601",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421984665887834",
-   "changed": true,
+   "changed": false,
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "error": "HTTP 404"
   },
@@ -2402,9 +2403,9 @@
    "kind": "連載",
    "title": "やめろ好きになってしまう",
    "url": "https://tonarinoyj.jp/episode/2550912965288156006",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421984035643685",
-   "changed": true,
+   "changed": false,
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "error": "HTTP 404"
   },
@@ -2414,9 +2415,9 @@
    "kind": "連載",
    "title": "あなた達それでも先生ですかっ！",
    "url": "https://tonarinoyj.jp/episode/10044607041236939652",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421984247734034",
-   "changed": true,
+   "changed": false,
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "error": "HTTP 404"
   },
@@ -2426,9 +2427,9 @@
    "kind": "連載",
    "title": "スライム聖女",
    "url": "https://tonarinoyj.jp/episode/14079602755535964377",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421984665881079",
-   "changed": true,
+   "changed": false,
    "list_date": "Tue, 22 Dec 2026 03:00:00 +0000",
    "error": "HTTP 404"
   },
@@ -2438,7 +2439,7 @@
    "kind": "連載",
    "title": "【世界最強の執事】ブラック職場を追放された俺、氷の令嬢に拾われる",
    "url": "https://tonarinoyj.jp/episode/3269754496829555850",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421984665876551",
    "error": "HTTP 404"
   },
@@ -2448,9 +2449,9 @@
    "kind": "連載",
    "title": "超人X",
    "url": "https://tonarinoyj.jp/episode/3269754496306260379",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421984247747765",
-   "changed": true,
+   "changed": false,
    "list_date": "Mon, 21 Dec 2026 09:00:00 +0000",
    "error": "HTTP 404"
   },
@@ -2460,9 +2461,9 @@
    "kind": "連載",
    "title": "俺だけ不遇スキルの異世界召喚叛逆記～最弱スキル【吸収】が全てを飲み込むまで～",
    "url": "https://tonarinoyj.jp/episode/316112896809499266",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421984247763260",
-   "changed": true,
+   "changed": false,
    "list_date": "Tue, 22 Dec 2026 03:00:00 +0000",
    "error": "HTTP 404"
   },
@@ -2472,7 +2473,7 @@
    "kind": "連載",
    "title": "ホストと魔王",
    "url": "https://tonarinoyj.jp/episode/2550912964707023923",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550912964707023495",
    "authors": [
     "ホン・トク"
@@ -2526,7 +2527,7 @@
    "kind": "連載",
    "title": "つづら先輩は元カノだから",
    "url": "https://tonarinoyj.jp/episode/12207421983972478434",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421983972383350",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -2671,7 +2672,8 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T12:53:28+09:00"
+   "checked_at": "2026-12-25T12:53:28+09:00",
+   "changed": false
   },
   "12207421983865475307": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -2679,7 +2681,7 @@
    "kind": "連載",
    "title": "蜜月大正浪漫譚",
    "url": "https://tonarinoyj.jp/episode/12207421983865476131",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421983865475307",
    "list_date": "Wed, 23 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -2859,7 +2861,8 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T12:53:28+09:00"
+   "checked_at": "2026-12-25T12:53:28+09:00",
+   "changed": false
   },
   "14079602755420764820": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -2867,7 +2870,7 @@
    "kind": "連載",
    "title": "バカ女26時",
    "url": "https://tonarinoyj.jp/episode/14079602755420766202",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/14079602755420764820",
    "authors": [
     "遠野めざ",
@@ -2943,7 +2946,7 @@
    "kind": "連載",
    "title": "しれっとすげぇこと言ってるギャル。ー私立パラの丸高校の日常ー",
    "url": "https://tonarinoyj.jp/episode/14079602755434966609",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/14079602755434966099",
    "authors": [
     "松浦太一（Plott）",
@@ -3089,7 +3092,7 @@
    "kind": "連載",
    "title": "ヤンキー君と科学ごはん",
    "url": "https://tonarinoyj.jp/episode/3270375685449569180",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/3270375685449568190",
    "list_date": "Wed, 23 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -3171,7 +3174,8 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T12:53:28+09:00"
+   "checked_at": "2026-12-25T12:53:28+09:00",
+   "changed": false
   },
   "2551460910044574466": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -3179,7 +3183,7 @@
    "kind": "連載",
    "title": "英雄少女と呪われの銀姫",
    "url": "https://tonarinoyj.jp/episode/2551460910044575820",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2551460910044574466",
    "authors": [
     "アルト",
@@ -3290,7 +3294,7 @@
    "kind": "連載",
    "title": "ただのおっさん×魔王の娘の辺境ワンダフルライフ",
    "url": "https://tonarinoyj.jp/episode/12207421983555318546",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421983555296753",
    "list_date": "Tue, 22 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -3394,7 +3398,8 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T12:53:28+09:00"
+   "checked_at": "2026-12-25T12:53:28+09:00",
+   "changed": false
   },
   "2551460909476427388": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -3402,7 +3407,7 @@
    "kind": "連載",
    "title": "転生格ゲーマー ～オジでも勝てる異世界攻略～",
    "url": "https://tonarinoyj.jp/episode/2551460909476438255",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2551460909476427388",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -3534,7 +3539,8 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T12:53:28+09:00"
+   "checked_at": "2026-12-25T12:53:28+09:00",
+   "changed": false
   },
   "10044607041237634306": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -3542,7 +3548,7 @@
    "kind": "連載",
    "title": "姉のともだち",
    "url": "https://tonarinoyj.jp/episode/10044607041237644941",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/10044607041237634306",
    "authors": [
     "高瀬わか"
@@ -3722,7 +3728,7 @@
    "kind": "連載",
    "title": "ウマ娘 プリティーダービー スターブロッサム",
    "url": "https://tonarinoyj.jp/episode/4856001361011376396",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/4856001361011365588",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -3869,7 +3875,8 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T12:53:28+09:00"
+   "checked_at": "2026-12-25T12:53:28+09:00",
+   "changed": false
   },
   "14079602755284860316": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -3877,7 +3884,7 @@
    "kind": "連載",
    "title": "皇帝の孫に転生する皇帝",
    "url": "https://tonarinoyj.jp/episode/14079602755284871527",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/14079602755284860316",
    "list_date": "Tue, 22 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -4128,7 +4135,8 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T12:53:28+09:00"
+   "checked_at": "2026-12-25T12:53:28+09:00",
+   "changed": false
   },
   "4856001361192105370": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -4136,7 +4144,7 @@
    "kind": "連載",
    "title": "聖母の断罪",
    "url": "https://tonarinoyj.jp/episode/4856001361192121329",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/4856001361192105370",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -4261,7 +4269,8 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T12:53:28+09:00"
+   "checked_at": "2026-12-25T12:53:28+09:00",
+   "changed": false
   },
   "13933686331720966270": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -4269,7 +4278,7 @@
    "kind": "連載",
    "title": "こういうのがいい",
    "url": "https://tonarinoyj.jp/episode/13933686331720966304",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/13933686331720966270",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -4526,7 +4535,8 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T12:53:28+09:00"
+   "checked_at": "2026-12-25T12:53:28+09:00",
+   "changed": false
   },
   "10834108156765668010": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -4534,7 +4544,7 @@
    "kind": "連載",
    "title": "転生ゴブリンだけど質問ある？",
    "url": "https://tonarinoyj.jp/episode/10834108156765668108",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/10834108156765668010",
    "authors": [
     "三木なずな",
@@ -4715,7 +4725,7 @@
    "kind": "連載",
    "title": "DINER ダイナー",
    "url": "https://tonarinoyj.jp/episode/10834108156643257685",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/10834108156642984307",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -4805,7 +4815,8 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T12:53:28+09:00"
+   "checked_at": "2026-12-25T12:53:28+09:00",
+   "changed": false
   },
   "2550912966013155276": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -4813,7 +4824,7 @@
    "kind": "連載",
    "title": "どこよりも遠い場所にいる君へ",
    "url": "https://tonarinoyj.jp/episode/2550912966013198884",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550912966013155276",
    "list_date": "Wed, 23 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -4889,7 +4900,8 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T12:53:28+09:00"
+   "checked_at": "2026-12-25T12:53:28+09:00",
+   "changed": false
   },
   "2551460909675347433": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -4897,7 +4909,7 @@
    "kind": "連載",
    "title": "メランコ・キリング",
    "url": "https://tonarinoyj.jp/episode/2551460909675347881",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2551460909675347433",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -5007,7 +5019,8 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T12:53:28+09:00"
+   "checked_at": "2026-12-25T12:53:28+09:00",
+   "changed": false
   },
   "2550912965885968244": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -5015,7 +5028,7 @@
    "kind": "連載",
    "title": "理想郷女子図鑑～私の結婚生活、とっても幸せです～",
    "url": "https://tonarinoyj.jp/episode/2550912965886575523",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550912965885968244",
    "authors": [
     "江坂純",
@@ -5238,7 +5251,7 @@
    "kind": "連載",
    "title": "生意気なギャル姉を解らせる話",
    "url": "https://tonarinoyj.jp/episode/2550689798814983672",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550689798814983023",
    "authors": [
     "江垣沼"
@@ -5425,7 +5438,7 @@
    "kind": "連載",
    "title": "救世主《メシア》～異世界を救った元勇者が魔物のあふれる現実世界を無双する～",
    "url": "https://tonarinoyj.jp/episode/316112896809499276",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/316112896809499010",
    "list_date": "Tue, 22 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -5627,7 +5640,8 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T12:53:28+09:00"
+   "checked_at": "2026-12-25T12:53:28+09:00",
+   "changed": false
   },
   "12207421983406434984": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -5635,7 +5649,7 @@
    "kind": "連載",
    "title": "読心貴族～男女比1：99世界の悪役令息～",
    "url": "https://tonarinoyj.jp/episode/12207421983406437378",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421983406434984",
    "authors": [
     "マサイ",
@@ -5746,7 +5760,7 @@
    "kind": "連載",
    "title": "剣と魔法とNTR",
    "url": "https://tonarinoyj.jp/episode/2551460909596739902",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2551460909596739133",
    "authors": [
     "あかほりさとる",
@@ -5865,7 +5879,7 @@
    "kind": "連載",
    "title": "みんな〇んじゃえ",
    "url": "https://tonarinoyj.jp/episode/2551460909939396178",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2551460909939395349",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -6074,7 +6088,8 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T12:53:28+09:00"
+   "checked_at": "2026-12-25T12:53:28+09:00",
+   "changed": false
   },
   "2550689798727939973": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -6082,7 +6097,7 @@
    "kind": "連載",
    "title": "共飯グルメ！",
    "url": "https://tonarinoyj.jp/episode/2550689798727940806",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550689798727939973",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -6150,7 +6165,8 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T12:53:28+09:00"
+   "checked_at": "2026-12-25T12:53:28+09:00",
+   "changed": false
   },
   "2550912965189801556": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -6158,7 +6174,7 @@
    "kind": "連載",
    "title": "社畜テイマー、可愛いスライムのおかげで無自覚なまま無双する～うっかり国内トップの配信に映り込んで最強がバレました～",
    "url": "https://tonarinoyj.jp/episode/2550912965189854554",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550912965189801556",
    "list_date": "Tue, 22 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -6262,7 +6278,8 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T12:53:28+09:00"
+   "checked_at": "2026-12-25T12:53:28+09:00",
+   "changed": false
   },
   "2550689798602472813": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -6270,7 +6287,7 @@
    "kind": "連載",
    "title": "転生アラサー女子の異世改活 政略結婚は嫌なので、雑学知識で楽しい改革ライフを決行しちゃいます！",
    "url": "https://tonarinoyj.jp/episode/2550689798602473213",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550689798602472813",
    "list_date": "Tue, 22 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -6382,7 +6399,8 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T12:53:28+09:00"
+   "checked_at": "2026-12-25T12:53:28+09:00",
+   "changed": false
   },
   "2550912965289351186": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -6390,7 +6408,7 @@
    "kind": "連載",
    "title": "最強の剣聖と賢者のもとに転生した俺は無自覚無双する",
    "url": "https://tonarinoyj.jp/episode/2550912965289357177",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550912965289351186",
    "authors": [
     "岸本和葉",
@@ -6480,7 +6498,7 @@
    "kind": "連載",
    "title": "Summer Pocketsーなつのたからものー",
    "url": "https://tonarinoyj.jp/episode/2550912965528956586",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550912965517408115",
    "authors": [
     "wogura",
@@ -6549,9 +6567,9 @@
    "kind": "連載",
    "title": "怪しいおまわりさん",
    "url": "https://tonarinoyj.jp/episode/2550912964676689170",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421984210778159",
-   "changed": true,
+   "changed": false,
    "list_date": "Wed, 23 Dec 2026 03:00:00 +0000",
    "error": "HTTP 404"
   },
@@ -6561,7 +6579,7 @@
    "kind": "連載",
    "title": "ポン太がヒトになりまして。",
    "url": "https://tonarinoyj.jp/episode/10044607041212201324",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/10044607041212201037",
    "list_date": "Wed, 23 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -7070,7 +7088,8 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T12:53:28+09:00"
+   "checked_at": "2026-12-25T12:53:28+09:00",
+   "changed": false
   },
   "13932016480028984534": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -7078,7 +7097,7 @@
    "kind": "連載",
    "title": "明日ちゃんのセーラー服",
    "url": "https://tonarinoyj.jp/episode/13932016480028986061",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/13932016480028984534",
    "authors": [
     "博（ひろ）"
@@ -7223,7 +7242,7 @@
    "kind": "連載",
    "title": "ゾンビのバカヤロー!!!",
    "url": "https://tonarinoyj.jp/episode/2550912965698623155",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550912965698096992",
    "authors": [
     "荒井小豆",
@@ -7341,7 +7360,7 @@
    "kind": "連載",
    "title": "魔力絶無の竜拳使い～魔力ゼロの竜王の息子、ぼっち故に、友達を作るために魔導学園で無双する～",
    "url": "https://tonarinoyj.jp/episode/14079602755518403530",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/14079602755518368510",
    "authors": [
     "八茶橋らっく",
@@ -7403,7 +7422,7 @@
    "kind": "連載",
    "title": "となりの百怪見聞録",
    "url": "https://tonarinoyj.jp/episode/3270375685474298973",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/3270375685471534375",
    "authors": [
     "綿貫芳子"
@@ -7541,7 +7560,7 @@
    "kind": "連載",
    "title": "災悪のアヴァロン",
    "url": "https://tonarinoyj.jp/episode/4856001361045246855",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/4856001361045192663",
    "authors": [
     "鳴沢明人（HJ NOVELS）",
@@ -7667,7 +7686,7 @@
    "kind": "連載",
    "title": "グールが世界を救ったことを私だけが知っている",
    "url": "https://tonarinoyj.jp/episode/4856001361383324975",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/4856001361383324026",
    "authors": [
     "火浦Ｒ",
@@ -7724,7 +7743,7 @@
    "kind": "連載",
    "title": "濡れ衣で追放された最強解呪士、幻の古代王国を再興させて無双する〜呪破の王と奈落の姫〜",
    "url": "https://tonarinoyj.jp/episode/2550689798332952623",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550689798332952352",
    "authors": [
     "すかいふぁーむ",
@@ -7794,7 +7813,7 @@
    "kind": "連載",
    "title": "TIGER & BUNNY 2 THE COMIC",
    "url": "https://tonarinoyj.jp/episode/3269754496829555810",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/3269754496829553990",
    "authors": [
     "吉田恵里香",
@@ -7861,7 +7880,7 @@
    "kind": "連載",
    "title": "アクマノススメ",
    "url": "https://tonarinoyj.jp/episode/3269754496616759594",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/3269754496616759337",
    "authors": [
     "甘酒縞"
@@ -7929,7 +7948,7 @@
    "kind": "連載",
    "title": "憂鬱くんとサキュバスさん",
    "url": "https://tonarinoyj.jp/episode/13932016480028985540",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/13932016480028984496",
    "authors": [
     "さかめがね"
@@ -8690,7 +8709,7 @@
    "kind": "連載",
    "title": "魔界のオッサン",
    "url": "https://tonarinoyj.jp/episode/13932016480028987542",
-   "last_listed_at": "2026-12-25T12:53:28+09:00",
+   "last_listed_at": "2026-12-25T12:58:29+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/13932016480028984789",
    "authors": [
     "ＯＮＥ"
@@ -11295,10 +11314,10 @@
   }
  },
  "last_run": {
-  "at": "2026-12-25T12:53:28+09:00",
+  "at": "2026-12-25T12:58:29+09:00",
   "mode": "light",
   "listed": 61,
-  "checked": 46,
+  "checked": 0,
   "failed": 15,
   "left": 0
  }

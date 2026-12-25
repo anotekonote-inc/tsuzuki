@@ -1,0 +1,4277 @@
+{
+ "site": {
+  "site_id": "comic-ogyaaa",
+  "name": "コミックオギャー!!",
+  "url": "https://comic-ogyaaa.com/",
+  "host": "comic-ogyaaa.com",
+  "publisher": "",
+  "browser": false
+ },
+ "first_run_at": "2026-12-25T14:05:35+09:00",
+ "titles": {
+  "2550912964672758954": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "蟲姫２ 蛭子",
+   "url": "https://comic-ogyaaa.com/episode/12207421984690096917",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/2550912964672758954",
+   "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
+   "authors": [
+    "外薗昌也",
+    "里見 有"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 27,
+   "chapters": [
+    {
+     "cid": "2550912964672762092",
+     "label": "♯0",
+     "subtitle": "",
+     "date": "2024/09/27",
+     "badge": null
+    },
+    {
+     "cid": "2550912964790290216",
+     "label": "♯1",
+     "subtitle": "",
+     "date": "2024/10/25",
+     "badge": null
+    },
+    {
+     "cid": "2550912964910100594",
+     "label": "♯2",
+     "subtitle": "",
+     "date": "2024/11/22",
+     "badge": null
+    },
+    {
+     "cid": "2550912965055382840",
+     "label": "♯3",
+     "subtitle": "",
+     "date": "2024/12/27",
+     "badge": null
+    },
+    {
+     "cid": "2550912965174447887",
+     "label": "♯4",
+     "subtitle": "",
+     "date": "2025/01/24",
+     "badge": null
+    },
+    {
+     "cid": "2550912965341685066",
+     "label": "♯5",
+     "subtitle": "",
+     "date": "2025/02/28",
+     "badge": null
+    },
+    {
+     "cid": "2550912965470761529",
+     "label": "♯6",
+     "subtitle": "",
+     "date": "2025/03/28",
+     "badge": null
+    },
+    {
+     "cid": "2550912965597701590",
+     "label": "♯7",
+     "subtitle": "",
+     "date": "2025/04/25",
+     "badge": null
+    },
+    {
+     "cid": "2550912965728497661",
+     "label": "♯8",
+     "subtitle": "",
+     "date": "2025/05/23",
+     "badge": null
+    },
+    {
+     "cid": "2550912965881489910",
+     "label": "♯9",
+     "subtitle": "",
+     "date": "2025/06/27",
+     "badge": null
+    },
+    {
+     "cid": "2550912966005202749",
+     "label": "♯10",
+     "subtitle": "",
+     "date": "2025/07/25",
+     "badge": null
+    },
+    {
+     "cid": "2551460909477040688",
+     "label": "♯11",
+     "subtitle": "",
+     "date": "2025/08/22",
+     "badge": null
+    },
+    {
+     "cid": "2551460909625840865",
+     "label": "♯12",
+     "subtitle": "",
+     "date": "2025/09/26",
+     "badge": null
+    },
+    {
+     "cid": "2551460909730247471",
+     "label": "♯13",
+     "subtitle": "",
+     "date": "2025/10/24",
+     "badge": null
+    },
+    {
+     "cid": "2551460909860680300",
+     "label": "♯14",
+     "subtitle": "",
+     "date": "2025/11/28",
+     "badge": null
+    },
+    {
+     "cid": "2551460909960520772",
+     "label": "♯15",
+     "subtitle": "",
+     "date": "2025/12/26",
+     "badge": null
+    },
+    {
+     "cid": "2551460910063242566",
+     "label": "♯16",
+     "subtitle": "",
+     "date": "2026/01/23",
+     "badge": null
+    },
+    {
+     "cid": "12207421983426630296",
+     "label": "♯17",
+     "subtitle": "",
+     "date": "2026/02/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421983530507537",
+     "label": "♯18",
+     "subtitle": "",
+     "date": "2026/03/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421983634577175",
+     "label": "♯19",
+     "subtitle": "",
+     "date": "2026/04/24",
+     "badge": null
+    },
+    {
+     "cid": "12207421983742958978",
+     "label": "♯20",
+     "subtitle": "",
+     "date": "2026/05/22",
+     "badge": null
+    },
+    {
+     "cid": "12207421983882589790",
+     "label": "♯21",
+     "subtitle": "",
+     "date": "2026/06/26",
+     "badge": null
+    },
+    {
+     "cid": "12207421983997464450",
+     "label": "♯22",
+     "subtitle": "",
+     "date": "2026/07/24",
+     "badge": null
+    },
+    {
+     "cid": "12207421984148401760",
+     "label": "♯23",
+     "subtitle": "",
+     "date": "2026/08/28",
+     "badge": null
+    },
+    {
+     "cid": "12207421984276173439",
+     "label": "♯24",
+     "subtitle": "",
+     "date": "2026/09/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421984407732709",
+     "label": "♯25",
+     "subtitle": "",
+     "date": "2026/10/23",
+     "badge": null
+    },
+    {
+     "cid": "12207421984566773268",
+     "label": "♯26",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "2551460910063238336": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "いち駆ける",
+   "url": "https://comic-ogyaaa.com/episode/12207421984690096927",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/2551460910063238336",
+   "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
+   "authors": [
+    "みそくろ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 11,
+   "chapters": [
+    {
+     "cid": "2551460910063242542",
+     "label": "Lap1 いち",
+     "subtitle": "",
+     "date": "2026/01/23",
+     "badge": null
+    },
+    {
+     "cid": "12207421983426630279",
+     "label": "Lap2 久遠 遥",
+     "subtitle": "",
+     "date": "2026/02/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421983530507524",
+     "label": "Lap3 環 遥",
+     "subtitle": "",
+     "date": "2026/03/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421983634661836",
+     "label": "番外編①",
+     "subtitle": "",
+     "date": "2026/04/24",
+     "badge": null
+    },
+    {
+     "cid": "12207421983742958985",
+     "label": "Lap4 スタート！",
+     "subtitle": "",
+     "date": "2026/05/22",
+     "badge": null
+    },
+    {
+     "cid": "12207421983882589786",
+     "label": "Lap5 陸上選手",
+     "subtitle": "",
+     "date": "2026/06/26",
+     "badge": null
+    },
+    {
+     "cid": "12207421983997464454",
+     "label": "番外編②",
+     "subtitle": "",
+     "date": "2026/07/24",
+     "badge": null
+    },
+    {
+     "cid": "12207421984148401736",
+     "label": "Lap6 陸上部",
+     "subtitle": "",
+     "date": "2026/08/28",
+     "badge": null
+    },
+    {
+     "cid": "12207421984276173418",
+     "label": "Lap7① ライバル",
+     "subtitle": "",
+     "date": "2026/09/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421984407732681",
+     "label": "Lap7② ライバル",
+     "subtitle": "",
+     "date": "2026/10/23",
+     "badge": null
+    },
+    {
+     "cid": "12207421984566773227",
+     "label": "Lap8① 周回",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "14079602755481216496": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "魚と水の森",
+   "url": "https://comic-ogyaaa.com/episode/12207421984690096933",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/14079602755481216496",
+   "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
+   "authors": [
+    "本郷地下"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 34,
+   "chapters": [
+    {
+     "cid": "14079602755481235339",
+     "label": "第1話",
+     "subtitle": "平らな国",
+     "date": "2023/11/24",
+     "badge": null
+    },
+    {
+     "cid": "14079602755481235346",
+     "label": "第2話",
+     "subtitle": "枝垂れ柳の記憶",
+     "date": "2023/11/24",
+     "badge": null
+    },
+    {
+     "cid": "14079602755585919268",
+     "label": "第3話",
+     "subtitle": "黄泉がえり",
+     "date": "2023/12/22",
+     "badge": null
+    },
+    {
+     "cid": "10044607041235444866",
+     "label": "第4話",
+     "subtitle": "2人きりのごちそう 前編",
+     "date": "2024/01/26",
+     "badge": null
+    },
+    {
+     "cid": "2550668106000736997",
+     "label": "第4話",
+     "subtitle": "2人きりのごちそう 後編",
+     "date": "2024/02/23",
+     "badge": null
+    },
+    {
+     "cid": "2550689798358036669",
+     "label": "第5話",
+     "subtitle": "得手、不得手",
+     "date": "2024/03/29",
+     "badge": null
+    },
+    {
+     "cid": "2550689798443012639",
+     "label": "第6話",
+     "subtitle": "パンを焼く日",
+     "date": "2024/04/26",
+     "badge": null
+    },
+    {
+     "cid": "2550689798630561553",
+     "label": "第7話",
+     "subtitle": "知ったことと知っていること",
+     "date": "2024/05/31",
+     "badge": null
+    },
+    {
+     "cid": "2550689798875510899",
+     "label": "番外編",
+     "subtitle": "",
+     "date": "2024/07/26",
+     "badge": null
+    },
+    {
+     "cid": "2550912964509398505",
+     "label": "第8話",
+     "subtitle": "祈りの記憶",
+     "date": "2024/08/23",
+     "badge": null
+    },
+    {
+     "cid": "2550912964672762097",
+     "label": "第9話",
+     "subtitle": "言葉にならない",
+     "date": "2024/09/27",
+     "badge": null
+    },
+    {
+     "cid": "2550912964790316119",
+     "label": "第10話",
+     "subtitle": "接近",
+     "date": "2024/10/25",
+     "badge": null
+    },
+    {
+     "cid": "2550912964941210211",
+     "label": "第11話",
+     "subtitle": "カボチャ色の季節 前編",
+     "date": "2024/11/29",
+     "badge": null
+    },
+    {
+     "cid": "2550912965028500977",
+     "label": "第11話",
+     "subtitle": "カボチャ色の季節 後編",
+     "date": "2024/12/20",
+     "badge": null
+    },
+    {
+     "cid": "2550912965174447873",
+     "label": "番外編2",
+     "subtitle": "",
+     "date": "2025/01/24",
+     "badge": null
+    },
+    {
+     "cid": "2550912965341685060",
+     "label": "第12話",
+     "subtitle": "夜明け",
+     "date": "2025/02/28",
+     "badge": null
+    },
+    {
+     "cid": "2550912965471401601",
+     "label": "第13話",
+     "subtitle": "生きていてよかったと思う時",
+     "date": "2025/03/28",
+     "badge": null
+    },
+    {
+     "cid": "2550912965758475463",
+     "label": "第14話",
+     "subtitle": "来訪者",
+     "date": "2025/05/30",
+     "badge": null
+    },
+    {
+     "cid": "2550912965881489870",
+     "label": "第15話",
+     "subtitle": "ネコの手も借りたい夏",
+     "date": "2025/06/27",
+     "badge": null
+    },
+    {
+     "cid": "2550912966005202769",
+     "label": "第16話",
+     "subtitle": "小さな冒険",
+     "date": "2025/07/25",
+     "badge": null
+    },
+    {
+     "cid": "2551460909477040677",
+     "label": "番外編3 ネコと休日",
+     "subtitle": "",
+     "date": "2025/08/22",
+     "badge": null
+    },
+    {
+     "cid": "2551460909625840844",
+     "label": "第17話",
+     "subtitle": "取り越し苦労の秋口",
+     "date": "2025/09/26",
+     "badge": null
+    },
+    {
+     "cid": "2551460909730247425",
+     "label": "第18話",
+     "subtitle": "未だほどけないけれど",
+     "date": "2025/10/24",
+     "badge": null
+    },
+    {
+     "cid": "2551460909863463767",
+     "label": "第19話",
+     "subtitle": "シャーベットな冬",
+     "date": "2025/11/28",
+     "badge": null
+    },
+    {
+     "cid": "2551460909960520755",
+     "label": "第20話",
+     "subtitle": "冒険 前編",
+     "date": "2025/12/26",
+     "badge": null
+    },
+    {
+     "cid": "2551460910067066815",
+     "label": "第20話",
+     "subtitle": "冒険 後編",
+     "date": "2026/01/23",
+     "badge": null
+    },
+    {
+     "cid": "12207421983634577163",
+     "label": "第21話",
+     "subtitle": "トラベラーズ・ハイ",
+     "date": "2026/04/24",
+     "badge": null
+    },
+    {
+     "cid": "12207421983770521646",
+     "label": "第22話",
+     "subtitle": "氷上前進",
+     "date": "2026/05/29",
+     "badge": null
+    },
+    {
+     "cid": "12207421983882589782",
+     "label": "番外編 4",
+     "subtitle": "",
+     "date": "2026/06/26",
+     "badge": null
+    },
+    {
+     "cid": "12207421984027421420",
+     "label": "第23話",
+     "subtitle": "望むべくもなかった日",
+     "date": "2026/07/31",
+     "badge": null
+    },
+    {
+     "cid": "12207421984148401752",
+     "label": "第24話",
+     "subtitle": "止まり木で",
+     "date": "2026/08/28",
+     "badge": null
+    },
+    {
+     "cid": "12207421984286130475",
+     "label": "番外編 5",
+     "subtitle": "",
+     "date": "2026/09/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421984439677850",
+     "label": "第25話",
+     "subtitle": "ヌイヤーテ 前編",
+     "date": "2026/10/30",
+     "badge": null
+    },
+    {
+     "cid": "12207421984571693530",
+     "label": "第25話",
+     "subtitle": "ヌイヤーテ 後編",
+     "date": "2026/11/27",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "2550912965815516141": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "グランニューデイズ",
+   "url": "https://comic-ogyaaa.com/episode/12207421984690096943",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/2550912965815516141",
+   "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
+   "authors": [
+    "saku"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 35,
+   "chapters": [
+    {
+     "cid": "2550912965815564973",
+     "label": "第１話 人生一度きり",
+     "subtitle": "",
+     "date": "2025/06/13",
+     "badge": null
+    },
+    {
+     "cid": "2550912965881489884",
+     "label": "第2話",
+     "subtitle": "オーナーの指令(前編)",
+     "date": "2025/06/27",
+     "badge": null
+    },
+    {
+     "cid": "2550912965945257437",
+     "label": "第2話",
+     "subtitle": "オーナーの指令(後編)",
+     "date": "2025/07/11",
+     "badge": null
+    },
+    {
+     "cid": "2550912966005202763",
+     "label": "第3話",
+     "subtitle": "風夏の想い(前編)",
+     "date": "2025/07/25",
+     "badge": null
+    },
+    {
+     "cid": "2550912966064327005",
+     "label": "第3話",
+     "subtitle": "風夏の想い(後編)",
+     "date": "2025/08/08",
+     "badge": null
+    },
+    {
+     "cid": "2551460909477040682",
+     "label": "第4話",
+     "subtitle": "爛の提案(前編)",
+     "date": "2025/08/22",
+     "badge": null
+    },
+    {
+     "cid": "2551460909564152302",
+     "label": "第4話",
+     "subtitle": "爛の提案(後編)",
+     "date": "2025/09/12",
+     "badge": null
+    },
+    {
+     "cid": "2551460909625840850",
+     "label": "第5話",
+     "subtitle": "明の条件(前編）",
+     "date": "2025/09/26",
+     "badge": null
+    },
+    {
+     "cid": "2551460909676306687",
+     "label": "第5話",
+     "subtitle": "明の条件(後編）",
+     "date": "2025/10/10",
+     "badge": null
+    },
+    {
+     "cid": "2551460909730247465",
+     "label": "第6話",
+     "subtitle": "水と花(前編）",
+     "date": "2025/10/24",
+     "badge": null
+    },
+    {
+     "cid": "2551460909810934647",
+     "label": "第6話",
+     "subtitle": "水と花(後編）",
+     "date": "2025/11/14",
+     "badge": null
+    },
+    {
+     "cid": "2551460909860680296",
+     "label": "第7話",
+     "subtitle": "普通にいきられない(前編）",
+     "date": "2025/11/28",
+     "badge": null
+    },
+    {
+     "cid": "2551460909911904562",
+     "label": "第7話",
+     "subtitle": "普通にいきられない(後編）",
+     "date": "2025/12/12",
+     "badge": null
+    },
+    {
+     "cid": "2551460909960520764",
+     "label": "第8話",
+     "subtitle": "グラホリ開幕(前編）",
+     "date": "2025/12/26",
+     "badge": null
+    },
+    {
+     "cid": "2551460910010065098",
+     "label": "第8話",
+     "subtitle": "グラホリ開幕(後編）",
+     "date": "2026/01/09",
+     "badge": null
+    },
+    {
+     "cid": "2551460910063242562",
+     "label": "第9話",
+     "subtitle": "波乱のグラホリ(前編）",
+     "date": "2026/01/23",
+     "badge": null
+    },
+    {
+     "cid": "12207421983372421785",
+     "label": "第9話",
+     "subtitle": "波乱のグラホリ(後編）",
+     "date": "2026/02/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421983426630300",
+     "label": "第10話",
+     "subtitle": "グラホリ決着(前編）",
+     "date": "2026/02/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421983478015017",
+     "label": "第10話",
+     "subtitle": "グラホリ決着(後編）",
+     "date": "2026/03/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421983530507533",
+     "label": "第11話",
+     "subtitle": "爛の自宅訪問(前編）",
+     "date": "2026/03/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421983581911283",
+     "label": "第11話",
+     "subtitle": "爛の自宅訪問(後編）",
+     "date": "2026/04/10",
+     "badge": null
+    },
+    {
+     "cid": "12207421983634577180",
+     "label": "第12話",
+     "subtitle": "白南ミラージュの危機(前編)",
+     "date": "2026/04/24",
+     "badge": null
+    },
+    {
+     "cid": "12207421983660420427",
+     "label": "第12話",
+     "subtitle": "白南ミラージュの危機(後編)",
+     "date": "2026/05/08",
+     "badge": null
+    },
+    {
+     "cid": "12207421983855324339",
+     "label": "第13話",
+     "subtitle": "白南ミラージュの夏祭り(前編)",
+     "date": "2026/06/19",
+     "badge": null
+    },
+    {
+     "cid": "12207421983939282920",
+     "label": "第13話",
+     "subtitle": "白南ミラージュの夏祭り(後編)",
+     "date": "2026/07/10",
+     "badge": null
+    },
+    {
+     "cid": "12207421983997526281",
+     "label": "第14話",
+     "subtitle": "オーナーの夢、シゲの決断(前編)",
+     "date": "2026/07/24",
+     "badge": null
+    },
+    {
+     "cid": "12207421984086096611",
+     "label": "第14話",
+     "subtitle": "オーナーの夢、シゲの決断(後編)",
+     "date": "2026/08/14",
+     "badge": null
+    },
+    {
+     "cid": "12207421984148401756",
+     "label": "第15話",
+     "subtitle": "いざハワイへ！(前編)",
+     "date": "2026/08/28",
+     "badge": null
+    },
+    {
+     "cid": "12207421984209269825",
+     "label": "第15話",
+     "subtitle": "いざハワイへ！(後編)",
+     "date": "2026/09/11",
+     "badge": null
+    },
+    {
+     "cid": "12207421984276173430",
+     "label": "第16話",
+     "subtitle": "マリンのお願い(前編)",
+     "date": "2026/09/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421984341976258",
+     "label": "第16話",
+     "subtitle": "マリンのお願い(後編)",
+     "date": "2026/10/09",
+     "badge": null
+    },
+    {
+     "cid": "12207421984407732699",
+     "label": "第17話",
+     "subtitle": "明の相談(前編)",
+     "date": "2026/10/23",
+     "badge": null
+    },
+    {
+     "cid": "12207421984504089441",
+     "label": "第17話",
+     "subtitle": "明の相談(後編)",
+     "date": "2026/11/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421984566773260",
+     "label": "第18話",
+     "subtitle": "ハワイでの対決(前編)",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421984630179934",
+     "label": "第18話",
+     "subtitle": "ハワイでの対決(後編)",
+     "date": "2026/12/11",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "12207421983478011201": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "Visu I",
+   "url": "https://comic-ogyaaa.com/episode/12207421984690096949",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/12207421983478011201",
+   "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
+   "authors": [
+    "木村和久",
+    "Satomi"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 19,
+   "chapters": [
+    {
+     "cid": "12207421983478015008",
+     "label": "第1話",
+     "subtitle": "運命──!?",
+     "date": "2026/03/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421983502754829",
+     "label": "第2話",
+     "subtitle": "監視交際界隈",
+     "date": "2026/03/20",
+     "badge": null
+    },
+    {
+     "cid": "12207421983530507519",
+     "label": "第3話",
+     "subtitle": "七夕まつり",
+     "date": "2026/03/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421983581911271",
+     "label": "第4話",
+     "subtitle": "枕営業と面接",
+     "date": "2026/04/10",
+     "badge": null
+    },
+    {
+     "cid": "12207421983634577167",
+     "label": "第5話",
+     "subtitle": "お金のために",
+     "date": "2026/04/24",
+     "badge": null
+    },
+    {
+     "cid": "12207421983660420417",
+     "label": "第6話",
+     "subtitle": "疑惑のバイト",
+     "date": "2026/05/08",
+     "badge": null
+    },
+    {
+     "cid": "12207421983742958989",
+     "label": "第7話",
+     "subtitle": "脱いだらやるよ",
+     "date": "2026/05/22",
+     "badge": null
+    },
+    {
+     "cid": "12207421983826592698",
+     "label": "第8話",
+     "subtitle": "君に会いに行こう",
+     "date": "2026/06/12",
+     "badge": null
+    },
+    {
+     "cid": "12207421983882589794",
+     "label": "第9話",
+     "subtitle": "ヒントは六本木にあり",
+     "date": "2026/06/26",
+     "badge": null
+    },
+    {
+     "cid": "12207421983939282925",
+     "label": "第10話",
+     "subtitle": "ナンバー1のワザ",
+     "date": "2026/07/10",
+     "badge": null
+    },
+    {
+     "cid": "12207421984086096603",
+     "label": "第11話",
+     "subtitle": "ヘルプ常識",
+     "date": "2026/08/14",
+     "badge": null
+    },
+    {
+     "cid": "12207421984148401740",
+     "label": "第12話",
+     "subtitle": "世界でイチバンかわいい美少女だから",
+     "date": "2026/08/28",
+     "badge": null
+    },
+    {
+     "cid": "12207421984209269829",
+     "label": "第13話",
+     "subtitle": "アイたんの売り上げに貢献するぞの会",
+     "date": "2026/09/11",
+     "badge": null
+    },
+    {
+     "cid": "12207421984276173435",
+     "label": "第14話",
+     "subtitle": "いきなり何すんの",
+     "date": "2026/09/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421984341976252",
+     "label": "第15話",
+     "subtitle": "初めての集団同伴",
+     "date": "2026/10/09",
+     "badge": null
+    },
+    {
+     "cid": "12207421984407732691",
+     "label": "第16話",
+     "subtitle": "頼むから消えてくれ",
+     "date": "2026/10/23",
+     "badge": null
+    },
+    {
+     "cid": "12207421984504089445",
+     "label": "第17話",
+     "subtitle": "やられてばっかじゃないよ",
+     "date": "2026/11/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421984566773276",
+     "label": "第18話",
+     "subtitle": "非対称戦争であります!!",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421984690096949",
+     "label": "第19話",
+     "subtitle": "漢・麦畑の野望",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "12207421983608475749": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "壊していいよ、すいかちゃん",
+   "url": "https://comic-ogyaaa.com/episode/12207421984660803821",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/12207421983608475749",
+   "authors": [
+    "虫歯"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 11,
+   "chapters": [
+    {
+     "cid": "12207421983608495081",
+     "label": "EPISODE 1「かくして二人は出会った」",
+     "subtitle": "",
+     "date": "2026/04/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983608495086",
+     "label": "EPISODE 2「なんで私なの」",
+     "subtitle": "",
+     "date": "2026/04/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983608495091",
+     "label": "EPISODE 3「覚悟は決まった」",
+     "subtitle": "",
+     "date": "2026/04/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983716271783",
+     "label": "EPISODE 4「うそみたいな日」",
+     "subtitle": "",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983855324357",
+     "label": "EPISODE 5「絶対そうだ！」",
+     "subtitle": "",
+     "date": "2026/06/19",
+     "badge": null
+    },
+    {
+     "cid": "12207421983966745370",
+     "label": "EPISODE 6「アカツキ」",
+     "subtitle": "",
+     "date": "2026/07/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421984118168855",
+     "label": "EPISODE 7「屈しない！」",
+     "subtitle": "",
+     "date": "2026/08/21",
+     "badge": null
+    },
+    {
+     "cid": "12207421984242426040",
+     "label": "EPISODE 8「ありがちな感情」",
+     "subtitle": "",
+     "date": "2026/09/18",
+     "badge": null
+    },
+    {
+     "cid": "12207421984374790241",
+     "label": "EPISODE 9「かっこよすぎてどうしよう」",
+     "subtitle": "",
+     "date": "2026/10/16",
+     "badge": null
+    },
+    {
+     "cid": "12207421984571693526",
+     "label": "EPISODE 10「ゆあ」",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421984660803821",
+     "label": "番外編1 SUIKA-CHAN BIG DREAM",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "2550912965818312577": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あの子とふたりで。",
+   "url": "https://comic-ogyaaa.com/episode/12207421984660803828",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/2550912965818312577",
+   "authors": [
+    "当麻"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 18,
+   "chapters": [
+    {
+     "cid": "2550912965818317820",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/06/13",
+     "badge": null
+    },
+    {
+     "cid": "2550912965945257430",
+     "label": "第２話",
+     "subtitle": "",
+     "date": "2025/07/11",
+     "badge": null
+    },
+    {
+     "cid": "2550912966064326900",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2025/08/08",
+     "badge": null
+    },
+    {
+     "cid": "2551460909564152298",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2025/09/12",
+     "badge": null
+    },
+    {
+     "cid": "2551460909676306675",
+     "label": "番外編①",
+     "subtitle": "",
+     "date": "2025/10/10",
+     "badge": null
+    },
+    {
+     "cid": "2551460909834534876",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2025/11/21",
+     "badge": null
+    },
+    {
+     "cid": "2551460909911904528",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2025/12/12",
+     "badge": null
+    },
+    {
+     "cid": "2551460910015645917",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/01/09",
+     "badge": null
+    },
+    {
+     "cid": "12207421983399542677",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/02/20",
+     "badge": null
+    },
+    {
+     "cid": "12207421983502754840",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/03/20",
+     "badge": null
+    },
+    {
+     "cid": "12207421983608495099",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/04/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983855324363",
+     "label": "番外編②",
+     "subtitle": "",
+     "date": "2026/06/19",
+     "badge": null
+    },
+    {
+     "cid": "12207421983966745358",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/07/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421984118168859",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2026/08/21",
+     "badge": null
+    },
+    {
+     "cid": "12207421984242426056",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2026/09/18",
+     "badge": null
+    },
+    {
+     "cid": "12207421984374790245",
+     "label": "番外編③",
+     "subtitle": "",
+     "date": "2026/10/16",
+     "badge": null
+    },
+    {
+     "cid": "12207421984535542087",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2026/11/20",
+     "badge": null
+    },
+    {
+     "cid": "12207421984660803828",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "3269754496829532985": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "邦画プレゼン女子高生　邦キチ！ 映子さん",
+   "url": "https://comic-ogyaaa.com/episode/12207421984630179920",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/3269754496829532985",
+   "authors": [
+    "服部昇大"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 171,
+   "chapters": [
+    {
+     "cid": "3269754496829572092",
+     "label": "Season1／1本目 魔女の宅急便",
+     "subtitle": "",
+     "date": "2022/05/01",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829566659",
+     "label": "Season1／コミックス発売記念おまけ",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829566689",
+     "label": "Season1／コミックス発売直前特別編",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829566768",
+     "label": "Season3／Season3開始記念特別編 映画刀剣乱舞",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829566774",
+     "label": "Season3／Season2コミックス発売記念特別編 カーラヌカン",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829567056",
+     "label": "Season8／1本目 モンスターハンター",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829567059",
+     "label": "Season8／2本目 大怪獣のあとしまつ",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829567062",
+     "label": "Season8／3本目 パイナルファンタジー",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572163",
+     "label": "Season2／1本目 ルパン三世",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572166",
+     "label": "Season2／2本目 虎影",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572169",
+     "label": "Season2／3本目 こどもつかい",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572172",
+     "label": "Season2／4本目 ママレード・ボーイ",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572177",
+     "label": "Season2／5本目 ブルーハーツが聴こえる",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572197",
+     "label": "Season2／7本目 来る",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572200",
+     "label": "Season2／8本目 超強台風",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572206",
+     "label": "Season2／9本目 奇跡のリンゴ",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572211",
+     "label": "Season2／10本目 SPACE BATTLESHIP ヤマト",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572214",
+     "label": "Season2／11本目 進撃の巨人 ATTACK ON TITAN",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572219",
+     "label": "Season3／1本目 翔んで埼玉",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572227",
+     "label": "Season3／2本目 リンキング・ラブ",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572245",
+     "label": "Season3／5本目 幽幻道士",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572253",
+     "label": "Season3／6本目 ディストラクション・ベイビーズ",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572257",
+     "label": "Season3／7本目 あしたのジョー",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572262",
+     "label": "Season3／8本目 ドラゴンクエスト ユア・ストーリー",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572279",
+     "label": "Season3／9本目 MONSTERZ モンスターズ",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572294",
+     "label": "Season3／11本目 黒執事",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572302",
+     "label": "Season4／1本目 パソコンウォーズISAMI",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572336",
+     "label": "Season4／5本目 多動力 THE MOVIE",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572341",
+     "label": "Season4／6本目 オペレッタ狸御殿",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572348",
+     "label": "Season4／7本目 るろうに剣心",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572364",
+     "label": "Season4／10本目 ザ・キング・オブ・ファイターズ",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572374",
+     "label": "Season5／1本目 ドカベン",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572381",
+     "label": "Season5／2本目 今日も嫌がらせ弁当",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572387",
+     "label": "Season5／3本目 エクストリーム・ジョブ",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572393",
+     "label": "Season5／5本目 喝 風太郎!!",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572397",
+     "label": "Season5／6本目 サマーウォーズ",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572409",
+     "label": "Season5／8本目 事故物件 恐い間取り",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572414",
+     "label": "Season5／9本目 劇場版 家なき子",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572420",
+     "label": "Season5／10本目 初恋",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572423",
+     "label": "Season5／11本目 鍵泥棒のメソッド（前編）",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572430",
+     "label": "Season5／12本目 鍵泥棒のメソッド（後編）",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572433",
+     "label": "Season6／1本目 ネズラ1964",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572441",
+     "label": "Season6／2本目 スマホを落としただけなのに 囚われの殺人鬼",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572447",
+     "label": "Season6／3本目 新世紀エヴァンゲリオン劇場版 Air/まごころを、君に",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572450",
+     "label": "Season6／4本目 ヱヴァンゲリヲン新劇場版:Q",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572462",
+     "label": "Season6／5本目 シン・エヴァンゲリオン劇場版:||",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572467",
+     "label": "Season6／6本目 やるっきゃ騎士(ナイト)",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572470",
+     "label": "Season6／7本目 パッドマン 5億人の女性を救った男",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572474",
+     "label": "Season6／8本目 サムライマラソン",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572478",
+     "label": "Season6／9本目 虫が演じるシェイクスピア ロミオとジュリエット",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572483",
+     "label": "Season6／10本目 STAND BY ME ドラえもん",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572493",
+     "label": "Season7／1本目 スパイダーマン",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572499",
+     "label": "Season7／2本目 新解釈・三國志",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572502",
+     "label": "Season7／3本目 恐怖人形",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572505",
+     "label": "Season7／4本目 無人島物語 BRQ",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572514",
+     "label": "Season7／6本目 君は彼方",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572519",
+     "label": "Season7／7本目 リョーマ！ The Prince of Tennis 新生劇場版テニスの王子様",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572524",
+     "label": "Season7／8本目 花束みたいな恋をした(前編)",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572529",
+     "label": "Season7／9本目 花束みたいな恋をした(中編)",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572536",
+     "label": "Season7／10本目 花束みたいな恋をした(後編)",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572544",
+     "label": "Season7／11本目 映画 えんとつ町のプペル",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496844235933",
+     "label": "Season8／4本目 鋼の錬金術師",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496870063288",
+     "label": "Season8／5本目 ボルケーノ・パーク",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3270296674344319242",
+     "label": "Season8／特別編 クライングフリーセックス",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3270296674344319254",
+     "label": "Season8／6本目 仮面ライダー THE FIRST",
+     "subtitle": "",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "3270375685388220806",
+     "label": "Season9／1本目 ビッグマグナム 黒岩先生",
+     "subtitle": "",
+     "date": "2022/08/05",
+     "badge": null
+    },
+    {
+     "cid": "3270375685428083355",
+     "label": "Season9／2本目 呪詛",
+     "subtitle": "",
+     "date": "2022/08/19",
+     "badge": null
+    },
+    {
+     "cid": "3270375685468701105",
+     "label": "Season9／3本目 すくってごらん",
+     "subtitle": "",
+     "date": "2022/09/02",
+     "badge": null
+    },
+    {
+     "cid": "316112896842674090",
+     "label": "Season9／4本目 西遊記",
+     "subtitle": "",
+     "date": "2022/09/16",
+     "badge": null
+    },
+    {
+     "cid": "316112896906257719",
+     "label": "Season9／5本目 ジュブナイル",
+     "subtitle": "",
+     "date": "2022/10/07",
+     "badge": null
+    },
+    {
+     "cid": "316112896946429483",
+     "label": "Season9／6本目 さかなのこ(前編)",
+     "subtitle": "",
+     "date": "2022/10/21",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829566825",
+     "label": "Season4／Season4開始記念特別編 HiGH&LOW THE WORST",
+     "subtitle": "",
+     "date": "2022/10/21",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572183",
+     "label": "Season2／6本目(前編) HiGH&LOW THE MOVIE",
+     "subtitle": "",
+     "date": "2022/10/21",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572191",
+     "label": "Season2／6本目(後編) HiGH&LOW THE MOVIE",
+     "subtitle": "",
+     "date": "2022/10/21",
+     "badge": null
+    },
+    {
+     "cid": "316190246926367399",
+     "label": "Season9／7本目 さかなのこ(後編)",
+     "subtitle": "",
+     "date": "2022/11/04",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572354",
+     "label": "Season4／9本目 劇場版 うたの☆プリンスさまっ♪ マジLOVEキングダム",
+     "subtitle": "",
+     "date": "2022/11/11",
+     "badge": null
+    },
+    {
+     "cid": "316190246965115860",
+     "label": "Season9／8本目 HiGH&LOW THE WORST X",
+     "subtitle": "",
+     "date": "2022/11/18",
+     "badge": null
+    },
+    {
+     "cid": "3270296674379256346",
+     "label": "Season8／7本目 シン・ウルトラマン(予習編)",
+     "subtitle": "",
+     "date": "2022/11/25",
+     "badge": null
+    },
+    {
+     "cid": "3270296674401583517",
+     "label": "Season8／8本目 シン・ウルトラマン(クイズ編)",
+     "subtitle": "",
+     "date": "2022/11/25",
+     "badge": null
+    },
+    {
+     "cid": "3270375685303602197",
+     "label": "Season8／9本目 シン・ウルトラマン(本編)",
+     "subtitle": "",
+     "date": "2022/11/25",
+     "badge": null
+    },
+    {
+     "cid": "316190247000912860",
+     "label": "Season9／9本目 サトリア・ヒーローズ: 暗黒の逆襲",
+     "subtitle": "",
+     "date": "2022/12/02",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572289",
+     "label": "Season3／10本目 47RONIN",
+     "subtitle": "",
+     "date": "2022/12/09",
+     "badge": null
+    },
+    {
+     "cid": "316190247029756531",
+     "label": "Season9／10本目 機動戦士ガンダム ククルス・ドアンの島",
+     "subtitle": "",
+     "date": "2022/12/16",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572351",
+     "label": "Season4／8本目 デンデラ",
+     "subtitle": "",
+     "date": "2022/12/23",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572327",
+     "label": "Season4／4本目 雪の華",
+     "subtitle": "",
+     "date": "2022/12/30",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572404",
+     "label": "Season5／7本目 That's カンニング！ 史上最大の作戦？",
+     "subtitle": "",
+     "date": "2023/01/13",
+     "badge": null
+    },
+    {
+     "cid": "316190247109820982",
+     "label": "Season9／11本目 機動戦士ガンダム 逆襲のシャア",
+     "subtitle": "",
+     "date": "2023/01/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829566668",
+     "label": "Season1／コミックス発売記念番外編",
+     "subtitle": "",
+     "date": "2023/01/27",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572390",
+     "label": "Season5／4本目 ジョジョの奇妙な冒険 ダイヤモンドは砕けない 第一章",
+     "subtitle": "",
+     "date": "2023/02/03",
+     "badge": null
+    },
+    {
+     "cid": "4856001361004456935",
+     "label": "Season10／1本目 3on3",
+     "subtitle": "",
+     "date": "2023/03/03",
+     "badge": null
+    },
+    {
+     "cid": "4856001361071929223",
+     "label": "Season10／2本目 RRR",
+     "subtitle": "",
+     "date": "2023/03/24",
+     "badge": null
+    },
+    {
+     "cid": "4856001361108661017",
+     "label": "Season10／3本目 映画を早送りで観る人たち(前編)",
+     "subtitle": "",
+     "date": "2023/04/07",
+     "badge": null
+    },
+    {
+     "cid": "4856001361157394085",
+     "label": "Season10／4本目 映画を早送りで観る人たち(後編)",
+     "subtitle": "",
+     "date": "2023/04/21",
+     "badge": null
+    },
+    {
+     "cid": "4856001361181503277",
+     "label": "Season10／5本目 キッドナップ・ブルース",
+     "subtitle": "",
+     "date": "2023/05/05",
+     "badge": null
+    },
+    {
+     "cid": "4856001361238270954",
+     "label": "Season10／6本目 映画 おそ松さん",
+     "subtitle": "",
+     "date": "2023/05/19",
+     "badge": null
+    },
+    {
+     "cid": "4856001361287842756",
+     "label": "Season10／7本目 スーパーマリオ 魔界帝国の女神",
+     "subtitle": "",
+     "date": "2023/06/02",
+     "badge": null
+    },
+    {
+     "cid": "4856001361334680686",
+     "label": "Season10／8本目 グッドバイ、バッドマガジンズ",
+     "subtitle": "",
+     "date": "2023/06/16",
+     "badge": null
+    },
+    {
+     "cid": "4856001361460212616",
+     "label": "Season10／9本目 U.F.O.仮面ヤキソバン 怒りのあげ玉ボンバー",
+     "subtitle": "",
+     "date": "2023/07/07",
+     "badge": null
+    },
+    {
+     "cid": "4856001361536369726",
+     "label": "Season10／10本目 VR職場",
+     "subtitle": "",
+     "date": "2023/07/21",
+     "badge": null
+    },
+    {
+     "cid": "4856001361581383401",
+     "label": "Season10／11本目 L♡DK",
+     "subtitle": "",
+     "date": "2023/08/04",
+     "badge": null
+    },
+    {
+     "cid": "14079602755150385506",
+     "label": "Season10／番外編 第1回 邦キチー１グランプリ",
+     "subtitle": "",
+     "date": "2023/09/01",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572508",
+     "label": "Season7／5本目 ベイビーわるきゅーれ",
+     "subtitle": "",
+     "date": "2023/09/15",
+     "badge": null
+    },
+    {
+     "cid": "14079602755228071221",
+     "label": "Season11／1本目 北斗の拳",
+     "subtitle": "",
+     "date": "2023/09/22",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572369",
+     "label": "Season4／11本目 映画 hugっと！ プリキュア♡ ふたりはプリキュア オールスターズメモリーズ",
+     "subtitle": "",
+     "date": "2023/09/29",
+     "badge": null
+    },
+    {
+     "cid": "14079602755274369529",
+     "label": "Season11／2本目 シン・仮面ライダー",
+     "subtitle": "",
+     "date": "2023/10/06",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572307",
+     "label": "Season4／2本目 シティーハンター",
+     "subtitle": "",
+     "date": "2023/10/13",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572317",
+     "label": "Season4／3本目 シティーハンター THE MOVIE 史上最香のミッション",
+     "subtitle": "",
+     "date": "2023/10/13",
+     "badge": null
+    },
+    {
+     "cid": "14079602755325900906",
+     "label": "Season11／3本目 耳をすませば",
+     "subtitle": "",
+     "date": "2023/10/20",
+     "badge": null
+    },
+    {
+     "cid": "14079602755392670926",
+     "label": "Season11／4本目 Winny",
+     "subtitle": "",
+     "date": "2023/11/03",
+     "badge": null
+    },
+    {
+     "cid": "14079602755448973756",
+     "label": "Season11／5本目 魔女見習いをさがして",
+     "subtitle": "",
+     "date": "2023/11/17",
+     "badge": null
+    },
+    {
+     "cid": "14079602755507451280",
+     "label": "Season11／6本目 奈落のマイホーム",
+     "subtitle": "",
+     "date": "2023/12/01",
+     "badge": null
+    },
+    {
+     "cid": "14079602755559621095",
+     "label": "Season11／7本目 ゴジラ-1.0(前編)",
+     "subtitle": "",
+     "date": "2023/12/15",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572232",
+     "label": "Season3／3本目 ゴジラ FINAL WARS",
+     "subtitle": "",
+     "date": "2023/12/22",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572239",
+     "label": "Season3／4本目 GODZILLA",
+     "subtitle": "",
+     "date": "2023/12/22",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572095",
+     "label": "Season1／2本目 DOG POLICE～純白の絆～",
+     "subtitle": "",
+     "date": "2023/12/29",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572098",
+     "label": "Season1／3本目 電人ザボーガー",
+     "subtitle": "",
+     "date": "2023/12/29",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572106",
+     "label": "Season1／4本目 ゲゲゲの鬼太郎 千年呪い歌",
+     "subtitle": "",
+     "date": "2023/12/29",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572109",
+     "label": "Season1／5本目 箱入り息子の恋",
+     "subtitle": "",
+     "date": "2023/12/29",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572112",
+     "label": "Season1／6本目 バーフバリ",
+     "subtitle": "",
+     "date": "2023/12/29",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572116",
+     "label": "Season1／7本目 貞子3D",
+     "subtitle": "",
+     "date": "2023/12/29",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572119",
+     "label": "Season1／8本目 哭声／コクソン",
+     "subtitle": "",
+     "date": "2023/12/29",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572122",
+     "label": "Season1／9本目 劇場版 仮面ライダーオーズ WONDERFUL 将軍と21のコアメダル",
+     "subtitle": "",
+     "date": "2023/12/29",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572125",
+     "label": "Season1／10本目 テラフォーマーズ",
+     "subtitle": "",
+     "date": "2023/12/29",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572130",
+     "label": "Season1／11本目 クリーピー 偽りの隣人",
+     "subtitle": "",
+     "date": "2023/12/29",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572138",
+     "label": "Season1／12本目 CASSHERN",
+     "subtitle": "",
+     "date": "2023/12/29",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572143",
+     "label": "Season1／13本目 KING OF PRISM -PRIDE the HERO-",
+     "subtitle": "",
+     "date": "2023/12/29",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829572149",
+     "label": "Season1／14本目 ドラゴンボール EVOLUTION",
+     "subtitle": "",
+     "date": "2023/12/29",
+     "badge": null
+    },
+    {
+     "cid": "14079602755603106790",
+     "label": "Season11／8本目 ゴジラ-1.0(後編)",
+     "subtitle": "",
+     "date": "2024/01/05",
+     "badge": null
+    },
+    {
+     "cid": "10044607041216831231",
+     "label": "Season11／9本目 犬鳴村 恐怖回避ばーじょん 劇場版",
+     "subtitle": "",
+     "date": "2024/01/19",
+     "badge": null
+    },
+    {
+     "cid": "11341664176567098378",
+     "label": "Season11／10本目 ストリートファイター ザ・レジェンド・オブ・チュンリー",
+     "subtitle": "",
+     "date": "2024/02/02",
+     "badge": null
+    },
+    {
+     "cid": "11341664176610349111",
+     "label": "Season11／11本目 CUBE 一度入ったら、最後",
+     "subtitle": "",
+     "date": "2024/02/16",
+     "badge": null
+    },
+    {
+     "cid": "2550689798368368790",
+     "label": "Season12／1本目 ゲゲゲの鬼太郎 妖怪奇伝・魔笛 エロイムエッサイム",
+     "subtitle": "",
+     "date": "2024/04/05",
+     "badge": null
+    },
+    {
+     "cid": "2550689798500091799",
+     "label": "Season12／2本目 リゾートバイト",
+     "subtitle": "",
+     "date": "2024/05/03",
+     "badge": null
+    },
+    {
+     "cid": "2550689798571549453",
+     "label": "Season12／3本目 シティーハンター",
+     "subtitle": "",
+     "date": "2024/05/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798664390095",
+     "label": "Season12／4本目 生きる",
+     "subtitle": "",
+     "date": "2024/06/07",
+     "badge": null
+    },
+    {
+     "cid": "2550689798724361879",
+     "label": "Season12／5本目 ライヴ",
+     "subtitle": "",
+     "date": "2024/06/21",
+     "badge": null
+    },
+    {
+     "cid": "2550689798786086143",
+     "label": "Season12／6本目 RIKI-OH／力王",
+     "subtitle": "",
+     "date": "2024/07/05",
+     "badge": null
+    },
+    {
+     "cid": "2550689798846803733",
+     "label": "Season12／7本目 カラオケ行こ！",
+     "subtitle": "",
+     "date": "2024/07/19",
+     "badge": null
+    },
+    {
+     "cid": "2550689798901194641",
+     "label": "Season12／8本目 砂の器",
+     "subtitle": "",
+     "date": "2024/08/02",
+     "badge": null
+    },
+    {
+     "cid": "2550912964509398513",
+     "label": "Season12／9本目 ゲゲゲの鬼太郎 大海獣",
+     "subtitle": "",
+     "date": "2024/08/23",
+     "badge": null
+    },
+    {
+     "cid": "2550912964607021047",
+     "label": "Season12／10本目 温泉シャーク",
+     "subtitle": "",
+     "date": "2024/09/13",
+     "badge": null
+    },
+    {
+     "cid": "2550912964879725748",
+     "label": "Season13／1本目 ボルテスV レガシー",
+     "subtitle": "",
+     "date": "2024/11/15",
+     "badge": null
+    },
+    {
+     "cid": "2550912964969137181",
+     "label": "Season13／2本目 侍タイムスリッパー",
+     "subtitle": "",
+     "date": "2024/12/06",
+     "badge": null
+    },
+    {
+     "cid": "2550912965028485444",
+     "label": "Season13／3本目 無能の人",
+     "subtitle": "",
+     "date": "2024/12/20",
+     "badge": null
+    },
+    {
+     "cid": "2550912965147390155",
+     "label": "Season13／4本目 バトルヒーター",
+     "subtitle": "",
+     "date": "2025/01/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965238934544",
+     "label": "Season13／5本目 モータルコンバット",
+     "subtitle": "",
+     "date": "2025/02/07",
+     "badge": null
+    },
+    {
+     "cid": "2550912965308603002",
+     "label": "Season13／6本目 機動戦士Gundam GQuuuuuuX -Beginning-(前編)",
+     "subtitle": "",
+     "date": "2025/02/21",
+     "badge": null
+    },
+    {
+     "cid": "2550912965373900927",
+     "label": "Season13／7本目 機動戦士Gundam GQuuuuuuX -Beginning-(中編)",
+     "subtitle": "",
+     "date": "2025/03/07",
+     "badge": null
+    },
+    {
+     "cid": "2550912965438187542",
+     "label": "Season13／8本目 機動戦士Gundam GQuuuuuuX -Beginning-(後編)",
+     "subtitle": "",
+     "date": "2025/03/21",
+     "badge": null
+    },
+    {
+     "cid": "2550912965504360038",
+     "label": "Season13／9本目 トワイライト・ウォリアーズ 決戦！ 九龍城砦",
+     "subtitle": "",
+     "date": "2025/04/04",
+     "badge": null
+    },
+    {
+     "cid": "2550912965566906166",
+     "label": "Season13／10本目 僕が宇宙に行った理由",
+     "subtitle": "",
+     "date": "2025/04/18",
+     "badge": null
+    },
+    {
+     "cid": "2550912965788246090",
+     "label": "Season14／1本目 柔道龍虎房",
+     "subtitle": "",
+     "date": "2025/06/06",
+     "badge": null
+    },
+    {
+     "cid": "2550912965849632054",
+     "label": "Season14／2本目 忍たま乱太郎",
+     "subtitle": "",
+     "date": "2025/06/20",
+     "badge": null
+    },
+    {
+     "cid": "2550912965915368030",
+     "label": "Season14／3本目 滝を見にいく(前編)",
+     "subtitle": "",
+     "date": "2025/07/04",
+     "badge": null
+    },
+    {
+     "cid": "2550912965975946025",
+     "label": "Season14／4本目 滝を見にいく(後編)",
+     "subtitle": "",
+     "date": "2025/07/18",
+     "badge": null
+    },
+    {
+     "cid": "2550912966064326868",
+     "label": "Season14／5本目 リメインズ 美しき勇者たち",
+     "subtitle": "",
+     "date": "2025/08/08",
+     "badge": null
+    },
+    {
+     "cid": "2551460909477040672",
+     "label": "Season14／6本目 そうして私たちはプールに金魚を、",
+     "subtitle": "",
+     "date": "2025/08/22",
+     "badge": null
+    },
+    {
+     "cid": "2551460909532311185",
+     "label": "Season14／7本目 南極物語",
+     "subtitle": "",
+     "date": "2025/09/05",
+     "badge": null
+    },
+    {
+     "cid": "2551460909593123186",
+     "label": "Season14／8本目 大長編 タローマン 万博大爆発",
+     "subtitle": "",
+     "date": "2025/09/19",
+     "badge": null
+    },
+    {
+     "cid": "2551460909649605199",
+     "label": "Season14／9本目 KPOPガールズ！ デーモン・ハンターズ",
+     "subtitle": "",
+     "date": "2025/10/03",
+     "badge": null
+    },
+    {
+     "cid": "2551460909706431857",
+     "label": "Season14／10本目 シャブ極道",
+     "subtitle": "",
+     "date": "2025/10/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983910786982",
+     "label": "Season16／1本目 ゴジラの逆襲",
+     "subtitle": "",
+     "date": "2026/07/03",
+     "badge": null
+    },
+    {
+     "cid": "12207421983966745354",
+     "label": "Season16／2本目 子連れ狼 死に風に向う乳母車",
+     "subtitle": "",
+     "date": "2026/07/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421984056054965",
+     "label": "Season16／3本目 新劇場版☆ケロロ軍曹 復活して速攻地球滅亡の危機であります！",
+     "subtitle": "",
+     "date": "2026/08/07",
+     "badge": null
+    },
+    {
+     "cid": "12207421984179431416",
+     "label": "Season16／4本目 ダマガール",
+     "subtitle": "",
+     "date": "2026/09/04",
+     "badge": null
+    },
+    {
+     "cid": "12207421984242426036",
+     "label": "Season16／5本目 女子高生と魔法のノート",
+     "subtitle": "",
+     "date": "2026/09/18",
+     "badge": null
+    },
+    {
+     "cid": "12207421984309208237",
+     "label": "Season16／6本目 災 劇場版",
+     "subtitle": "",
+     "date": "2026/10/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421984374790231",
+     "label": "Season16／7本目 鬼が来た！",
+     "subtitle": "",
+     "date": "2026/10/16",
+     "badge": null
+    },
+    {
+     "cid": "12207421984476356323",
+     "label": "Season16／8本目 ヒプノシスマイク -Division Rap Battle-",
+     "subtitle": "",
+     "date": "2026/11/06",
+     "badge": null
+    },
+    {
+     "cid": "12207421984566773216",
+     "label": "Season16／特別編 池ちゃんの1日",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421984630179920",
+     "label": "Season16／9本目 ストリートファイター／ザ・ムービー",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "4856001361171639719": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "恋より青く",
+   "url": "https://comic-ogyaaa.com/episode/12207421984630179924",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/4856001361171639719",
+   "authors": [
+    "深海 紺"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 47,
+   "chapters": [
+    {
+     "cid": "4856001361171643976",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2023/04/28",
+     "badge": null
+    },
+    {
+     "cid": "4856001361215082510",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2023/05/12",
+     "badge": null
+    },
+    {
+     "cid": "4856001361263226693",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2023/05/26",
+     "badge": null
+    },
+    {
+     "cid": "4856001361311163233",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2023/06/09",
+     "badge": null
+    },
+    {
+     "cid": "4856001361359162134",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2023/06/23",
+     "badge": null
+    },
+    {
+     "cid": "4856001361510034602",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2023/07/14",
+     "badge": null
+    },
+    {
+     "cid": "4856001361561258264",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2023/07/28",
+     "badge": null
+    },
+    {
+     "cid": "14079602755173783887",
+     "label": "番外編1",
+     "subtitle": "",
+     "date": "2023/09/08",
+     "badge": null
+    },
+    {
+     "cid": "14079602755223474362",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2023/09/22",
+     "badge": null
+    },
+    {
+     "cid": "14079602755300485340",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2023/10/13",
+     "badge": null
+    },
+    {
+     "cid": "14079602755365709166",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2023/10/27",
+     "badge": null
+    },
+    {
+     "cid": "14079602755422318092",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2023/11/10",
+     "badge": null
+    },
+    {
+     "cid": "14079602755481147208",
+     "label": "番外編2",
+     "subtitle": "",
+     "date": "2023/11/24",
+     "badge": null
+    },
+    {
+     "cid": "14079602755533230029",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2023/12/08",
+     "badge": null
+    },
+    {
+     "cid": "14079602755585919225",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2023/12/22",
+     "badge": null
+    },
+    {
+     "cid": "14079602755642166573",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2024/01/12",
+     "badge": null
+    },
+    {
+     "cid": "10044607041235444857",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2024/01/26",
+     "badge": null
+    },
+    {
+     "cid": "2550689798285972420",
+     "label": "第16話",
+     "subtitle": "",
+     "date": "2024/03/08",
+     "badge": null
+    },
+    {
+     "cid": "2550689798392341721",
+     "label": "第17話",
+     "subtitle": "",
+     "date": "2024/04/12",
+     "badge": null
+    },
+    {
+     "cid": "2550689798539415169",
+     "label": "第18話",
+     "subtitle": "",
+     "date": "2024/05/10",
+     "badge": null
+    },
+    {
+     "cid": "2550689798694035029",
+     "label": "第19話",
+     "subtitle": "",
+     "date": "2024/06/14",
+     "badge": null
+    },
+    {
+     "cid": "2550689798815752682",
+     "label": "第20話",
+     "subtitle": "",
+     "date": "2024/07/12",
+     "badge": null
+    },
+    {
+     "cid": "2550912964448263250",
+     "label": "第21話",
+     "subtitle": "",
+     "date": "2024/08/09",
+     "badge": null
+    },
+    {
+     "cid": "2550912964607021053",
+     "label": "第22話",
+     "subtitle": "",
+     "date": "2024/09/13",
+     "badge": null
+    },
+    {
+     "cid": "2550912964729533724",
+     "label": "第23話",
+     "subtitle": "",
+     "date": "2024/10/11",
+     "badge": null
+    },
+    {
+     "cid": "2550912964998315714",
+     "label": "第24話",
+     "subtitle": "",
+     "date": "2024/12/13",
+     "badge": null
+    },
+    {
+     "cid": "2550912965119071385",
+     "label": "第25話",
+     "subtitle": "",
+     "date": "2025/01/10",
+     "badge": null
+    },
+    {
+     "cid": "2550912965274256964",
+     "label": "第26話",
+     "subtitle": "",
+     "date": "2025/02/14",
+     "badge": null
+    },
+    {
+     "cid": "2550912965410151060",
+     "label": "第27話",
+     "subtitle": "",
+     "date": "2025/03/14",
+     "badge": null
+    },
+    {
+     "cid": "2550912965536624934",
+     "label": "第28話",
+     "subtitle": "",
+     "date": "2025/04/11",
+     "badge": null
+    },
+    {
+     "cid": "2550912965666451278",
+     "label": "第29話",
+     "subtitle": "",
+     "date": "2025/05/09",
+     "badge": null
+    },
+    {
+     "cid": "2550912965815564985",
+     "label": "第30話",
+     "subtitle": "",
+     "date": "2025/06/13",
+     "badge": null
+    },
+    {
+     "cid": "2550912965945257443",
+     "label": "第31話",
+     "subtitle": "",
+     "date": "2025/07/11",
+     "badge": null
+    },
+    {
+     "cid": "2551460909564152294",
+     "label": "第32話",
+     "subtitle": "",
+     "date": "2025/09/12",
+     "badge": null
+    },
+    {
+     "cid": "2551460909676306682",
+     "label": "第33話",
+     "subtitle": "",
+     "date": "2025/10/10",
+     "badge": null
+    },
+    {
+     "cid": "2551460909810934637",
+     "label": "第34話",
+     "subtitle": "",
+     "date": "2025/11/14",
+     "badge": null
+    },
+    {
+     "cid": "2551460909911904538",
+     "label": "第35話",
+     "subtitle": "",
+     "date": "2025/12/12",
+     "badge": null
+    },
+    {
+     "cid": "2551460910010065102",
+     "label": "第36話",
+     "subtitle": "",
+     "date": "2026/01/09",
+     "badge": null
+    },
+    {
+     "cid": "12207421983372421775",
+     "label": "第37話",
+     "subtitle": "",
+     "date": "2026/02/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421983581911267",
+     "label": "第38話",
+     "subtitle": "",
+     "date": "2026/04/10",
+     "badge": null
+    },
+    {
+     "cid": "12207421983660420409",
+     "label": "第39話",
+     "subtitle": "",
+     "date": "2026/05/08",
+     "badge": null
+    },
+    {
+     "cid": "12207421983939282905",
+     "label": "第40話",
+     "subtitle": "",
+     "date": "2026/07/10",
+     "badge": null
+    },
+    {
+     "cid": "12207421984086096607",
+     "label": "第41話",
+     "subtitle": "",
+     "date": "2026/08/14",
+     "badge": null
+    },
+    {
+     "cid": "12207421984209269815",
+     "label": "第42話",
+     "subtitle": "",
+     "date": "2026/09/11",
+     "badge": null
+    },
+    {
+     "cid": "12207421984341976244",
+     "label": "第43話",
+     "subtitle": "",
+     "date": "2026/10/09",
+     "badge": null
+    },
+    {
+     "cid": "12207421984504089428",
+     "label": "第44話",
+     "subtitle": "",
+     "date": "2026/11/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421984630179924",
+     "label": "第45話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "12207421984504088975": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "他人のメシ",
+   "url": "https://comic-ogyaaa.com/episode/12207421984630179929",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/12207421984504088975",
+   "authors": [
+    "高橋秀武"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 4,
+   "chapters": [
+    {
+     "cid": "12207421984504089424",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/11/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421984535542083",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/11/20",
+     "badge": null
+    },
+    {
+     "cid": "12207421984566773221",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421984630179929",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "2550912965240818953": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "神の児",
+   "url": "https://comic-ogyaaa.com/episode/12207421984630179938",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/2550912965240818953",
+   "authors": [
+    "日暮ずむ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 18,
+   "chapters": [
+    {
+     "cid": "2550912965240820948",
+     "label": "episode.01",
+     "subtitle": "",
+     "date": "2025/02/07",
+     "badge": null
+    },
+    {
+     "cid": "2550912965373900946",
+     "label": "episode.02",
+     "subtitle": "",
+     "date": "2025/03/07",
+     "badge": null
+    },
+    {
+     "cid": "2550912965504360065",
+     "label": "episode.03 前編",
+     "subtitle": "",
+     "date": "2025/04/04",
+     "badge": null
+    },
+    {
+     "cid": "2550912965631057357",
+     "label": "episode.03 後編",
+     "subtitle": "",
+     "date": "2025/05/02",
+     "badge": null
+    },
+    {
+     "cid": "2550912965789332817",
+     "label": "episode.03.5",
+     "subtitle": "",
+     "date": "2025/06/06",
+     "badge": null
+    },
+    {
+     "cid": "2550912965915368039",
+     "label": "episode.04 前編",
+     "subtitle": "",
+     "date": "2025/07/04",
+     "badge": null
+    },
+    {
+     "cid": "2550912966044213583",
+     "label": "episode.04 後編",
+     "subtitle": "",
+     "date": "2025/08/01",
+     "badge": null
+    },
+    {
+     "cid": "2551460909649605212",
+     "label": "episode.05 前編",
+     "subtitle": "",
+     "date": "2025/10/03",
+     "badge": null
+    },
+    {
+     "cid": "2551460909810934643",
+     "label": "episode.05 後編",
+     "subtitle": "",
+     "date": "2025/11/14",
+     "badge": null
+    },
+    {
+     "cid": "2551460909911904558",
+     "label": "episode.06 前編",
+     "subtitle": "",
+     "date": "2025/12/12",
+     "badge": null
+    },
+    {
+     "cid": "2551460910037531975",
+     "label": "episode.06 後編",
+     "subtitle": "",
+     "date": "2026/01/16",
+     "badge": null
+    },
+    {
+     "cid": "12207421983478015022",
+     "label": "episode.07 前編",
+     "subtitle": "",
+     "date": "2026/03/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421983581925077",
+     "label": "episode.07 後編",
+     "subtitle": "",
+     "date": "2026/04/10",
+     "badge": null
+    },
+    {
+     "cid": "12207421983668095773",
+     "label": "episode.08 前編",
+     "subtitle": "",
+     "date": "2026/05/08",
+     "badge": null
+    },
+    {
+     "cid": "12207421983826592702",
+     "label": "episode.08 後編",
+     "subtitle": "",
+     "date": "2026/06/12",
+     "badge": null
+    },
+    {
+     "cid": "12207421984218491370",
+     "label": "episode.09",
+     "subtitle": "",
+     "date": "2026/09/11",
+     "badge": null
+    },
+    {
+     "cid": "12207421984505448394",
+     "label": "episode.10 前編",
+     "subtitle": "",
+     "date": "2026/11/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421984630179938",
+     "label": "episode.10 後編",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "12207421983372417929": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "まるせっせんす",
+   "url": "https://comic-ogyaaa.com/episode/12207421984630179942",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/12207421983372417929",
+   "authors": [
+    "畳ゆか"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 11,
+   "chapters": [
+    {
+     "cid": "12207421983372421766",
+     "label": "第1話",
+     "subtitle": "原罪",
+     "date": "2026/02/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421983478025565",
+     "label": "第2話",
+     "subtitle": "解体",
+     "date": "2026/03/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421983581911275",
+     "label": "第3話",
+     "subtitle": "発見",
+     "date": "2026/04/10",
+     "badge": null
+    },
+    {
+     "cid": "12207421983660420413",
+     "label": "第4話",
+     "subtitle": "証明",
+     "date": "2026/05/08",
+     "badge": null
+    },
+    {
+     "cid": "12207421983826592694",
+     "label": "第5話",
+     "subtitle": "日常",
+     "date": "2026/06/12",
+     "badge": null
+    },
+    {
+     "cid": "12207421983939282915",
+     "label": "第6話",
+     "subtitle": "紅血",
+     "date": "2026/07/10",
+     "badge": null
+    },
+    {
+     "cid": "12207421984090423400",
+     "label": "番外編①",
+     "subtitle": "",
+     "date": "2026/08/14",
+     "badge": null
+    },
+    {
+     "cid": "12207421984209269805",
+     "label": "第7話",
+     "subtitle": "人形",
+     "date": "2026/09/11",
+     "badge": null
+    },
+    {
+     "cid": "12207421984341976248",
+     "label": "第8話",
+     "subtitle": "裂痕",
+     "date": "2026/10/09",
+     "badge": null
+    },
+    {
+     "cid": "12207421984504089432",
+     "label": "第9話",
+     "subtitle": "庇護",
+     "date": "2026/11/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421984630179942",
+     "label": "休載イラスト①",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "12207421984598639029": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "今日もお祭りいただきます！ うずめ配信中▶︎",
+   "url": "https://comic-ogyaaa.com/episode/12207421984598639547",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/12207421984598639029",
+   "authors": [
+    "さいとうしげき"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "chapters": [
+    {
+     "cid": "12207421984598639547",
+     "label": "読切",
+     "subtitle": "",
+     "date": "2026/12/04",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "12207421983798616324": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "わんつうさん！",
+   "url": "https://comic-ogyaaa.com/episode/12207421984598639552",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/12207421983798616324",
+   "authors": [
+    "SENGPIE"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 11,
+   "chapters": [
+    {
+     "cid": "12207421983798624670",
+     "label": "#1 少しだけ微量の閃光",
+     "subtitle": "",
+     "date": "2026/06/05",
+     "badge": null
+    },
+    {
+     "cid": "12207421983826592684",
+     "label": "#2 初期衝動",
+     "subtitle": "",
+     "date": "2026/06/12",
+     "badge": null
+    },
+    {
+     "cid": "12207421983855324353",
+     "label": "#3 パンパンなフロア",
+     "subtitle": "",
+     "date": "2026/06/19",
+     "badge": null
+    },
+    {
+     "cid": "12207421983910786989",
+     "label": "#4 バカばっかだ全く",
+     "subtitle": "",
+     "date": "2026/07/03",
+     "badge": null
+    },
+    {
+     "cid": "12207421983966745366",
+     "label": "#5 全部トイレ 流す",
+     "subtitle": "",
+     "date": "2026/07/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421984056054979",
+     "label": "#6 最上級超えてくXXXXXXの音",
+     "subtitle": "",
+     "date": "2026/08/07",
+     "badge": null
+    },
+    {
+     "cid": "12207421984118168863",
+     "label": "番外編①",
+     "subtitle": "",
+     "date": "2026/08/21",
+     "badge": null
+    },
+    {
+     "cid": "12207421984179431435",
+     "label": "#7 その時立てろ親指を",
+     "subtitle": "",
+     "date": "2026/09/04",
+     "badge": null
+    },
+    {
+     "cid": "12207421984309208243",
+     "label": "#8 身内は身内でよそはよそ",
+     "subtitle": "",
+     "date": "2026/10/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421984476356333",
+     "label": "#9 もしかして取り憑かれてない？",
+     "subtitle": "",
+     "date": "2026/11/06",
+     "badge": null
+    },
+    {
+     "cid": "12207421984598639552",
+     "label": "#10 相手が悪かったねドンマイ",
+     "subtitle": "",
+     "date": "2026/12/04",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "2550912965728492751": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あかつきに漣",
+   "url": "https://comic-ogyaaa.com/episode/12207421984566773234",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/2550912965728492751",
+   "authors": [
+    "佐々木ミノル",
+    "佐々木たむ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 20,
+   "chapters": [
+    {
+     "cid": "2550912965728497644",
+     "label": "#1 苛立ち",
+     "subtitle": "",
+     "date": "2025/05/23",
+     "badge": null
+    },
+    {
+     "cid": "2550912965881489877",
+     "label": "#2 偏見",
+     "subtitle": "",
+     "date": "2025/06/27",
+     "badge": null
+    },
+    {
+     "cid": "2550912966064326922",
+     "label": "#3 嘘",
+     "subtitle": "",
+     "date": "2025/08/08",
+     "badge": null
+    },
+    {
+     "cid": "2551460909507685833",
+     "label": "#4 栞",
+     "subtitle": "",
+     "date": "2025/08/29",
+     "badge": null
+    },
+    {
+     "cid": "2551460909834534871",
+     "label": "#5 忘れる",
+     "subtitle": "",
+     "date": "2025/11/21",
+     "badge": null
+    },
+    {
+     "cid": "2551460909960524026",
+     "label": "#5.5 写真",
+     "subtitle": "",
+     "date": "2025/12/26",
+     "badge": null
+    },
+    {
+     "cid": "2551460910063242554",
+     "label": "#6① 綺麗",
+     "subtitle": "",
+     "date": "2026/01/23",
+     "badge": null
+    },
+    {
+     "cid": "12207421983372421770",
+     "label": "#6② 綺麗",
+     "subtitle": "",
+     "date": "2026/02/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421983426630286",
+     "label": "#6.5 秘密基地",
+     "subtitle": "",
+     "date": "2026/02/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421983478025569",
+     "label": "番外編 約束",
+     "subtitle": "",
+     "date": "2026/03/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421983555949491",
+     "label": "#7① 一夜",
+     "subtitle": "",
+     "date": "2026/04/03",
+     "badge": null
+    },
+    {
+     "cid": "12207421983608495108",
+     "label": "#7②一夜",
+     "subtitle": "",
+     "date": "2026/04/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983660420423",
+     "label": "#7.5 涼夏",
+     "subtitle": "",
+     "date": "2026/05/08",
+     "badge": null
+    },
+    {
+     "cid": "12207421984056054972",
+     "label": "#8① 隠す",
+     "subtitle": "",
+     "date": "2026/08/07",
+     "badge": null
+    },
+    {
+     "cid": "12207421984118168851",
+     "label": "#8② 隠す",
+     "subtitle": "",
+     "date": "2026/08/21",
+     "badge": null
+    },
+    {
+     "cid": "12207421984179431423",
+     "label": "番外編 好き嫌い",
+     "subtitle": "",
+     "date": "2026/09/04",
+     "badge": null
+    },
+    {
+     "cid": "12207421984242426046",
+     "label": "#8.5 秘密",
+     "subtitle": "",
+     "date": "2026/09/18",
+     "badge": null
+    },
+    {
+     "cid": "12207421984407732695",
+     "label": "#9 謝る【前編】①",
+     "subtitle": "",
+     "date": "2026/10/23",
+     "badge": null
+    },
+    {
+     "cid": "12207421984476356329",
+     "label": "#9 謝る【前編】②",
+     "subtitle": "",
+     "date": "2026/11/06",
+     "badge": null
+    },
+    {
+     "cid": "12207421984566773234",
+     "label": "#10 謝る【後編】①",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "12207421983882368808": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "堕天使お姉さんたちを更生させて天使に戻そうと思います",
+   "url": "https://comic-ogyaaa.com/episode/12207421984566773249",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/12207421983882368808",
+   "authors": [
+    "蒼尊"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 7,
+   "chapters": [
+    {
+     "cid": "12207421983882589778",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/06/26",
+     "badge": null
+    },
+    {
+     "cid": "12207421983939282911",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/07/10",
+     "badge": null
+    },
+    {
+     "cid": "12207421983997441636",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/07/24",
+     "badge": null
+    },
+    {
+     "cid": "12207421984148401748",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/08/28",
+     "badge": null
+    },
+    {
+     "cid": "12207421984276173422",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/09/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421984407732687",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/10/23",
+     "badge": null
+    },
+    {
+     "cid": "12207421984566773249",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "12207421983742954587": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "(元)奴隷エルフを幸せにするいくつかの方法",
+   "url": "https://comic-ogyaaa.com/episode/12207421983742958974",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/12207421983742954587",
+   "authors": [
+    "さーもにずむ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 3,
+   "chapters": [
+    {
+     "cid": "12207421983742958974",
+     "label": "Episode.1",
+     "subtitle": "",
+     "date": "2026/05/22",
+     "badge": null
+    },
+    {
+     "cid": "12207421983770521642",
+     "label": "Episode.2",
+     "subtitle": "",
+     "date": "2026/05/29",
+     "badge": null
+    },
+    {
+     "cid": "12207421983798624691",
+     "label": "Episode.3",
+     "subtitle": "",
+     "date": "2026/06/05",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "2550912964571550767": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "冥途地獄学園",
+   "url": "https://comic-ogyaaa.com/episode/2550912964571551412",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/2550912964571550767",
+   "authors": [
+    "ホニャポコ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 29,
+   "chapters": [
+    {
+     "cid": "2550912964571551412",
+     "label": "第1話",
+     "subtitle": "レツゴー入学式",
+     "date": "2024/09/06",
+     "badge": null
+    },
+    {
+     "cid": "2550912964642426107",
+     "label": "第2話",
+     "subtitle": "今日から俺たちは！",
+     "date": "2024/09/20",
+     "badge": null
+    },
+    {
+     "cid": "2550912964695337106",
+     "label": "第3話",
+     "subtitle": "地獄、楽しめそうですか",
+     "date": "2024/10/04",
+     "badge": null
+    },
+    {
+     "cid": "2550912964763274229",
+     "label": "第4話",
+     "subtitle": "同室親睦会",
+     "date": "2024/10/18",
+     "badge": null
+    },
+    {
+     "cid": "2550912964821643206",
+     "label": "第5話",
+     "subtitle": "楽しい鬼生にしてゆこう",
+     "date": "2024/11/01",
+     "badge": null
+    },
+    {
+     "cid": "2550912964879725752",
+     "label": "第6話",
+     "subtitle": "人道でも地獄でも",
+     "date": "2024/11/15",
+     "badge": null
+    },
+    {
+     "cid": "2550912964969137196",
+     "label": "第7話",
+     "subtitle": "意外となんとか",
+     "date": "2024/12/06",
+     "badge": null
+    },
+    {
+     "cid": "2550912965028485455",
+     "label": "番外『三途の川』編",
+     "subtitle": "",
+     "date": "2024/12/20",
+     "badge": null
+    },
+    {
+     "cid": "2550912965068992207",
+     "label": "番外『あけおめことよろ』編",
+     "subtitle": "",
+     "date": "2025/01/03",
+     "badge": null
+    },
+    {
+     "cid": "2550912965147390159",
+     "label": "番外『マルの過去』編",
+     "subtitle": "",
+     "date": "2025/01/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965238934552",
+     "label": "第8話",
+     "subtitle": "鬼は鬼なりの",
+     "date": "2025/02/07",
+     "badge": null
+    },
+    {
+     "cid": "2550912965308603014",
+     "label": "第9話",
+     "subtitle": "初めての感情",
+     "date": "2025/02/21",
+     "badge": null
+    },
+    {
+     "cid": "2550912965438187546",
+     "label": "第10話",
+     "subtitle": "鬼付き合いは初心者同士",
+     "date": "2025/03/21",
+     "badge": null
+    },
+    {
+     "cid": "2550912965504360042",
+     "label": "第11話",
+     "subtitle": "やっぱり君にはなれないけど",
+     "date": "2025/04/04",
+     "badge": null
+    },
+    {
+     "cid": "2550912965631057340",
+     "label": "第12話",
+     "subtitle": "私は鬼",
+     "date": "2025/05/02",
+     "badge": null
+    },
+    {
+     "cid": "2550912965694193236",
+     "label": "第13話",
+     "subtitle": "開幕！八大地獄科目",
+     "date": "2025/05/16",
+     "badge": null
+    },
+    {
+     "cid": "2550912965756058966",
+     "label": "ボイスPV収録レポート漫画",
+     "subtitle": "",
+     "date": "2025/05/30",
+     "badge": null
+    },
+    {
+     "cid": "2550912965788246096",
+     "label": "番外『シン・コガモくん』編",
+     "subtitle": "",
+     "date": "2025/06/06",
+     "badge": null
+    },
+    {
+     "cid": "2550912965849632059",
+     "label": "第14話",
+     "subtitle": "地獄の街・紅焰街",
+     "date": "2025/06/20",
+     "badge": null
+    },
+    {
+     "cid": "2550912965919155000",
+     "label": "番外『虎衛門青少年』編",
+     "subtitle": "",
+     "date": "2025/07/04",
+     "badge": null
+    },
+    {
+     "cid": "2550912965975946030",
+     "label": "第15話",
+     "subtitle": "ようこそ人道ショップ",
+     "date": "2025/07/18",
+     "badge": null
+    },
+    {
+     "cid": "2550912966036266055",
+     "label": "番外『虎パオ昔なつかし』編",
+     "subtitle": "",
+     "date": "2025/08/01",
+     "badge": null
+    },
+    {
+     "cid": "2551460909449940234",
+     "label": "第16話",
+     "subtitle": "憧れの幽々先輩",
+     "date": "2025/08/15",
+     "badge": null
+    },
+    {
+     "cid": "2551460909532311190",
+     "label": "第17話",
+     "subtitle": "嘘ですよね…幽々先輩",
+     "date": "2025/09/05",
+     "badge": null
+    },
+    {
+     "cid": "2551460909593123195",
+     "label": "番外『お七と日和子』編",
+     "subtitle": "",
+     "date": "2025/09/19",
+     "badge": null
+    },
+    {
+     "cid": "2551460909649605203",
+     "label": "番外『みんなの恋バナ』編",
+     "subtitle": "",
+     "date": "2025/10/03",
+     "badge": null
+    },
+    {
+     "cid": "2551460909706563200",
+     "label": "第18話",
+     "subtitle": "ちゃんとやれてる",
+     "date": "2025/10/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909781532354",
+     "label": "第19話",
+     "subtitle": "どうすればよかったのかな",
+     "date": "2025/11/07",
+     "badge": null
+    },
+    {
+     "cid": "2551460909886154279",
+     "label": "第20話",
+     "subtitle": "地獄に来てよかった",
+     "date": "2025/12/05",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "2550689798786079831": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "夕焼けトラバース",
+   "url": "https://comic-ogyaaa.com/episode/2550689798786086135",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/2550689798786079831",
+   "authors": [
+    "久家健史郎"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 23,
+   "chapters": [
+    {
+     "cid": "2550689798786086135",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2024/07/05",
+     "badge": null
+    },
+    {
+     "cid": "2550689798846803742",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2024/07/19",
+     "badge": null
+    },
+    {
+     "cid": "2550912964477004527",
+     "label": "第3話",
+     "subtitle": "前編",
+     "date": "2024/08/16",
+     "badge": null
+    },
+    {
+     "cid": "2550912964642426113",
+     "label": "第3話",
+     "subtitle": "後編",
+     "date": "2024/09/20",
+     "badge": null
+    },
+    {
+     "cid": "2550912964763274224",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2024/10/18",
+     "badge": null
+    },
+    {
+     "cid": "2550912964879725764",
+     "label": "第5話",
+     "subtitle": "前編",
+     "date": "2024/11/15",
+     "badge": null
+    },
+    {
+     "cid": "2550912965028485470",
+     "label": "第5話",
+     "subtitle": "後編",
+     "date": "2024/12/20",
+     "badge": null
+    },
+    {
+     "cid": "2550912965147390172",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2025/01/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965438187551",
+     "label": "第7話",
+     "subtitle": "前編",
+     "date": "2025/03/21",
+     "badge": null
+    },
+    {
+     "cid": "2550912965566906187",
+     "label": "第7話",
+     "subtitle": "中編",
+     "date": "2025/04/18",
+     "badge": null
+    },
+    {
+     "cid": "2550912965694193247",
+     "label": "第7話",
+     "subtitle": "後編",
+     "date": "2025/05/16",
+     "badge": null
+    },
+    {
+     "cid": "2550912965849632078",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2025/06/20",
+     "badge": null
+    },
+    {
+     "cid": "2550912965975946051",
+     "label": "第9話",
+     "subtitle": "前編",
+     "date": "2025/07/18",
+     "badge": null
+    },
+    {
+     "cid": "2550912966094526381",
+     "label": "第9話",
+     "subtitle": "中編",
+     "date": "2025/08/15",
+     "badge": null
+    },
+    {
+     "cid": "2551460909593123200",
+     "label": "第9話",
+     "subtitle": "後編",
+     "date": "2025/09/19",
+     "badge": null
+    },
+    {
+     "cid": "2551460909706431873",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2025/10/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909936288828",
+     "label": "第11話",
+     "subtitle": "前編",
+     "date": "2025/12/19",
+     "badge": null
+    },
+    {
+     "cid": "2551460910037531966",
+     "label": "第11話",
+     "subtitle": "後編",
+     "date": "2026/01/16",
+     "badge": null
+    },
+    {
+     "cid": "12207421983399542671",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2026/02/20",
+     "badge": null
+    },
+    {
+     "cid": "12207421983502754844",
+     "label": "第13話",
+     "subtitle": "前編",
+     "date": "2026/03/20",
+     "badge": null
+    },
+    {
+     "cid": "12207421983608495103",
+     "label": "第13話",
+     "subtitle": "中編",
+     "date": "2026/04/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983716271806",
+     "label": "第13話",
+     "subtitle": "後編",
+     "date": "2026/05/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421983855324347",
+     "label": "最終話",
+     "subtitle": "",
+     "date": "2026/06/19",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "2550689798419743817": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "炊くんの生きのびごはん",
+   "url": "https://comic-ogyaaa.com/episode/2550689798419745989",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/2550689798419743817",
+   "authors": [
+    "よしたに"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 32,
+   "chapters": [
+    {
+     "cid": "2550689798419745989",
+     "label": "第１話",
+     "subtitle": "",
+     "date": "2024/04/19",
+     "badge": null
+    },
+    {
+     "cid": "2550689798500091812",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2024/05/03",
+     "badge": null
+    },
+    {
+     "cid": "2550689798571549457",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2024/05/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798664390105",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2024/06/07",
+     "badge": null
+    },
+    {
+     "cid": "2550689798724361883",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2024/06/21",
+     "badge": null
+    },
+    {
+     "cid": "2550689798786086153",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2024/07/05",
+     "badge": null
+    },
+    {
+     "cid": "2550689798846803746",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2024/07/19",
+     "badge": null
+    },
+    {
+     "cid": "2550689798901194648",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2024/08/02",
+     "badge": null
+    },
+    {
+     "cid": "2550912964477004532",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2024/08/16",
+     "badge": null
+    },
+    {
+     "cid": "2550912964695337118",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2024/10/04",
+     "badge": null
+    },
+    {
+     "cid": "2550912964763274206",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2024/10/18",
+     "badge": null
+    },
+    {
+     "cid": "2550912964821643211",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2024/11/01",
+     "badge": null
+    },
+    {
+     "cid": "2550912964879725760",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2024/11/15",
+     "badge": null
+    },
+    {
+     "cid": "2550912964969137191",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2024/12/06",
+     "badge": null
+    },
+    {
+     "cid": "2550912965028485461",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2024/12/20",
+     "badge": null
+    },
+    {
+     "cid": "2550912965147390163",
+     "label": "第16話",
+     "subtitle": "",
+     "date": "2025/01/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965238934571",
+     "label": "第17話",
+     "subtitle": "",
+     "date": "2025/02/07",
+     "badge": null
+    },
+    {
+     "cid": "2550912965308603007",
+     "label": "第18話",
+     "subtitle": "",
+     "date": "2025/02/21",
+     "badge": null
+    },
+    {
+     "cid": "2550912965504360053",
+     "label": "第19話",
+     "subtitle": "",
+     "date": "2025/04/04",
+     "badge": null
+    },
+    {
+     "cid": "2550912965566906178",
+     "label": "第20話",
+     "subtitle": "",
+     "date": "2025/04/18",
+     "badge": null
+    },
+    {
+     "cid": "2550912965694193232",
+     "label": "第21話",
+     "subtitle": "",
+     "date": "2025/05/16",
+     "badge": null
+    },
+    {
+     "cid": "2550912965788246108",
+     "label": "第22話",
+     "subtitle": "",
+     "date": "2025/06/06",
+     "badge": null
+    },
+    {
+     "cid": "2550912965915368050",
+     "label": "第23話",
+     "subtitle": "",
+     "date": "2025/07/04",
+     "badge": null
+    },
+    {
+     "cid": "2550912965975946047",
+     "label": "第24話",
+     "subtitle": "",
+     "date": "2025/07/18",
+     "badge": null
+    },
+    {
+     "cid": "2550912966094526371",
+     "label": "第25話",
+     "subtitle": "",
+     "date": "2025/08/15",
+     "badge": null
+    },
+    {
+     "cid": "2551460909532311199",
+     "label": "第26話",
+     "subtitle": "",
+     "date": "2025/09/05",
+     "badge": null
+    },
+    {
+     "cid": "2551460909649605225",
+     "label": "第27話",
+     "subtitle": "",
+     "date": "2025/10/03",
+     "badge": null
+    },
+    {
+     "cid": "2551460909706431879",
+     "label": "第28話",
+     "subtitle": "",
+     "date": "2025/10/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909834534885",
+     "label": "第29話",
+     "subtitle": "",
+     "date": "2025/11/21",
+     "badge": null
+    },
+    {
+     "cid": "2551460909886154313",
+     "label": "第30話",
+     "subtitle": "",
+     "date": "2025/12/05",
+     "badge": null
+    },
+    {
+     "cid": "2551460910037531960",
+     "label": "第31話",
+     "subtitle": "",
+     "date": "2026/01/16",
+     "badge": null
+    },
+    {
+     "cid": "12207421983344636482",
+     "label": "第32話",
+     "subtitle": "",
+     "date": "2026/02/06",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "12207421983452719167": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "他人のメシ",
+   "url": "https://comic-ogyaaa.com/episode/12207421983452719572",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/12207421983452719167",
+   "authors": [
+    "高橋秀武"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "chapters": [
+    {
+     "cid": "12207421983452719572",
+     "label": "読切",
+     "subtitle": "",
+     "date": "2026/03/06",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "2550912965055373698": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "思い出の画家",
+   "url": "https://comic-ogyaaa.com/episode/2550912965055382832",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/2550912965055373698",
+   "authors": [
+    "井川 葵"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "chapters": [
+    {
+     "cid": "2550912965055382832",
+     "label": "読切",
+     "subtitle": "",
+     "date": "2024/12/27",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "2550912964477002101": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あの子は優しすぎる。",
+   "url": "https://comic-ogyaaa.com/episode/2550912964477004522",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/2550912964477002101",
+   "authors": [
+    "当麻"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "chapters": [
+    {
+     "cid": "2550912964477004522",
+     "label": "前編",
+     "subtitle": "",
+     "date": "2024/08/16",
+     "badge": null
+    },
+    {
+     "cid": "2550912964509398509",
+     "label": "後編",
+     "subtitle": "",
+     "date": "2024/08/23",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "4856001361358932976": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ホニャポコ劇場",
+   "url": "https://comic-ogyaaa.com/episode/4856001361359162122",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/4856001361358932976",
+   "authors": [
+    "ホニャポコ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "chapters": [
+    {
+     "cid": "4856001361359162122",
+     "label": "きみはまだ見つかっていないだけ",
+     "subtitle": "",
+     "date": "2023/06/23",
+     "badge": null
+    },
+    {
+     "cid": "14079602755300485334",
+     "label": "さみしくてよかった",
+     "subtitle": "",
+     "date": "2023/10/13",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  },
+  "316112896809507391": {
+   "first_seen_at": "2026-12-25T14:05:35+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "恋より青く/読切版",
+   "url": "https://comic-ogyaaa.com/episode/316112896809509977",
+   "last_listed_at": "2026-12-25T14:05:35+09:00",
+   "rss": "https://comic-ogyaaa.com/rss/series/316112896809507391",
+   "authors": [
+    "深海 紺"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "chapters": [
+    {
+     "cid": "316112896809509977",
+     "label": "読切",
+     "subtitle": "",
+     "date": "2022/09/09",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T14:05:35+09:00"
+  }
+ },
+ "last_run": {
+  "at": "2026-12-25T14:05:35+09:00",
+  "mode": "light",
+  "listed": 25,
+  "checked": 25,
+  "failed": 0,
+  "left": 0
+ }
+}
