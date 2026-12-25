@@ -18,9 +18,9 @@ on:
         options: [light, full, memo]
       site:
         description: '巡回するサイト'
-        default: manga-one
+        default: all
         type: choice
-        options: [manga-one]
+        options: [all, manga-one, jump-plus, sunday-webry, magapoke]
 
 permissions:
   contents: write   # 巡回の結果をリポジトリに保存するため
@@ -31,9 +31,33 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  crawl:
+  # どのサイトを回すかを決める（URLメモのときは1回だけ）
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    outputs:
+      sites: ${{ steps.p.outputs.sites }}
+    steps:
+      - id: p
+        run: |
+          SITE="${{ inputs.site || 'all' }}"
+          if [ "${{ inputs.mode }}" = "memo" ] || [ "${{ github.event.schedule }}" = "50 */3 * * *" ]; then
+            echo 'sites=["memo"]' >> "$GITHUB_OUTPUT"
+          elif [ "$SITE" = "all" ]; then
+            echo 'sites=["manga-one","jump-plus","sunday-webry","magapoke"]' >> "$GITHUB_OUTPUT"
+          else
+            echo "sites=[\"$SITE\"]" >> "$GITHUB_OUTPUT"
+          fi
+
+  # サイトごとに別々に回す（1つのサイトが失敗しても、ほかのサイトは続ける）
+  crawl:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        site: ${{ fromJSON(needs.plan.outputs.sites) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -53,9 +77,10 @@ jobs:
           echo "MODE=$MODE" >> "$GITHUB_ENV"
           npm ci
           # URLメモの見回りでは、ブラウザは要るときだけ入れる（crawlers/memo.mjs）
-          if [ "$MODE" != "memo" ]; then npx playwright install --with-deps chromium; fi
+          # ブラウザが要るのは、マンガワンとマガポケだけ（ジャンプ＋・うぇぶりはRSSを読むだけ。URLメモは要るときだけ入れる）
+          case "${{ matrix.site }}" in manga-one|magapoke) npx playwright install --with-deps chromium ;; esac
       - name: 巡回する
-        run: node crawlers/run.mjs --site "${{ inputs.site || 'manga-one' }}" --mode "$MODE"
+        run: node crawlers/run.mjs --site "${{ matrix.site }}" --mode "$MODE"
       - name: 結果を保存する
         if: always()
         run: |
@@ -64,7 +89,7 @@ jobs:
           git add data/crawl
           if git diff --cached --quiet; then echo "変化なし"; exit 0; fi
           git commit -m "巡回の結果を更新（$(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M')）"
-          git pull --rebase -q && git push
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep $((RANDOM % 20 + 5)); done
           # URLメモで新しく読んだものがあれば、アプリへの反映をすぐ動かす（毎朝5時まで待たない）
           if [ "$MODE" = "memo" ]; then
             gh workflow run daily.yml --ref main

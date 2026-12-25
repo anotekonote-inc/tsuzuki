@@ -57,3 +57,34 @@ export async function saveJson(path, obj) {
   await mkdir(dirname(path), { recursive: true });
   await writeFile(path, JSON.stringify(obj, null, 1) + '\n');
 }
+
+// ブラウザを使わず、ページやRSSをそのまま読むときの道具（サーバーが最初から中身を返すサイト向け。軽くて速い）
+export function openFetcher() {
+  let last = 0;
+  async function get(url) {
+    const wait = last + REQUEST_GAP_MS - Date.now();
+    if (wait > 0) await sleep(wait);
+    last = Date.now();
+    for (let i = 0; i < 4; i++) {
+      try {
+        const res = await fetch(url, { headers: { 'user-agent': USER_AGENT, 'accept-language': 'ja' }, signal: AbortSignal.timeout(30000) });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return await res.text();
+      } catch (e) {
+        if (i === 3) throw e;
+        // 混み合っている（503など）ときは、10秒・20秒・40秒と間をのばして試し直す
+        await sleep(10000 * 2 ** i);
+      }
+    }
+  }
+  return { get, close: async () => {} };
+}
+
+export const decodeHtml = s => (s || '').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).trim();
+
+// 日付を日本時間の 2026/12/25 の形に
+export function jstDate(d) {
+  const t = new Date(d);
+  if (isNaN(t)) return null;
+  return new Date(t.getTime() + 9 * 3600e3).toISOString().slice(0, 10).replace(/-/g, '/');
+}

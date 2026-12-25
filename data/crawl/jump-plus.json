@@ -1,0 +1,2369 @@
+{
+ "site": {
+  "site_id": "jump-plus",
+  "name": "少年ジャンプ＋",
+  "url": "https://shonenjumpplus.com/",
+  "host": "shonenjumpplus.com",
+  "publisher": "集英社",
+  "browser": false,
+  "readsEveryDay": true
+ },
+ "first_run_at": "2026-12-25T10:04:52+09:00",
+ "titles": {
+  "17107094915405394153": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "打ち切られ漫画家と同人女",
+   "url": "https://shonenjumpplus.com/episode/17107094915405394153",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週月曜",
+   "authors": [
+    "澄ヒビト"
+   ],
+   "list_date": "",
+   "schedule": "毎週月曜",
+   "next_update": null,
+   "total": 22,
+   "rss": "https://shonenjumpplus.com/rss/series/17107094915405001773",
+   "chapters": [
+    {
+     "cid": "17107094915405394153",
+     "label": "第1話・第2話 打ち切られ漫画家と同人女",
+     "subtitle": "",
+     "date": "2026/03/30",
+     "badge": null
+    },
+    {
+     "cid": "17107419589191804796",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/04/06",
+     "badge": null
+    },
+    {
+     "cid": "17107419589372003771",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/04/13",
+     "badge": null
+    },
+    {
+     "cid": "17107419589536395989",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/04/20",
+     "badge": null
+    },
+    {
+     "cid": "17107419589696004275",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/04/27",
+     "badge": null
+    },
+    {
+     "cid": "17107419589696004956",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/05/04",
+     "badge": null
+    },
+    {
+     "cid": "9253191253895586878",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/05/18",
+     "badge": null
+    },
+    {
+     "cid": "9253191254199645217",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/06/01",
+     "badge": null
+    },
+    {
+     "cid": "9253191254500135319",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/06/15",
+     "badge": null
+    },
+    {
+     "cid": "9253191254783402343",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/06/29",
+     "badge": null
+    },
+    {
+     "cid": "9253191255124421516",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2026/07/13",
+     "badge": null
+    },
+    {
+     "cid": "9253191255561725520",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2026/07/27",
+     "badge": null
+    },
+    {
+     "cid": "9253191255729391449",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2026/08/10",
+     "badge": null
+    },
+    {
+     "cid": "9253191256195089512",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2026/08/24",
+     "badge": null
+    },
+    {
+     "cid": "9253191256479733809",
+     "label": "第16話",
+     "subtitle": "",
+     "date": "2026/09/07",
+     "badge": null
+    },
+    {
+     "cid": "9253191256672001247",
+     "label": "休載ミニ漫画 打ち切られ漫画家と同人女",
+     "subtitle": "",
+     "date": "2026/09/21",
+     "badge": null
+    },
+    {
+     "cid": "9253191257069547404",
+     "label": "第17話",
+     "subtitle": "",
+     "date": "2026/10/05",
+     "badge": null
+    },
+    {
+     "cid": "9253191257382360871",
+     "label": "第18話",
+     "subtitle": "",
+     "date": "2026/10/19",
+     "badge": null
+    },
+    {
+     "cid": "9253191257689745204",
+     "label": "休載ミニ漫画2 打ち切られ漫画家と同人女",
+     "subtitle": "",
+     "date": "2026/11/02",
+     "badge": null
+    },
+    {
+     "cid": "9253191257982513621",
+     "label": "第19話",
+     "subtitle": "",
+     "date": "2026/11/16",
+     "badge": null
+    },
+    {
+     "cid": "9253191258174207241",
+     "label": "第20話",
+     "subtitle": "",
+     "date": "2026/11/30",
+     "badge": null
+    },
+    {
+     "cid": "9253191258425836602",
+     "label": "第21話",
+     "subtitle": "",
+     "date": "2026/12/14",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T10:04:52+09:00"
+  },
+  "17106371852950440097": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ケントゥリア",
+   "url": "https://shonenjumpplus.com/episode/17106371852950440097",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週月曜",
+   "authors": [
+    "暗森透"
+   ],
+   "list_date": "",
+   "schedule": "毎週月曜",
+   "next_update": null,
+   "total": 112,
+   "rss": "https://shonenjumpplus.com/rss/series/17106371852950196659",
+   "chapters": [
+    {
+     "cid": "17106371852950440097",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2024/04/08",
+     "badge": null
+    },
+    {
+     "cid": "17106371853064374749",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2024/04/15",
+     "badge": null
+    },
+    {
+     "cid": "17106371853177783901",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2024/04/22",
+     "badge": null
+    },
+    {
+     "cid": "17106371853177785584",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2024/04/29",
+     "badge": null
+    },
+    {
+     "cid": "17106371853328137092",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2024/05/06",
+     "badge": null
+    },
+    {
+     "cid": "17106371856917133434",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2024/05/13",
+     "badge": null
+    },
+    {
+     "cid": "17106371859967514110",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2024/05/20",
+     "badge": null
+    },
+    {
+     "cid": "17106371864158169890",
+     "label": "イラスト ケントゥリア",
+     "subtitle": "",
+     "date": "2024/05/27",
+     "badge": null
+    },
+    {
+     "cid": "17106371867628669374",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2024/06/03",
+     "badge": null
+    },
+    {
+     "cid": "17106371868952742653",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2024/06/10",
+     "badge": null
+    },
+    {
+     "cid": "17106371875032381601",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2024/06/17",
+     "badge": null
+    },
+    {
+     "cid": "17106371883871781800",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2024/06/24",
+     "badge": null
+    },
+    {
+     "cid": "17106371891671418341",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2024/07/01",
+     "badge": null
+    },
+    {
+     "cid": "17106371891889381634",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2024/07/08",
+     "badge": null
+    },
+    {
+     "cid": "17106371892119613661",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2024/07/15",
+     "badge": null
+    },
+    {
+     "cid": "17106371892389127327",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2024/07/22",
+     "badge": null
+    },
+    {
+     "cid": "17106371892606494537",
+     "label": "第16話",
+     "subtitle": "",
+     "date": "2024/07/29",
+     "badge": null
+    },
+    {
+     "cid": "17106371892606496468",
+     "label": "第17話",
+     "subtitle": "",
+     "date": "2024/08/05",
+     "badge": null
+    },
+    {
+     "cid": "17106371892805340721",
+     "label": "第18話",
+     "subtitle": "",
+     "date": "2024/08/12",
+     "badge": null
+    },
+    {
+     "cid": "17106371892806257962",
+     "label": "第19話",
+     "subtitle": "",
+     "date": "2024/08/19",
+     "badge": null
+    },
+    {
+     "cid": "17106567254421462829",
+     "label": "第20話",
+     "subtitle": "",
+     "date": "2024/08/26",
+     "badge": null
+    },
+    {
+     "cid": "17106567254627463814",
+     "label": "第21話",
+     "subtitle": "",
+     "date": "2024/09/02",
+     "badge": null
+    },
+    {
+     "cid": "17106567254885498282",
+     "label": "第22話",
+     "subtitle": "",
+     "date": "2024/09/09",
+     "badge": null
+    },
+    {
+     "cid": "17106567255038007599",
+     "label": "第23話",
+     "subtitle": "",
+     "date": "2024/09/16",
+     "badge": null
+    },
+    {
+     "cid": "17106567255342705835",
+     "label": "第24話",
+     "subtitle": "",
+     "date": "2024/09/23",
+     "badge": null
+    },
+    {
+     "cid": "17106567255482957504",
+     "label": "第25話",
+     "subtitle": "",
+     "date": "2024/09/30",
+     "badge": null
+    },
+    {
+     "cid": "17106567255706133014",
+     "label": "第26話",
+     "subtitle": "",
+     "date": "2024/10/07",
+     "badge": null
+    },
+    {
+     "cid": "17106567255948772941",
+     "label": "第27話",
+     "subtitle": "",
+     "date": "2024/10/14",
+     "badge": null
+    },
+    {
+     "cid": "17106567256216456344",
+     "label": "第28話",
+     "subtitle": "",
+     "date": "2024/10/21",
+     "badge": null
+    },
+    {
+     "cid": "17106567256672632249",
+     "label": "第29話",
+     "subtitle": "",
+     "date": "2024/11/04",
+     "badge": null
+    },
+    {
+     "cid": "17106567256884586541",
+     "label": "第30話",
+     "subtitle": "",
+     "date": "2024/11/11",
+     "badge": null
+    },
+    {
+     "cid": "17106567260965578301",
+     "label": "第31話",
+     "subtitle": "",
+     "date": "2024/11/18",
+     "badge": null
+    },
+    {
+     "cid": "17106567261201092340",
+     "label": "第32話",
+     "subtitle": "",
+     "date": "2024/11/25",
+     "badge": null
+    },
+    {
+     "cid": "17106567261425734998",
+     "label": "第33話",
+     "subtitle": "",
+     "date": "2024/12/02",
+     "badge": null
+    },
+    {
+     "cid": "17106567261852338577",
+     "label": "第34話",
+     "subtitle": "",
+     "date": "2024/12/16",
+     "badge": null
+    },
+    {
+     "cid": "17106567261852341383",
+     "label": "第35話",
+     "subtitle": "",
+     "date": "2024/12/23",
+     "badge": null
+    },
+    {
+     "cid": "17106567262008968602",
+     "label": "第36話",
+     "subtitle": "",
+     "date": "2024/12/30",
+     "badge": null
+    },
+    {
+     "cid": "17106567262008972336",
+     "label": "第37話",
+     "subtitle": "",
+     "date": "2025/01/06",
+     "badge": null
+    },
+    {
+     "cid": "17106567262656705663",
+     "label": "第38話",
+     "subtitle": "",
+     "date": "2025/01/13",
+     "badge": null
+    },
+    {
+     "cid": "17106567263035940493",
+     "label": "第39話",
+     "subtitle": "",
+     "date": "2025/01/27",
+     "badge": null
+    },
+    {
+     "cid": "17106567263235504397",
+     "label": "第40話",
+     "subtitle": "",
+     "date": "2025/02/03",
+     "badge": null
+    },
+    {
+     "cid": "17106567263431745248",
+     "label": "第41話",
+     "subtitle": "",
+     "date": "2025/02/10",
+     "badge": null
+    },
+    {
+     "cid": "17106567263566702738",
+     "label": "第42話",
+     "subtitle": "",
+     "date": "2025/02/17",
+     "badge": null
+    },
+    {
+     "cid": "17106567263769425277",
+     "label": "第43話",
+     "subtitle": "",
+     "date": "2025/02/24",
+     "badge": null
+    },
+    {
+     "cid": "17106567264132035196",
+     "label": "第44話",
+     "subtitle": "",
+     "date": "2025/03/10",
+     "badge": null
+    },
+    {
+     "cid": "17106567264307960987",
+     "label": "第45話",
+     "subtitle": "",
+     "date": "2025/03/17",
+     "badge": null
+    },
+    {
+     "cid": "17106567264478575190",
+     "label": "第46話",
+     "subtitle": "",
+     "date": "2025/03/24",
+     "badge": null
+    },
+    {
+     "cid": "17106567264648204631",
+     "label": "第47話",
+     "subtitle": "",
+     "date": "2025/03/31",
+     "badge": null
+    },
+    {
+     "cid": "17106567264824159953",
+     "label": "第48話",
+     "subtitle": "",
+     "date": "2025/04/07",
+     "badge": null
+    },
+    {
+     "cid": "17106567265233236508",
+     "label": "第49話",
+     "subtitle": "",
+     "date": "2025/04/21",
+     "badge": null
+    },
+    {
+     "cid": "17106567265435705858",
+     "label": "第50話",
+     "subtitle": "",
+     "date": "2025/04/28",
+     "badge": null
+    },
+    {
+     "cid": "17106567265435707620",
+     "label": "第51話",
+     "subtitle": "",
+     "date": "2025/05/05",
+     "badge": null
+    },
+    {
+     "cid": "17106567265642185415",
+     "label": "第52話",
+     "subtitle": "",
+     "date": "2025/05/12",
+     "badge": null
+    },
+    {
+     "cid": "17106567265952706257",
+     "label": "第53話",
+     "subtitle": "",
+     "date": "2025/05/19",
+     "badge": null
+    },
+    {
+     "cid": "17106567266289403563",
+     "label": "第54話",
+     "subtitle": "",
+     "date": "2025/06/02",
+     "badge": null
+    },
+    {
+     "cid": "17106567266456452287",
+     "label": "第55話",
+     "subtitle": "",
+     "date": "2025/06/09",
+     "badge": null
+    },
+    {
+     "cid": "17106567266627681443",
+     "label": "第56話",
+     "subtitle": "",
+     "date": "2025/06/16",
+     "badge": null
+    },
+    {
+     "cid": "17106567266795713061",
+     "label": "第57話",
+     "subtitle": "",
+     "date": "2025/06/23",
+     "badge": null
+    },
+    {
+     "cid": "17106567266985756515",
+     "label": "第58話",
+     "subtitle": "",
+     "date": "2025/06/30",
+     "badge": null
+    },
+    {
+     "cid": "17106567267387687701",
+     "label": "第59話",
+     "subtitle": "",
+     "date": "2025/07/14",
+     "badge": null
+    },
+    {
+     "cid": "17106567267558208589",
+     "label": "第60話",
+     "subtitle": "",
+     "date": "2025/07/21",
+     "badge": null
+    },
+    {
+     "cid": "17106567267987413217",
+     "label": "第61話",
+     "subtitle": "",
+     "date": "2025/08/04",
+     "badge": null
+    },
+    {
+     "cid": "17106567267988285545",
+     "label": "第62話",
+     "subtitle": "",
+     "date": "2025/08/11",
+     "badge": null
+    },
+    {
+     "cid": "17106567268201279075",
+     "label": "第63話",
+     "subtitle": "",
+     "date": "2025/08/18",
+     "badge": null
+    },
+    {
+     "cid": "17107094910082443072",
+     "label": "第64話",
+     "subtitle": "",
+     "date": "2025/09/01",
+     "badge": null
+    },
+    {
+     "cid": "17107094910249409692",
+     "label": "第65話",
+     "subtitle": "",
+     "date": "2025/09/08",
+     "badge": null
+    },
+    {
+     "cid": "17107094910448169331",
+     "label": "第66話",
+     "subtitle": "",
+     "date": "2025/09/15",
+     "badge": null
+    },
+    {
+     "cid": "17107094910642157469",
+     "label": "第67話",
+     "subtitle": "",
+     "date": "2025/09/22",
+     "badge": null
+    },
+    {
+     "cid": "17107094910795718210",
+     "label": "第68話",
+     "subtitle": "",
+     "date": "2025/09/29",
+     "badge": null
+    },
+    {
+     "cid": "17107094911270567603",
+     "label": "第69話",
+     "subtitle": "",
+     "date": "2025/10/13",
+     "badge": null
+    },
+    {
+     "cid": "17107094911495280781",
+     "label": "第70話",
+     "subtitle": "",
+     "date": "2025/10/20",
+     "badge": null
+    },
+    {
+     "cid": "17107094911687896476",
+     "label": "第71話",
+     "subtitle": "",
+     "date": "2025/10/27",
+     "badge": null
+    },
+    {
+     "cid": "17107094911848344716",
+     "label": "第72話",
+     "subtitle": "",
+     "date": "2025/11/03",
+     "badge": null
+    },
+    {
+     "cid": "17107094912231078800",
+     "label": "第73話",
+     "subtitle": "",
+     "date": "2025/11/17",
+     "badge": null
+    },
+    {
+     "cid": "17107094912394185682",
+     "label": "第74話",
+     "subtitle": "",
+     "date": "2025/11/24",
+     "badge": null
+    },
+    {
+     "cid": "17107094912579001668",
+     "label": "第75話",
+     "subtitle": "",
+     "date": "2025/12/01",
+     "badge": null
+    },
+    {
+     "cid": "17107094912731879261",
+     "label": "第76話",
+     "subtitle": "",
+     "date": "2025/12/08",
+     "badge": null
+    },
+    {
+     "cid": "17107094912913094567",
+     "label": "第77話",
+     "subtitle": "",
+     "date": "2025/12/22",
+     "badge": null
+    },
+    {
+     "cid": "17107094913049139421",
+     "label": "第78話",
+     "subtitle": "",
+     "date": "2025/12/29",
+     "badge": null
+    },
+    {
+     "cid": "17107094913049140151",
+     "label": "第79話",
+     "subtitle": "",
+     "date": "2026/01/05",
+     "badge": null
+    },
+    {
+     "cid": "17107094913592522710",
+     "label": "第80話",
+     "subtitle": "",
+     "date": "2026/01/12",
+     "badge": null
+    },
+    {
+     "cid": "17107094913928831678",
+     "label": "第81話",
+     "subtitle": "",
+     "date": "2026/01/26",
+     "badge": null
+    },
+    {
+     "cid": "17107094914280978232",
+     "label": "第82話",
+     "subtitle": "",
+     "date": "2026/02/09",
+     "badge": null
+    },
+    {
+     "cid": "17107094914454631066",
+     "label": "第83話",
+     "subtitle": "",
+     "date": "2026/02/16",
+     "badge": null
+    },
+    {
+     "cid": "17107094914778813361",
+     "label": "第84話",
+     "subtitle": "",
+     "date": "2026/03/02",
+     "badge": null
+    },
+    {
+     "cid": "17107094915098859287",
+     "label": "第85話",
+     "subtitle": "",
+     "date": "2026/03/16",
+     "badge": null
+    },
+    {
+     "cid": "17107094915254021087",
+     "label": "第86話",
+     "subtitle": "",
+     "date": "2026/03/23",
+     "badge": null
+    },
+    {
+     "cid": "17107419589191804362",
+     "label": "第87話",
+     "subtitle": "",
+     "date": "2026/04/06",
+     "badge": null
+    },
+    {
+     "cid": "17107419589536395963",
+     "label": "第88話",
+     "subtitle": "",
+     "date": "2026/04/20",
+     "badge": null
+    },
+    {
+     "cid": "17107419589696004266",
+     "label": "第89話",
+     "subtitle": "",
+     "date": "2026/04/27",
+     "badge": null
+    },
+    {
+     "cid": "9253189534697937927",
+     "label": "第90話",
+     "subtitle": "",
+     "date": "2026/05/11",
+     "badge": null
+    },
+    {
+     "cid": "9253191253895586794",
+     "label": "第91話",
+     "subtitle": "",
+     "date": "2026/05/18",
+     "badge": null
+    },
+    {
+     "cid": "9253191254047171953",
+     "label": "第92話",
+     "subtitle": "",
+     "date": "2026/05/25",
+     "badge": null
+    },
+    {
+     "cid": "9253191254199645131",
+     "label": "第93話",
+     "subtitle": "",
+     "date": "2026/06/01",
+     "badge": null
+    },
+    {
+     "cid": "9253191254500135150",
+     "label": "第94話",
+     "subtitle": "",
+     "date": "2026/06/15",
+     "badge": null
+    },
+    {
+     "cid": "9253191254640655079",
+     "label": "第95話",
+     "subtitle": "",
+     "date": "2026/06/22",
+     "badge": null
+    },
+    {
+     "cid": "9253191254933945858",
+     "label": "第96話",
+     "subtitle": "",
+     "date": "2026/07/06",
+     "badge": null
+    },
+    {
+     "cid": "9253191255348929637",
+     "label": "第97話",
+     "subtitle": "",
+     "date": "2026/07/20",
+     "badge": null
+    },
+    {
+     "cid": "9253191255561725462",
+     "label": "第98話",
+     "subtitle": "",
+     "date": "2026/07/27",
+     "badge": null
+    },
+    {
+     "cid": "9253191255729391254",
+     "label": "第99話",
+     "subtitle": "",
+     "date": "2026/08/10",
+     "badge": null
+    },
+    {
+     "cid": "9253191256195089472",
+     "label": "第100話",
+     "subtitle": "",
+     "date": "2026/08/24",
+     "badge": null
+    },
+    {
+     "cid": "9253191256479733755",
+     "label": "第101話",
+     "subtitle": "",
+     "date": "2026/09/07",
+     "badge": null
+    },
+    {
+     "cid": "9253191256637715850",
+     "label": "第102話",
+     "subtitle": "",
+     "date": "2026/09/14",
+     "badge": null
+    },
+    {
+     "cid": "9253191256784139400",
+     "label": "第103話",
+     "subtitle": "",
+     "date": "2026/09/28",
+     "badge": null
+    },
+    {
+     "cid": "9253191257069547327",
+     "label": "第104話",
+     "subtitle": "",
+     "date": "2026/10/05",
+     "badge": null
+    },
+    {
+     "cid": "9253191257227135798",
+     "label": "第105話",
+     "subtitle": "",
+     "date": "2026/10/12",
+     "badge": null
+    },
+    {
+     "cid": "9253191257382360824",
+     "label": "第106話",
+     "subtitle": "",
+     "date": "2026/10/19",
+     "badge": null
+    },
+    {
+     "cid": "9253191257689745121",
+     "label": "第107話",
+     "subtitle": "",
+     "date": "2026/11/02",
+     "badge": null
+    },
+    {
+     "cid": "9253191257982513571",
+     "label": "第108話",
+     "subtitle": "",
+     "date": "2026/11/16",
+     "badge": null
+    },
+    {
+     "cid": "9253191257982514356",
+     "label": "人気投票結果発表 ケントゥリア",
+     "subtitle": "",
+     "date": "2026/11/23",
+     "badge": null
+    },
+    {
+     "cid": "9253191258174208069",
+     "label": "第109話",
+     "subtitle": "",
+     "date": "2026/12/07",
+     "badge": null
+    },
+    {
+     "cid": "9253191258425836508",
+     "label": "第110話",
+     "subtitle": "",
+     "date": "2026/12/14",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T10:04:52+09:00"
+  },
+  "9253191258425836485": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "この恋はファンファーレ",
+   "url": "https://shonenjumpplus.com/episode/9253191258425836485",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週月曜",
+   "authors": [
+    "マポロ3号"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "10834108156648240735": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "SPY×FAMILY",
+   "url": "https://shonenjumpplus.com/episode/10834108156648240735",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週月曜",
+   "authors": [
+    "遠藤達哉"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191258174207173": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ドウグマ",
+   "url": "https://shonenjumpplus.com/episode/9253191258174207173",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週月曜",
+   "authors": [
+    "ワイルドモンキー"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17106567261425734624": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ドラマクイン",
+   "url": "https://shonenjumpplus.com/episode/17106567261425734624",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週月曜",
+   "authors": [
+    "市川苦楽"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191257069547292": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "のろのろぷくぷく",
+   "url": "https://shonenjumpplus.com/episode/9253191257069547292",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週月曜",
+   "authors": [
+    "茶んた"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191257689745083": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "BARTLET FAIRY BASSLET",
+   "url": "https://shonenjumpplus.com/episode/9253191257689745083",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週月曜",
+   "authors": [
+    "八木教広"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191255890793890": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "魔寄りの学校",
+   "url": "https://shonenjumpplus.com/episode/9253191255890793890",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週月曜",
+   "authors": [
+    "村越達"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "316112896905504410": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ラーメン赤猫",
+   "url": "https://shonenjumpplus.com/episode/316112896905504410",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週月曜",
+   "authors": [
+    "アンギャマン"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17106371853091617526": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ルリドラゴン",
+   "url": "https://shonenjumpplus.com/episode/17106371853091617526",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週月曜",
+   "authors": [
+    "眞藤雅興"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "10833497643049550207": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "猫田びより",
+   "url": "https://shonenjumpplus.com/episode/10833497643049550207",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週月曜",
+   "authors": [
+    "久楽"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "13932016480028928803": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "キン肉マン",
+   "url": "https://shonenjumpplus.com/episode/13932016480028928803",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週月曜",
+   "authors": [
+    "ゆでたまご"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "14079602755350023318": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "氷の城壁",
+   "url": "https://shonenjumpplus.com/episode/14079602755350023318",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週月曜",
+   "authors": [
+    "阿賀沢紅茶"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17107419589536396065": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "クロヌマという男",
+   "url": "https://shonenjumpplus.com/episode/17107419589536396065",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週火曜",
+   "authors": [
+    "くさか"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17107094914454529037": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "限界OL霧切ギリ子",
+   "url": "https://shonenjumpplus.com/episode/17107094914454529037",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週火曜",
+   "authors": [
+    "ミートスパ土本"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "13933686331679018626": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "GHOST GIRL　ゴーストガール",
+   "url": "https://shonenjumpplus.com/episode/13933686331679018626",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週火曜",
+   "authors": [
+    "紗池晃久"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17106567254627463963": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "サンキューピッチ",
+   "url": "https://shonenjumpplus.com/episode/17106567254627463963",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週火曜",
+   "authors": [
+    "住吉九"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17107094913049139528": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "島ロック",
+   "url": "https://shonenjumpplus.com/episode/17107094913049139528",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週火曜",
+   "authors": [
+    "まの瀬",
+    "みはる"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191256784141548": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "スラップショットガールズ",
+   "url": "https://shonenjumpplus.com/episode/9253191256784141548",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週火曜",
+   "authors": [
+    "有波"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "8603475606561483665": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "続テルマエ・ロマエ",
+   "url": "https://shonenjumpplus.com/episode/8603475606561483665",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週火曜",
+   "authors": [
+    "ヤマザキマリ"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "3269632237310729754": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ダンダダン",
+   "url": "https://shonenjumpplus.com/episode/3269632237310729754",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週火曜",
+   "authors": [
+    "龍幸伸"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17107094914615393019": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ドーロ☆スター",
+   "url": "https://shonenjumpplus.com/episode/17107094914615393019",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週火曜",
+   "authors": [
+    "原克玄"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17107094912913090482": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": ".A-ドットアリス-",
+   "url": "https://shonenjumpplus.com/episode/17107094912913090482",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週火曜",
+   "authors": [
+    "西尾拓也"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191256340472382": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ノイズリング",
+   "url": "https://shonenjumpplus.com/episode/9253191256340472382",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週火曜",
+   "authors": [
+    "安芸勘谷",
+    "翼"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17106371875032400936": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "MAD",
+   "url": "https://shonenjumpplus.com/episode/17106371875032400936",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週火曜",
+   "authors": [
+    "大鳥雄介"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191255607512555": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "みことはこ",
+   "url": "https://shonenjumpplus.com/episode/9253191255607512555",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週火曜",
+   "authors": [
+    "天願真太郎"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "10833519556325021944": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "SKET DANCE",
+   "url": "https://shonenjumpplus.com/episode/10833519556325021944",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週火曜",
+   "authors": [
+    "篠原健太"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "10833519556325021794": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ONE PIECE",
+   "url": "https://shonenjumpplus.com/episode/10833519556325021794",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週火曜",
+   "authors": [
+    "尾田栄一郎"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191254350319417": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あわいの焔刃",
+   "url": "https://shonenjumpplus.com/episode/9253191254350319417",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週水曜",
+   "authors": [
+    "丸梅千代子",
+    "溶五郎"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "3269754496649675685": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "エクソシストを堕とせない",
+   "url": "https://shonenjumpplus.com/episode/3269754496649675685",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週水曜",
+   "authors": [
+    "有馬あるま",
+    "フカヤマますく"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191256637716071": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "エヴァンジェリンは靴を履く",
+   "url": "https://shonenjumpplus.com/episode/9253191256637716071",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週水曜",
+   "authors": [
+    "朝倉亮介"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191257538010166": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "オヴェハネグラ号の悪夢",
+   "url": "https://shonenjumpplus.com/episode/9253191257538010166",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週水曜",
+   "authors": [
+    "河野将太"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191256195089698": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "科科科科",
+   "url": "https://shonenjumpplus.com/episode/9253191256195089698",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週水曜",
+   "authors": [
+    "牧野ムカデ"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17106567266627682434": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "群脳教室",
+   "url": "https://shonenjumpplus.com/episode/17106567266627682434",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週水曜",
+   "authors": [
+    "市真ケンジ"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "3269754496840031515": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ジャンケットバンク",
+   "url": "https://shonenjumpplus.com/episode/3269754496840031515",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週水曜",
+   "authors": [
+    "田中一行"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191257982514560": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "少女奴隷商のおっさん",
+   "url": "https://shonenjumpplus.com/episode/9253191257982514560",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週水曜",
+   "authors": [
+    "大和ケイスケ"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191258174208273": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "地球は楽しいおもちゃ箱",
+   "url": "https://shonenjumpplus.com/episode/9253191258174208273",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週水曜",
+   "authors": [
+    "田鵺功空"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17107419589536396171": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ヒトナー",
+   "url": "https://shonenjumpplus.com/episode/17107419589536396171",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週水曜",
+   "authors": [
+    "屋宜知宏"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "3269754496881854355": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "マリッジトキシン",
+   "url": "https://shonenjumpplus.com/episode/3269754496881854355",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週水曜",
+   "authors": [
+    "静脈",
+    "依田瑞稀"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191257982514652": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "銀座裏通り交番の日月さん／週刊少年ジャンプ新連載試し読み",
+   "url": "https://shonenjumpplus.com/episode/9253191257982514652",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週水曜",
+   "authors": [
+    "権平ひつじ"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191258174207555": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "となりのテニス部のキミと。／週刊少年ジャンプ新連載試し読み",
+   "url": "https://shonenjumpplus.com/episode/9253191258174207555",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週水曜",
+   "authors": [
+    "笠屋忍"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17106567261425739175": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "アスラの沙汰",
+   "url": "https://shonenjumpplus.com/episode/17106567261425739175",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週木曜",
+   "authors": [
+    "宇乃花空樹"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17107094911495282262": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "WITCHRIV",
+   "url": "https://shonenjumpplus.com/episode/17107094911495282262",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週木曜",
+   "authors": [
+    "はくり"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17107094915098861056": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "神ヨムふたり",
+   "url": "https://shonenjumpplus.com/episode/17107094915098861056",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週木曜",
+   "authors": [
+    "フィビ鳥"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "13933686331623812157": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "君のことが大大大大大好きな100人の彼女",
+   "url": "https://shonenjumpplus.com/episode/13933686331623812157",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週木曜",
+   "authors": [
+    "中村力斗",
+    "野澤ゆき子"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17106371883871893205": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "シバつき物件",
+   "url": "https://shonenjumpplus.com/episode/17106371883871893205",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週木曜",
+   "authors": [
+    "大森えす"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191257069547988": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "終劇のシエル",
+   "url": "https://shonenjumpplus.com/episode/9253191257069547988",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週木曜",
+   "authors": [
+    "第２ベアコーポ"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191255607513028": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "七等星をみつけて",
+   "url": "https://shonenjumpplus.com/episode/9253191255607513028",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週木曜",
+   "authors": [
+    "本田三五"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17107094913049140459": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "プリズム輪舞曲",
+   "url": "https://shonenjumpplus.com/episode/17107094913049140459",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週木曜",
+   "authors": [
+    "神尾葉子",
+    "南マキ"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "10834108156630506434": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "忘却バッテリー",
+   "url": "https://shonenjumpplus.com/episode/10834108156630506434",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週木曜",
+   "authors": [
+    "みかわ絵子"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "4855956445109234830": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "幼稚園WARS",
+   "url": "https://shonenjumpplus.com/episode/4855956445109234830",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週木曜",
+   "authors": [
+    "千葉侑生"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "10833519556325021849": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ピューと吹く！ジャガー",
+   "url": "https://shonenjumpplus.com/episode/10833519556325021849",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週木曜",
+   "authors": [
+    "うすた京介"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17106567265435708583": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あらばけ！荒吐グングンパーク",
+   "url": "https://shonenjumpplus.com/episode/17106567265435708583",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週金曜",
+   "authors": [
+    "うすた京介"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191257538010369": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "うつろうカノジョたち",
+   "url": "https://shonenjumpplus.com/episode/9253191257538010369",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週金曜",
+   "authors": [
+    "大豆田"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191258174208609": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "岡ラブ～岡野蓮奈のラブリーライフ～",
+   "url": "https://shonenjumpplus.com/episode/9253191258174208609",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週金曜",
+   "authors": [
+    "ふせでぃ"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17106371867628670343": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "怪獣８号 RELAX",
+   "url": "https://shonenjumpplus.com/episode/17106371867628670343",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週金曜",
+   "authors": [
+    "マンガ　渡邉築",
+    "『怪獣８号』（原作：松本直也）より"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17107419589372004107": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "サナギの心臓",
+   "url": "https://shonenjumpplus.com/episode/17107419589372004107",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週金曜",
+   "authors": [
+    "梶本あかり"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17107094912913096422": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "春雷卓球",
+   "url": "https://shonenjumpplus.com/episode/17107094912913096422",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週金曜",
+   "authors": [
+    "平方昌宏"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191254047172549": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "世界を繋ぎ尽くすインターネット巫女",
+   "url": "https://shonenjumpplus.com/episode/9253191254047172549",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週金曜",
+   "authors": [
+    "コガッツオ",
+    "木野イチカ"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17106371892805347520": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "天傍台閣",
+   "url": "https://shonenjumpplus.com/episode/17106371892805347520",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週金曜",
+   "authors": [
+    "弓庭史路"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17107094913779622058": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "にこにこ元気☆ハッピーちゃん",
+   "url": "https://shonenjumpplus.com/episode/17107094913779622058",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週金曜",
+   "authors": [
+    "犬嶋乃介"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17106567263957917249": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "人喰いマンションと大家のメゾン",
+   "url": "https://shonenjumpplus.com/episode/17106567263957917249",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週金曜",
+   "authors": [
+    "田中空",
+    "あきま"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "3269754496842971420": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ONE PIECE学園",
+   "url": "https://shonenjumpplus.com/episode/3269754496842971420",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週金曜",
+   "authors": [
+    "小路壮平",
+    "『ONE PIECE』（原作：尾田栄一郎）より"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "10833519556325021793": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "トリコ",
+   "url": "https://shonenjumpplus.com/episode/10833519556325021793",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週金曜",
+   "authors": [
+    "島袋光年"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191254199645867": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あっ、悪魔ちゃん",
+   "url": "https://shonenjumpplus.com/episode/9253191254199645867",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週土曜",
+   "authors": [
+    "深津ザオウ"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17106567264648207234": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "大人大戦",
+   "url": "https://shonenjumpplus.com/episode/17106567264648207234",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週土曜",
+   "authors": [
+    "かっぴー",
+    "都築真佐秋"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191258174208725": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "極東魔導戦区",
+   "url": "https://shonenjumpplus.com/episode/9253191258174208725",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週土曜",
+   "authors": [
+    "宮田大介"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17107094910082447458": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "来見沢善彦の愚行",
+   "url": "https://shonenjumpplus.com/episode/17107094910082447458",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週土曜",
+   "authors": [
+    "ときわ四葩"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17107419589696005422": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "SATANICA",
+   "url": "https://shonenjumpplus.com/episode/17107419589696005422",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週土曜",
+   "authors": [
+    "くろは"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17107094912731880261": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "羽鳥と古田の非日常茶飯事",
+   "url": "https://shonenjumpplus.com/episode/17107094912731880261",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週土曜",
+   "authors": [
+    "野々上大二郎"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191257982514218": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ハーレム勇者伝説",
+   "url": "https://shonenjumpplus.com/episode/9253191257982514218",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週土曜",
+   "authors": [
+    "津夏なつな",
+    "千種利広"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "10834108156641784254": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "魔都精兵のスレイブ",
+   "url": "https://shonenjumpplus.com/episode/10834108156641784254",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週土曜",
+   "authors": [
+    "タカヒロ",
+    "竹村洋平"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191257382361538": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "闇捨て穴",
+   "url": "https://shonenjumpplus.com/episode/9253191257382361538",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週土曜",
+   "authors": [
+    "花林ソラ",
+    "原田ケンタロー"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "316190247054743810": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "奴隷遊戯DIDI",
+   "url": "https://shonenjumpplus.com/episode/316190247054743810",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週土曜",
+   "authors": [
+    "井深みつ",
+    "宗像夏潼"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "10833519556325021805": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "銀魂",
+   "url": "https://shonenjumpplus.com/episode/10833519556325021805",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週土曜",
+   "authors": [
+    "空知英秋"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "10833519556325021854": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "NARUTO—ナルト—",
+   "url": "https://shonenjumpplus.com/episode/10833519556325021854",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週土曜",
+   "authors": [
+    "岸本斉史"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191256479734438": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "イッピツアヤル",
+   "url": "https://shonenjumpplus.com/episode/9253191256479734438",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週日曜",
+   "authors": [
+    "横山左"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17106567255068949457": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "英雄機関",
+   "url": "https://shonenjumpplus.com/episode/17106567255068949457",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週日曜",
+   "authors": [
+    "蔡河ケイ",
+    "高橋アキラ"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17106567264307963664": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "おかえり水平線",
+   "url": "https://shonenjumpplus.com/episode/17106567264307963664",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週日曜",
+   "authors": [
+    "渡部大羊"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191257737711313": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ファンタズマリリィ",
+   "url": "https://shonenjumpplus.com/episode/9253191257737711313",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週日曜",
+   "authors": [
+    "岡山のごみ",
+    "沢北下"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "16457717013869519536": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ふつうの軽音部",
+   "url": "https://shonenjumpplus.com/episode/16457717013869519536",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週日曜",
+   "authors": [
+    "クワハリ",
+    "出内テツオ"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "316112896822202816": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "僕の武器は攻撃力１の針しかない",
+   "url": "https://shonenjumpplus.com/episode/316112896822202816",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週日曜",
+   "authors": [
+    "上之心々",
+    "ナベツヨ"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "17107419589191808095": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "無敵のスバル",
+   "url": "https://shonenjumpplus.com/episode/17107419589191808095",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週日曜",
+   "authors": [
+    "成田成哲"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191254047172892": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ルノリータ",
+   "url": "https://shonenjumpplus.com/episode/9253191254047172892",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週日曜",
+   "authors": [
+    "棉きのし"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "10834108156763543098": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "きるる KILL ME",
+   "url": "https://shonenjumpplus.com/episode/10834108156763543098",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "毎週日曜",
+   "authors": [
+    "叶恭弘"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "13932016480028804706": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "すすめ！ジャンプへっぽこ探検隊！",
+   "url": "https://shonenjumpplus.com/episode/13932016480028804706",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "他",
+   "authors": [
+    "サクライタケシ"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "3269754496819320015": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ドラゴンクエスト ダイの大冒険 勇者アバンと獄炎の魔王",
+   "url": "https://shonenjumpplus.com/episode/3269754496819320015",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "他",
+   "authors": [
+    "三条陸",
+    "芝田優作"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "9253191256340472616": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ファイアーエムブレム 万紫千紅",
+   "url": "https://shonenjumpplus.com/episode/9253191256340472616",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "他",
+   "authors": [
+    "今日和老"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "10834108156632735347": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "さよならミニスカート",
+   "url": "https://shonenjumpplus.com/episode/10834108156632735347",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "他",
+   "authors": [
+    "牧野あおい"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "10833497643049550169": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "群青のマグメル",
+   "url": "https://shonenjumpplus.com/episode/10833497643049550169",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "他",
+   "authors": [
+    "第年秒"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "10834108156629383550": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "第二模式 MODEⅡ",
+   "url": "https://shonenjumpplus.com/episode/10834108156629383550",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "他",
+   "authors": [
+    "王雨辰",
+    "幽・霊"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "13932016480029236443": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "一人之下",
+   "url": "https://shonenjumpplus.com/episode/13932016480029236443",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "他",
+   "authors": [
+    "米二"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "13932016480028984277": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "兄に付ける薬はない！",
+   "url": "https://shonenjumpplus.com/episode/13932016480028984277",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "他",
+   "authors": [
+    "幽・霊"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "10833497643049550164": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ジャンプの正しい作り方！",
+   "url": "https://shonenjumpplus.com/episode/10833497643049550164",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "他",
+   "authors": [
+    "サクライタケシ"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "10833497643049550129": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "アナノムジナ",
+   "url": "https://shonenjumpplus.com/episode/10833497643049550129",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "他",
+   "authors": [
+    "天野洋一"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "10833497643049550192": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "神様、キサマを殺したい。",
+   "url": "https://shonenjumpplus.com/episode/10833497643049550192",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "他",
+   "authors": [
+    "松橋犬輔"
+   ],
+   "changed": true,
+   "list_date": ""
+  },
+  "10833497643049550354": {
+   "first_seen_at": "2026-12-25T10:04:52+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ドラゴンボール外伝　転生したらヤムチャだった件",
+   "url": "https://shonenjumpplus.com/episode/10833497643049550354",
+   "last_listed_at": "2026-12-25T10:04:52+09:00",
+   "list_schedule": "他",
+   "authors": [
+    "ドラゴン画廊・リー",
+    "鳥山明"
+   ],
+   "changed": true,
+   "list_date": ""
+  }
+ },
+ "last_run": {
+  "at": "2026-12-25T10:04:52+09:00",
+  "mode": "light",
+  "listed": 98,
+  "checked": 2,
+  "failed": 0,
+  "left": 96
+ }
+}

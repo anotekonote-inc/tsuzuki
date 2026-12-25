@@ -62,6 +62,7 @@ export function mergeCrawls(master, crawls, now = new Date()) {
         authors: (t.authors || []).map(name => ({ name, role: '' })), publisher: site.publisher || '', magazine: site.name,
         cover_color: null, cover_color_bottom: null, read_at: [], site_id: site.site_id, url: t.url,
         schedule: t.schedule || '', finished: !!t.unlisted, provisional: false, from_crawl: true,
+        site_total: t.total && t.total > chs.length ? t.total : null,
       });
       master.chapters.push(...toChapters());
       added++;
@@ -94,7 +95,8 @@ export function splitCrawledChapters(master) {
     const w = byId.get(wid);
     const sheetCount = keep.filter(c => c.work_id === wid).length;
     const last = list.reduce((m, c) => (c.release_date && c.release_date > m ? c.release_date : m), '');
-    if (w) w.ch = { n: list.length + sheetCount, last };
+    if (w) w.ch = { n: list.length + sheetCount, last, ...(w.site_total ? { total: w.site_total } : {}) };
+    if (w) delete w.site_total;
   }
   return files;
 }

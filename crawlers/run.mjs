@@ -3,18 +3,19 @@
 //   node crawlers/run.mjs --site manga-one --mode full    … 全作品を詳しく見直す（週1回）
 //   --limit 5 を付けると、詳しく見る作品を5件までにする（試すとき用）
 // 結果は data/crawl/<site>.json に書く。管理表には書かない（管理表の値が優先されるのは build.mjs の側）。
-import { openBrowser, loadJson, saveJson, nowJst } from './lib.mjs';
+import { openBrowser, openFetcher, loadJson, saveJson, nowJst } from './lib.mjs';
 
 const args = process.argv.slice(2);
 const opt = (k, d) => (args.includes(k) ? args[args.indexOf(k) + 1] : d);
 const siteId = opt('--site', 'manga-one');
-const mode = opt('--mode', 'light');
+if (siteId === 'memo') args.push('--mode', 'memo');
+const mode = siteId === 'memo' ? 'memo' : opt('--mode', 'light');
 const limit = Number(opt('--limit', 0)) || Infinity;
 
 // --mode memo：「URLメモ」タブのURLだけを読む
 if (mode === 'memo') {
   const { runMemo } = await import('./memo.mjs');
-  const adapters = [await import('./sites/manga-one.mjs')];
+  const adapters = [await import('./sites/manga-one.mjs'), await import('./sites/jump-plus.mjs'), await import('./sites/sunday-webry.mjs'), await import('./sites/magapoke.mjs')];
   const n = await runMemo(adapters);
   console.log(`URLメモ：${n}件を読みました`);
   process.exit(0);
@@ -28,7 +29,7 @@ state.site = site;
 const firstRun = !state.first_run_at;
 const now = nowJst();
 
-const b = await openBrowser(site.host);
+const b = site.browser === false ? openFetcher() : await openBrowser(site.host);
 let checked = 0, failed = 0;
 try {
   const serials = await mod.listSerials(b);
@@ -41,9 +42,11 @@ try {
     const old = state.titles[id];
     const t = old || { first_seen_at: now, baseline: firstRun };
     Object.assign(t, { kind: t.from_memo && t.kind === '読切' ? '読切' : kind, title: info.title, url: info.url, last_listed_at: now });
+    if (info.schedule) t.list_schedule = info.schedule;
+    if (info.author && !t.authors) t.authors = info.author.split(/[/／,、]/).map(s => s.trim()).filter(Boolean);
     if (info.list_date !== undefined) { t.changed = t.list_date !== info.list_date; t.list_date = info.list_date; }
     state.titles[id] = t;
-    if (mode === 'full' || !old || !old.checked_at || t.changed) todo.push(id);
+    if (mode === 'full' || !old || !old.checked_at || t.changed || (site.readsEveryDay && !info.list_date)) todo.push(id);
   };
   for (const [id, info] of serials) touch(id, info, oneshots.has(id) ? '読切' : '連載');
   for (const [id, info] of oneshots) if (!serials.has(id)) touch(id, info, '読切');
@@ -53,9 +56,10 @@ try {
   for (const id of todo.slice(0, limit)) {
     const t = state.titles[id];
     try {
-      const d = await mod.readTitle(b, t.url);
+      const d = await mod.readTitle(b, t.url, { rss: t.rss, schedule: t.list_schedule });
       Object.assign(t, {
-        authors: d.authors, schedule: d.schedule, next_update: d.next_update, total: d.total,
+        authors: d.authors.length ? d.authors : (t.authors || []), schedule: d.schedule || t.list_schedule || '', next_update: d.next_update, total: d.total,
+        ...(d.rss ? { rss: d.rss } : {}),
         chapters: d.chapters, volumes: d.volumes, checked_at: now,
       });
       delete t.changed; delete t.error;

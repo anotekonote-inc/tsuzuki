@@ -256,6 +256,7 @@ export function renderDetail(root, workId) {
     sections.push(h('section', { class: 'section stack' },
       sectionHead('CHAPTERS', '話一覧（Web連載）'),
       h('p', { class: 'note' }, `登録済み：${work.ch ? work.ch.n : chapters.length}話${work.latest_chapter != null ? `（最新は第${work.latest_chapter}話）` : ''}。既読 ${chapters.filter(c => user.chapters.get(c.chapter_id)?.is_read).length}話。${isPointerFine() ? '行にマウスを乗せて出る「ここまで既読」' : '「読んだ？」の長押し'}で、その話まで まとめて既読にできます。`),
+      work.ch && work.ch.total ? h('p', { class: 'note' }, `サイトの表示の都合で、途中の話が抜けています（サイト上は全${work.ch.total}話）。最新の話と最初の話は取れています。`) : null,
       chaptersState(workId) === 'error'
         ? h('p', { class: 'note' }, '話の一覧を読み込めませんでした。通信状態を確認して、開き直してください。')
         : chapterList(chapters, '話はまだ登録されていません。', workId),
