@@ -331,6 +331,8 @@ export function readPlaces(work) {
   for (const r of work.read_at || []) {
     const a = (app.master.reading_apps || []).find(x => x.app_id === r.app_id);
     if (a && !places.some(p => p.key === a.app_id)) places.push({ name: a.name, key: a.app_id, url: r.url || null });
+    // 「URLメモ」から足した作品：アプリの登録がないサイトは、サイト名とURLで出す
+    else if (!a && r.label && r.url && !places.some(p => p.url === r.url)) places.push({ name: r.label, key: r.url, url: r.url });
   }
   if (!places.length) return null;
   return h('div', { class: 'stack-s read-places' },

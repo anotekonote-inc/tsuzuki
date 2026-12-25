@@ -11,6 +11,15 @@ const siteId = opt('--site', 'manga-one');
 const mode = opt('--mode', 'light');
 const limit = Number(opt('--limit', 0)) || Infinity;
 
+// --mode memo：「URLメモ」タブのURLだけを読む
+if (mode === 'memo') {
+  const { runMemo } = await import('./memo.mjs');
+  const adapters = [await import('./sites/manga-one.mjs')];
+  const n = await runMemo(adapters);
+  console.log(`URLメモ：${n}件を読みました`);
+  process.exit(0);
+}
+
 const mod = await import(`./sites/${siteId}.mjs`);
 const { site } = mod;
 const path = `data/crawl/${site.site_id}.json`;
@@ -31,7 +40,7 @@ try {
   const touch = (id, info, kind) => {
     const old = state.titles[id];
     const t = old || { first_seen_at: now, baseline: firstRun };
-    Object.assign(t, { kind, title: info.title, url: info.url, last_listed_at: now });
+    Object.assign(t, { kind: t.from_memo && t.kind === '読切' ? '読切' : kind, title: info.title, url: info.url, last_listed_at: now });
     if (info.list_date !== undefined) { t.changed = t.list_date !== info.list_date; t.list_date = info.list_date; }
     state.titles[id] = t;
     if (mode === 'full' || !old || !old.checked_at || t.changed) todo.push(id);
@@ -39,7 +48,7 @@ try {
   for (const [id, info] of serials) touch(id, info, oneshots.has(id) ? '読切' : '連載');
   for (const [id, info] of oneshots) if (!serials.has(id)) touch(id, info, '読切');
   // 一覧から消えた作品は消さずに印を付ける（完結・掲載終了の可能性）
-  for (const [id, t] of Object.entries(state.titles)) if (t.last_listed_at !== now) t.unlisted = true; else delete t.unlisted;
+  for (const [id, t] of Object.entries(state.titles)) if (t.last_listed_at && t.last_listed_at !== now) t.unlisted = true; else delete t.unlisted;
 
   for (const id of todo.slice(0, limit)) {
     const t = state.titles[id];

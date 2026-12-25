@@ -13,6 +13,9 @@ export const site = {
 
 const BASE = 'https://manga-one.com';
 
+// URLから作品IDを取り出す（https://manga-one.com/manga/2275/chapter/361366 → 2275）
+export const idFromUrl = (url) => (url.match(/manga-one\.com\/manga\/(\d+)/) || [])[1] || null;
+
 // 連載一覧：作品ID → { title, url, list_date }（list_date は「12/21」のような最新話の日付。変わったら詳しく見に行く）
 export async function listSerials(b) {
   const page = await b.visit(`${BASE}/titles/rensai`);

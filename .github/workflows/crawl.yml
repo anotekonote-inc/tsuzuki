@@ -8,13 +8,14 @@ on:
   schedule:
     - cron: '20 15 * * *'   # 日本時間 毎日 0:20（マンガワンの更新 0:00 の少しあと）
     - cron: '0 18 * * 6'    # 日本時間 毎週日曜 3:00（総点検）
+    - cron: '50 */3 * * *'  # 3時間ごと（日本時間 0:50, 3:50, …）：「URLメモ」に貼られたURLだけ読む
   workflow_dispatch:
     inputs:
       mode:
-        description: 'light（変わった作品だけ）か full（全部）'
+        description: 'light（変わった作品だけ）／full（全部）／memo（URLメモだけ）'
         default: light
         type: choice
-        options: [light, full]
+        options: [light, full, memo]
       site:
         description: '巡回するサイト'
         default: manga-one
@@ -23,6 +24,7 @@ on:
 
 permissions:
   contents: write   # 巡回の結果をリポジトリに保存するため
+  actions: write    # URLメモを読んだあと、アプリへの反映（daily.yml）をすぐ動かすため
 
 concurrency:
   group: crawl
@@ -40,15 +42,20 @@ jobs:
           cache: npm
       - name: 道具を入れる
         run: |
-          npm ci
-          npx playwright install --with-deps chromium
-      - name: 巡回する
-        run: |
           MODE="${{ inputs.mode }}"
           if [ -z "$MODE" ]; then
-            if [ "${{ github.event.schedule }}" = "0 18 * * 6" ]; then MODE=full; else MODE=light; fi
+            case "${{ github.event.schedule }}" in
+              "0 18 * * 6") MODE=full ;;
+              "50 */3 * * *") MODE=memo ;;
+              *) MODE=light ;;
+            esac
           fi
-          node crawlers/run.mjs --site "${{ inputs.site || 'manga-one' }}" --mode "$MODE"
+          echo "MODE=$MODE" >> "$GITHUB_ENV"
+          npm ci
+          # URLメモの見回りでは、ブラウザは要るときだけ入れる（crawlers/memo.mjs）
+          if [ "$MODE" != "memo" ]; then npx playwright install --with-deps chromium; fi
+      - name: 巡回する
+        run: node crawlers/run.mjs --site "${{ inputs.site || 'manga-one' }}" --mode "$MODE"
       - name: 結果を保存する
         if: always()
         run: |
@@ -58,3 +65,9 @@ jobs:
           if git diff --cached --quiet; then echo "変化なし"; exit 0; fi
           git commit -m "巡回の結果を更新（$(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M')）"
           git pull --rebase -q && git push
+          # URLメモで新しく読んだものがあれば、アプリへの反映をすぐ動かす（毎朝5時まで待たない）
+          if [ "$MODE" = "memo" ]; then
+            gh workflow run daily.yml --ref main
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}

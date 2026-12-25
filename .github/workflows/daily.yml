@@ -61,6 +61,10 @@ jobs:
             rsync -rlt --delete -e "$SSH" dist/chapters/ "$DEST:$XSERVER_PATH/data/chapters/"
           fi
           $SSH "$DEST" "mv '$XSERVER_PATH/data/master.json.new' '$XSERVER_PATH/data/master.json'"
+          # 「URLメモ」の結果（管理表が IMPORTDATA で読む）
+          if [ -f dist/memo-status.csv ]; then
+            scp -P 10022 -i ~/.ssh/xserver dist/memo-status.csv "$DEST:$XSERVER_PATH/data/memo-status.csv"
+          fi
           rm -f ~/.ssh/xserver
 
       - name: 送り先が未設定のとき

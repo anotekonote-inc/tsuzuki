@@ -10,7 +10,8 @@ import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 import { join } from 'node:path';
 import { parseCSV } from './csv.mjs';
 import { SPEC, checkAll } from './rules.mjs';
-import { loadCrawls, mergeCrawls, splitCrawledChapters } from './crawl-merge.mjs';
+import { loadCrawls, mergeCrawls, splitCrawledChapters, mergeMemo } from './crawl-merge.mjs';
+import { toCSV } from './csv.mjs';
 
 const config = JSON.parse(await readFile(new URL('../sheet.config.json', import.meta.url), 'utf8'));
 const args = process.argv.slice(2);
@@ -126,9 +127,16 @@ if (errors.length) process.exit(1);
 
 const master = toMaster(T, now);
 // 巡回の結果を足す（管理表の値が優先）
-const crawlNotes = mergeCrawls(master, await loadCrawls(), now);
+const crawls = (await loadCrawls()).filter(c => c.site && c.titles);
+const crawlNotes = mergeCrawls(master, crawls, now);
 crawlNotes.forEach(l => console.log('巡回：' + l));
 await writeFile(join(OUT, 'check-report.txt'), crawlNotes.map(l => '巡回\t' + l).join('\n') + '\n', { flag: 'a' });
+// 「URLメモ」の結果を足し、管理表が読む結果の表を書く
+let memo = null;
+try { memo = JSON.parse(await readFile('data/crawl/memo.json', 'utf8')); } catch {}
+const memoRows = mergeMemo(master, memo, crawls);
+await writeFile(join(OUT, 'memo-status.csv'), toCSV(memoRows));
+console.log(`URLメモ：${memoRows.length - 1}行の結果を書きました`);
 // 巡回で足した話は作品ごとのファイルへ（dist/chapters/<作品ID>.json）
 const chapterFiles = splitCrawledChapters(master);
 await rm(join(OUT, 'chapters'), { recursive: true, force: true });

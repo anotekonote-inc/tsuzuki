@@ -98,3 +98,49 @@ export function splitCrawledChapters(master) {
   }
   return files;
 }
+
+// 「URLメモ」の結果を足し、管理表に返す結果の表（memo-status.csv）を作る。
+//   部品のあるサイトのURL → そのサイトの作品として既に足してある（作品IDを返すだけ）
+//   ほかのサイトのURL → 「仮」のWeb連載として足す。メモに「読切」とあれば読切として足す
+//   同じURLの作品が管理表や巡回の結果にすでにあれば、新しくは足さない
+export function mergeMemo(master, memo, crawls) {
+  const rows = [['url', 'status', 'work_id', 'result']];
+  if (!memo) return rows;
+  const key = u => { try { const x = new URL(u); return (x.hostname.replace(/^www\./, '') + x.pathname).replace(/\/$/, ''); } catch { return u; } };
+  const owner = new Map();
+  for (const w of master.works) for (const u of [w.url, w.source_url, ...(w.read_at || []).map(r => r.url)]) if (u) owner.set(key(u), w.work_id);
+  for (const o of master.oneshots) if (o.url) owner.set(key(o.url), o.oneshot_id);
+  const prefix = Object.fromEntries(crawls.map(c => [c.site.site_id, c.site.site_id === 'manga-one' ? 'mo' : c.site.site_id]));
+  const hash = s => { let h = 2166136261; for (const ch of s) h = Math.imul(h ^ ch.codePointAt(0), 16777619); return (h >>> 0).toString(36); };
+  for (const [url, it] of Object.entries(memo.items)) {
+    const out = (status, wid, result) => { rows.push([it.raw || url, status, wid, result]); if (it.raw && it.raw !== url) rows.push([url, status, wid, result]); };
+    if (it.status === 'x' || it.status === 'robots') { out('読めない', '', it.note); continue; }
+    if (it.status === 'error') { out(it.tries >= 3 ? '読めない' : '再挑戦待ち', '', `読み取りに失敗：${it.error}`); continue; }
+    if (it.site_id) {
+      const wid = `${prefix[it.site_id] || it.site_id}-${it.site_title_id}`;
+      const found = master.works.find(w => w.work_id === wid) || master.oneshots.find(o => o.oneshot_id === wid);
+      out(found ? '登録済み' : '処理中', found ? wid : '', `${it.site}「${it.title}」`);
+      continue;
+    }
+    const have = owner.get(key(it.final_url || url)) || owner.get(key(url));
+    if (have) { out('登録済み', have, `すでにある作品と同じURLでした（${it.title}）`); continue; }
+    const wid = `memo-${hash(key(it.final_url || url))}`;
+    // 部品のないサイトも、サイト名で見分けられるよう「サイト」として登録する
+    const origin = new URL(it.final_url || url);
+    const sid = `web-${origin.hostname.replace(/^www\./, '').replace(/[^a-z0-9]+/gi, '-')}`;
+    if (!master.sites.some(x => x.site_id === sid)) master.sites.push({ site_id: sid, name: it.site || origin.hostname, url: origin.origin + '/' });
+    if (/読切/.test(it.memo || '')) {
+      master.oneshots.push({ oneshot_id: wid, title: it.title, site_id: sid, url: it.final_url || url, author: it.author || '', published_at: (it.first_seen_at || '').slice(0, 10) || null, award_name: null, award_rank: null, cover: null, provisional: true, site_name: it.site });
+    } else {
+      master.works.push({
+        work_id: wid, title: it.title, title_kana: '', format: 'Web連載', volumes_complete: false, latest_chapter: null,
+        authors: it.author ? [{ name: it.author, role: '' }] : [], publisher: '', magazine: it.site,
+        cover_color: null, cover_color_bottom: null, read_at: [],
+        site_id: sid, url: it.final_url || url, provisional: true, from_memo: true,
+      });
+    }
+    owner.set(key(it.final_url || url), wid);
+    out('追加（仮）', wid, `${it.site}「${it.title}」を${/読切/.test(it.memo || '') ? '読切' : 'Web連載'}として足しました。題名などは管理表で直せます`);
+  }
+  return rows;
+}
