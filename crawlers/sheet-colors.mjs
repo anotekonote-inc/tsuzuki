@@ -13,7 +13,7 @@ for (const v of master.volumes) if (v.isbn && (!firstVol.has(v.work_id) || v.num
 let ok = 0, none = 0;
 for (const w of master.works.filter(w => !w.from_crawl && !w.from_memo)) {
   const v = firstVol.get(w.work_id);
-  if (!v || state.works[w.work_id]?.isbn === v.isbn) continue;
+  if (!v || (state.works[w.work_id]?.isbn === v.isbn && state.works[w.work_id]?.colors)) continue;
   let cover = null;
   try {
     const res = await fetch(`https://api.openbd.jp/v1/get?isbn=${v.isbn}`, { headers: { 'user-agent': USER_AGENT } });
@@ -28,7 +28,16 @@ for (const w of master.works.filter(w => !w.from_crawl && !w.from_memo)) {
     } catch { /* 次へ */ }
     await sleep(1000);
   }
-  if (!cover) { state.works[w.work_id] = { isbn: v.isbn, colors: null }; none++; continue; }
+  if (!cover) {
+    // 国立国会図書館サーチの書影（巻のISBN・発売年月と同じく、NDLサーチから）
+    try {
+      const res = await fetch(`https://ndlsearch.ndl.go.jp/thumbnail/${v.isbn}.jpg`, { headers: { 'user-agent': USER_AGENT } });
+      if (res.ok && /^image\//.test(res.headers.get('content-type') || '')) cover = `https://ndlsearch.ndl.go.jp/thumbnail/${v.isbn}.jpg`;
+      else console.log(`  NDLの書影：HTTP ${res.status}`);
+    } catch { /* 次へ */ }
+    await sleep(1000);
+  }
+  if (!cover) { state.works[w.work_id] = { isbn: v.isbn, colors: null }; none++; console.log(`  ${w.title}：書影が見つかりません`); continue; }
   const img = await fetch(cover, { headers: { 'user-agent': USER_AGENT } });
   state.works[w.work_id] = { isbn: v.isbn, colors: img.ok ? await paletteOf(Buffer.from(await img.arrayBuffer())) : null };
   ok++;
