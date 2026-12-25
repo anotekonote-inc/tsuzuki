@@ -46,13 +46,13 @@ export function mergeCrawls(master, crawls, now = new Date()) {
       const toChapters = () => chs.map((c, i) => ({
         chapter_id: `${wid}-${c.cid || i + 1}`, work_id: target, volume_id: null, sort_order: i + 1,
         label: `${c.label}${c.subtitle ? ' ' + c.subtitle : ''}${c.badge === '先読' ? '（先読）' : ''}`,
-        release_date: isoDate(c.date), early: c.badge === '先読', provisional: false,
+        release_date: isoDate(c.date), early: c.badge === '先読', provisional: false, _crawl: true,
       }));
       const nums = chs.filter(c => c.badge !== '先読').map(c => Number((c.label.match(/第(\d+)話/) || [])[1])).filter(n => n > 0);
       const latest = nums.length ? Math.max(...nums) : null;
       if (sheet) {
-        if (!sheet.site_id) { sheet.site_id = site.site_id; sheet.url = t.url; }
-        if (!chapterCount.get(sheet.work_id)) { master.chapters.push(...toChapters()); merged++; }
+        // 読める場所や形式は管理表が決める。話を足すのは、管理表でWeb連載の作品に話が1件もないときだけ
+        if (sheet.format === 'Web連載' && !chapterCount.get(sheet.work_id)) { master.chapters.push(...toChapters()); merged++; }
         if (sheet.latest_chapter == null && latest) sheet.latest_chapter = latest;
         notes.push(`${site.name}「${t.title}」は管理表の作品（${sheet.work_id}）として扱いました`);
         continue;
@@ -74,4 +74,27 @@ export function mergeCrawls(master, crawls, now = new Date()) {
     notes.unshift(`${site.name}：作品を ${added}件足し、管理表の ${merged}件に話を足しました。読切 ${shots}件・新連載 ${cands}件（最終巡回 ${crawl.last_run?.at || '不明'}）`);
   }
   return notes;
+}
+
+// 巡回で足した話を、作品ごとの別ファイルに分ける（master.json を軽くするため）。
+// master の作品には ch: { n: 話数, last: 最新話の日付 } だけを残す。アプリは作品詳細を開いたときに読み込む。
+export function splitCrawledChapters(master) {
+  const files = new Map();
+  const keep = [];
+  for (const c of master.chapters) {
+    if (!c._crawl) { keep.push(c); continue; }
+    const { work_id, volume_id, provisional, _crawl, early, ...rest } = c;
+    if (early) rest.early = true;
+    if (!files.has(work_id)) files.set(work_id, []);
+    files.get(work_id).push(rest);
+  }
+  master.chapters = keep;
+  const byId = new Map(master.works.map(w => [w.work_id, w]));
+  for (const [wid, list] of files) {
+    const w = byId.get(wid);
+    const sheetCount = keep.filter(c => c.work_id === wid).length;
+    const last = list.reduce((m, c) => (c.release_date && c.release_date > m ? c.release_date : m), '');
+    if (w) w.ch = { n: list.length + sheetCount, last };
+  }
+  return files;
 }

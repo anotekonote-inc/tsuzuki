@@ -6,11 +6,11 @@
 //
 // エラーが1件でもあれば master.json を作らず、終了コード1で止まる（前日のデータのまま）。
 // 結果は dist/check-report.txt にも書く。
-import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 import { join } from 'node:path';
 import { parseCSV } from './csv.mjs';
 import { SPEC, checkAll } from './rules.mjs';
-import { loadCrawls, mergeCrawls } from './crawl-merge.mjs';
+import { loadCrawls, mergeCrawls, splitCrawledChapters } from './crawl-merge.mjs';
 
 const config = JSON.parse(await readFile(new URL('../sheet.config.json', import.meta.url), 'utf8'));
 const args = process.argv.slice(2);
@@ -129,5 +129,11 @@ const master = toMaster(T, now);
 const crawlNotes = mergeCrawls(master, await loadCrawls(), now);
 crawlNotes.forEach(l => console.log('巡回：' + l));
 await writeFile(join(OUT, 'check-report.txt'), crawlNotes.map(l => '巡回\t' + l).join('\n') + '\n', { flag: 'a' });
+// 巡回で足した話は作品ごとのファイルへ（dist/chapters/<作品ID>.json）
+const chapterFiles = splitCrawledChapters(master);
+await rm(join(OUT, 'chapters'), { recursive: true, force: true });
+await mkdir(join(OUT, 'chapters'), { recursive: true });
+for (const [wid, list] of chapterFiles) await writeFile(join(OUT, 'chapters', `${wid}.json`), JSON.stringify(list));
+console.log(`話の一覧を作品ごとのファイルに分けました：${chapterFiles.size}件`);
 await writeFile(join(OUT, 'master.json'), JSON.stringify(master) + '\n');
 console.log(`作品 ${master.works.length}・巻 ${master.volumes.length}・話 ${master.chapters.length}・アニメのシーズン ${master.anime_seasons.length}`);

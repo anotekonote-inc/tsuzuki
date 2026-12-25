@@ -56,6 +56,10 @@ jobs:
           rsync -rlt --delete --exclude 'data/' -e "$SSH" app/ "$DEST:$XSERVER_PATH/"
           # データは、いったん別名で送ってから入れ替える（送っている途中の壊れたファイルを見せないため）
           scp -P 10022 -i ~/.ssh/xserver dist/master.json "$DEST:$XSERVER_PATH/data/master.json.new"
+          # 話の一覧（作品ごとのファイル）を先に送る。rsync はファイルを1つずつ書き終えてから入れ替えるので、途中の壊れたファイルは見えない
+          if [ -d dist/chapters ]; then
+            rsync -rlt --delete -e "$SSH" dist/chapters/ "$DEST:$XSERVER_PATH/data/chapters/"
+          fi
           $SSH "$DEST" "mv '$XSERVER_PATH/data/master.json.new' '$XSERVER_PATH/data/master.json'"
           rm -f ~/.ssh/xserver
 

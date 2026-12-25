@@ -9,6 +9,7 @@ import {
   animeForChapter, animeForVolume, chaptersForEpisode, continuationFor, seasonFullyConfirmed,
   placeOriginals, volumeLabel,
 } from '../lib/mapping.js';
+import { needsChapterFile, loadChapterFile, chaptersState } from '../lib/chapters.js';
 import { hero, readStats, readStatusText, backButton, newSince, autoMark, authorLinks, coverOf, colorOf } from './common.js';
 
 // 作品ごとに「どの話を選んでいるか」（調べるための操作。保存しない＝視聴記録にしない）
@@ -206,6 +207,12 @@ export function renderDetail(root, workId) {
     root.append(backButton(), hero('作品が見つかりません', 'データの更新で作品のIDが変わったか、削除された可能性があります。あなたの記録は消さずに残しています。'));
     return;
   }
+  // 話の一覧が別ファイルの作品は、読み込んでから描き直す
+  if (needsChapterFile(work)) {
+    root.append(backButton(), h('p', { class: 'note' }, '話の一覧を読み込んでいます…'));
+    loadChapterFile(workId).then(() => { if (decodeURIComponent(location.hash) === `#work-${workId}`) app.render(); });
+    return;
+  }
   const uw = user.works.get(workId);
   const status = uw ? uw.status : null;
   if (work.is_oneshot) { renderOneshotDetail(root, work, uw); return; }
@@ -248,8 +255,10 @@ export function renderDetail(root, workId) {
     const chapters = app.ix.chaptersByWork.get(workId) || [];
     sections.push(h('section', { class: 'section stack' },
       sectionHead('CHAPTERS', '話一覧（Web連載）'),
-      h('p', { class: 'note' }, `登録済み：${chapters.length}話${work.latest_chapter != null ? `（最新は第${work.latest_chapter}話）` : ''}。既読 ${chapters.filter(c => user.chapters.get(c.chapter_id)?.is_read).length}話。${isPointerFine() ? '行にマウスを乗せて出る「ここまで既読」' : '「読んだ？」の長押し'}で、その話まで まとめて既読にできます。`),
-      chapterList(chapters, '話はまだ登録されていません。', workId),
+      h('p', { class: 'note' }, `登録済み：${work.ch ? work.ch.n : chapters.length}話${work.latest_chapter != null ? `（最新は第${work.latest_chapter}話）` : ''}。既読 ${chapters.filter(c => user.chapters.get(c.chapter_id)?.is_read).length}話。${isPointerFine() ? '行にマウスを乗せて出る「ここまで既読」' : '「読んだ？」の長押し'}で、その話まで まとめて既読にできます。`),
+      chaptersState(workId) === 'error'
+        ? h('p', { class: 'note' }, '話の一覧を読み込めませんでした。通信状態を確認して、開き直してください。')
+        : chapterList(chapters, '話はまだ登録されていません。', workId),
       h('p', { class: 'note' }, '「—」は対応するアニメが登録されていない話です。アニメ化されていないとは限りません（未確認の場合があります）。')));
   } else {
     const st = readStats(workId);
