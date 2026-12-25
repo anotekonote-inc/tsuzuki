@@ -8,6 +8,7 @@ import { parseCSV } from '../scripts/csv.mjs';
 import { openBrowser, loadJson, saveJson, nowJst, sleep, USER_AGENT, REQUEST_GAP_MS } from './lib.mjs';
 
 import { execSync } from 'node:child_process';
+import { blockedReason } from './blocked.mjs';
 
 const MEMO_GID = 12;
 
@@ -94,6 +95,8 @@ export async function runMemo(adapters) {
       Object.assign(it, { memo: r.memo, raw: r.raw, checked_at: now });
       state.items[r.url] = it;
       if (isX(r.url)) { Object.assign(it, { status: 'x', note: 'Xは自動で読めません。投稿の中のリンク先のURLを貼ってください' }); continue; }
+      const why = blockedReason(r.url);
+      if (why) { Object.assign(it, { status: 'robots', note: `このサイトは読みません（${why}）。管理表に手で入れてください` }); continue; }
       // サイトのトップページは作品ではないので足さない（巡回するサイトは「巡回サイト」タブで管理する）
       if (/^\/?$/.test(new URL(r.url).pathname)) { Object.assign(it, { status: 'site', note: 'サイトのトップページです。作品のページのURLを貼ってください（サイトごと巡回したいときは「巡回サイト」タブで管理します）' }); continue; }
       const host = new URL(r.url).hostname.replace(/^www\./, '');
