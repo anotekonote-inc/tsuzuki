@@ -33,7 +33,11 @@ export function mergeCrawls(master, crawls, now = new Date()) {
     let added = 0, merged = 0, shots = 0, cands = 0;
     for (const [id, t] of Object.entries(crawl.titles)) {
       const chs = (t.chapters || []).filter(c => !SKIP_CHAPTER.test(c.label) && !SKIP_CHAPTER.test(c.subtitle || ''));
-      if (!chs.length || SKIP_TITLE.test(t.title)) continue;
+      if (!chs.length || !t.title || SKIP_TITLE.test(t.title)) continue;
+      // カドコミは作品数が非常に多いので、いまは連載中の作品だけ載せる（完結作品はデータが軽くなる仕組みができてから）
+      if (site.site_id === 'kadocomi' && t.status !== 'ongoing') continue;
+      // 成人向けの作品は載せない（サイトが年齢の区分を示している場合）
+      if (t.rating && t.rating !== 'general') continue;
       const wid = `${site.site_id === 'manga-one' ? 'mo' : site.site_id}-${id}`;
       const author = (t.authors || []).join('、');
       if (t.kind === '読切' && chs.length <= 2) {

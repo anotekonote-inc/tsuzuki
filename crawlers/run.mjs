@@ -29,7 +29,7 @@ if (GROUPS[siteId]) {
 // --mode memo：「URLメモ」タブのURLだけを読む
 if (mode === 'memo') {
   const { runMemo } = await import('./memo.mjs');
-  const adapters = await Promise.all(['manga-one', 'magapoke', ...GROUPS.giga, ...GROUPS.pixiv].map(id => import(`./sites/${id}.mjs`)));
+  const adapters = await Promise.all(['manga-one', 'magapoke', 'kadocomi', ...GROUPS.giga, ...GROUPS.pixiv].map(id => import(`./sites/${id}.mjs`)));
   const n = await runMemo(adapters);
   console.log(`URLメモ：${n}件を読みました`);
   process.exit(0);
@@ -55,7 +55,7 @@ try {
   const touch = (id, info, kind) => {
     const old = state.titles[id];
     const t = old || { first_seen_at: now, baseline: firstRun };
-    Object.assign(t, { kind: t.from_memo && t.kind === '読切' ? '読切' : kind, title: info.title, url: info.url, last_listed_at: now });
+    Object.assign(t, { kind: t.from_memo && t.kind === '読切' ? '読切' : kind, title: info.title || t.title || '', url: info.url, last_listed_at: now });
     if (info.schedule) t.list_schedule = info.schedule;
     if (info.thumb) t.thumb = info.thumb;
     if (info.rss && !t.rss) t.rss = info.rss; // 一度調べ直したRSSの場所は上書きしない
@@ -69,13 +69,19 @@ try {
   // 一覧から消えた作品は消さずに印を付ける（完結・掲載終了の可能性）
   for (const [id, t] of Object.entries(state.titles)) if (t.last_listed_at && t.last_listed_at !== now) t.unlisted = true; else delete t.unlisted;
 
-  for (const id of todo.slice(0, limit)) {
+  const cap = Math.min(limit, site.maxPerRun || Infinity);
+  for (const id of todo.slice(0, cap)) {
     const t = state.titles[id];
     try {
       const d = await mod.readTitle(b, t.url, { rss: t.rss, schedule: t.list_schedule });
       Object.assign(t, {
         authors: d.authors.length ? d.authors : (t.authors || []), schedule: d.schedule || t.list_schedule || '', next_update: d.next_update, total: d.total,
         ...(d.rss ? { rss: d.rss } : {}),
+        ...(d.title && !t.title ? { title: d.title } : {}),
+        ...(d.thumb ? { thumb: d.thumb } : {}),
+        ...(d.status ? { status: d.status } : {}),
+        ...(d.rating ? { rating: d.rating } : {}),
+        ...(d.oneshot ? { kind: '読切' } : {}),
         chapters: d.chapters, volumes: d.volumes, checked_at: now,
       });
       delete t.changed; delete t.error;
