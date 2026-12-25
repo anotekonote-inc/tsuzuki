@@ -1,0 +1,3195 @@
+{
+ "site": {
+  "site_id": "nico-grandjump",
+  "name": "いま、グランドジャンプって!!",
+  "url": "https://manga.nicovideo.jp/official/grandjump",
+  "host": "manga.nicovideo.jp",
+  "publisher": "集英社",
+  "browser": false
+ },
+ "first_run_at": "2026-12-25T16:02:28+09:00",
+ "titles": {
+  "60270": {
+   "first_seen_at": "2026-12-25T16:02:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "異世界男優～汁男優が異世界転生してエロ知識フル活用で無双男優になる話～",
+   "url": "https://manga.nicovideo.jp/comic/60270",
+   "last_listed_at": "2026-12-25T16:02:28+09:00",
+   "authors": [
+    "原作：蛙野エレファンテ",
+    "漫画：零之龍"
+   ],
+   "list_date": "08/20更新",
+   "schedule": "",
+   "next_update": null,
+   "total": 119,
+   "chapters": [
+    {
+     "cid": "mg679149",
+     "label": "第1射　エルフと汁の矜持",
+     "subtitle": "",
+     "date": "2022/10/01",
+     "badge": null
+    },
+    {
+     "cid": "mg679545",
+     "label": "第2射　マミーとぺぺの潤い(1)",
+     "subtitle": "",
+     "date": "2022/10/05",
+     "badge": null
+    },
+    {
+     "cid": "mg679547",
+     "label": "第2射　マミーとぺぺの潤い(2)",
+     "subtitle": "",
+     "date": "2022/10/12",
+     "badge": null
+    },
+    {
+     "cid": "mg681831",
+     "label": "第3射　ノスフェラトゥとダンジョンの怪",
+     "subtitle": "",
+     "date": "2022/10/19",
+     "badge": null
+    },
+    {
+     "cid": "mg681859",
+     "label": "第4射　ノスフェラトゥとダンジョンの怪(2)",
+     "subtitle": "",
+     "date": "2022/10/26",
+     "badge": null
+    },
+    {
+     "cid": "mg681863",
+     "label": "第5射　トップ男優エンジョーと美人騎士レイバード",
+     "subtitle": "",
+     "date": "2022/11/02",
+     "badge": null
+    },
+    {
+     "cid": "mg681866",
+     "label": "第6射　騎士団検閲とレイバードの思惑",
+     "subtitle": "",
+     "date": "2022/11/09",
+     "badge": null
+    },
+    {
+     "cid": "mg681868",
+     "label": "第7射　魔法列車と老監督ゾルゲイン",
+     "subtitle": "",
+     "date": "2022/11/16",
+     "badge": null
+    },
+    {
+     "cid": "mg689117",
+     "label": "第8射　ドジっ子ゴーゴンとＡＤのトーイ",
+     "subtitle": "",
+     "date": "2022/11/23",
+     "badge": null
+    },
+    {
+     "cid": "mg689119",
+     "label": "第9射　獣人男優バシカの邪魔と石化の脅威",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg692509",
+     "label": "第10射　巨人族と相談事",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg697500",
+     "label": "第11射　機械技師ガンテンと謎のおもちゃ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg699831",
+     "label": "第12射　巨人娘とイレテンネンデ１号",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg703472",
+     "label": "第13射　打ち上げメシと女優と男優 (1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg705223",
+     "label": "第14射　打ち上げメシと女優と男優 (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg707143",
+     "label": "第15射　カイくんと夢",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg710184",
+     "label": "第16射　マーメイドと秘湯温泉 (1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg713210",
+     "label": "第17射　マーメイドと秘湯温泉 (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg715077",
+     "label": "第18射　オーガと学校撮影 (1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg717449",
+     "label": "第19射　オーガと学校撮影 (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg719254",
+     "label": "第20射　オーガと学校撮影 (3)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg721538",
+     "label": "第21射　オーガと学校撮影 (4)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg725484",
+     "label": "第22射　騎士団長とAV陳法 (1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg727243",
+     "label": "第23射　騎士団長とAV陳法 (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg730298",
+     "label": "第24射　サキュバスとレジェンドの美技 (1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg734151",
+     "label": "コミックス第２巻本日発売！",
+     "subtitle": "",
+     "date": "2023/04/18",
+     "badge": null
+    },
+    {
+     "cid": "mg732128",
+     "label": "第25射　サキュバスとレジェンドの美技 (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg735321",
+     "label": "第26射　マミーといつも通りの撮影",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg737410",
+     "label": "第27射　スケルトンの願い",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg742388",
+     "label": "第28射　スケルトンの願い (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg743661",
+     "label": "第29射　スケルトンの願い (3)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg744441",
+     "label": "第30射　Vクイーンズランドの夜 (1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg746334",
+     "label": "第31射　Vクイーンズランドの夜 (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg753517",
+     "label": "コミックス第３巻本日発売！",
+     "subtitle": "",
+     "date": "2023/06/19",
+     "badge": null
+    },
+    {
+     "cid": "mg750438",
+     "label": "第32射　騎士団補佐の華麗なる転身!?",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg753525",
+     "label": "第33射　騎士団補佐とオーク男優プロデュース (1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg754700",
+     "label": "第34射　騎士団補佐とオーク男優プロデュース (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg756874",
+     "label": "第35射　ドワーフとアル―のテクニック (1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg759987",
+     "label": "第36射　ドワーフとアル―のテクニック (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg762126",
+     "label": "第37射　ドワーフとアル―のテクニック (3)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg763634",
+     "label": "第38射　女優ギルドとエルフの男",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg767992",
+     "label": "第39射　亜人族と征史の提案",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg770097",
+     "label": "第40射　クモ女とSM緊縛",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg771783",
+     "label": "第41射　ギゼナ炭坑",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg774917",
+     "label": "第42射　神と封印の岩扉",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg777187",
+     "label": "第43射　神と夢の時間停止モノ (1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg778932",
+     "label": "第44射　神と夢の時間停止モノ (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg785809",
+     "label": "コミックス第４巻本日発売！",
+     "subtitle": "",
+     "date": "2023/10/19",
+     "badge": null
+    },
+    {
+     "cid": "mg782105",
+     "label": "第45射　神と夢の時間停止モノ (3)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg785681",
+     "label": "第46射　エルフの男優と複数プレイ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg786740",
+     "label": "第47射　オーガ姉妹＆エルフで4P対戦 (1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg790425",
+     "label": "第48射　オーガ姉妹＆エルフで4P対戦 (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg792644",
+     "label": "第49射　オーガ姉妹＆エルフで4P対戦 (3)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg795810",
+     "label": "第50射　獣人達の路上勧誘",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg797605",
+     "label": "第51射　吸血鬼の監督と呪われし鎧 (1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg800828",
+     "label": "第52射　吸血鬼の監督と呪われし鎧 (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg803616",
+     "label": "第53射　吸血鬼の監督と呪われし鎧 (3)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg807633",
+     "label": "第54射　吸血鬼の監督と呪われし鎧 (4)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg809774",
+     "label": "コミックス第５巻本日発売！",
+     "subtitle": "",
+     "date": "2024/01/18",
+     "badge": null
+    },
+    {
+     "cid": "mg808974",
+     "label": "第55射　ゴーレムとSAV潜入 (1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg811086",
+     "label": "第56射　ゴーレムとSAV潜入 (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg814169",
+     "label": "第57射　ゴーレムとSAV潜入 (3)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg815984",
+     "label": "第58射　ゴーレムとSAV潜入 (4)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg818271",
+     "label": "第59射　ゴーレムとSAV潜入 (5)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg820635",
+     "label": "第60射　SAVのプロデューサー (1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg824015",
+     "label": "第61射　SAVのプロデューサー (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg825602",
+     "label": "第61.5射　番外編 (1) アルーの願望",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg827406",
+     "label": "第62射　人ならざる者・ドラゴンとの絡み (1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg830974",
+     "label": "第63射　人ならざる者・ドラゴンとの絡み (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg833024",
+     "label": "第64射　人ならざる者・ドラゴンとの絡み (3)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg835704",
+     "label": "第65射　人ならざる者・ドラゴンとの絡み (4)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg839492",
+     "label": "コミックス第６巻本日発売！",
+     "subtitle": "",
+     "date": "2024/05/17",
+     "badge": null
+    },
+    {
+     "cid": "mg837794",
+     "label": "第66射　スライム娘とダリオのぬるぬる体験 (1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg839454",
+     "label": "第67射　スライム娘とダリオのぬるぬる体験 (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg841636",
+     "label": "第68射　スライム娘とダリオのぬるぬる体験 (3)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg843701",
+     "label": "第69射　焔王",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg847494",
+     "label": "第70射　ガンテンの新発明",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg847524",
+     "label": "第71射　カティアとVR撮影 (1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg847554",
+     "label": "第72射　カティアとVR撮影 (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg847579",
+     "label": "第73射　カティアとVR撮影 (3)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg847569",
+     "label": "第73.5射　番外編 (2) メリュサの悩み",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg847598",
+     "label": "第74射　王都 (1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg854711",
+     "label": "第75射　王都 (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg856628",
+     "label": "第76射　勇者テッドのお願い",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg858695",
+     "label": "第77射　童貞勇者とサキュバスの筆おろし (1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg861433",
+     "label": "第78射　童貞勇者とサキュバスの筆おろし (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg864769",
+     "label": "第79射　神官の妄想と勇者の成長(?)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg867764",
+     "label": "第80射　神様の指令",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg868006",
+     "label": "第81射　霊体と退行(1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg872535",
+     "label": "第82射　霊体と退行(2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg878259",
+     "label": "第83射　神官の母性と授乳手コキ(1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg878396",
+     "label": "第84射　神官の母性と授乳手コキ(2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg879423",
+     "label": "第85射　魔女たちの計画",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg883938",
+     "label": "第86射　王都をあとに",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg885594",
+     "label": "第86.5射　番外編 (3) マキアーの悩み",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg886535",
+     "label": "第87射　洞窟の横穴",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg889865",
+     "label": "第88射　洞窟の宝箱",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg892467",
+     "label": "第89射　ミミック風の亜人と足コキ (1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg894038",
+     "label": "第90射　ミミック風の亜人と足コキ (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg895905",
+     "label": "第91射　ミミック風の亜人と足コキ (3)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg900563",
+     "label": "第91.5射　番外編 (4) ベリスの夜遊び",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg903095",
+     "label": "第92射　ラティルの頼み",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg905762",
+     "label": "第93射　ラティルの頼み (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg908303",
+     "label": "第94射　ラティルの頼み (3)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg911863",
+     "label": "第95射　ドライブデート撮影 (1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg912318",
+     "label": "第96射　ドライブデート撮影 (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg915705",
+     "label": "第97射　AVコンペティション",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg918537",
+     "label": "第98射　AVコンペティション(2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg920798",
+     "label": "第99射　シン団長の話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg923188",
+     "label": "第100射　復活の儀式",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg926301",
+     "label": "第101射　復活の儀式(2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg927915",
+     "label": "第102射　混戦",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg931987",
+     "label": "第103射　勝負",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg933489",
+     "label": "第104射　勝負 (2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg936140",
+     "label": "第105射　エンジョーの願い",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg939716",
+     "label": "第106射　AVの中だけ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg942484",
+     "label": "第107射　性エネルギーで穴埋め",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg946319",
+     "label": "第108射　異世界男優",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg948917",
+     "label": "第108.5射　BONUS CUT　愛すべき文化",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T16:02:28+09:00"
+  },
+  "60835": {
+   "first_seen_at": "2026-12-25T16:02:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "異世界大富豪勇者様！～倒した敵が金塊になったのでカネの力で無双します～",
+   "url": "https://manga.nicovideo.jp/comic/60835",
+   "last_listed_at": "2026-12-25T16:02:28+09:00",
+   "authors": [
+    "原作：真倉翔",
+    "漫画：あざらし県"
+   ],
+   "list_date": "03/18更新",
+   "schedule": "",
+   "next_update": null,
+   "total": 38,
+   "chapters": [
+    {
+     "cid": "mg688562",
+     "label": "第1話",
+     "subtitle": "大富豪勇者は卑怯ですか!? (1)",
+     "date": "2022/12/28",
+     "badge": null
+    },
+    {
+     "cid": "mg688567",
+     "label": "第1話",
+     "subtitle": "大富豪勇者は卑怯ですか!? (2)",
+     "date": "2022/12/29",
+     "badge": null
+    },
+    {
+     "cid": "mg688568",
+     "label": "第1話",
+     "subtitle": "大富豪勇者は卑怯ですか!? (3)",
+     "date": "2022/12/30",
+     "badge": null
+    },
+    {
+     "cid": "mg696090",
+     "label": "第2話",
+     "subtitle": "正義は金で買え！ (1)",
+     "date": "2023/01/04",
+     "badge": null
+    },
+    {
+     "cid": "mg696099",
+     "label": "第2話",
+     "subtitle": "正義は金で買え！ (2)",
+     "date": "2023/01/11",
+     "badge": null
+    },
+    {
+     "cid": "mg696104",
+     "label": "第2話",
+     "subtitle": "正義は金で買え！ (3)",
+     "date": "2023/01/18",
+     "badge": null
+    },
+    {
+     "cid": "mg696108",
+     "label": "第2話",
+     "subtitle": "正義は金で買え！ (4)",
+     "date": "2023/01/25",
+     "badge": null
+    },
+    {
+     "cid": "mg710989",
+     "label": "第3話",
+     "subtitle": "ダークエルフを攻略せよ！ (1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg710999",
+     "label": "第3話",
+     "subtitle": "ダークエルフを攻略せよ！ (2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg712411",
+     "label": "第3話",
+     "subtitle": "ダークエルフを攻略せよ！ (3)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg712412",
+     "label": "第3話",
+     "subtitle": "ダークエルフを攻略せよ！ (4)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg721544",
+     "label": "第4話",
+     "subtitle": "レベルアップも金次第!? (1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg721550",
+     "label": "第4話",
+     "subtitle": "レベルアップも金次第!? (2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg734154",
+     "label": "コミックス１巻 本日発売！",
+     "subtitle": "",
+     "date": "2023/04/18",
+     "badge": null
+    },
+    {
+     "cid": "mg730550",
+     "label": "第4話",
+     "subtitle": "レベルアップも金次第!? (3)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg730553",
+     "label": "第4話",
+     "subtitle": "レベルアップも金次第!? (4)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg736390",
+     "label": "第5話",
+     "subtitle": "べ・ネ・フィット神の試練 (1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg736391",
+     "label": "第5話",
+     "subtitle": "べ・ネ・フィット神の試練 (2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg744450",
+     "label": "第5話",
+     "subtitle": "べ・ネ・フィット神の試練 (3)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg744451",
+     "label": "第5話",
+     "subtitle": "べ・ネ・フィット神の試練 (4)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg754059",
+     "label": "第6話",
+     "subtitle": "激突！ 魔王ｖｓ勇者!! (1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg754077",
+     "label": "第6話",
+     "subtitle": "激突！ 魔王ｖｓ勇者!! (2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg762490",
+     "label": "第6話",
+     "subtitle": "激突！ 魔王ｖｓ勇者!! (3)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg762494",
+     "label": "第6話",
+     "subtitle": "激突！ 魔王ｖｓ勇者!! (4)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg770668",
+     "label": "第7話",
+     "subtitle": "大富豪勇者、再び立つ！ (1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg778294",
+     "label": "コミックス２巻 本日発売！",
+     "subtitle": "",
+     "date": "2023/09/19",
+     "badge": null
+    },
+    {
+     "cid": "mg770671",
+     "label": "第7話",
+     "subtitle": "大富豪勇者、再び立つ！ (2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg778391",
+     "label": "第8話",
+     "subtitle": "貿易をしよう！ (1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg778995",
+     "label": "第8話",
+     "subtitle": "貿易をしよう！ (2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg786273",
+     "label": "第9話",
+     "subtitle": "禁足地を横断せよ",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg788505",
+     "label": "第10話",
+     "subtitle": "ネイキッド会議",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg794118",
+     "label": "第11話",
+     "subtitle": "神の力、人の力 (1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg795579",
+     "label": "第11話",
+     "subtitle": "神の力、人の力 (2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg802413",
+     "label": "最終話",
+     "subtitle": "べ・ネ・フィットの奇跡 (1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg805012",
+     "label": "最終話",
+     "subtitle": "べ・ネ・フィットの奇跡 (2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg808962",
+     "label": "最終話",
+     "subtitle": "べ・ネ・フィットの奇跡 (3)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg825194",
+     "label": "コミックス３巻 本日発売！",
+     "subtitle": "",
+     "date": "2024/03/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T16:02:28+09:00"
+  },
+  "63075": {
+   "first_seen_at": "2026-12-25T16:02:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "復讐の転生貴族～全てを奪われた大賢者、己を【複製】して二度目の生を得る～",
+   "url": "https://manga.nicovideo.jp/comic/63075",
+   "last_listed_at": "2026-12-25T16:02:28+09:00",
+   "authors": [
+    "原作：黄波戸井ショウリ",
+    "漫画：井本仁"
+   ],
+   "list_date": "12/17更新",
+   "schedule": "",
+   "next_update": null,
+   "total": 107,
+   "chapters": [
+    {
+     "cid": "mg730677",
+     "label": "第1話",
+     "subtitle": "大賢者、最期の複製",
+     "date": "2023/04/05",
+     "badge": null
+    },
+    {
+     "cid": "mg730684",
+     "label": "第2話",
+     "subtitle": "転生、それは復讐の起首 (前編)",
+     "date": "2023/04/12",
+     "badge": null
+    },
+    {
+     "cid": "mg730689",
+     "label": "第2話",
+     "subtitle": "転生、それは復讐の起首 (後編)",
+     "date": "2023/04/19",
+     "badge": null
+    },
+    {
+     "cid": "mg736064",
+     "label": "第3話",
+     "subtitle": "白昼、陰謀の茶会 (前編)",
+     "date": "2023/04/26",
+     "badge": null
+    },
+    {
+     "cid": "mg736066",
+     "label": "第3話",
+     "subtitle": "白昼、陰謀の茶会 (後編)",
+     "date": "2023/05/03",
+     "badge": null
+    },
+    {
+     "cid": "mg739053",
+     "label": "第4話",
+     "subtitle": "邂逅、かの姿のまま(前編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg741784",
+     "label": "第4話",
+     "subtitle": "邂逅、かの姿のまま(後編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg743828",
+     "label": "第5話",
+     "subtitle": "復讐の貴族 (前編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg746079",
+     "label": "第5話",
+     "subtitle": "復讐の貴族 (後編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg747650",
+     "label": "第6話",
+     "subtitle": "始動、第二の標的 (前編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg751556",
+     "label": "第6話",
+     "subtitle": "始動、第二の標的 (後編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg755835",
+     "label": "第7話",
+     "subtitle": "窮鼠、牙の行方 (前編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg759892",
+     "label": "第7話",
+     "subtitle": "窮鼠、牙の行方 (中編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg762488",
+     "label": "第7話",
+     "subtitle": "窮鼠、牙の行方 (後編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg767819",
+     "label": "コミックス１巻2023年8月18日(金)発売！",
+     "subtitle": "",
+     "date": "2023/08/11",
+     "badge": null
+    },
+    {
+     "cid": "mg770055",
+     "label": "電子版コミックス１巻 本日発売！",
+     "subtitle": "",
+     "date": "2023/08/18",
+     "badge": null
+    },
+    {
+     "cid": "mg766248",
+     "label": "第8話",
+     "subtitle": "陥落、暗き彼の地 (前編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg770803",
+     "label": "第8話",
+     "subtitle": "陥落、暗き彼の地 (後編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg774399",
+     "label": "第9話",
+     "subtitle": "開花、継ぎし志（前編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg778405",
+     "label": "第9話",
+     "subtitle": "開花、継ぎし志（後編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg783476",
+     "label": "第10話",
+     "subtitle": "接近、巨いなる影（前編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg786751",
+     "label": "第10話",
+     "subtitle": "接近、巨いなる影（後編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg791930",
+     "label": "第11話",
+     "subtitle": "交錯、ペンと剣（前編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg795488",
+     "label": "第11話",
+     "subtitle": "交錯、ペンと剣（中編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg802427",
+     "label": "電子版コミックス２巻 本日発売！",
+     "subtitle": "",
+     "date": "2023/12/19",
+     "badge": null
+    },
+    {
+     "cid": "mg795491",
+     "label": "第11話",
+     "subtitle": "交錯、ペンと剣（後編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg800227",
+     "label": "第12話",
+     "subtitle": "応酬、花散らす戦（前編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg804985",
+     "label": "第12話",
+     "subtitle": "応酬、花散らす戦（後編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg808967",
+     "label": "第13話",
+     "subtitle": "応報、黒き宿業（前編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg812758",
+     "label": "第13話",
+     "subtitle": "応報、黒き宿業（後編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg815975",
+     "label": "第14話",
+     "subtitle": "渡来、皇の嚆矢 （前編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg818263",
+     "label": "第14話",
+     "subtitle": "渡来、皇の嚆矢 （中編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg822004",
+     "label": "第14話",
+     "subtitle": "渡来、皇の嚆矢 （後編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg826264",
+     "label": "第15話",
+     "subtitle": "跳梁、新たな力たち",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg830951",
+     "label": "第16話",
+     "subtitle": "対峙、覆われし闘志 （前編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg834285",
+     "label": "第16話",
+     "subtitle": "対峙、覆われし闘志 （中編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg840157",
+     "label": "電子版コミックス３巻 本日発売！",
+     "subtitle": "",
+     "date": "2024/05/17",
+     "badge": null
+    },
+    {
+     "cid": "mg837708",
+     "label": "第16話",
+     "subtitle": "対峙、覆われし闘志 （後編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg840916",
+     "label": "第17話",
+     "subtitle": "再会、復活の翼  (前編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg844820",
+     "label": "第17話",
+     "subtitle": "再会、復活の翼 (中編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg845355",
+     "label": "第17話",
+     "subtitle": "再会、復活の翼 (後編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg847128",
+     "label": "第18話",
+     "subtitle": "叛攻、嵐の前夜  (前編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg847322",
+     "label": "第18話",
+     "subtitle": "叛攻、嵐の前夜  (後編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg847368",
+     "label": "第19話",
+     "subtitle": "虎穴、泥の握手(前編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg856410",
+     "label": "第19話",
+     "subtitle": "虎穴、泥の握手(後編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg862828",
+     "label": "第20話",
+     "subtitle": "氷解、二輪目の花(前編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg866966",
+     "label": "第20話",
+     "subtitle": "氷解、二輪目の花(中編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg871125",
+     "label": "第20話",
+     "subtitle": "氷解、二輪目の花(後編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg874314",
+     "label": "第21話",
+     "subtitle": "再起、奮う伴星(前編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg878303",
+     "label": "電子版コミックス４巻 本日発売！",
+     "subtitle": "",
+     "date": "2024/11/19",
+     "badge": null
+    },
+    {
+     "cid": "mg878231",
+     "label": "第21話",
+     "subtitle": "再起、奮う伴星(中編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg878398",
+     "label": "第21話",
+     "subtitle": "再起、奮う伴星(後編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg885693",
+     "label": "第22話",
+     "subtitle": "転回、集う名優(前編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg889551",
+     "label": "第22話",
+     "subtitle": "転回、集う名優(後編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg892713",
+     "label": "第23話",
+     "subtitle": "開宴、獣たちの茶会(前編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg896804",
+     "label": "第23話",
+     "subtitle": "開宴、獣たちの茶会(後編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg901030",
+     "label": "第24話",
+     "subtitle": "剔抉、かの夜の真実(前編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg904684",
+     "label": "第24話",
+     "subtitle": "剔抉、かの夜の真実(中編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg906912",
+     "label": "第24話",
+     "subtitle": "剔抉、かの夜の真実(後編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg910604",
+     "label": "電子版コミックス５巻 本日発売！",
+     "subtitle": "",
+     "date": "2025/03/18",
+     "badge": null
+    },
+    {
+     "cid": "mg911850",
+     "label": "第25話",
+     "subtitle": "屹立、巌と焔(前編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg915943",
+     "label": "第25話",
+     "subtitle": "屹立、巌と焔(後編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg919967",
+     "label": "第26話",
+     "subtitle": "忽然、第二の矢(前編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg922526",
+     "label": "第26話",
+     "subtitle": "忽然、第二の矢(中編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg927140",
+     "label": "第26話",
+     "subtitle": "忽然、第二の矢(後編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg930097",
+     "label": "第27話",
+     "subtitle": "秘策、第三の矢(1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg934154",
+     "label": "第27話",
+     "subtitle": "秘策、第三の矢(2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg937427",
+     "label": "第27話",
+     "subtitle": "秘策、第三の矢(3)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg942478",
+     "label": "第28話",
+     "subtitle": "船出、見える光明(1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg946304",
+     "label": "第28話",
+     "subtitle": "船出、見える光明(2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg948241",
+     "label": "第28話",
+     "subtitle": "船出、見える光明(3)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg952164",
+     "label": "第29話",
+     "subtitle": "決起、力ある者たち(1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg959655",
+     "label": "電子版コミックス６巻 本日発売！",
+     "subtitle": "",
+     "date": "2025/09/19",
+     "badge": null
+    },
+    {
+     "cid": "mg957511",
+     "label": "第29話",
+     "subtitle": "決起、力ある者たち(2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg960437",
+     "label": "第30話",
+     "subtitle": "参集、皇の六花(1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg963826",
+     "label": "第30話",
+     "subtitle": "参集、皇の六花(2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg967317",
+     "label": "第31話",
+     "subtitle": "奮起、力への一歩(1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg970857",
+     "label": "第31話",
+     "subtitle": "奮起、力への一歩(2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg974833",
+     "label": "第31話",
+     "subtitle": "奮起、力への一歩(3)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg984404",
+     "label": "第32話",
+     "subtitle": "光明、蟻の一穴(1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg989414",
+     "label": "第32話",
+     "subtitle": "光明、蟻の一穴(2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg996745",
+     "label": "電子版コミックス７巻 本日発売！",
+     "subtitle": "",
+     "date": "2026/01/19",
+     "badge": null
+    },
+    {
+     "cid": "mg993836",
+     "label": "第32話",
+     "subtitle": "光明、蟻の一穴(3)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg997340",
+     "label": "第33話",
+     "subtitle": "探聞、偽りの街(1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1000832",
+     "label": "第33話",
+     "subtitle": "探聞、偽りの街(2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1004383",
+     "label": "第34話",
+     "subtitle": "点定、敵なる碩学(1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1007823",
+     "label": "第34話",
+     "subtitle": "点定、敵なる碩学(2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1011411",
+     "label": "第34話",
+     "subtitle": "点定、敵なる碩学(3)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1014879",
+     "label": "第35話",
+     "subtitle": "開陣、闇夜の謀主たち(1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1018777",
+     "label": "第35話",
+     "subtitle": "開陣、闇夜の謀主たち(2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1022297",
+     "label": "第35話",
+     "subtitle": "開陣、闇夜の謀主たち(3)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1036547",
+     "label": "第36話",
+     "subtitle": "発破、岩壁に満ちる憤怒(1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1096112",
+     "label": "電子版コミックス8巻 発売中！",
+     "subtitle": "",
+     "date": "2026/06/24",
+     "badge": null
+    },
+    {
+     "cid": "mg1063475",
+     "label": "第36話",
+     "subtitle": "発破、岩壁に満ちる憤怒(2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1095921",
+     "label": "第37話",
+     "subtitle": "東西、交わる対手(1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1107591",
+     "label": "第37話",
+     "subtitle": "東西、交わる対手(2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1115272",
+     "label": "第38話",
+     "subtitle": "虎穴、泥塗れの星(1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1120451",
+     "label": "第38話",
+     "subtitle": "虎穴、泥塗れの星(2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1128864",
+     "label": "第39話",
+     "subtitle": "出座、六位の凶星(1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1133082",
+     "label": "第39話",
+     "subtitle": "出座、六位の凶星(2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1161303",
+     "label": "第40話",
+     "subtitle": "合一、白と黒(1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1168246",
+     "label": "第40話",
+     "subtitle": "合一、白と黒(2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1172795",
+     "label": "第41話",
+     "subtitle": "嵐前、鷹の止り木(1)",
+     "date": "2026/11/18",
+     "badge": null
+    },
+    {
+     "cid": "mg1177055",
+     "label": "第41話",
+     "subtitle": "嵐前、鷹の止り木(2)",
+     "date": "2026/12/02",
+     "badge": null
+    },
+    {
+     "cid": "mg1187809",
+     "label": "電子版コミックス9巻 発売！",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "mg1182341",
+     "label": "第42話",
+     "subtitle": "風雲、急を灼く焔(1)",
+     "date": "2026/12/16",
+     "badge": null
+    },
+    {
+     "cid": "mg1187514",
+     "label": "第42話",
+     "subtitle": "風雲、急を灼く焔(2)",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T16:02:28+09:00"
+  },
+  "63272": {
+   "first_seen_at": "2026-12-25T16:02:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ヴァニッシュ！〜最強デバフスキル「透明化」で敵も味方も丸裸〜",
+   "url": "https://manga.nicovideo.jp/comic/63272",
+   "last_listed_at": "2026-12-25T16:02:28+09:00",
+   "authors": [
+    "原作：向原行人",
+    "漫画：紀乃なつき"
+   ],
+   "list_date": "03/06更新",
+   "schedule": "",
+   "next_update": null,
+   "total": 23,
+   "chapters": [
+    {
+     "cid": "mg734992",
+     "label": "第1話",
+     "subtitle": "パーティーからの追放",
+     "date": "2023/05/03",
+     "badge": null
+    },
+    {
+     "cid": "mg734993",
+     "label": "第2話",
+     "subtitle": "獣人のリリー（前編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg734996",
+     "label": "第2話",
+     "subtitle": "獣人のリリー（後編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg746339",
+     "label": "第3話",
+     "subtitle": "シエナとの再会 (前編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg746340",
+     "label": "第3話",
+     "subtitle": "シエナとの再会 (後編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg754542",
+     "label": "第4話",
+     "subtitle": "王都のダンジョン (前編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg754545",
+     "label": "第4話",
+     "subtitle": "王都のダンジョン (後編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg763029",
+     "label": "第5話",
+     "subtitle": "スタンピード（前編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg763034",
+     "label": "第5話",
+     "subtitle": "スタンピード（後編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg774865",
+     "label": "休載のお知らせ",
+     "subtitle": "",
+     "date": "2023/09/06",
+     "badge": null
+    },
+    {
+     "cid": "mg782082",
+     "label": "第6話",
+     "subtitle": "クリスの企み（前編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg782095",
+     "label": "第6話",
+     "subtitle": "クリスの企み（中編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg786302",
+     "label": "コミックス第１巻 本日発売！",
+     "subtitle": "",
+     "date": "2023/10/19",
+     "badge": null
+    },
+    {
+     "cid": "mg782968",
+     "label": "第6話",
+     "subtitle": "クリスの企み（後編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg788512",
+     "label": "第7話",
+     "subtitle": "メルヴィン公国の騎士ノエル（前編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg791431",
+     "label": "第7話",
+     "subtitle": "メルヴィン公国の騎士ノエル（中編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg791435",
+     "label": "第7話",
+     "subtitle": "メルヴィン公国の騎士ノエル（後編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg797557",
+     "label": "第8話",
+     "subtitle": "獣人の国の女王（前編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg797566",
+     "label": "第8話",
+     "subtitle": "獣人の国の女王（後編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg805501",
+     "label": "第9話",
+     "subtitle": "思い出の場所（前編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg805504",
+     "label": "第9話",
+     "subtitle": "思い出の場所（後編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg814152",
+     "label": "最終話",
+     "subtitle": "犬耳の女王の秘密 (前編)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg814155",
+     "label": "最終話",
+     "subtitle": "犬耳の女王の秘密 (後編)",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T16:02:28+09:00"
+  },
+  "72483": {
+   "first_seen_at": "2026-12-25T16:02:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "剣を持たない剣聖、貴族に支配された騎士学園で無双する",
+   "url": "https://manga.nicovideo.jp/comic/72483",
+   "last_listed_at": "2026-12-25T16:02:28+09:00",
+   "authors": [
+    "原作・岸本和葉 漫画・草葉"
+   ],
+   "list_date": "12/23更新",
+   "schedule": "",
+   "next_update": null,
+   "total": 47,
+   "chapters": [
+    {
+     "cid": "mg918406",
+     "label": "第一話　剣聖",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg918417",
+     "label": "第二話　編入(前編)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg918448",
+     "label": "第二話　編入(後編)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg921930",
+     "label": "第三話　決闘(前編)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg921932",
+     "label": "第三話　決闘(後編)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg931374",
+     "label": "第四話　指導(1)",
+     "subtitle": "",
+     "date": "2025/06/25",
+     "badge": null
+    },
+    {
+     "cid": "mg931395",
+     "label": "第四話　指導(2)",
+     "subtitle": "",
+     "date": "2025/07/09",
+     "badge": null
+    },
+    {
+     "cid": "mg939719",
+     "label": "第五話　勧誘(1)",
+     "subtitle": "",
+     "date": "2025/07/23",
+     "badge": null
+    },
+    {
+     "cid": "mg939781",
+     "label": "第五話　勧誘(2)",
+     "subtitle": "",
+     "date": "2025/08/13",
+     "badge": null
+    },
+    {
+     "cid": "mg948865",
+     "label": "第六話　外出(1)",
+     "subtitle": "",
+     "date": "2025/08/27",
+     "badge": null
+    },
+    {
+     "cid": "mg948877",
+     "label": "第六話　外出(2)",
+     "subtitle": "",
+     "date": "2025/09/10",
+     "badge": null
+    },
+    {
+     "cid": "mg956620",
+     "label": "第七話　襲撃(1)",
+     "subtitle": "",
+     "date": "2025/09/24",
+     "badge": null
+    },
+    {
+     "cid": "mg956624",
+     "label": "第七話　襲撃(2)",
+     "subtitle": "",
+     "date": "2025/10/08",
+     "badge": null
+    },
+    {
+     "cid": "mg964541",
+     "label": "コミックス1巻 好評発売中！",
+     "subtitle": "",
+     "date": "2025/10/09",
+     "badge": null
+    },
+    {
+     "cid": "mg963408",
+     "label": "第八話　恫喝(1)",
+     "subtitle": "",
+     "date": "2025/10/22",
+     "badge": null
+    },
+    {
+     "cid": "mg963412",
+     "label": "第八話　恫喝(2)",
+     "subtitle": "",
+     "date": "2025/11/12",
+     "badge": null
+    },
+    {
+     "cid": "mg971433",
+     "label": "第九話　激昂(1)",
+     "subtitle": "",
+     "date": "2025/11/26",
+     "badge": null
+    },
+    {
+     "cid": "mg971443",
+     "label": "第九話　激昂(2)",
+     "subtitle": "",
+     "date": "2025/12/10",
+     "badge": null
+    },
+    {
+     "cid": "mg987016",
+     "label": "第十話　当日(1)",
+     "subtitle": "",
+     "date": "2025/12/24",
+     "badge": null
+    },
+    {
+     "cid": "mg987023",
+     "label": "第十話　当日(2)",
+     "subtitle": "",
+     "date": "2026/01/14",
+     "badge": null
+    },
+    {
+     "cid": "mg987026",
+     "label": "第十話　当日(3)",
+     "subtitle": "",
+     "date": "2026/01/28",
+     "badge": null
+    },
+    {
+     "cid": "mg998681",
+     "label": "第十一話　再起(1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg998682",
+     "label": "第十一話　再起(2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1001090",
+     "label": "コミックス2巻 本日発売！",
+     "subtitle": "",
+     "date": "2026/02/19",
+     "badge": null
+    },
+    {
+     "cid": "mg1005316",
+     "label": "第十二話　圧倒(1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1005322",
+     "label": "第十二話　圧倒(2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1012211",
+     "label": "第十三話　決着(1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1012215",
+     "label": "第十三話　決着(2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1020193",
+     "label": "第十四話　開幕(1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1020196",
+     "label": "第十四話　開幕(2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1045436",
+     "label": "第十五話　蹂躙(1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1045438",
+     "label": "第十五話　蹂躙(2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1088007",
+     "label": "第十六話　連携(1)",
+     "subtitle": "",
+     "date": "2026/07/08",
+     "badge": null
+    },
+    {
+     "cid": "mg1115533",
+     "label": "コミックス３巻 大好評発売中！",
+     "subtitle": "",
+     "date": "2026/07/22",
+     "badge": null
+    },
+    {
+     "cid": "mg1088544",
+     "label": "第十六話　連携(2)",
+     "subtitle": "",
+     "date": "2026/07/22",
+     "badge": null
+    },
+    {
+     "cid": "mg1113646",
+     "label": "第十七話　疑惑(1)",
+     "subtitle": "",
+     "date": "2026/08/12",
+     "badge": null
+    },
+    {
+     "cid": "mg1114279",
+     "label": "第十七話　疑惑(2)",
+     "subtitle": "",
+     "date": "2026/08/26",
+     "badge": null
+    },
+    {
+     "cid": "mg1127837",
+     "label": "第十八話　激闘(1)",
+     "subtitle": "",
+     "date": "2026/09/09",
+     "badge": null
+    },
+    {
+     "cid": "mg1127841",
+     "label": "第十八話　激闘(2)",
+     "subtitle": "",
+     "date": "2026/09/23",
+     "badge": null
+    },
+    {
+     "cid": "mg1151299",
+     "label": "第十九話　新手(1)",
+     "subtitle": "",
+     "date": "2026/10/14",
+     "badge": null
+    },
+    {
+     "cid": "mg1163389",
+     "label": "第十九話　新手(2)",
+     "subtitle": "",
+     "date": "2026/10/28",
+     "badge": null
+    },
+    {
+     "cid": "mg1170324",
+     "label": "第二十話　決死(1)",
+     "subtitle": "",
+     "date": "2026/11/11",
+     "badge": null
+    },
+    {
+     "cid": "mg1170325",
+     "label": "第二十話　決死(2)",
+     "subtitle": "",
+     "date": "2026/11/25",
+     "badge": null
+    },
+    {
+     "cid": "mg1178669",
+     "label": "第二十一話　飛翔(1)",
+     "subtitle": "",
+     "date": "2026/12/09",
+     "badge": null
+    },
+    {
+     "cid": "mg1178673",
+     "label": "第二十一話　飛翔(2)",
+     "subtitle": "",
+     "date": "2026/12/23",
+     "badge": null
+    },
+    {
+     "cid": "mg1188540",
+     "label": "最終話",
+     "subtitle": "剣神(1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1188542",
+     "label": "最終話",
+     "subtitle": "剣神(2)",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T16:02:28+09:00"
+  },
+  "72487": {
+   "first_seen_at": "2026-12-25T16:02:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "令嬢アリスの英雄譚〜貴族の少女に転生した英雄はやがて最強となり人々を救うため無双する〜",
+   "url": "https://manga.nicovideo.jp/comic/72487",
+   "last_listed_at": "2026-12-25T16:02:28+09:00",
+   "authors": [
+    "原作・楓原こうた 漫画・ヤミザワ・モロザワ"
+   ],
+   "list_date": "04/08更新",
+   "schedule": "",
+   "next_update": null,
+   "total": 20,
+   "chapters": [
+    {
+     "cid": "mg928728",
+     "label": "第1話",
+     "subtitle": "(1)　英雄",
+     "date": "2025/05/28",
+     "badge": null
+    },
+    {
+     "cid": "mg928735",
+     "label": "第1話",
+     "subtitle": "(2)　英雄",
+     "date": "2025/06/11",
+     "badge": null
+    },
+    {
+     "cid": "mg932019",
+     "label": "第1話",
+     "subtitle": "(3)　英雄",
+     "date": "2025/06/25",
+     "badge": null
+    },
+    {
+     "cid": "mg936125",
+     "label": "第2話",
+     "subtitle": "(1)　鍛錬",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg939804",
+     "label": "第2話",
+     "subtitle": "(2)　鍛錬",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg939806",
+     "label": "第2話",
+     "subtitle": "(3)　鍛錬",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg947773",
+     "label": "第3話",
+     "subtitle": "(1)　救出",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg947776",
+     "label": "第3話",
+     "subtitle": "(2)　救出",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg947780",
+     "label": "第3話",
+     "subtitle": "(3)　救出",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg955151",
+     "label": "第4話",
+     "subtitle": "(1)　王都観光",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg960244",
+     "label": "第4話",
+     "subtitle": "(2)　王都観光",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg960245",
+     "label": "第4話",
+     "subtitle": "(3)　王都観光",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg963413",
+     "label": "第5話",
+     "subtitle": "(1)　奪還",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg968177",
+     "label": "第5話",
+     "subtitle": "(2)　奪還",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg977585",
+     "label": "第6話",
+     "subtitle": "(1)　処罰",
+     "date": "2026/01/28",
+     "badge": null
+    },
+    {
+     "cid": "mg999338",
+     "label": "第6話",
+     "subtitle": "(2)　処罰",
+     "date": "2026/02/11",
+     "badge": null
+    },
+    {
+     "cid": "mg1002605",
+     "label": "第6話",
+     "subtitle": "(3)　処罰",
+     "date": "2026/02/25",
+     "badge": null
+    },
+    {
+     "cid": "mg1005972",
+     "label": "第7話",
+     "subtitle": "(1)　友情",
+     "date": "2026/03/25",
+     "badge": null
+    },
+    {
+     "cid": "mg1012973",
+     "label": "第7話",
+     "subtitle": "(2)　友情",
+     "date": "2026/04/08",
+     "badge": null
+    },
+    {
+     "cid": "mg1012975",
+     "label": "第7話",
+     "subtitle": "(3)　友情",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T16:02:28+09:00"
+  },
+  "74580": {
+   "first_seen_at": "2026-12-25T16:02:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "商人令嬢アニエス　辺境に追放された悪役令嬢は商才を発揮し成り上がる",
+   "url": "https://manga.nicovideo.jp/comic/74580",
+   "last_listed_at": "2026-12-25T16:02:28+09:00",
+   "authors": [
+    "原作・青季ふゆ 漫画・ヴァージニア二等兵"
+   ],
+   "list_date": "12/16更新",
+   "schedule": "",
+   "next_update": null,
+   "total": 31,
+   "chapters": [
+    {
+     "cid": "mg962028",
+     "label": "第1話",
+     "subtitle": "追放令嬢アニエス",
+     "date": "2025/11/12",
+     "badge": null
+    },
+    {
+     "cid": "mg968878",
+     "label": "第2話",
+     "subtitle": "大掃除大作戦！ (1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg968879",
+     "label": "第2話",
+     "subtitle": "大掃除大作戦！ (2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg973125",
+     "label": "第3話",
+     "subtitle": "弱者の戦略（1）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg973128",
+     "label": "第3話",
+     "subtitle": "弱者の戦略（2）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg990139",
+     "label": "第4話",
+     "subtitle": "気持ちの問題 (1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg990156",
+     "label": "第4話",
+     "subtitle": "気持ちの問題 (2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1001100",
+     "label": "コミックス1巻 本日発売！",
+     "subtitle": "",
+     "date": "2026/02/19",
+     "badge": null
+    },
+    {
+     "cid": "mg990163",
+     "label": "第4話",
+     "subtitle": "気持ちの問題 (3)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1004376",
+     "label": "第5話",
+     "subtitle": "取引 (1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1005865",
+     "label": "第5話",
+     "subtitle": "取引 (2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1011014",
+     "label": "第6話",
+     "subtitle": "リニューアルオープン (1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1013712",
+     "label": "第6話",
+     "subtitle": "リニューアルオープン (2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1015011",
+     "label": "第6話",
+     "subtitle": "リニューアルオープン (3)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1022093",
+     "label": "第7話",
+     "subtitle": "勝利 (1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1023488",
+     "label": "第7話",
+     "subtitle": "勝利 (2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1041049",
+     "label": "第7話",
+     "subtitle": "勝利 (3)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1073638",
+     "label": "第8話",
+     "subtitle": "ネタ探し (1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1100785",
+     "label": "第8話",
+     "subtitle": "ネタ探し (2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1112935",
+     "label": "第9話",
+     "subtitle": "ブルーハンマーの危機 (1)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1120086",
+     "label": "第9話",
+     "subtitle": "ブルーハンマーの危機 (2)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1122248",
+     "label": "第9話",
+     "subtitle": "ブルーハンマーの危機 (3)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1144750",
+     "label": "コミックス２巻 本日発売！",
+     "subtitle": "",
+     "date": "2026/09/17",
+     "badge": null
+    },
+    {
+     "cid": "mg1130983",
+     "label": "第10話",
+     "subtitle": "執念の理由 (1)",
+     "date": "2026/09/16",
+     "badge": null
+    },
+    {
+     "cid": "mg1144226",
+     "label": "第10話",
+     "subtitle": "執念の理由 (2)",
+     "date": "2026/10/07",
+     "badge": null
+    },
+    {
+     "cid": "mg1163734",
+     "label": "第11話",
+     "subtitle": "最初の一手 (1)",
+     "date": "2026/10/21",
+     "badge": null
+    },
+    {
+     "cid": "mg1168242",
+     "label": "第11話",
+     "subtitle": "最初の一手 (2)",
+     "date": "2026/11/04",
+     "badge": null
+    },
+    {
+     "cid": "mg1172772",
+     "label": "第11話",
+     "subtitle": "最初の一手 (3)",
+     "date": "2026/11/18",
+     "badge": null
+    },
+    {
+     "cid": "mg1177057",
+     "label": "第12話",
+     "subtitle": "名案 (1)",
+     "date": "2026/12/02",
+     "badge": null
+    },
+    {
+     "cid": "mg1182338",
+     "label": "第12話",
+     "subtitle": "名案 (2)",
+     "date": "2026/12/16",
+     "badge": null
+    },
+    {
+     "cid": "mg1187508",
+     "label": "第12話",
+     "subtitle": "名案 (3)",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T16:02:28+09:00"
+  },
+  "80754": {
+   "first_seen_at": "2026-12-25T16:02:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "喫茶牢獄",
+   "url": "https://manga.nicovideo.jp/comic/80754",
+   "last_listed_at": "2026-12-25T16:02:28+09:00",
+   "authors": [
+    "日本橋ヨヲコ"
+   ],
+   "list_date": "06/26更新",
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "chapters": [
+    {
+     "cid": "mg1073305",
+     "label": "第1話",
+     "subtitle": "Heal or Kill",
+     "date": "2026/06/26",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T16:02:28+09:00"
+  },
+  "80755": {
+   "first_seen_at": "2026-12-25T16:02:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "釣って食べたいギャル澤さん",
+   "url": "https://manga.nicovideo.jp/comic/80755",
+   "last_listed_at": "2026-12-25T16:02:28+09:00",
+   "authors": [
+    "ふなつかずき"
+   ],
+   "list_date": "12/23更新",
+   "schedule": "",
+   "next_update": null,
+   "total": 14,
+   "chapters": [
+    {
+     "cid": "mg1074707",
+     "label": "1流し目★ギャルとタイラバ",
+     "subtitle": "",
+     "date": "2026/06/26",
+     "badge": null
+    },
+    {
+     "cid": "mg1074708",
+     "label": "2流し目★るーやんとギャル澤さん",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1074710",
+     "label": "3流し目★ギャル澤さんとLTアジ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1074713",
+     "label": "4流し目★ギャル澤さんとアジフライ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1074714",
+     "label": "5流し目★ギャル澤さんと小桜先輩",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1074716",
+     "label": "6流し目★ギャル澤さんと筆と穴",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1167334",
+     "label": "７流し目★ギャル澤さんとアナジャコ釣り勝負(1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1167336",
+     "label": "７流し目★ギャル澤さんとアナジャコ釣り勝負(2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1167337",
+     "label": "８流し目★ギャル澤さんとうおとみず(1)",
+     "subtitle": "",
+     "date": "2026/12/09",
+     "badge": null
+    },
+    {
+     "cid": "mg1167338",
+     "label": "８流し目★ギャル澤さんとうおとみず(2)",
+     "subtitle": "",
+     "date": "2026/12/16",
+     "badge": null
+    },
+    {
+     "cid": "mg1167343",
+     "label": "９流し目★ギャル澤さんとはのピの告白(1)",
+     "subtitle": "",
+     "date": "2026/12/23",
+     "badge": null
+    },
+    {
+     "cid": "mg1167346",
+     "label": "９流し目★ギャル澤さんとはのピの告白(2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1167348",
+     "label": "10流し目★ギャル澤さんとキャスト練習(1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1167349",
+     "label": "10流し目★ギャル澤さんとキャスト練習(2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T16:02:28+09:00"
+  },
+  "84204": {
+   "first_seen_at": "2026-12-25T16:02:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "異世界転生した途端追放されましたが、ハズレスキル【調理】は世界で唯一魔物を従えられるスキルだったので魔物だらけの見捨てられた辺境領地を最強にします",
+   "url": "https://manga.nicovideo.jp/comic/84204",
+   "last_listed_at": "2026-12-25T16:02:28+09:00",
+   "authors": [
+    "原作・すかいふぁーむ 漫画・松谷祐汰"
+   ],
+   "list_date": "12/16更新",
+   "schedule": "",
+   "next_update": null,
+   "total": 12,
+   "chapters": [
+    {
+     "cid": "mg1114037",
+     "label": "レシピ01◆調理スキルと異世界からあげ～塩味～",
+     "subtitle": "",
+     "date": "2026/08/19",
+     "badge": null
+    },
+    {
+     "cid": "mg1114293",
+     "label": "レシピ02◆魔犬の群れとハズレスキルの真価(1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1114294",
+     "label": "レシピ02◆魔犬の群れとハズレスキルの真価(2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1126702",
+     "label": "レシピ03◆無限魔力のアイネ(1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1126704",
+     "label": "レシピ03◆無限魔力のアイネ(2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1157404",
+     "label": "レシピ04◆新領主の牛肉たっぷりポトフ(1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1157407",
+     "label": "レシピ04◆新領主の牛肉たっぷりポトフ(2)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1157408",
+     "label": "レシピ04◆新領主の牛肉たっぷりポトフ(3)",
+     "subtitle": "",
+     "date": "2026/11/18",
+     "badge": null
+    },
+    {
+     "cid": "mg1177387",
+     "label": "コミックス1巻 大好評発売中！",
+     "subtitle": "",
+     "date": "2026/11/21",
+     "badge": null
+    },
+    {
+     "cid": "mg1172761",
+     "label": "レシピ05◆ハズレスキル×最強スキル(1)",
+     "subtitle": "",
+     "date": "2026/12/02",
+     "badge": null
+    },
+    {
+     "cid": "mg1176149",
+     "label": "レシピ05◆ハズレスキル×最強スキル(2)",
+     "subtitle": "",
+     "date": "2026/12/16",
+     "badge": null
+    },
+    {
+     "cid": "mg1176151",
+     "label": "レシピ05◆ハズレスキル×最強スキル(3)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T16:02:28+09:00"
+  },
+  "84846": {
+   "first_seen_at": "2026-12-25T16:02:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "嫁がくる！",
+   "url": "https://manga.nicovideo.jp/comic/84846",
+   "last_listed_at": "2026-12-25T16:02:28+09:00",
+   "authors": [
+    "原作・光永康則 漫画・saku"
+   ],
+   "list_date": "12/23更新",
+   "schedule": "",
+   "next_update": null,
+   "total": 12,
+   "chapters": [
+    {
+     "cid": "mg1126345",
+     "label": "第1話",
+     "subtitle": "榎本真知がくる！(1)",
+     "date": "2026/09/16",
+     "badge": null
+    },
+    {
+     "cid": "mg1126433",
+     "label": "第2話",
+     "subtitle": "榎本真知がくる！(2)　前編",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1126458",
+     "label": "第2話",
+     "subtitle": "榎本真知がくる！(2)　中編",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1126487",
+     "label": "第2話",
+     "subtitle": "榎本真知がくる！(2)　後編",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1126563",
+     "label": "第3話",
+     "subtitle": "八崎凪沙がくる！(1)　前編",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1126659",
+     "label": "第3話",
+     "subtitle": "八崎凪沙がくる！(1)　後編",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1126683",
+     "label": "第4話",
+     "subtitle": "八崎凪沙がくる！(2)　前編",
+     "date": "2026/11/25",
+     "badge": null
+    },
+    {
+     "cid": "mg1126687",
+     "label": "第4話",
+     "subtitle": "八崎凪沙がくる！(2)　中編",
+     "date": "2026/12/09",
+     "badge": null
+    },
+    {
+     "cid": "mg1126690",
+     "label": "第4話",
+     "subtitle": "八崎凪沙がくる！(2)　後編",
+     "date": "2026/12/23",
+     "badge": null
+    },
+    {
+     "cid": "mg1147383",
+     "label": "第5話",
+     "subtitle": "共同提案がくる！　前編",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1147389",
+     "label": "第5話",
+     "subtitle": "共同提案がくる！　中編",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mg1147402",
+     "label": "第5話",
+     "subtitle": "共同提案がくる！　後編",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T16:02:28+09:00"
+  }
+ },
+ "last_run": {
+  "at": "2026-12-25T16:02:28+09:00",
+  "mode": "light",
+  "listed": 11,
+  "checked": 11,
+  "failed": 0,
+  "left": 0
+ }
+}

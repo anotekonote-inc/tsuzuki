@@ -15,7 +15,7 @@
    "kind": "連載",
    "title": "田舎者のおっさんは無自覚に無双する～たった一人で門番をしてたら、いつの間にか最強になっていた～",
    "url": "https://tonarinoyj.jp/episode/12207421984480485123",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421984480439052",
    "authors": [
     "kimimaro",
@@ -56,7 +56,7 @@
    "kind": "連載",
    "title": "魔王さまの金曜日",
    "url": "https://tonarinoyj.jp/episode/12207421984093802437",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421984080772880",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -140,7 +140,7 @@
    "kind": "連載",
    "title": "シュガーハイに放課後",
    "url": "https://tonarinoyj.jp/episode/12207421983906108939",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421983906084148",
    "authors": [
     "ふじさちこ"
@@ -250,7 +250,7 @@
    "kind": "連載",
    "title": "ワンパンマン",
    "url": "https://tonarinoyj.jp/episode/13932016480028985383",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/13932016480028984490",
    "authors": [
     "ＯＮＥ",
@@ -2286,11 +2286,85 @@
    "kind": "連載",
    "title": "都市伝説解体センター Another Record",
    "url": "https://tonarinoyj.jp/episode/12207421983946900881",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
-   "rss": "https://tonarinoyj.jp/rss/series/12207421984597598583",
-   "changed": false,
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
+   "rss": "https://tonarinoyj.jp/rss/series/12207421983946860057",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
-   "error": "HTTP 404"
+   "authors": [
+    "月並きら",
+    "名束くだん",
+    "『都市伝説解体センター』（墓場文庫）",
+    "集英社ゲームズ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 9,
+   "chapters": [
+    {
+     "cid": "12207421983946900881",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/07/24",
+     "badge": null
+    },
+    {
+     "cid": "12207421984040157037",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/08/07",
+     "badge": null
+    },
+    {
+     "cid": "12207421984112253234",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/08/21",
+     "badge": null
+    },
+    {
+     "cid": "12207421984350205603",
+     "label": "番外編1話",
+     "subtitle": "",
+     "date": "2026/10/16",
+     "badge": null
+    },
+    {
+     "cid": "12207421984436708480",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/10/30",
+     "badge": null
+    },
+    {
+     "cid": "12207421984486492597",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/11/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421984570878703",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421984610929982",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "12207421984685349838",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T15:05:27+09:00"
   },
   "12207421983962534338": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -2298,7 +2372,7 @@
    "kind": "連載",
    "title": "都市伝説解体センター Another Record 特別版",
    "url": "https://tonarinoyj.jp/episode/12207421983962547846",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421983962534338",
    "authors": [
     "月並きら",
@@ -2327,9 +2401,81 @@
    "kind": "連載",
    "title": "高みの鷹見さん",
    "url": "https://tonarinoyj.jp/episode/2551460909675347886",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
-   "rss": "https://tonarinoyj.jp/rss/series/12207421984597602877",
-   "error": "HTTP 404"
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
+   "rss": "https://tonarinoyj.jp/rss/series/2551460909675347435",
+   "authors": [
+    "谷垣岳"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 9,
+   "chapters": [
+    {
+     "cid": "2551460909675347886",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/10/10",
+     "badge": null
+    },
+    {
+     "cid": "2551460909710560473",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2025/10/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909740435960",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2025/10/31",
+     "badge": null
+    },
+    {
+     "cid": "2551460909938792084",
+     "label": "休載イラスト",
+     "subtitle": "",
+     "date": "2025/12/19",
+     "badge": null
+    },
+    {
+     "cid": "2551460909938792101",
+     "label": "年賀イラスト",
+     "subtitle": "",
+     "date": "2026/01/01",
+     "badge": null
+    },
+    {
+     "cid": "12207421983670754167",
+     "label": "休載イラスト",
+     "subtitle": "",
+     "date": "2026/05/08",
+     "badge": null
+    },
+    {
+     "cid": "12207421983749561545",
+     "label": "休載イラスト",
+     "subtitle": "",
+     "date": "2026/05/22",
+     "badge": null
+    },
+    {
+     "cid": "12207421984410795761",
+     "label": "休載イラスト",
+     "subtitle": "",
+     "date": "2026/10/23",
+     "badge": null
+    },
+    {
+     "cid": "12207421984575672838",
+     "label": "休載イラスト",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T15:05:27+09:00"
   },
   "12207421984665902886": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -2337,9 +2483,117 @@
    "kind": "連載",
    "title": "二周目賢者の英雄譚 ～生まれ変わった最強、前世で鍛えた魔法で学園無双する～",
    "url": "https://tonarinoyj.jp/episode/2550912965688787058",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
-   "rss": "https://tonarinoyj.jp/rss/series/12207421984665902886",
-   "error": "HTTP 404"
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
+   "rss": "https://tonarinoyj.jp/rss/series/2550912965688785229",
+   "authors": [
+    "岸本和葉",
+    "蛍幻飛鳥"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 14,
+   "chapters": [
+    {
+     "cid": "2550912965688787058",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/05/13",
+     "badge": null
+    },
+    {
+     "cid": "2551460909939396128",
+     "label": "年賀イラスト",
+     "subtitle": "",
+     "date": "2026/01/01",
+     "badge": null
+    },
+    {
+     "cid": "12207421984382492515",
+     "label": "第18-1話",
+     "subtitle": "",
+     "date": "2026/10/20",
+     "badge": null
+    },
+    {
+     "cid": "12207421984447306245",
+     "label": "第18-2話",
+     "subtitle": "",
+     "date": "2026/11/03",
+     "badge": null
+    },
+    {
+     "cid": "12207421984576263528",
+     "label": "第19-1話",
+     "subtitle": "",
+     "date": "2026/12/01",
+     "badge": null
+    },
+    {
+     "cid": "12207421984610929986",
+     "label": "第19-2話",
+     "subtitle": "",
+     "date": "2026/12/15",
+     "badge": null
+    },
+    {
+     "cid": "2550912965729805745",
+     "label": "第2-1話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965813244035",
+     "label": "第2-2話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965861920522",
+     "label": "第3-1話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965927172538",
+     "label": "第3-2話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965988492500",
+     "label": "第4-1話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912966060745119",
+     "label": "第4-2話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909452467618",
+     "label": "第5-1話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909509036078",
+     "label": "第5-2話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T15:05:27+09:00"
   },
   "12207421984665899894": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -2347,9 +2601,236 @@
    "kind": "連載",
    "title": "左遷された第三王女は『辺境改革』を始めます!!",
    "url": "https://tonarinoyj.jp/episode/2550912965213704319",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
-   "rss": "https://tonarinoyj.jp/rss/series/12207421984665899894",
-   "error": "HTTP 404"
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
+   "rss": "https://tonarinoyj.jp/rss/series/2550912965213702995",
+   "authors": [
+    "日之影ソラ",
+    "あずまたま"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 31,
+   "chapters": [
+    {
+     "cid": "2550912965213704319",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/02/11",
+     "badge": null
+    },
+    {
+     "cid": "2550912966003478832",
+     "label": "休載イラスト",
+     "subtitle": "",
+     "date": "2025/07/29",
+     "badge": null
+    },
+    {
+     "cid": "2551460909632931033",
+     "label": "番外編",
+     "subtitle": "",
+     "date": "2025/10/07",
+     "badge": null
+    },
+    {
+     "cid": "2551460909935332614",
+     "label": "年賀イラスト",
+     "subtitle": "",
+     "date": "2026/01/01",
+     "badge": null
+    },
+    {
+     "cid": "12207421983714390234",
+     "label": "番外編",
+     "subtitle": "",
+     "date": "2026/05/19",
+     "badge": null
+    },
+    {
+     "cid": "12207421983921870096",
+     "label": "第35話",
+     "subtitle": "",
+     "date": "2026/07/28",
+     "badge": null
+    },
+    {
+     "cid": "12207421984051970469",
+     "label": "第36話",
+     "subtitle": "",
+     "date": "2026/08/11",
+     "badge": null
+    },
+    {
+     "cid": "12207421984093802454",
+     "label": "第37話",
+     "subtitle": "",
+     "date": "2026/08/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421984156562316",
+     "label": "第38話",
+     "subtitle": "",
+     "date": "2026/09/08",
+     "badge": null
+    },
+    {
+     "cid": "12207421984242199404",
+     "label": "第39話",
+     "subtitle": "",
+     "date": "2026/09/22",
+     "badge": null
+    },
+    {
+     "cid": "12207421984322272648",
+     "label": "第40話",
+     "subtitle": "",
+     "date": "2026/10/06",
+     "badge": null
+    },
+    {
+     "cid": "12207421984340720095",
+     "label": "第41話",
+     "subtitle": "",
+     "date": "2026/10/20",
+     "badge": null
+    },
+    {
+     "cid": "12207421984401387529",
+     "label": "第42話",
+     "subtitle": "",
+     "date": "2026/11/03",
+     "badge": null
+    },
+    {
+     "cid": "12207421984475669020",
+     "label": "休載漫画",
+     "subtitle": "",
+     "date": "2026/11/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421984576263516",
+     "label": "第43話",
+     "subtitle": "",
+     "date": "2026/12/01",
+     "badge": null
+    },
+    {
+     "cid": "12207421984607262450",
+     "label": "第44話",
+     "subtitle": "",
+     "date": "2026/12/15",
+     "badge": null
+    },
+    {
+     "cid": "2550912965304513972",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965374050432",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965436990262",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965483945571",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965566271507",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965634480000",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965688787091",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965757174557",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965817218827",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965886575564",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965947830796",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912966067796316",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909456956042",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909529436372",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909562727168",
+     "label": "第16話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T15:05:27+09:00"
   },
   "12207421984113134519": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -2357,11 +2838,230 @@
    "kind": "連載",
    "title": "東京KINOKO〜世界ランキング1位のコミュ力最弱JK〜",
    "url": "https://tonarinoyj.jp/episode/2550912966036144156",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
-   "rss": "https://tonarinoyj.jp/rss/series/12207421984113134519",
-   "changed": false,
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
+   "rss": "https://tonarinoyj.jp/rss/series/2550912966036143710",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
-   "error": "HTTP 404"
+   "authors": [
+    "四葉夕卜",
+    "加藤よし江"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 30,
+   "chapters": [
+    {
+     "cid": "2550912966036144156",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/08/01",
+     "badge": null
+    },
+    {
+     "cid": "2551460909475074366",
+     "label": "第3.5話",
+     "subtitle": "",
+     "date": "2025/08/22",
+     "badge": null
+    },
+    {
+     "cid": "2551460909533596816",
+     "label": "第4.5話",
+     "subtitle": "",
+     "date": "2025/09/05",
+     "badge": null
+    },
+    {
+     "cid": "2551460909599748625",
+     "label": "第5.5話",
+     "subtitle": "",
+     "date": "2025/09/19",
+     "badge": null
+    },
+    {
+     "cid": "2551460909649216916",
+     "label": "第6.5話",
+     "subtitle": "",
+     "date": "2025/10/03",
+     "badge": null
+    },
+    {
+     "cid": "2551460909710325093",
+     "label": "第7.5話",
+     "subtitle": "",
+     "date": "2025/10/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909761899997",
+     "label": "第8.5話",
+     "subtitle": "",
+     "date": "2025/10/31",
+     "badge": null
+    },
+    {
+     "cid": "2551460909806523859",
+     "label": "第9.5話",
+     "subtitle": "",
+     "date": "2025/11/14",
+     "badge": null
+    },
+    {
+     "cid": "2551460909865967341",
+     "label": "第10.5話",
+     "subtitle": "",
+     "date": "2025/11/28",
+     "badge": null
+    },
+    {
+     "cid": "2551460909913136857",
+     "label": "コミックス告知",
+     "subtitle": "",
+     "date": "2025/12/12",
+     "badge": null
+    },
+    {
+     "cid": "2551460909942164840",
+     "label": "オマケイラスト",
+     "subtitle": "",
+     "date": "2025/12/26",
+     "badge": null
+    },
+    {
+     "cid": "2551460909942164846",
+     "label": "年賀イラスト",
+     "subtitle": "",
+     "date": "2026/01/01",
+     "badge": null
+    },
+    {
+     "cid": "12207421984373430093",
+     "label": "第30話",
+     "subtitle": "",
+     "date": "2026/10/16",
+     "badge": null
+    },
+    {
+     "cid": "12207421984436708474",
+     "label": "第31話",
+     "subtitle": "",
+     "date": "2026/10/30",
+     "badge": null
+    },
+    {
+     "cid": "12207421984570878707",
+     "label": "第32話",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421984633758660",
+     "label": "第33話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "2550912966060745132",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912966097318789",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909509036046",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909563679098",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909629235979",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909679094728",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909725804343",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909787375052",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909832726757",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909892586531",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909942164826",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460910018206788",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460910069494049",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421984656688756",
+     "label": "第34話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T15:05:27+09:00"
   },
   "12207421984247721187": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -2369,11 +3069,222 @@
    "kind": "連載",
    "title": "勇者遺族",
    "url": "https://tonarinoyj.jp/episode/2551460910093823813",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
-   "rss": "https://tonarinoyj.jp/rss/series/12207421984247721187",
-   "changed": false,
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
+   "rss": "https://tonarinoyj.jp/rss/series/2551460910093671943",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
-   "error": "HTTP 404"
+   "authors": [
+    "印牧巻"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 29,
+   "chapters": [
+    {
+     "cid": "12207421983343176216",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2025/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983379042099",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2025/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983400754683",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2025/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983429209081",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2025/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983451497881",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2025/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983480887833",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2025/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983506395934",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2025/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983532856640",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2025/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983559934725",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2025/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983584539552",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2025/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983615432697",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2025/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983637878448",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2025/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983667084520",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2025/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983667084524",
+     "label": "おまけまんが",
+     "subtitle": "",
+     "date": "2025/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983714390206",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2025/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983741715757",
+     "label": "第16話",
+     "subtitle": "",
+     "date": "2025/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460910093823813",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421984069411021",
+     "label": "暑中お見舞いイラスト",
+     "subtitle": "",
+     "date": "2026/08/14",
+     "badge": null
+    },
+    {
+     "cid": "12207421984284937371",
+     "label": "おまけイラスト",
+     "subtitle": "",
+     "date": "2026/09/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421984436708499",
+     "label": "第37話",
+     "subtitle": "",
+     "date": "2026/10/30",
+     "badge": null
+    },
+    {
+     "cid": "12207421984475669006",
+     "label": "第38話",
+     "subtitle": "",
+     "date": "2026/11/06",
+     "badge": null
+    },
+    {
+     "cid": "12207421984504172716",
+     "label": "第39話",
+     "subtitle": "",
+     "date": "2026/11/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421984531210845",
+     "label": "おまけまんが",
+     "subtitle": "",
+     "date": "2026/11/20",
+     "badge": null
+    },
+    {
+     "cid": "12207421984570878677",
+     "label": "第40話",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421984603556526",
+     "label": "第41話",
+     "subtitle": "",
+     "date": "2026/12/04",
+     "badge": null
+    },
+    {
+     "cid": "12207421984625748108",
+     "label": "第42話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "12207421984625748112",
+     "label": "YJ出張読切",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421984625748118",
+     "label": "第43話",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    },
+    {
+     "cid": "12207421984660882078",
+     "label": "第44話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T15:05:27+09:00"
   },
   "12207421984665891416": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -2381,9 +3292,251 @@
    "kind": "連載",
    "title": "異世界ひろゆき",
    "url": "https://tonarinoyj.jp/episode/3270296674422740684",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
-   "rss": "https://tonarinoyj.jp/rss/series/12207421984665891416",
-   "error": "HTTP 404"
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
+   "rss": "https://tonarinoyj.jp/rss/series/3270296674422646591",
+   "authors": [
+    "戸塚たくす",
+    "西出ケンゴロー",
+    "ひろゆき"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 33,
+   "chapters": [
+    {
+     "cid": "4856001361383185070",
+     "label": "特別編",
+     "subtitle": "",
+     "date": "2023/07/03",
+     "badge": null
+    },
+    {
+     "cid": "2550689798750452769",
+     "label": "特別編",
+     "subtitle": "",
+     "date": "2024/06/28",
+     "badge": null
+    },
+    {
+     "cid": "3270296674422740684",
+     "label": "第1話①",
+     "subtitle": "",
+     "date": "2024/07/18",
+     "badge": null
+    },
+    {
+     "cid": "3270375685346400077",
+     "label": "第1話②",
+     "subtitle": "",
+     "date": "2024/07/18",
+     "badge": null
+    },
+    {
+     "cid": "3270375685379834825",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2024/07/18",
+     "badge": null
+    },
+    {
+     "cid": "10044607041200390654",
+     "label": "第22話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "11341664176563908738",
+     "label": "第23話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "14079602755101045744",
+     "label": "第18話①",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "14079602755153186399",
+     "label": "第18話②",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "14079602755227111665",
+     "label": "第19話①",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "14079602755302818111",
+     "label": "第19話②",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "14079602755430265416",
+     "label": "第20話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "14079602755588672279",
+     "label": "第21話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550668106023058949",
+     "label": "第24話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798380811360",
+     "label": "第25話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798574883013",
+     "label": "第26話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316112896825292166",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316112896867289158",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316112896928974586",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190246929190274",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190246964848928",
+     "label": "第9話①",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190246982063478",
+     "label": "第9話②",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190247044104846",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190247113054091",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3270375685411948647",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3270375685454269678",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "4855956445049981135",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "4856001361004610164",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "4856001361074305697",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "4856001361139078656",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "4856001361217947751",
+     "label": "第16話①",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "4856001361313770977",
+     "label": "第16話②",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "4856001361588326331",
+     "label": "第17話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T15:05:27+09:00"
   },
   "12207421984665887834": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -2391,11 +3544,125 @@
    "kind": "連載",
    "title": "バグエゴ",
    "url": "https://tonarinoyj.jp/episode/10044607041215065601",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
-   "rss": "https://tonarinoyj.jp/rss/series/12207421984665887834",
-   "changed": false,
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
+   "rss": "https://tonarinoyj.jp/rss/series/14079602755640947089",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
-   "error": "HTTP 404"
+   "authors": [
+    "ONE",
+    "設楽清人"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 15,
+   "chapters": [
+    {
+     "cid": "10044607041215065601",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2024/01/18",
+     "badge": null
+    },
+    {
+     "cid": "2550912964738783935",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2024/10/19",
+     "badge": null
+    },
+    {
+     "cid": "2550912964738783943",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2024/10/19",
+     "badge": null
+    },
+    {
+     "cid": "2550912964875715486",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2024/11/19",
+     "badge": null
+    },
+    {
+     "cid": "2551460909803128506",
+     "label": "出張読切",
+     "subtitle": "",
+     "date": "2025/11/13",
+     "badge": null
+    },
+    {
+     "cid": "2550912965007471434",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965123742765",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965279722985",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965402656162",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965689505360",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965822071430",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965951927166",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912966093039517",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909571493465",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421984642232513",
+     "label": "第26話前編",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T15:05:27+09:00"
   },
   "12207421984035643685": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -2403,11 +3670,439 @@
    "kind": "連載",
    "title": "やめろ好きになってしまう",
    "url": "https://tonarinoyj.jp/episode/2550912965288156006",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
-   "rss": "https://tonarinoyj.jp/rss/series/12207421984035643685",
-   "changed": false,
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
+   "rss": "https://tonarinoyj.jp/rss/series/2550912965288139413",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
-   "error": "HTTP 404"
+   "authors": [
+    "もりぐちあきら"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 60,
+   "chapters": [
+    {
+     "cid": "2550912965288156006",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/03/14",
+     "badge": null
+    },
+    {
+     "cid": "2550912965378523267",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2025/03/14",
+     "badge": null
+    },
+    {
+     "cid": "2550912965378523274",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2025/03/14",
+     "badge": null
+    },
+    {
+     "cid": "2550912965441325079",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2025/03/21",
+     "badge": null
+    },
+    {
+     "cid": "2550912965474659608",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2025/03/28",
+     "badge": null
+    },
+    {
+     "cid": "2550912965853844561",
+     "label": "第15.5話",
+     "subtitle": "",
+     "date": "2025/06/20",
+     "badge": null
+    },
+    {
+     "cid": "2550912966068970499",
+     "label": "第21.5話",
+     "subtitle": "",
+     "date": "2025/08/08",
+     "badge": null
+    },
+    {
+     "cid": "2551460909533596812",
+     "label": "第24.5話",
+     "subtitle": "",
+     "date": "2025/09/05",
+     "badge": null
+    },
+    {
+     "cid": "2551460909652411659",
+     "label": "第27.5話",
+     "subtitle": "",
+     "date": "2025/10/03",
+     "badge": null
+    },
+    {
+     "cid": "2551460909671533074",
+     "label": "第27.8話",
+     "subtitle": "",
+     "date": "2025/10/10",
+     "badge": null
+    },
+    {
+     "cid": "2551460909887247820",
+     "label": "第32.5話",
+     "subtitle": "",
+     "date": "2025/12/05",
+     "badge": null
+    },
+    {
+     "cid": "2551460909944004495",
+     "label": "年賀イラスト",
+     "subtitle": "",
+     "date": "2026/01/01",
+     "badge": null
+    },
+    {
+     "cid": "2551460910069494053",
+     "label": "おまけイラスト",
+     "subtitle": "",
+     "date": "2026/01/23",
+     "badge": null
+    },
+    {
+     "cid": "2551460910093823825",
+     "label": "第37.5話",
+     "subtitle": "",
+     "date": "2026/01/30",
+     "badge": null
+    },
+    {
+     "cid": "12207421984401387485",
+     "label": "第71話",
+     "subtitle": "",
+     "date": "2026/10/30",
+     "badge": null
+    },
+    {
+     "cid": "12207421984466363691",
+     "label": "第72話",
+     "subtitle": "",
+     "date": "2026/11/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421984504172735",
+     "label": "第73話",
+     "subtitle": "",
+     "date": "2026/11/20",
+     "badge": null
+    },
+    {
+     "cid": "12207421984531210853",
+     "label": "第74話",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421984566908205",
+     "label": "第75話",
+     "subtitle": "",
+     "date": "2026/12/04",
+     "badge": null
+    },
+    {
+     "cid": "12207421984603556521",
+     "label": "第76話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "12207421983343176205",
+     "label": "第38話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983343176212",
+     "label": "第39話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421983371289234",
+     "label": "第40話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965503979914",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965537832180",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965565997801",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965606938703",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965634479993",
+     "label": "第9.5話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965665162868",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965693474314",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965729805722",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965761276611",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965791206817",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965822071422",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965879572431",
+     "label": "第16話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965918001744",
+     "label": "第17話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965947830808",
+     "label": "第18話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912965982627794",
+     "label": "第19話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912966008018787",
+     "label": "第20話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912966040261897",
+     "label": "第21話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912966097974140",
+     "label": "第22話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909479443059",
+     "label": "第23話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909509036035",
+     "label": "第24話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909562727160",
+     "label": "第25話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909595402447",
+     "label": "第26話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909629236002",
+     "label": "第27話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909709484921",
+     "label": "第28話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909732763845",
+     "label": "YJ出張掲載版①",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909732810461",
+     "label": "第29話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909787375048",
+     "label": "第30話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909813770603",
+     "label": "第31話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909829094006",
+     "label": "第32話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909829094013",
+     "label": "YJ出張掲載版②",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909917094173",
+     "label": "第33話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909942164852",
+     "label": "第34話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460909944004488",
+     "label": "第35話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460910010668995",
+     "label": "第36話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2551460910040867716",
+     "label": "第37話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421984638295903",
+     "label": "第77話",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    },
+    {
+     "cid": "12207421984660882068",
+     "label": "第78話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T15:05:27+09:00"
   },
   "12207421984247734034": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -2415,11 +4110,264 @@
    "kind": "連載",
    "title": "あなた達それでも先生ですかっ！",
    "url": "https://tonarinoyj.jp/episode/10044607041236939652",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
-   "rss": "https://tonarinoyj.jp/rss/series/12207421984247734034",
-   "changed": false,
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
+   "rss": "https://tonarinoyj.jp/rss/series/10044607041236939354",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
-   "error": "HTTP 404"
+   "authors": [
+    "石坂リューダイ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 35,
+   "chapters": [
+    {
+     "cid": "10044607041236939652",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2024/01/26",
+     "badge": null
+    },
+    {
+     "cid": "11341664176567077937",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2024/02/02",
+     "badge": null
+    },
+    {
+     "cid": "2550689798398454252",
+     "label": "番外編 おまけ①",
+     "subtitle": "",
+     "date": "2024/04/12",
+     "badge": null
+    },
+    {
+     "cid": "2550689798504883185",
+     "label": "番外編 おまけ②",
+     "subtitle": "",
+     "date": "2024/05/03",
+     "badge": null
+    },
+    {
+     "cid": "2550689798658974233",
+     "label": "番外編 おまけ③",
+     "subtitle": "",
+     "date": "2024/06/07",
+     "badge": null
+    },
+    {
+     "cid": "2550689798689687273",
+     "label": "番外編 おまけ④",
+     "subtitle": "",
+     "date": "2024/06/14",
+     "badge": null
+    },
+    {
+     "cid": "2550689798816034048",
+     "label": "番外編 おまけ⑤",
+     "subtitle": "",
+     "date": "2024/07/12",
+     "badge": null
+    },
+    {
+     "cid": "2550912964943869997",
+     "label": "休載イラスト",
+     "subtitle": "",
+     "date": "2024/11/29",
+     "badge": null
+    },
+    {
+     "cid": "2550912965511054643",
+     "label": "休載イラスト",
+     "subtitle": "",
+     "date": "2025/04/04",
+     "badge": null
+    },
+    {
+     "cid": "2550912966060745136",
+     "label": "休載イラスト",
+     "subtitle": "",
+     "date": "2025/08/08",
+     "badge": null
+    },
+    {
+     "cid": "12207421984625748097",
+     "label": "第43話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "11341664176584933919",
+     "label": "第2.5話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "11341664176594348116",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550668106002349823",
+     "label": "第3.5話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550668106023058967",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798282274437",
+     "label": "第4.5話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798308532109",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798333780150",
+     "label": "第5.5話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798351504654",
+     "label": "第6話①",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798355046021",
+     "label": "第6話②",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798423964385",
+     "label": "第7話①",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798426304106",
+     "label": "第7話②",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798579483109",
+     "label": "第8話①",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798611335230",
+     "label": "第8.5話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798633680529",
+     "label": "第8話②",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798727940798",
+     "label": "第9話①",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798763564701",
+     "label": "第9話②",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798789407234",
+     "label": "第9話③",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798883330200",
+     "label": "第10話①",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912964420357196",
+     "label": "第10話②",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912964439472127",
+     "label": "第10.5話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912964517475058",
+     "label": "第11話①",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912964551269103",
+     "label": "第11話②",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912964580419935",
+     "label": "第11.5話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421984689938993",
+     "label": "第44話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T15:05:27+09:00"
   },
   "12207421984665881079": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -2427,11 +4375,293 @@
    "kind": "連載",
    "title": "スライム聖女",
    "url": "https://tonarinoyj.jp/episode/14079602755535964377",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
-   "rss": "https://tonarinoyj.jp/rss/series/12207421984665881079",
-   "changed": false,
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
+   "rss": "https://tonarinoyj.jp/rss/series/14079602755518368515",
    "list_date": "Tue, 22 Dec 2026 03:00:00 +0000",
-   "error": "HTTP 404"
+   "authors": [
+    "八緒あいら",
+    "午子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 39,
+   "chapters": [
+    {
+     "cid": "14079602755599749061",
+     "label": "年賀イラスト",
+     "subtitle": "",
+     "date": "2023/01/01",
+     "badge": null
+    },
+    {
+     "cid": "2550912965035144467",
+     "label": "年賀イラスト",
+     "subtitle": "",
+     "date": "2024/01/01",
+     "badge": null
+    },
+    {
+     "cid": "2550689798819303080",
+     "label": "休載イラスト",
+     "subtitle": "",
+     "date": "2024/07/23",
+     "badge": null
+    },
+    {
+     "cid": "2550912964913273837",
+     "label": "休載イラスト",
+     "subtitle": "",
+     "date": "2024/11/26",
+     "badge": null
+    },
+    {
+     "cid": "14079602755535964377",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2024/11/28",
+     "badge": null
+    },
+    {
+     "cid": "2550912965982627817",
+     "label": "休載イラスト",
+     "subtitle": "",
+     "date": "2025/08/05",
+     "badge": null
+    },
+    {
+     "cid": "2551460909789258441",
+     "label": "休載イラスト",
+     "subtitle": "",
+     "date": "2025/11/11",
+     "badge": null
+    },
+    {
+     "cid": "2551460909946956973",
+     "label": "年賀イラスト",
+     "subtitle": "",
+     "date": "2026/01/01",
+     "badge": null
+    },
+    {
+     "cid": "12207421983656832559",
+     "label": "休載イラスト",
+     "subtitle": "",
+     "date": "2026/04/28",
+     "badge": null
+    },
+    {
+     "cid": "12207421984284937404",
+     "label": "第65話",
+     "subtitle": "",
+     "date": "2026/09/29",
+     "badge": null
+    },
+    {
+     "cid": "12207421984340720085",
+     "label": "第66話",
+     "subtitle": "",
+     "date": "2026/10/13",
+     "badge": null
+    },
+    {
+     "cid": "12207421984415780108",
+     "label": "第67話",
+     "subtitle": "",
+     "date": "2026/10/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421984480485127",
+     "label": "第68話",
+     "subtitle": "",
+     "date": "2026/11/10",
+     "badge": null
+    },
+    {
+     "cid": "12207421984544056477",
+     "label": "第69話",
+     "subtitle": "",
+     "date": "2026/11/24",
+     "badge": null
+    },
+    {
+     "cid": "12207421984610929940",
+     "label": "第70話",
+     "subtitle": "",
+     "date": "2026/12/08",
+     "badge": null
+    },
+    {
+     "cid": "10044607041220341694",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "11341664176569511026",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "14079602755592491683",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "14079602755599749065",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550668105996440459",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798270550880",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798324715213",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798358548616",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798417307149",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798481632696",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798553685544",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798606874499",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798667698030",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798727940865",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550689798793510186",
+     "label": "第16話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912964425541390",
+     "label": "第17話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912964484658891",
+     "label": "第18話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912964551956344",
+     "label": "第19話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912964610401904",
+     "label": "第20話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912964681656253",
+     "label": "第21話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912964733466533",
+     "label": "第22話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912964793476827",
+     "label": "第23話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "2550912964857536958",
+     "label": "第24話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421984664691512",
+     "label": "第71話",
+     "subtitle": "",
+     "date": "2026/12/22",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T15:05:27+09:00"
   },
   "12207421984665876551": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -2439,9 +4669,222 @@
    "kind": "連載",
    "title": "【世界最強の執事】ブラック職場を追放された俺、氷の令嬢に拾われる",
    "url": "https://tonarinoyj.jp/episode/3269754496829555850",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
-   "rss": "https://tonarinoyj.jp/rss/series/12207421984665876551",
-   "error": "HTTP 404"
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
+   "rss": "https://tonarinoyj.jp/rss/series/3269754496829554005",
+   "authors": [
+    "昼行燈",
+    "kamui"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 29,
+   "chapters": [
+    {
+     "cid": "14079602755595403405",
+     "label": "年賀イラスト",
+     "subtitle": "",
+     "date": "2023/01/01",
+     "badge": null
+    },
+    {
+     "cid": "14079602755260390662",
+     "label": "休載イラスト",
+     "subtitle": "",
+     "date": "2023/10/03",
+     "badge": null
+    },
+    {
+     "cid": "14079602755386930245",
+     "label": "休載イラスト",
+     "subtitle": "",
+     "date": "2023/10/31",
+     "badge": null
+    },
+    {
+     "cid": "2550912965036015787",
+     "label": "年賀イラスト",
+     "subtitle": "",
+     "date": "2024/01/01",
+     "badge": null
+    },
+    {
+     "cid": "2550912964485049412",
+     "label": "休載イラスト",
+     "subtitle": "",
+     "date": "2024/08/20",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829555850",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2024/11/06",
+     "badge": null
+    },
+    {
+     "cid": "3270375685325918216",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2024/11/06",
+     "badge": null
+    },
+    {
+     "cid": "3270375685363026141",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2024/11/06",
+     "badge": null
+    },
+    {
+     "cid": "2551460909939943829",
+     "label": "年賀イラスト",
+     "subtitle": "",
+     "date": "2026/01/01",
+     "badge": null
+    },
+    {
+     "cid": "12207421984516805756",
+     "label": "第64話",
+     "subtitle": "",
+     "date": "2026/11/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421984638295877",
+     "label": "第65話",
+     "subtitle": "",
+     "date": "2026/12/15",
+     "badge": null
+    },
+    {
+     "cid": "14079602755062856262",
+     "label": "第21話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316112896806262051",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316112896891051317",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316112896928974652",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190246907033736",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190246935308057",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190247016780006",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190247048277286",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190247115428911",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3270375685427461461",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "4855956445046798729",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "4855956445093134291",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "4856001361047280603",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "4856001361135790720",
+     "label": "第16話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "4856001361214499039",
+     "label": "第17話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "4856001361265948062",
+     "label": "第18話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "4856001361369723413",
+     "label": "第19話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "4856001361493039409",
+     "label": "第20話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T15:05:27+09:00"
   },
   "12207421984247747765": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -2449,11 +4892,194 @@
    "kind": "連載",
    "title": "超人X",
    "url": "https://tonarinoyj.jp/episode/3269754496306260379",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
-   "rss": "https://tonarinoyj.jp/rss/series/12207421984247747765",
-   "changed": false,
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
+   "rss": "https://tonarinoyj.jp/rss/series/3269754496306260262",
    "list_date": "Mon, 21 Dec 2026 09:00:00 +0000",
-   "error": "HTTP 404"
+   "authors": [
+    "石田スイ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 25,
+   "chapters": [
+    {
+     "cid": "3269754496306260379",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2021/05/10",
+     "badge": null
+    },
+    {
+     "cid": "14079602755604641233",
+     "label": "年賀イラスト",
+     "subtitle": "",
+     "date": "2023/01/01",
+     "badge": null
+    },
+    {
+     "cid": "2550912965056121572",
+     "label": "年賀イラスト",
+     "subtitle": "",
+     "date": "2024/01/01",
+     "badge": null
+    },
+    {
+     "cid": "2551460909944004483",
+     "label": "年賀イラスト",
+     "subtitle": "",
+     "date": "2026/01/01",
+     "badge": null
+    },
+    {
+     "cid": "3269754496372136604",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3269754496401017723",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3269754496408372121",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3269754496421999694",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3269754496433009849",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3269754496456395088",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3269754496500689874",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3269754496522238221",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3269754496545585294",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3269754496556850474",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3269754496572306843",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3269754496604275592",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3269754496617142731",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3269754496625181678",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3269754496747327790",
+     "label": "第16話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3269754496773678032",
+     "label": "第17話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3269754496829058922",
+     "label": "第18話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3269754496842804696",
+     "label": "第19話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3269754496872308304",
+     "label": "第20話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "3269754496888241830",
+     "label": "第21話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421984674108925",
+     "label": "第80話",
+     "subtitle": "",
+     "date": "2026/12/21",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T15:05:27+09:00"
   },
   "12207421984247763260": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -2461,11 +5087,363 @@
    "kind": "連載",
    "title": "俺だけ不遇スキルの異世界召喚叛逆記～最弱スキル【吸収】が全てを飲み込むまで～",
    "url": "https://tonarinoyj.jp/episode/316112896809499266",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
-   "rss": "https://tonarinoyj.jp/rss/series/12207421984247763260",
-   "changed": false,
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
+   "rss": "https://tonarinoyj.jp/rss/series/316112896809499003",
    "list_date": "Tue, 22 Dec 2026 03:00:00 +0000",
-   "error": "HTTP 404"
+   "authors": [
+    "すかいふぁーむ",
+    "高幡隆盛"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 49,
+   "chapters": [
+    {
+     "cid": "14079602755594185749",
+     "label": "年賀イラスト",
+     "subtitle": "",
+     "date": "2023/01/01",
+     "badge": null
+    },
+    {
+     "cid": "316190247054225053",
+     "label": "年賀イラスト",
+     "subtitle": "",
+     "date": "2023/01/01",
+     "badge": null
+    },
+    {
+     "cid": "2550912965052302250",
+     "label": "年賀イラスト",
+     "subtitle": "",
+     "date": "2024/01/01",
+     "badge": null
+    },
+    {
+     "cid": "316112896809499266",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2024/10/18",
+     "badge": null
+    },
+    {
+     "cid": "2551460909935332566",
+     "label": "年賀イラスト",
+     "subtitle": "",
+     "date": "2026/01/01",
+     "badge": null
+    },
+    {
+     "cid": "12207421983828651090",
+     "label": "第165話",
+     "subtitle": "",
+     "date": "2026/06/16",
+     "badge": null
+    },
+    {
+     "cid": "12207421983839260555",
+     "label": "第166話",
+     "subtitle": "",
+     "date": "2026/06/23",
+     "badge": null
+    },
+    {
+     "cid": "12207421983894046885",
+     "label": "第167話",
+     "subtitle": "",
+     "date": "2026/07/07",
+     "badge": null
+    },
+    {
+     "cid": "12207421983921870087",
+     "label": "第168話",
+     "subtitle": "",
+     "date": "2026/07/14",
+     "badge": null
+    },
+    {
+     "cid": "12207421983962547856",
+     "label": "第169話",
+     "subtitle": "",
+     "date": "2026/07/21",
+     "badge": null
+    },
+    {
+     "cid": "12207421983997602806",
+     "label": "第170話",
+     "subtitle": "",
+     "date": "2026/07/28",
+     "badge": null
+    },
+    {
+     "cid": "12207421984056355609",
+     "label": "第171話",
+     "subtitle": "",
+     "date": "2026/08/11",
+     "badge": null
+    },
+    {
+     "cid": "12207421984093802402",
+     "label": "第172話",
+     "subtitle": "",
+     "date": "2026/08/18",
+     "badge": null
+    },
+    {
+     "cid": "12207421984121293017",
+     "label": "第173話",
+     "subtitle": "",
+     "date": "2026/08/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421984152908696",
+     "label": "第174話",
+     "subtitle": "",
+     "date": "2026/09/01",
+     "badge": null
+    },
+    {
+     "cid": "12207421984208929869",
+     "label": "第175話",
+     "subtitle": "",
+     "date": "2026/09/15",
+     "badge": null
+    },
+    {
+     "cid": "12207421984284937386",
+     "label": "第176話",
+     "subtitle": "",
+     "date": "2026/09/29",
+     "badge": null
+    },
+    {
+     "cid": "12207421984322272619",
+     "label": "第177話",
+     "subtitle": "",
+     "date": "2026/10/06",
+     "badge": null
+    },
+    {
+     "cid": "12207421984373430137",
+     "label": "第178話",
+     "subtitle": "",
+     "date": "2026/10/20",
+     "badge": null
+    },
+    {
+     "cid": "12207421984401387523",
+     "label": "第179話",
+     "subtitle": "",
+     "date": "2026/10/27",
+     "badge": null
+    },
+    {
+     "cid": "12207421984447306239",
+     "label": "第180話",
+     "subtitle": "",
+     "date": "2026/11/03",
+     "badge": null
+    },
+    {
+     "cid": "12207421984475669011",
+     "label": "第181話",
+     "subtitle": "",
+     "date": "2026/11/10",
+     "badge": null
+    },
+    {
+     "cid": "12207421984582856136",
+     "label": "第182話",
+     "subtitle": "",
+     "date": "2026/12/01",
+     "badge": null
+    },
+    {
+     "cid": "12207421984610929958",
+     "label": "第183話",
+     "subtitle": "",
+     "date": "2026/12/08",
+     "badge": null
+    },
+    {
+     "cid": "12207421984642232518",
+     "label": "第184話",
+     "subtitle": "",
+     "date": "2026/12/15",
+     "badge": null
+    },
+    {
+     "cid": "316112896821425543",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316112896838279693",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316112896838279699",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316112896891051321",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316112896905330579",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316112896928974643",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316112896944640994",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190246913449568",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190246926195950",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190246945219961",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190246964848958",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190246988554770",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190247002924602",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190247020912264",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190247028743816",
+     "label": "第16話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190247042055402",
+     "label": "第17話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190247055761725",
+     "label": "第18話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190247095431743",
+     "label": "第19話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190247112501986",
+     "label": "第20話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "316190247136013735",
+     "label": "第21話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "4855956445050176089",
+     "label": "第22話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "4855956445071851812",
+     "label": "第23話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "4855956445093134295",
+     "label": "第24話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    },
+    {
+     "cid": "12207421984656688818",
+     "label": "第185話",
+     "subtitle": "",
+     "date": "2026/12/22",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T15:05:27+09:00"
   },
   "2550912964707023495": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -2473,7 +5451,7 @@
    "kind": "連載",
    "title": "ホストと魔王",
    "url": "https://tonarinoyj.jp/episode/2550912964707023923",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550912964707023495",
    "authors": [
     "ホン・トク"
@@ -2527,7 +5505,7 @@
    "kind": "連載",
    "title": "つづら先輩は元カノだから",
    "url": "https://tonarinoyj.jp/episode/12207421983972478434",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421983972383350",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -2681,7 +5659,7 @@
    "kind": "連載",
    "title": "蜜月大正浪漫譚",
    "url": "https://tonarinoyj.jp/episode/12207421983865476131",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421983865475307",
    "list_date": "Wed, 23 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -2870,7 +5848,7 @@
    "kind": "連載",
    "title": "バカ女26時",
    "url": "https://tonarinoyj.jp/episode/14079602755420766202",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/14079602755420764820",
    "authors": [
     "遠野めざ",
@@ -2946,7 +5924,7 @@
    "kind": "連載",
    "title": "しれっとすげぇこと言ってるギャル。ー私立パラの丸高校の日常ー",
    "url": "https://tonarinoyj.jp/episode/14079602755434966609",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/14079602755434966099",
    "authors": [
     "松浦太一（Plott）",
@@ -3092,7 +6070,7 @@
    "kind": "連載",
    "title": "ヤンキー君と科学ごはん",
    "url": "https://tonarinoyj.jp/episode/3270375685449569180",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/3270375685449568190",
    "list_date": "Wed, 23 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -3183,7 +6161,7 @@
    "kind": "連載",
    "title": "英雄少女と呪われの銀姫",
    "url": "https://tonarinoyj.jp/episode/2551460910044575820",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2551460910044574466",
    "authors": [
     "アルト",
@@ -3294,7 +6272,7 @@
    "kind": "連載",
    "title": "ただのおっさん×魔王の娘の辺境ワンダフルライフ",
    "url": "https://tonarinoyj.jp/episode/12207421983555318546",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421983555296753",
    "list_date": "Tue, 22 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -3407,7 +6385,7 @@
    "kind": "連載",
    "title": "転生格ゲーマー ～オジでも勝てる異世界攻略～",
    "url": "https://tonarinoyj.jp/episode/2551460909476438255",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2551460909476427388",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -3548,7 +6526,7 @@
    "kind": "連載",
    "title": "姉のともだち",
    "url": "https://tonarinoyj.jp/episode/10044607041237644941",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/10044607041237634306",
    "authors": [
     "高瀬わか"
@@ -3728,7 +6706,7 @@
    "kind": "連載",
    "title": "ウマ娘 プリティーダービー スターブロッサム",
    "url": "https://tonarinoyj.jp/episode/4856001361011376396",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/4856001361011365588",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -3884,7 +6862,7 @@
    "kind": "連載",
    "title": "皇帝の孫に転生する皇帝",
    "url": "https://tonarinoyj.jp/episode/14079602755284871527",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/14079602755284860316",
    "list_date": "Tue, 22 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -4144,7 +7122,7 @@
    "kind": "連載",
    "title": "聖母の断罪",
    "url": "https://tonarinoyj.jp/episode/4856001361192121329",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/4856001361192105370",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -4278,7 +7256,7 @@
    "kind": "連載",
    "title": "こういうのがいい",
    "url": "https://tonarinoyj.jp/episode/13933686331720966304",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/13933686331720966270",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -4544,7 +7522,7 @@
    "kind": "連載",
    "title": "転生ゴブリンだけど質問ある？",
    "url": "https://tonarinoyj.jp/episode/10834108156765668108",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/10834108156765668010",
    "authors": [
     "三木なずな",
@@ -4725,7 +7703,7 @@
    "kind": "連載",
    "title": "DINER ダイナー",
    "url": "https://tonarinoyj.jp/episode/10834108156643257685",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/10834108156642984307",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -4824,7 +7802,7 @@
    "kind": "連載",
    "title": "どこよりも遠い場所にいる君へ",
    "url": "https://tonarinoyj.jp/episode/2550912966013198884",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550912966013155276",
    "list_date": "Wed, 23 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -4909,7 +7887,7 @@
    "kind": "連載",
    "title": "メランコ・キリング",
    "url": "https://tonarinoyj.jp/episode/2551460909675347881",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2551460909675347433",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -5028,7 +8006,7 @@
    "kind": "連載",
    "title": "理想郷女子図鑑～私の結婚生活、とっても幸せです～",
    "url": "https://tonarinoyj.jp/episode/2550912965886575523",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550912965885968244",
    "authors": [
     "江坂純",
@@ -5251,7 +8229,7 @@
    "kind": "連載",
    "title": "生意気なギャル姉を解らせる話",
    "url": "https://tonarinoyj.jp/episode/2550689798814983672",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550689798814983023",
    "authors": [
     "江垣沼"
@@ -5438,7 +8416,7 @@
    "kind": "連載",
    "title": "救世主《メシア》～異世界を救った元勇者が魔物のあふれる現実世界を無双する～",
    "url": "https://tonarinoyj.jp/episode/316112896809499276",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/316112896809499010",
    "list_date": "Tue, 22 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -5649,7 +8627,7 @@
    "kind": "連載",
    "title": "読心貴族～男女比1：99世界の悪役令息～",
    "url": "https://tonarinoyj.jp/episode/12207421983406437378",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/12207421983406434984",
    "authors": [
     "マサイ",
@@ -5760,7 +8738,7 @@
    "kind": "連載",
    "title": "剣と魔法とNTR",
    "url": "https://tonarinoyj.jp/episode/2551460909596739902",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2551460909596739133",
    "authors": [
     "あかほりさとる",
@@ -5879,7 +8857,7 @@
    "kind": "連載",
    "title": "みんな〇んじゃえ",
    "url": "https://tonarinoyj.jp/episode/2551460909939396178",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2551460909939395349",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -6097,7 +9075,7 @@
    "kind": "連載",
    "title": "共飯グルメ！",
    "url": "https://tonarinoyj.jp/episode/2550689798727940806",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550689798727939973",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -6174,7 +9152,7 @@
    "kind": "連載",
    "title": "社畜テイマー、可愛いスライムのおかげで無自覚なまま無双する～うっかり国内トップの配信に映り込んで最強がバレました～",
    "url": "https://tonarinoyj.jp/episode/2550912965189854554",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550912965189801556",
    "list_date": "Tue, 22 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -6287,7 +9265,7 @@
    "kind": "連載",
    "title": "転生アラサー女子の異世改活 政略結婚は嫌なので、雑学知識で楽しい改革ライフを決行しちゃいます！",
    "url": "https://tonarinoyj.jp/episode/2550689798602473213",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550689798602472813",
    "list_date": "Tue, 22 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -6408,7 +9386,7 @@
    "kind": "連載",
    "title": "最強の剣聖と賢者のもとに転生した俺は無自覚無双する",
    "url": "https://tonarinoyj.jp/episode/2550912965289357177",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550912965289351186",
    "authors": [
     "岸本和葉",
@@ -6498,7 +9476,7 @@
    "kind": "連載",
    "title": "Summer Pocketsーなつのたからものー",
    "url": "https://tonarinoyj.jp/episode/2550912965528956586",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550912965517408115",
    "authors": [
     "wogura",
@@ -6567,11 +9545,313 @@
    "kind": "連載",
    "title": "怪しいおまわりさん",
    "url": "https://tonarinoyj.jp/episode/2550912964676689170",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
-   "rss": "https://tonarinoyj.jp/rss/series/12207421984210778159",
-   "changed": false,
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
+   "rss": "https://tonarinoyj.jp/rss/series/2550912964676688654",
    "list_date": "Wed, 23 Dec 2026 03:00:00 +0000",
-   "error": "HTTP 404"
+   "authors": [
+    "無機質"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 42,
+   "chapters": [
+    {
+     "cid": "2550912965035144514",
+     "label": "年賀イラスト",
+     "subtitle": "",
+     "date": "2024/01/01",
+     "badge": null
+    },
+    {
+     "cid": "2550912964676689170",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2024/10/02",
+     "badge": null
+    },
+    {
+     "cid": "2550912964694148980",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2024/10/09",
+     "badge": null
+    },
+    {
+     "cid": "2550912964729271476",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2024/10/16",
+     "badge": null
+    },
+    {
+     "cid": "2550912964759692279",
+     "label": "スナップ写真#1",
+     "subtitle": "",
+     "date": "2024/10/23",
+     "badge": null
+    },
+    {
+     "cid": "2550912964815320174",
+     "label": "スナップ写真#2",
+     "subtitle": "",
+     "date": "2024/11/06",
+     "badge": null
+    },
+    {
+     "cid": "2550912964852361514",
+     "label": "スナップ写真#3",
+     "subtitle": "",
+     "date": "2024/11/20",
+     "badge": null
+    },
+    {
+     "cid": "2550912964937122962",
+     "label": "スナップ写真#4",
+     "subtitle": "",
+     "date": "2024/12/04",
+     "badge": null
+    },
+    {
+     "cid": "2550912965007471427",
+     "label": "スナップ写真#5",
+     "subtitle": "",
+     "date": "2024/12/18",
+     "badge": null
+    },
+    {
+     "cid": "2550912965056121580",
+     "label": "スナップ写真#6",
+     "subtitle": "",
+     "date": "2025/01/22",
+     "badge": null
+    },
+    {
+     "cid": "2550912965241191367",
+     "label": "スナップ写真#7",
+     "subtitle": "",
+     "date": "2025/02/12",
+     "badge": null
+    },
+    {
+     "cid": "2550912965542214938",
+     "label": "スナップ写真#8",
+     "subtitle": "",
+     "date": "2025/04/16",
+     "badge": null
+    },
+    {
+     "cid": "2550912965766159370",
+     "label": "スナップ写真#9",
+     "subtitle": "",
+     "date": "2025/06/11",
+     "badge": null
+    },
+    {
+     "cid": "2551460909541857068",
+     "label": "スナップ写真#10",
+     "subtitle": "",
+     "date": "2025/09/10",
+     "badge": null
+    },
+    {
+     "cid": "2551460909865967346",
+     "label": "スナップ写真#11",
+     "subtitle": "",
+     "date": "2025/12/03",
+     "badge": null
+    },
+    {
+     "cid": "2551460909942164857",
+     "label": "年賀イラスト",
+     "subtitle": "",
+     "date": "2026/01/01",
+     "badge": null
+    },
+    {
+     "cid": "12207421983379042133",
+     "label": "スナップ写真#12",
+     "subtitle": "",
+     "date": "2026/02/25",
+     "badge": null
+    },
+    {
+     "cid": "12207421983738159848",
+     "label": "第30話",
+     "subtitle": "",
+     "date": "2026/05/20",
+     "badge": null
+    },
+    {
+     "cid": "12207421983793403022",
+     "label": "第31話",
+     "subtitle": "",
+     "date": "2026/06/03",
+     "badge": null
+    },
+    {
+     "cid": "12207421983877690981",
+     "label": "第32話",
+     "subtitle": "",
+     "date": "2026/06/24",
+     "badge": null
+    },
+    {
+     "cid": "12207421983910526841",
+     "label": "スナップ写真#13",
+     "subtitle": "",
+     "date": "2026/07/08",
+     "badge": null
+    },
+    {
+     "cid": "12207421983996392301",
+     "label": "第33話",
+     "subtitle": "",
+     "date": "2026/07/22",
+     "badge": null
+    },
+    {
+     "cid": "12207421984051970426",
+     "label": "第34話",
+     "subtitle": "",
+     "date": "2026/08/05",
+     "badge": null
+    },
+    {
+     "cid": "12207421984143313416",
+     "label": "第35話",
+     "subtitle": "",
+     "date": "2026/08/26",
+     "badge": null
+    },
+    {
+     "cid": "12207421984579928182",
+     "label": "第36話",
+     "subtitle": "",
+     "date": "2026/12/02",
+     "badge": null
+    },
+    {
+     "cid": "12207421984668640529",
+     "label": "スナップ写真#14",
+     "subtitle": "",
+     "date": "2026/12/23",
+     "badge": null
+    },
+    {
+     "cid": "2550912964790314917",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2026/12/24",
+     "badge": null
+    },
+    {
+     "cid": "2550912964852361509",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/12/24",
+     "badge": null
+    },
+    {
+     "cid": "2550912964911867253",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/12/24",
+     "badge": null
+    },
+    {
+     "cid": "2550912964974500217",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/12/24",
+     "badge": null
+    },
+    {
+     "cid": "2550912965035144506",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/12/24",
+     "badge": null
+    },
+    {
+     "cid": "2550912965218125498",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2026/12/24",
+     "badge": null
+    },
+    {
+     "cid": "2550912965368206025",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2026/12/24",
+     "badge": null
+    },
+    {
+     "cid": "2550912965414258229",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2026/12/24",
+     "badge": null
+    },
+    {
+     "cid": "2550912965474659629",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2026/12/24",
+     "badge": null
+    },
+    {
+     "cid": "2550912965606938741",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2026/12/24",
+     "badge": null
+    },
+    {
+     "cid": "2550912965675222938",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2026/12/24",
+     "badge": null
+    },
+    {
+     "cid": "2550912965739076387",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2026/12/24",
+     "badge": null
+    },
+    {
+     "cid": "2550912965857411551",
+     "label": "第16話",
+     "subtitle": "",
+     "date": "2026/12/24",
+     "badge": null
+    },
+    {
+     "cid": "2550912966012345847",
+     "label": "第17話",
+     "subtitle": "",
+     "date": "2026/12/24",
+     "badge": null
+    },
+    {
+     "cid": "2550912966067796329",
+     "label": "第18話",
+     "subtitle": "",
+     "date": "2026/12/24",
+     "badge": null
+    },
+    {
+     "cid": "2551460909483829770",
+     "label": "第19話",
+     "subtitle": "",
+     "date": "2026/12/24",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-25T15:05:27+09:00"
   },
   "10044607041212201037": {
    "first_seen_at": "2026-12-25T12:53:28+09:00",
@@ -6579,7 +9859,7 @@
    "kind": "連載",
    "title": "ポン太がヒトになりまして。",
    "url": "https://tonarinoyj.jp/episode/10044607041212201324",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/10044607041212201037",
    "list_date": "Wed, 23 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -7097,7 +10377,7 @@
    "kind": "連載",
    "title": "明日ちゃんのセーラー服",
    "url": "https://tonarinoyj.jp/episode/13932016480028986061",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/13932016480028984534",
    "authors": [
     "博（ひろ）"
@@ -7242,7 +10522,7 @@
    "kind": "連載",
    "title": "ゾンビのバカヤロー!!!",
    "url": "https://tonarinoyj.jp/episode/2550912965698623155",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550912965698096992",
    "authors": [
     "荒井小豆",
@@ -7360,7 +10640,7 @@
    "kind": "連載",
    "title": "魔力絶無の竜拳使い～魔力ゼロの竜王の息子、ぼっち故に、友達を作るために魔導学園で無双する～",
    "url": "https://tonarinoyj.jp/episode/14079602755518403530",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/14079602755518368510",
    "authors": [
     "八茶橋らっく",
@@ -7422,7 +10702,7 @@
    "kind": "連載",
    "title": "となりの百怪見聞録",
    "url": "https://tonarinoyj.jp/episode/3270375685474298973",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/3270375685471534375",
    "authors": [
     "綿貫芳子"
@@ -7560,7 +10840,7 @@
    "kind": "連載",
    "title": "災悪のアヴァロン",
    "url": "https://tonarinoyj.jp/episode/4856001361045246855",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/4856001361045192663",
    "authors": [
     "鳴沢明人（HJ NOVELS）",
@@ -7686,7 +10966,7 @@
    "kind": "連載",
    "title": "グールが世界を救ったことを私だけが知っている",
    "url": "https://tonarinoyj.jp/episode/4856001361383324975",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/4856001361383324026",
    "authors": [
     "火浦Ｒ",
@@ -7743,7 +11023,7 @@
    "kind": "連載",
    "title": "濡れ衣で追放された最強解呪士、幻の古代王国を再興させて無双する〜呪破の王と奈落の姫〜",
    "url": "https://tonarinoyj.jp/episode/2550689798332952623",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/2550689798332952352",
    "authors": [
     "すかいふぁーむ",
@@ -7813,7 +11093,7 @@
    "kind": "連載",
    "title": "TIGER & BUNNY 2 THE COMIC",
    "url": "https://tonarinoyj.jp/episode/3269754496829555810",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/3269754496829553990",
    "authors": [
     "吉田恵里香",
@@ -7880,7 +11160,7 @@
    "kind": "連載",
    "title": "アクマノススメ",
    "url": "https://tonarinoyj.jp/episode/3269754496616759594",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/3269754496616759337",
    "authors": [
     "甘酒縞"
@@ -7948,7 +11228,7 @@
    "kind": "連載",
    "title": "憂鬱くんとサキュバスさん",
    "url": "https://tonarinoyj.jp/episode/13932016480028985540",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/13932016480028984496",
    "authors": [
     "さかめがね"
@@ -8709,7 +11989,7 @@
    "kind": "連載",
    "title": "魔界のオッサン",
    "url": "https://tonarinoyj.jp/episode/13932016480028987542",
-   "last_listed_at": "2026-12-25T12:58:29+09:00",
+   "last_listed_at": "2026-12-25T15:05:27+09:00",
    "rss": "https://tonarinoyj.jp/rss/series/13932016480028984789",
    "authors": [
     "ＯＮＥ"
@@ -11314,11 +14594,11 @@
   }
  },
  "last_run": {
-  "at": "2026-12-25T12:58:29+09:00",
+  "at": "2026-12-25T15:05:27+09:00",
   "mode": "light",
   "listed": 61,
-  "checked": 0,
-  "failed": 15,
+  "checked": 15,
+  "failed": 0,
   "left": 0
  }
 }

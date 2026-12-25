@@ -1,0 +1,12 @@
+{
+ "site": {
+  "site_id": "nico-dangan",
+  "name": "ダンガンコミックス",
+  "url": "https://manga.nicovideo.jp/official/dangan_c",
+  "host": "manga.nicovideo.jp",
+  "publisher": "",
+  "browser": false
+ },
+ "first_run_at": null,
+ "titles": {}
+}
