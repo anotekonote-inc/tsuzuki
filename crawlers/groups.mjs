@@ -2,5 +2,5 @@
 export const GROUPS = {
   // ブラウザで開いて読むpixivコミックの掲載誌
   pixiv: ["pixiv-gene", "pixiv-lake", "pixiv-pool", "pixiv-gangan"],
-  giga: ["jump-plus", "sunday-webry", "tonarinoyj", "comic-gardo", "comic-zenon", "ichijin-plus", "comic-y-ours", "kuragebunch", "comic-action", "magcomi", "ourfeel", "comic-earthstar", "feelweb", "mangatime-square", "comic-ogyaaa", "comicborder", "comic-trail", "comic-seasons", "nico-w-sirius", "nico-dashcomic", "nico-kirara", "nico-grandjump", "nico-dangan"],
+  giga: ["jump-plus", "sunday-webry", "tonarinoyj", "comic-gardo", "comic-zenon", "ichijin-plus", "comic-y-ours", "kuragebunch", "comic-action", "magcomi", "ourfeel", "comic-earthstar", "feelweb", "mangatime-square", "comic-ogyaaa", "comicborder", "comic-trail", "comic-seasons", "nico-w-sirius", "nico-dashcomic", "nico-kirara", "nico-grandjump", "nico-dangan", "gangan-online"],
 };
