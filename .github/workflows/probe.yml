@@ -1,0 +1,27 @@
+# 新しいサイトを巡回に入れる前に、GitHub Actions の場所からそのサイトが開けるかを確かめる（手動でだけ動かす）
+name: サイトに届くかの確認
+
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: '確かめるURL（空白区切り）'
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 確かめる
+        env:
+          URLS: ${{ inputs.urls }}
+        run: |
+          for u in $URLS; do
+            code=$(curl -s -o /tmp/p.html -w '%{http_code}' --max-time 30 -A 'TsuzukiBot/0.1 (+https://app.anotekonote-inc.com/tsuzuki-manga/)' "$u")
+            title=$(grep -o '<title>[^<]*' /tmp/p.html | head -1)
+            echo "$code $u $title"
+            sleep 5
+          done
