@@ -116,7 +116,7 @@ export function mergeMemo(master, memo, crawls) {
   const hash = s => { let h = 2166136261; for (const ch of s) h = Math.imul(h ^ ch.codePointAt(0), 16777619); return (h >>> 0).toString(36); };
   for (const [url, it] of Object.entries(memo.items)) {
     const out = (status, wid, result) => { rows.push([it.raw || url, status, wid, result]); if (it.raw && it.raw !== url) rows.push([url, status, wid, result]); };
-    if (it.status === 'x' || it.status === 'robots') { out('読めない', '', it.note); continue; }
+    if (it.status === 'x' || it.status === 'robots' || it.status === 'site') { out('読めない', '', it.note); continue; }
     if (it.status === 'error') { out(it.tries >= 3 ? '読めない' : '再挑戦待ち', '', `読み取りに失敗：${it.error}`); continue; }
     if (it.site_id) {
       const wid = `${prefix[it.site_id] || it.site_id}-${it.site_title_id}`;
