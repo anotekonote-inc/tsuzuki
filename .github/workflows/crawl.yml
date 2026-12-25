@@ -86,10 +86,24 @@ jobs:
         run: |
           git config user.name "tsuzuki-crawler"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/crawl
-          if git diff --cached --quiet; then echo "変化なし"; exit 0; fi
-          git commit -m "巡回の結果を更新（$(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M')）"
-          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep $((RANDOM % 20 + 5)); done
+          # このジョブが書き換えたファイルだけを控えておく（ほかのジョブが同時に保存した結果を上書きしないため）
+          mkdir -p /tmp/out
+          CHANGED=$(git status --porcelain -- data/crawl | awk '{print $NF}')
+          if [ -z "$CHANGED" ]; then echo "変化なし"; exit 0; fi
+          for f in $CHANGED; do cp "$f" /tmp/out/; done
+          for i in 1 2 3 4; do
+            # いちばん新しい状態にそろえてから、控えたファイルだけを重ねる（そのあいだに消されたサイトのファイルは戻さない）
+            git fetch -q origin main && git reset -q --hard origin/main
+            for f in /tmp/out/*.json; do
+              n=$(basename "$f" .json)
+              if [ -f "crawlers/sites/$n.mjs" ] || [ "$n" = "memo" ]; then cp "$f" data/crawl/; fi
+            done
+            git add data/crawl
+            if git diff --cached --quiet; then echo "変化なし"; break; fi
+            git commit -qm "巡回の結果を更新（$(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M')）"
+            if git push -q; then break; fi
+            sleep $((RANDOM % 20 + 5))
+          done
           # URLメモで新しく読んだものがあれば、アプリへの反映をすぐ動かす（毎朝5時まで待たない）
           if [ "$MODE" = "memo" ]; then
             gh workflow run daily.yml --ref main
