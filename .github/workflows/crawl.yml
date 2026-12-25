@@ -80,7 +80,10 @@ jobs:
           # ブラウザが要るのは、マンガワンとマガポケだけ（ジャンプ＋・うぇぶりはRSSを読むだけ。URLメモは要るときだけ入れる）
           case "${{ matrix.site }}" in manga-one|magapoke|pixiv) npx playwright install --with-deps chromium ;; esac
       - name: 巡回する
-        run: node crawlers/run.mjs --site "${{ matrix.site }}" --mode "$MODE"
+        run: |
+          node crawlers/run.mjs --site "${{ matrix.site }}" --mode "$MODE"
+          # 管理表の作品の色（1巻の書影から）。RSSのサイトのジョブでついでに行う
+          if [ "${{ matrix.site }}" = "giga" ]; then node scripts/build.mjs >/dev/null && node crawlers/sheet-colors.mjs dist/master.json || true; fi
       - name: 結果を保存する
         if: always()
         run: |
@@ -96,7 +99,7 @@ jobs:
             git fetch -q origin main && git reset -q --hard origin/main
             for f in /tmp/out/*.json; do
               n=$(basename "$f" .json)
-              if [ -f "crawlers/sites/$n.mjs" ] || [ "$n" = "memo" ]; then cp "$f" data/crawl/; fi
+              if [ -f "crawlers/sites/$n.mjs" ] || [ "$n" = "memo" ] || [ "$n" = "sheet-colors" ]; then cp "$f" data/crawl/; fi
             done
             git add data/crawl
             if git diff --cached --quiet; then echo "変化なし"; break; fi

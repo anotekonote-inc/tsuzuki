@@ -57,6 +57,7 @@ try {
     const t = old || { first_seen_at: now, baseline: firstRun };
     Object.assign(t, { kind: t.from_memo && t.kind === '読切' ? '読切' : kind, title: info.title, url: info.url, last_listed_at: now });
     if (info.schedule) t.list_schedule = info.schedule;
+    if (info.thumb) t.thumb = info.thumb;
     if (info.rss && !t.rss) t.rss = info.rss; // 一度調べ直したRSSの場所は上書きしない
     if (info.author && !t.authors) t.authors = info.author.split(/[/／,、]/).map(s => s.trim()).filter(Boolean);
     if (info.list_date !== undefined) { t.changed = t.list_date !== info.list_date; t.list_date = info.list_date; }
@@ -85,6 +86,9 @@ try {
       console.log(`  × ${t.title}：${t.error}`);
     }
   }
+  // 作品の色（メイン色と差し色）を、作品画像から取り出す
+  const { colorize } = await import('./colors.mjs');
+  state.colors_run = await colorize(state, Number(process.env.COLOR_LIMIT || 1000));
   if (!state.first_run_at) state.first_run_at = now;
   state.last_run = { at: now, mode, listed: serials.size + oneshots.size, checked, failed, left: Math.max(0, todo.length - checked - failed) };
 } finally {

@@ -127,8 +127,32 @@ if (errors.length) process.exit(1);
 
 const master = toMaster(T, now);
 // 巡回の結果を足す（管理表の値が優先）
+// 管理表の作品の色：管理表が空のときだけ、1巻の書影から取った色を使う（crawlers/sheet-colors.mjs）
+try {
+  const sc = JSON.parse(await readFile('data/crawl/sheet-colors.json', 'utf8')).works;
+  for (const w of master.works) if (!w.cover_color && sc[w.work_id]?.colors) [w.cover_color, w.cover_color_bottom] = [sc[w.work_id].colors[0], w.cover_color_bottom || sc[w.work_id].colors[1]];
+} catch { /* まだなければ何もしない */ }
+// 「色の上書き」タブ（巡回で足した作品の色を手で直す場所）。読めなければ何もしない
+async function colorOverrides() {
+  if (fromDir) return [];
+  try {
+    const res = await fetch(`${config.published_base}?gid=15&single=true&output=csv`);
+    const text = await res.text();
+    if (!res.ok || text.trimStart().startsWith('<')) return [];
+    return parseCSV(text).slice(2).filter(r => r[0]);
+  } catch { return []; }
+}
 const crawls = (await loadCrawls()).filter(c => c.site && c.titles);
 const crawlNotes = mergeCrawls(master, crawls, now);
+const hexOk = v => /^#[0-9A-Fa-f]{6}$/.test((v || '').trim());
+const overrides = await colorOverrides();
+for (const [wid, , top, bottom] of overrides) {
+  const w = master.works.find(x => x.work_id === wid.trim());
+  if (!w) { crawlNotes.push(`色の上書き：作品ID「${wid}」が見つかりません`); continue; }
+  if (hexOk(top)) w.cover_color = top.trim().toUpperCase();
+  if (hexOk(bottom)) w.cover_color_bottom = bottom.trim().toUpperCase();
+}
+if (overrides.length) crawlNotes.push(`色の上書き：${overrides.length}件`);
 crawlNotes.forEach(l => console.log('巡回：' + l));
 await writeFile(join(OUT, 'check-report.txt'), crawlNotes.map(l => '巡回\t' + l).join('\n') + '\n', { flag: 'a' });
 // 「URLメモ」の結果を足し、管理表が読む結果の表を書く

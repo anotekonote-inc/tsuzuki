@@ -15,7 +15,7 @@ const isoDate = d => d ? d.replace(/\//g, '-') : null;
 
 export async function loadCrawls(dir = 'data/crawl') {
   let files = [];
-  try { files = (await readdir(dir)).filter(f => f.endsWith('.json')); } catch { return []; }
+  try { files = (await readdir(dir)).filter(f => f.endsWith('.json') && f !== 'sheet-colors.json' && f !== 'memo.json'); } catch { return []; }
   return Promise.all(files.map(async f => JSON.parse(await readFile(`${dir}/${f}`, 'utf8'))));
 }
 
@@ -54,13 +54,15 @@ export function mergeCrawls(master, crawls, now = new Date()) {
         // 読める場所や形式は管理表が決める。話を足すのは、管理表でWeb連載の作品に話が1件もないときだけ
         if (sheet.format === 'Web連載' && !chapterCount.get(sheet.work_id)) { master.chapters.push(...toChapters()); merged++; }
         if (sheet.latest_chapter == null && latest) sheet.latest_chapter = latest;
+        // 色は管理表が空のときだけ、作品画像から取った色を使う
+        if (!sheet.cover_color && t.colors) { sheet.cover_color = t.colors[0]; sheet.cover_color_bottom = sheet.cover_color_bottom || t.colors[1]; }
         notes.push(`${site.name}「${t.title}」は管理表の作品（${sheet.work_id}）として扱いました`);
         continue;
       }
       master.works.push({
         work_id: wid, title: t.title, title_kana: '', format: 'Web連載', volumes_complete: false, latest_chapter: latest,
         authors: (t.authors || []).map(name => ({ name, role: '' })), publisher: site.publisher || '', magazine: site.name,
-        cover_color: null, cover_color_bottom: null, read_at: [], site_id: site.site_id, url: t.url,
+        cover_color: t.colors?.[0] || null, cover_color_bottom: t.colors?.[1] || null, read_at: [], site_id: site.site_id, url: t.url,
         schedule: t.schedule || '', finished: !!t.unlisted, provisional: false, from_crawl: true,
         site_total: t.total && t.total > chs.length ? t.total : null,
       });

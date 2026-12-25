@@ -34,7 +34,8 @@ export async function listSerials(b) {
     const title = decode((inner.match(/c-series-item__ttl">([\s\S]*?)<\/h3>/) || [])[1]);
     const author = decode((inner.match(/c-series-item__name">([\s\S]*?)<\/p>/) || [])[1]);
     if (!title) continue;
-    out.set(id, { title, url: BASE + href, author, schedule: /^[月火水木金土日]曜日$/.test(day) ? `毎週${day[0]}曜` : '', list_date: latest.get(id) || '' });
+    const thumb = (inner.match(/<img src="(https:[^"]+)"/) || [])[1];
+    out.set(id, { title, url: BASE + href, author, thumb, schedule: /^[月火水木金土日]曜日$/.test(day) ? `毎週${day[0]}曜` : '', list_date: latest.get(id) || '' });
   }
   return out;
 }

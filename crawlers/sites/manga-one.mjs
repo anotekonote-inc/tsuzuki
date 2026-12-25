@@ -19,15 +19,15 @@ export const idFromUrl = (url) => (url.match(/manga-one\.com\/manga\/(\d+)/) || 
 // 連載一覧：作品ID → { title, url, list_date }（list_date は「12/21」のような最新話の日付。変わったら詳しく見に行く）
 export async function listSerials(b) {
   const page = await b.visit(`${BASE}/titles/rensai`);
-  const rows = await page.$$eval('a[href*="/manga/"]', els => els.map(e => [e.getAttribute('href'), e.innerText.replace(/\s+/g, ' ').trim()]));
+  const rows = await page.$$eval('a[href*="/manga/"]', els => els.map(e => [e.getAttribute('href'), e.innerText.replace(/\s+/g, ' ').trim(), [...e.querySelectorAll('img')].map(i => i.getAttribute('src') || '').find(u => /title_list/.test(u)) || '']));
   const out = new Map();
-  for (const [href, text] of rows) {
+  for (const [href, text, thumb] of rows) {
     const m = href.match(/^\/manga\/(\d+)\/chapter\/(\d+)/);
     if (!m || out.has(m[1])) continue;
     const d = text.match(/(\d{1,2}\/\d{1,2})更新！?/);
     const title = text.replace(/^毎日無料\s*\d+(?:回|話)\s*/, '').replace(/\s*\d{1,2}\/\d{1,2}更新！?.*$/, '').trim();
     if (!title) continue;
-    out.set(m[1], { title, url: BASE + href, list_date: d ? d[1] : '' });
+    out.set(m[1], { title, url: BASE + href, list_date: d ? d[1] : '', thumb: thumb || undefined });
   }
   return out;
 }

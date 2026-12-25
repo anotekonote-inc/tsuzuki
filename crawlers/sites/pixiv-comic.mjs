@@ -19,10 +19,10 @@ export function makePixiv(magazineId, site) {
       await page.mouse.wheel(0, 20000);
       await page.waitForTimeout(1500);
     }
-    const rows = await page.$$eval('a[href^="/works/"]', els => els.map(e => [e.getAttribute('href'), e.innerText.split('\n').map(s => s.trim()).filter(Boolean)]));
+    const rows = await page.$$eval('a[href^="/works/"]', els => els.map(e => [e.getAttribute('href'), e.innerText.split('\n').map(s => s.trim()).filter(Boolean), e.querySelector('img')?.getAttribute('src') || '']));
     const out = new Map();
     const today = new Date(Date.now() + 9 * 3600e3);
-    for (const [href, lines] of rows) {
+    for (const [href, lines, thumb] of rows) {
       const id = (href.match(/^\/works\/(\d+)/) || [])[1];
       if (!id || out.has(id)) continue;
       const title = lines.find(l => !/^(無料増量中|\d+話無料|本日UP|\d+日前UP|新連載|完結|NEW)$/.test(l));
@@ -30,7 +30,7 @@ export function makePixiv(magazineId, site) {
       const up = lines.find(l => /^(本日UP|\d+日前UP)$/.test(l));
       let list_date;
       if (up) { const d = new Date(today); d.setUTCDate(d.getUTCDate() - (up === '本日UP' ? 0 : Number(up.match(/\d+/)[0]))); list_date = d.toISOString().slice(0, 10); }
-      out.set(id, { title, url: `${BASE}/works/${id}`, list_date });
+      out.set(id, { title, url: `${BASE}/works/${id}`, list_date, thumb: /^https:/.test(thumb) ? thumb : undefined });
     }
     return out;
   }

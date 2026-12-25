@@ -7,6 +7,13 @@
     "build": "node scripts/build.mjs",
     "crawl": "node crawlers/run.mjs"
   },
-  "engines": { "node": ">=20" },
-  "devDependencies": { "playwright": "1.63.0" }
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  },
+  "dependencies": {
+    "sharp": "^0.34.5"
+  }
 }

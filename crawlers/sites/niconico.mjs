@@ -18,7 +18,8 @@ export function makeNico(label, site) {
       const title = decodeHtml((block.match(/class="serial_item_title">([\s\S]*?)<\/a>/) || [])[1] || '');
       const author = decodeHtml((block.match(/class="author"><span>作者：<\/span>([\s\S]*?)<\/p>/) || [])[1] || '');
       const date = decodeHtml((block.match(/class="date_balloon">([^<]*)</) || [])[1] || '');
-      if (id && title && !out.has(id)) out.set(id, { title, url: `${BASE}/comic/${id}`, author, list_date: date });
+      const thumb = (block.match(/class="serial_big_thumg[^"]*" data-original="([^"]+)"/) || block.match(/<img[^>]+(?:data-original|src)="(https:[^"]+)"/) || [])[1];
+      if (id && title && !out.has(id)) out.set(id, { title, url: `${BASE}/comic/${id}`, author, list_date: date, thumb });
     }
     return out;
   }

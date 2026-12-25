@@ -48,7 +48,9 @@ export function makeGigaViewer(site) {
         const url = hrefs.length ? hrefs[hrefs.length - 1][1] : null;
         // 話が別のサイトに置かれている作品（例：コミックバンチKaiの作品はくらげバンチにある）は、そのサイトのRSSを読む
         const origin = url ? new URL(url).origin : BASE;
-        out.set(sid, { title, url: url || `${BASE}/rss/series/${sid}`, schedule: day ? `毎週${day[1]}曜` : '', rss: `${origin}/rss/series/${sid}` });
+        // 作品の画像（色を取るためだけに使う。保存はしない）
+        const src = decodeHtml((tag.match(/data-src="([^"]+)"/) || tag.match(/\ssrc="(https?:[^"]+series-[^"]+)"/) || [])[1] || '');
+        out.set(sid, { title, url: url || `${BASE}/rss/series/${sid}`, schedule: day ? `毎週${day[1]}曜` : '', rss: `${origin}/rss/series/${sid}`, thumb: /^https?:/.test(src) ? src : undefined });
       }
     }
     // 画像のURLに作品IDが入っていない作品（特別な画像を使っている作品など）は、話のURLと作品名で拾う。
