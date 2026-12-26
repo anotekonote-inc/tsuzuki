@@ -31,15 +31,19 @@ export function mergeCrawls(master, crawls, now = new Date()) {
     const site = crawl.site;
     if (!master.sites.some(s => s.site_id === site.site_id)) master.sites.push({ site_id: site.site_id, name: site.name, url: site.url, publisher: site.publisher || '' });
     let added = 0, merged = 0, shots = 0, cands = 0;
+    // サイトマップから読んだサイトは、同じ作品の別の巻のページが並ぶことがある。作品名が同じものは1つにまとめる
+    const seenTitles = new Set();
     for (const [id, t] of Object.entries(crawl.titles)) {
       const chs = (t.chapters || []).filter(c => !SKIP_CHAPTER.test(c.label) && !SKIP_CHAPTER.test(c.subtitle || ''));
-      if (!chs.length || !t.title || SKIP_TITLE.test(t.title)) continue;
+      // 話の一覧がない作品は載せない。ただしサイトマップから読んだサイト（generic）は、話がなくても作品として載せる
+      if ((!chs.length && !t.generic) || !t.title || SKIP_TITLE.test(t.title)) continue;
       // カドコミは作品数が非常に多いので、いまは連載中の作品だけ載せる（完結作品はデータが軽くなる仕組みができてから）
       if (site.site_id === 'kadocomi' && t.status !== 'ongoing') continue;
       // 成人向け（R18）と示された作品は載せない。カドコミの「adult」は大人向け（青年向けなど）で、成人向けではないので載せる
       if (t.rating && /r-?18|adult_only|x_rated/i.test(t.rating)) continue;
       // 日本語以外の版（「English Ver.」など）は、元の作品と重なるので載せない
       if (t.language && t.language !== 'ja') continue;
+      if (t.generic) { const k = norm(t.title); if (seenTitles.has(k)) continue; seenTitles.add(k); }
       const wid = `${site.site_id === 'manga-one' ? 'mo' : site.site_id}-${id}`;
       const author = (t.authors || []).join('、');
       if (t.kind === '読切' && chs.length <= 2) {

@@ -29,7 +29,7 @@ if (GROUPS[siteId]) {
 // --mode memo：「URLメモ」タブのURLだけを読む
 if (mode === 'memo') {
   const { runMemo } = await import('./memo.mjs');
-  const adapters = await Promise.all(['manga-one', 'magapoke', 'kadocomi', ...GROUPS.giga, ...GROUPS.pixiv].map(id => import(`./sites/${id}.mjs`)));
+  const adapters = await Promise.all(['manga-one', 'magapoke', 'kadocomi', ...GROUPS.giga, ...GROUPS.pixiv, ...GROUPS.web].map(id => import(`./sites/${id}.mjs`)));
   const n = await runMemo(adapters);
   console.log(`URLメモ：${n}件を読みました`);
   process.exit(0);
@@ -80,6 +80,7 @@ try {
         ...(d.title && !t.title ? { title: d.title } : {}),
         ...(d.thumb ? { thumb: d.thumb } : {}),
         ...(d.status ? { status: d.status } : {}),
+        ...(d.generic ? { generic: true } : {}),
         ...(d.rating ? { rating: d.rating } : {}),
         ...(d.language ? { language: d.language } : {}),
         ...(d.oneshot ? { kind: '読切' } : {}),

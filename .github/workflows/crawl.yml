@@ -20,7 +20,7 @@ on:
         description: '巡回するサイト'
         default: all
         type: choice
-        options: [all, manga-one, magapoke, giga, pixiv, kadocomi]
+        options: [all, manga-one, magapoke, giga, pixiv, kadocomi, web]
 
 permissions:
   contents: write   # 巡回の結果をリポジトリに保存するため
@@ -43,7 +43,7 @@ jobs:
           if [ "${{ inputs.mode }}" = "memo" ] || [ "${{ github.event.schedule }}" = "50 */3 * * *" ]; then
             echo 'sites=["memo"]' >> "$GITHUB_OUTPUT"
           elif [ "$SITE" = "all" ]; then
-            echo 'sites=["manga-one","magapoke","giga","pixiv","kadocomi"]' >> "$GITHUB_OUTPUT"
+            echo 'sites=["manga-one","magapoke","giga","pixiv","kadocomi","web"]' >> "$GITHUB_OUTPUT"
           else
             echo "sites=[\"$SITE\"]" >> "$GITHUB_OUTPUT"
           fi
