@@ -16,7 +16,7 @@
    "kind": "連載",
    "title": "グリムコネクト 赤ずきんの章",
    "url": "https://manga.nicovideo.jp/comic/77093",
-   "last_listed_at": "2026-12-27T00:56:37+09:00",
+   "last_listed_at": "2026-12-27T07:10:27+09:00",
    "thumb": "https://deliver.cdn.nicomanga.jp/material/26c135/18006460qa?1781667075",
    "authors": [
     "漫画：芥子カズ 原作：十利ハレ キャラ原案：にゃんぽ"
@@ -147,13 +147,12 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-26T00:02:31+09:00",
+   "checked_at": "2026-12-27T07:10:27+09:00",
    "colors": [
     "#990012",
     "#E25C73"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/material/26c135/18006460qa",
-   "changed": false
+   "colors_from": "https://deliver.cdn.nicomanga.jp/material/26c135/18006460qa"
   },
   "77094": {
    "first_seen_at": "2026-12-26T00:02:31+09:00",
@@ -161,7 +160,7 @@
    "kind": "連載",
    "title": "赤々黒々、パラダイス地獄劇",
    "url": "https://manga.nicovideo.jp/comic/77094",
-   "last_listed_at": "2026-12-27T00:56:37+09:00",
+   "last_listed_at": "2026-12-27T07:10:27+09:00",
    "thumb": "https://deliver.cdn.nicomanga.jp/material/b6a740/18046022qa?1774434152",
    "authors": [
     "漫画：福原蓮士 原作：雪村勝久 キャラ原案：メ脳",
@@ -286,13 +285,12 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-26T00:02:31+09:00",
+   "checked_at": "2026-12-27T07:10:27+09:00",
    "colors": [
     "#5C252A",
     "#F2B5D2"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/material/b6a740/18046022qa",
-   "changed": false
+   "colors_from": "https://deliver.cdn.nicomanga.jp/material/b6a740/18046022qa"
   },
   "77095": {
    "first_seen_at": "2026-12-26T00:02:31+09:00",
@@ -300,7 +298,7 @@
    "kind": "連載",
    "title": "戦国涅槃・異聞",
    "url": "https://manga.nicovideo.jp/comic/77095",
-   "last_listed_at": "2026-12-27T00:56:37+09:00",
+   "last_listed_at": "2026-12-27T07:10:27+09:00",
    "thumb": "https://deliver.cdn.nicomanga.jp/material/964ef9/18046008qa?1774434071",
    "authors": [
     "漫画：吉野彫 原作：十文字青 キャラ原案：ニジハヤシ",
@@ -446,13 +444,12 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-26T00:02:31+09:00",
+   "checked_at": "2026-12-27T07:10:27+09:00",
    "colors": [
     "#2A241A",
     "#7C5C34"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/material/964ef9/18046008qa",
-   "changed": false
+   "colors_from": "https://deliver.cdn.nicomanga.jp/material/964ef9/18046008qa"
   }
  },
  "colors_run": {
@@ -461,10 +458,10 @@
   "left": 0
  },
  "last_run": {
-  "at": "2026-12-27T00:56:37+09:00",
-  "mode": "light",
+  "at": "2026-12-27T07:10:27+09:00",
+  "mode": "full",
   "listed": 3,
-  "checked": 0,
+  "checked": 3,
   "failed": 0,
   "left": 0
  }

@@ -15,7 +15,7 @@
    "kind": "連載",
    "title": "牛丼屋の変なやつら",
    "url": "https://comic-seasons.com/episode/12207421984508885039",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/12207421984178795250",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -40,13 +40,6 @@
      "badge": null
     },
     {
-     "cid": "12207421984336822302",
-     "label": "第11話",
-     "subtitle": "",
-     "date": "2026/12/04",
-     "badge": null
-    },
-    {
      "cid": "12207421984336822309",
      "label": "第12話",
      "subtitle": "",
@@ -59,11 +52,17 @@
      "subtitle": "",
      "date": "2026/12/18",
      "badge": null
+    },
+    {
+     "cid": "12207421984508885039",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
-   "changed": false,
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/3f3637a571524f6bb224c47806af2a6a5a78ba67/enlarge=0;height=960;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=960/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F12207421984178795250-2cfadaf882ad6843b530b530706777af%3F1798182024",
    "colors": [
     "#59B2E4",
@@ -77,7 +76,7 @@
    "kind": "連載",
    "title": "死にかけ乙女が見つけた幸せ",
    "url": "https://comic-seasons.com/episode/12207421984664374998",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/12207421983711064345",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -111,8 +110,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
-   "changed": false,
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/f05278f0f769896c87c361a53167280d51c35b68/enlarge=0;height=960;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=960/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F12207421983711064345-50034e12ae235d4e74054749584f5f59%3F1798182024",
    "colors": [
     "#EAD39C",
@@ -126,7 +124,7 @@
    "kind": "連載",
    "title": "悪役令嬢のお嫁さま",
    "url": "https://comic-seasons.com/episode/12207421984673320116",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912965184685912",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -277,23 +275,22 @@
      "badge": null
     },
     {
-     "cid": "12207421984567301327",
-     "label": "第20話",
-     "subtitle": "前編",
-     "date": "2026/11/27",
-     "badge": null
-    },
-    {
      "cid": "12207421984567301331",
      "label": "第20話",
      "subtitle": "後編",
      "date": "2026/12/11",
      "badge": null
+    },
+    {
+     "cid": "12207421984673320116",
+     "label": "第21話",
+     "subtitle": "前編",
+     "date": "2026/12/25",
+     "badge": null
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
-   "changed": false,
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/c2cc7bd7963a9e78dfa9c44b89c635a35482e994/enlarge=0;height=960;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=960/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912965184685912-4d7f7e1b9eb2f576e9c58fe4ef473ea8%3F1798182024",
    "colors": [
     "#C43B31",
@@ -307,7 +304,7 @@
    "kind": "連載",
    "title": "高嶺の花扱いされる悪役令嬢ですが、本音はめちゃくちゃ恋したい",
    "url": "https://comic-seasons.com/episode/12207421984629882931",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912965312582765",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -316,7 +313,7 @@
    ],
    "schedule": "",
    "next_update": null,
-   "total": 6,
+   "total": 7,
    "chapters": [
     {
      "cid": "2550912965312614150",
@@ -359,11 +356,17 @@
      "subtitle": "後編",
      "date": "2026/12/11",
      "badge": null
+    },
+    {
+     "cid": "12207421984629882931",
+     "label": "第17話",
+     "subtitle": "前編",
+     "date": "2026/12/25",
+     "badge": null
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
-   "changed": false,
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/a13239cfb997cbd2fdce462ae44d8299ad68b92d/enlarge=0;height=960;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=960/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912965312582765-11af1c53496e4a08bf598a352086aade%3F1798182024",
    "colors": [
     "#C14B6D",
@@ -377,7 +380,7 @@
    "kind": "連載",
    "title": "ぼくは青くて透明で",
    "url": "https://comic-seasons.com/episode/12207421984340693621",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2551460909711325398",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -425,8 +428,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
-   "changed": false,
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/259ea577b77863cfb6a13f983a248978edc70b03/enlarge=0;height=960;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=960/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2551460909711325398-2cfac3962cd3738dbc8a176ffd9e368c%3F1798182024",
    "colors": [
     "#EBEBE4",
@@ -440,7 +442,7 @@
    "kind": "連載",
    "title": "社畜OL、家に帰るとヒモが待っています",
    "url": "https://comic-seasons.com/episode/12207421983914548511",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2551460909788208563",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -448,7 +450,7 @@
    ],
    "schedule": "",
    "next_update": null,
-   "total": 47,
+   "total": 48,
    "chapters": [
     {
      "cid": "2551460909788229965",
@@ -778,11 +780,17 @@
      "subtitle": "",
      "date": "2026/12/18",
      "badge": null
+    },
+    {
+     "cid": "12207421983914548511",
+     "label": "番外編18",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
-   "changed": false,
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/071d70eb7790ddb7676b780cdc4e531f3935a1f6/enlarge=0;height=960;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=960/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2551460909788208563-ffe09a2c566fbe547931f0e9578efef0%3F1798182024",
    "colors": [
     "#FFFBD3",
@@ -796,7 +804,7 @@
    "kind": "連載",
    "title": "愛されてんだと自覚しな",
    "url": "https://comic-seasons.com/episode/12207421984407251818",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912964828040164",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -822,23 +830,22 @@
      "badge": null
     },
     {
-     "cid": "12207421984407251810",
-     "label": "第8話",
-     "subtitle": "前編",
-     "date": "2026/10/30",
-     "badge": null
-    },
-    {
      "cid": "12207421984407251814",
      "label": "第8話",
      "subtitle": "中編",
      "date": "2026/11/27",
      "badge": null
+    },
+    {
+     "cid": "12207421984407251818",
+     "label": "第8話",
+     "subtitle": "後編",
+     "date": "2026/12/25",
+     "badge": null
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
-   "changed": false,
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/3d85919ea07b1ea94ae41ab3be22f18e5cace8db/enlarge=0;height=960;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=960/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912964828040164-209a2184a6b6d254e95d54897ae6059c%3F1798182024",
    "colors": [
     "#FCCBBD",
@@ -852,7 +859,7 @@
    "kind": "連載",
    "title": "のんのんの日常チャンネル",
    "url": "https://comic-seasons.com/episode/2550912964824975149",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912964824151777",
    "authors": [
     "路田行"
@@ -1052,7 +1059,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/223ba91ced30f1f0efe7fe205041bf53f1175c81/enlarge=0;height=160;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=160/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912964824151777-1aebf9004ede0acb45afa809fa18a749%3F1798182024",
    "colors": [
     "#F6E576",
@@ -1066,7 +1073,7 @@
    "kind": "連載",
    "title": "アキラ先輩の後悔",
    "url": "https://comic-seasons.com/episode/12207421984453591227",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/12207421984453580938",
    "authors": [
     "芳野嗣"
@@ -1098,7 +1105,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/b925298e99bb5c15b9faaf6592d5317a94b9b036/enlarge=0;height=160;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=160/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F12207421984453580938-94619e0754c98fe4baaf57efbbc59433%3F1798182024",
    "colors": [
     "#E3E5E3",
@@ -1112,7 +1119,7 @@
    "kind": "連載",
    "title": "言えない秘密のひとつやふたつ",
    "url": "https://comic-seasons.com/episode/12207421984052526112",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/12207421984052521624",
    "authors": [
     "近由子"
@@ -1158,7 +1165,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/f5a87104e0f450f656964ffeb553ea83c0977af8/enlarge=0;height=960;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=960/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F12207421984052521624-a8b7ef4bbfe44659075823b6080686f2%3F1798182024",
    "colors": [
     "#FEFEFE",
@@ -1172,7 +1179,7 @@
    "kind": "連載",
    "title": "椿くんは初めてをやりなおしたい",
    "url": "https://comic-seasons.com/episode/12207421983971001965",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/12207421983971000687",
    "authors": [
     "三月トモコ"
@@ -1211,7 +1218,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/c2cb31696ecbfd5c68abf280004c22d7e8aa6747/enlarge=0;height=160;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=160/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F12207421983971000687-dc115f304597369911c6a57fa2feead1%3F1798182024",
    "colors": [
     "#B38464",
@@ -1225,20 +1232,97 @@
    "kind": "連載",
    "title": "たいていのことはめんどくさい",
    "url": "https://comic-seasons.com/episode/12207421984633141134",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912965185682549",
    "authors": [
     "六多いくみ"
    ],
    "schedule": "",
    "next_update": null,
-   "total": 3,
+   "total": 14,
    "chapters": [
     {
      "cid": "2550912965185693977",
      "label": "第1話",
      "subtitle": "",
      "date": "2025/01/31",
+     "badge": null
+    },
+    {
+     "cid": "2550912965317743995",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2025/02/28",
+     "badge": null
+    },
+    {
+     "cid": "2550912965451240727",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2025/03/28",
+     "badge": null
+    },
+    {
+     "cid": "2550912965599431962",
+     "label": "第4話",
+     "subtitle": "",
+     "date": "2025/04/25",
+     "badge": null
+    },
+    {
+     "cid": "2550912965767738536",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2025/05/30",
+     "badge": null
+    },
+    {
+     "cid": "2550912965891967459",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2025/06/27",
+     "badge": null
+    },
+    {
+     "cid": "2550912966012335495",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2025/07/25",
+     "badge": null
+    },
+    {
+     "cid": "2551460909514852479",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2025/08/29",
+     "badge": null
+    },
+    {
+     "cid": "2551460909629442271",
+     "label": "第9話",
+     "subtitle": "",
+     "date": "2025/09/26",
+     "badge": null
+    },
+    {
+     "cid": "2551460909758842011",
+     "label": "第10話",
+     "subtitle": "",
+     "date": "2025/10/31",
+     "badge": null
+    },
+    {
+     "cid": "2551460909863116173",
+     "label": "第11話",
+     "subtitle": "",
+     "date": "2025/11/28",
+     "badge": null
+    },
+    {
+     "cid": "2551460909969614166",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2025/12/26",
      "badge": null
     },
     {
@@ -1257,7 +1341,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/e214f487f05284ac946774cadc907d15b8ed9801/enlarge=0;height=960;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=960/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912965185682549-0595fe0b87356bf302d60dd477cddfed%3F1798182024",
    "colors": [
     "#4C4B6D",
@@ -1271,7 +1355,7 @@
    "kind": "連載",
    "title": "八秒で跳べ",
    "url": "https://comic-seasons.com/episode/12207421984611287788",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2551460909761947914",
    "authors": [
     "坪田侑也",
@@ -1325,7 +1409,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/1c21129b5ff20f1a01f2388b7373a407d8be94c1/enlarge=0;height=960;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=960/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2551460909761947914-d24f8356d12b7a750ac29d9d0e491194%3F1798182024",
    "colors": [
     "#444475",
@@ -1339,7 +1423,7 @@
    "kind": "連載",
    "title": "ねね活 〜年下男子の甘い誘惑〜",
    "url": "https://comic-seasons.com/episode/12207421984540214187",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912965149994983",
    "authors": [
     "二兎凛",
@@ -1386,7 +1470,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/f7a0464bd49c4500c7c768707beb09b328233d7a/enlarge=0;height=960;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=960/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912965149994983-2bfc6026a5b3538e301a36f1970991f1%3F1798182024",
    "colors": [
     "#8B627C",
@@ -1400,7 +1484,7 @@
    "kind": "連載",
    "title": "花いろのほとり",
    "url": "https://comic-seasons.com/episode/12207421984575378737",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/12207421983448909063",
    "authors": [
     "やぎ"
@@ -1425,7 +1509,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/f57437578ced21fc0f4d586fcbec6cea308eb65c/enlarge=0;height=960;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=960/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F12207421983448909063-0d0a84785ef7da3d901cc2f3b3581df0%3F1798182024",
    "colors": [
     "#DDFAB3",
@@ -1439,7 +1523,7 @@
    "kind": "連載",
    "title": "最恐魔法使いの愛が一途すぎる 封印された元聖女は禁忌の愛でお目覚めです",
    "url": "https://comic-seasons.com/episode/12207421984406878519",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912965726216317",
    "authors": [
     "来須みかん",
@@ -1465,7 +1549,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/1367c2912ad3924d9e9a8789e26bc7b96b84d4ae/enlarge=0;height=960;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=960/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912965726216317-e6f084117ed74fb4763815d06eecd2d4%3F1798182024",
    "colors": [
     "#FBE3D4",
@@ -1479,7 +1563,7 @@
    "kind": "連載",
    "title": "八秒で跳べ",
    "url": "https://comic-seasons.com/episode/2551460909762732897",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2551460909761947916",
    "authors": [
     "坪田侑也"
@@ -1497,7 +1581,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/93e808226fd8fdbac1ac0fd16d85a20674182a72/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2551460909761947916-18cfd4086390e7bf14ad5deeae28d962%3F1798182024",
    "colors": [
     "#60B8DE",
@@ -1511,7 +1595,7 @@
    "kind": "連載",
    "title": "ぼくは青くて透明で",
    "url": "https://comic-seasons.com/episode/2551460909733347914",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2551460909711325407",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -1530,8 +1614,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
-   "changed": false,
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/c7369e4a2a848bf34995bfa0186a655b57cde5c6/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2551460909711325407-ebc3512a58809bb6e43f781b84e1dc35%3F1798182024",
    "colors": [
     "#F6F5E9",
@@ -1545,7 +1628,7 @@
    "kind": "連載",
    "title": "今夜、エーテルで待ちあわせ",
    "url": "https://comic-seasons.com/episode/12207421983858404523",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/12207421983858392884",
    "authors": [
     "ヨン"
@@ -1584,7 +1667,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/6cdce1579861fceb902bb76808641d197af56cae/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F12207421983858392884-63f7981cd89736ad62c440b169c7365b%3F1798182024",
    "colors": [
     "#1B3A73",
@@ -1598,7 +1681,7 @@
    "kind": "連載",
    "title": "恋は深夜のコインランドリーから",
    "url": "https://comic-seasons.com/episode/12207421983556071511",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/12207421983556047098",
    "authors": [
     "マエダ アオイ"
@@ -1630,7 +1713,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/b4ff5f39ffe8b9fd71dcac6acd1b31352958b21d/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F12207421983556047098-bc885f61c7a6a916afc11b32a4af91ab%3F1798182024",
    "colors": [
     "#FEDBCC",
@@ -1644,7 +1727,7 @@
    "kind": "連載",
    "title": "みにくいアヒルとキリギリス",
    "url": "https://comic-seasons.com/episode/2551460909784966206",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2551460909784856635",
    "authors": [
     "山本白湯"
@@ -1690,7 +1773,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/ac8e4c70d2c7155cc2ed9fa7d322e1229cd233fb/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2551460909784856635-d7c179226e183e80800a79b1d5a5dd5e%3F1798182024",
    "colors": [
     "#FCFAC5",
@@ -1704,7 +1787,7 @@
    "kind": "連載",
    "title": "料理なんて愛なんて",
    "url": "https://comic-seasons.com/episode/2550912965796748681",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912965796734423",
    "authors": [
     "佐々木愛",
@@ -1765,7 +1848,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/6fdc1b5b58da811b2ec03897234c7b145fddc138/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912965796734423-b1e5496ed816210c675f526ce237fb84%3F1798182024",
    "colors": [
     "#FEB6CB",
@@ -1779,7 +1862,7 @@
    "kind": "連載",
    "title": "悪いのはあなたです",
    "url": "https://comic-seasons.com/episode/2550912965341663563",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912965341001560",
    "authors": [
     "ふせでぃ"
@@ -1825,7 +1908,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/a43a0b225ce747cea2b3f0c506f9c0d71841f652/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912965341001560-b35aa0b45747c11d05dcf11fcdc670b2%3F1798182024",
    "colors": [
     "#E1A4AC",
@@ -1839,7 +1922,7 @@
    "kind": "連載",
    "title": "明日、世界が滅びるかもなので、本日は帰りません。",
    "url": "https://comic-seasons.com/episode/2550912965341628411",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912965341001558",
    "authors": [
     "ふせでぃ"
@@ -1885,7 +1968,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/ada8f05dad0ae82b219f136cf71048afbedbe603/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912965341001558-55b5c47863777ddad775b520e11525a0%3F1798182024",
    "colors": [
     "#EEEEF0",
@@ -1899,7 +1982,7 @@
    "kind": "連載",
    "title": "恋愛マトリョシカガール",
    "url": "https://comic-seasons.com/episode/2550912965442342072",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912965442338476",
    "authors": [
     "山本白湯"
@@ -1931,7 +2014,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/db5ca788c207efb6f0b9629a3263910e319e5963/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912965442338476-67be709f4c763c5fb492cb9e38a46b92%3F1798182024",
    "colors": [
     "#FFFFFF",
@@ -1945,7 +2028,7 @@
    "kind": "連載",
    "title": "幸せになりたいマサムネ君",
    "url": "https://comic-seasons.com/episode/2550912964824975181",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912964824151784",
    "authors": [
     "ヨネマイ"
@@ -2026,7 +2109,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/a513ca751f5ff6b390da36d267a7191fcc3e6231/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912964824151784-d0e27f7089f6a3676269be568db18656%3F1798182024",
    "colors": [
     "#FED4DB",
@@ -2040,7 +2123,7 @@
    "kind": "連載",
    "title": "甘い恋は星ふる夜に",
    "url": "https://comic-seasons.com/episode/2550912964824975207",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912964824151787",
    "authors": [
     "名奈島なも"
@@ -2086,7 +2169,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/a96e3743044d3e46bb6b4ccae4a252ddd2f3fd3d/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912964824151787-514e1b6c5de90969139f593f5582797e%3F1798182024",
    "colors": [
     "#14A4BB",
@@ -2100,7 +2183,7 @@
    "kind": "連載",
    "title": "旅は愛いもの甘いもの",
    "url": "https://comic-seasons.com/episode/2550912964794591500",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912964794543480",
    "authors": [
     "ももしろ",
@@ -2133,7 +2216,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/bd7a3981df7256344b61c15d20141245898e3358/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912964794543480-057c8cd542bbf75a89441209d7c69845%3F1798182024",
    "colors": [
     "#C3B45B",
@@ -2147,7 +2230,7 @@
    "kind": "連載",
    "title": "料理なんて愛なんて",
    "url": "https://comic-seasons.com/episode/2551460909480037695",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2551460909479973197",
    "authors": [
     "佐々木愛"
@@ -2165,7 +2248,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/b2f4f096e7a53f65b3a8fde13d11538af4389007/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2551460909479973197-ed37d1c6dde65b4b8c25ff49ef9c270c%3F1798182024",
    "colors": [
     "#FEFEFD",
@@ -2179,7 +2262,7 @@
    "kind": "連載",
    "title": "夫婦が両思いになる方法",
    "url": "https://comic-seasons.com/episode/2551460909475496342",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2551460909475201284",
    "authors": [
     "藤緒あい"
@@ -2197,7 +2280,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/c260e2f2408e17ac288700c83e853f00d6d4610a/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2551460909475201284-9ccd8c2b1c3b1c172428a4b762856a3e%3F1798182024",
    "colors": [
     "#B5DEDE",
@@ -2211,7 +2294,7 @@
    "kind": "連載",
    "title": "死ぬまでバズってろ!!",
    "url": "https://comic-seasons.com/episode/2550912965350928456",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912965341001563",
    "authors": [
     "ふせでぃ"
@@ -2250,7 +2333,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/e52d55c759e11ee06152571d495ae2ab1a6498f5/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912965341001563-29106096467da08fea054fc6e304dd03%3F1798182024",
    "colors": [
     "#DDD393",
@@ -2264,7 +2347,7 @@
    "kind": "連載",
    "title": "佐々田は友達",
    "url": "https://comic-seasons.com/episode/2550912965001428865",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912964999305343",
    "authors": [
     "スタニング沢村"
@@ -2317,7 +2400,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/99f3f5c13b3b1e6c2689dd73796e216c3e926cf9/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912964999305343-7a6eda769bd67e896db591d5001cc92d%3F1798182024",
    "colors": [
     "#646B93",
@@ -2331,7 +2414,7 @@
    "kind": "連載",
    "title": "くまさきさん",
    "url": "https://comic-seasons.com/episode/2550912964945004868",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912964944942849",
    "authors": [
     "川瀬はる"
@@ -2384,7 +2467,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/904dad0ba78c26cb71e820c5efa44ef73c8d5858/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912964944942849-042b93e25b4cb1543622c0d95e88edf8%3F1798182024",
    "colors": [
     "#A6925B",
@@ -2398,7 +2481,7 @@
    "kind": "連載",
    "title": "夫に圏外扱いされてます",
    "url": "https://comic-seasons.com/episode/2550912964832233973",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912964832198167",
    "authors": [
     "いぬゐのこ"
@@ -2416,7 +2499,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/cabd0855a67ee5673f5a5dcd4f915a15d7d95ffc/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912964832198167-f1437d700bca8b66bb82ae1c756cdd7d%3F1798182024",
    "colors": [
     "#96AAFE",
@@ -2430,7 +2513,7 @@
    "kind": "連載",
    "title": "あれは閃光、ぼくらの心中",
    "url": "https://comic-seasons.com/episode/2550912964848856821",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912964848775555",
    "authors": [
     "つきづきよし",
@@ -2456,7 +2539,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/5320f88d0953614a5c41e68459d0073de0af2531/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912964848775555-971f946a7c1954f796be619317af8706%3F1798182024",
    "colors": [
     "#64EBEC",
@@ -2470,7 +2553,7 @@
    "kind": "連載",
    "title": "あれは閃光、ぼくらの心中。",
    "url": "https://comic-seasons.com/episode/2550912964849109438",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912964849108128",
    "authors": [
     "竹宮ゆゆこ"
@@ -2488,7 +2571,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/0a4e9b4bebbff83313bc207da53b69b9be26630b/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912964849108128-0245a969ce88c7ee520a1b61ce3b3734%3F1798182024",
    "colors": [
     "#353131",
@@ -2502,7 +2585,7 @@
    "kind": "連載",
    "title": "銀狼殿下の専属薬師～冷酷な狼王子は私にしか懐かない～",
    "url": "https://comic-seasons.com/episode/2550912965571145667",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912965571111258",
    "authors": [
     "ぽんぽこ。",
@@ -2549,7 +2632,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/55ea4b36ab84a4b3f8d780d08be518b8a841e6ba/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912965571111258-09bde1163d049af5f2e38a7431a502ba%3F1798182024",
    "colors": [
     "#341C43",
@@ -2563,7 +2646,7 @@
    "kind": "連載",
    "title": "満月珈琲店の星詠み",
    "url": "https://comic-seasons.com/episode/2550912965284852518",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912965284781241",
    "authors": [
     "望月麻衣",
@@ -2625,7 +2708,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/3832fc636fb38c20e9585e27824dcf73fac2c79d/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912965284781241-db834b1821481323d6062bc0ecbd518d%3F1798182024",
    "colors": [
     "#FDFCE3",
@@ -2639,7 +2722,7 @@
    "kind": "連載",
    "title": "キングレオの冒険",
    "url": "https://comic-seasons.com/episode/2550912964848868389",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912964848865557",
    "authors": [
     "円居挽",
@@ -2672,7 +2755,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/a1aa64d991e221e9a8354ccda49bb75b6aeff67c/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912964848865557-33be5fdad8bf51d5ba894dc8f2e30439%3F1798182024",
    "colors": [
     "#FEE301",
@@ -2686,7 +2769,7 @@
    "kind": "連載",
    "title": "人魚のあわ恋",
    "url": "https://comic-seasons.com/episode/2550912964828044423",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912964828040162",
    "authors": [
     "顎木あくみ",
@@ -2733,7 +2816,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/b86458ae13431b3ce701903dd38dc85bcf3bc027/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912964828040162-740379f714b7f522d6780d9b4dcd3759%3F1798182024",
    "colors": [
     "#FCBDBD",
@@ -2747,7 +2830,7 @@
    "kind": "連載",
    "title": "満月珈琲店の星詠み",
    "url": "https://comic-seasons.com/episode/2550912965355024783",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912965355004404",
    "authors": [
     "望月麻衣",
@@ -2766,7 +2849,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/79b5b7d2622fd390de4417e61b66187afe9418e8/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912965355004404-27721e47b8be8511ecbb30e4dae79d9c%3F1798182024",
    "colors": [
     "#0B2D53",
@@ -2780,7 +2863,7 @@
    "kind": "連載",
    "title": "キングレオの冒険",
    "url": "https://comic-seasons.com/episode/2550912964849444268",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912964849411669",
    "authors": [
     "円居挽"
@@ -2798,7 +2881,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/8a934970ecc77575c1aa945fa4db16d389d28f1b/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912964849411669-e5c30dc228500f14b1d6444f81b5725c%3F1798182024",
    "colors": [
     "#0B0B0C",
@@ -2812,7 +2895,7 @@
    "kind": "連載",
    "title": "愛されてんだと自覚しな",
    "url": "https://comic-seasons.com/episode/2550912964849058712",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912964849057714",
    "list_date": "Fri, 25 Dec 2026 03:00:00 +0000",
    "authors": [
@@ -2831,8 +2914,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
-   "changed": false,
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/57bb3530257ab692e93166ce4786b9c7fe18cea5/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912964849057714-c2e0a7329ff242f31d6836d40359e098%3F1798182024",
    "colors": [
     "#FAC552",
@@ -2846,7 +2928,7 @@
    "kind": "連載",
    "title": "人魚のあわ恋",
    "url": "https://comic-seasons.com/episode/2550912964828051368",
-   "last_listed_at": "2026-12-27T00:54:34+09:00",
+   "last_listed_at": "2026-12-27T06:45:47+09:00",
    "rss": "https://comic-seasons.com/rss/series/2550912964828040167",
    "authors": [
     "顎木あくみ"
@@ -2864,7 +2946,7 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T14:17:29+09:00",
+   "checked_at": "2026-12-27T06:45:47+09:00",
    "thumb": "https://cdn-scissors.gigaviewer.com/image/scale/2e0daf693386b75718835f9f750b56a9e65ea746/enlarge=0;height=500;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=500/https%3A%2F%2Fcdn-img.comic-seasons.com%2Fpublic%2Fseries-thumbnail%2F2550912964828040167-64f5fc195cbf6f58bf6357b13e257f99%3F1798182024",
    "colors": [
     "#8D6A5D",
@@ -2874,15 +2956,15 @@
   }
  },
  "last_run": {
-  "at": "2026-12-27T00:54:34+09:00",
-  "mode": "light",
+  "at": "2026-12-27T06:45:47+09:00",
+  "mode": "full",
   "listed": 44,
-  "checked": 0,
+  "checked": 44,
   "failed": 0,
   "left": 0
  },
  "colors_run": {
-  "ok": 1,
+  "ok": 0,
   "bad": 0,
   "left": 0
  }
