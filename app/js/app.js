@@ -107,6 +107,29 @@ function fatal(message) {
     h('button', { class: 'btn', onclick: () => location.reload() }, '読み込み直す')));
 }
 
+// 巡回で足した作品は、短い配列の形で届く（scripts/crawl-merge.mjs の compactWorks）。元の形に戻して works に足す
+function expandCompactWorks(master) {
+  const c = master.works_c;
+  if (!c) return;
+  const site = new Map((master.sites || []).map(x => [x.site_id, x]));
+  const at = Object.fromEntries(c.keys.map((k, i) => [k, i]));
+  for (const r of c.rows) {
+    const s = site.get(r[at.site_id]);
+    const url = r[at.url];
+    master.works.push({
+      work_id: r[at.work_id], title: r[at.title], title_kana: '', format: 'Web連載', volumes_complete: false,
+      latest_chapter: r[at.latest_chapter] || null,
+      authors: r[at.authors] ? r[at.authors].split('\t').map(name => ({ name, role: '' })) : [],
+      publisher: s?.publisher || '', magazine: s?.name || '',
+      cover_color: r[at.cover_color] ? '#' + r[at.cover_color] : null, cover_color_bottom: r[at.cover_color_bottom] ? '#' + r[at.cover_color_bottom] : null,
+      read_at: [], site_id: r[at.site_id] || null, url: /^https?:/.test(url) ? url : (s?.url || '') + url,
+      schedule: r[at.schedule], finished: !!r[at.finished], provisional: !!r[at.provisional], from_crawl: true,
+      ch: r[at.ch_n] ? { n: r[at.ch_n], last: r[at.ch_last], ...(r[at.ch_total] ? { total: r[at.ch_total] } : {}) } : undefined,
+    });
+  }
+  delete master.works_c;
+}
+
 async function boot() {
   document.getElementById('brand').replaceChildren(h('a', { href: '#mypage', class: 'logo', 'aria-label': 'ツヅキ（マイページへ）' }, logoMark(28), motif(24)), h('span', { class: 'mock-badge' }, '試作'));
   app.render = render;
@@ -119,10 +142,13 @@ async function boot() {
   } catch (e) {
     fatal(`${e.message}。通信状態を確認して、もう一度開いてください。`); return;
   }
+  expandCompactWorks(master);
   app.master = master;
   app.ix = buildIndex(master);
+  // 作品はデータを作るときに読みの順に並べてある（ここで並べ替えると、作品が多いとき時間がかかる）
+  const coll = new Intl.Collator('ja');
   const kana = (w) => w.title_kana || w.title;
-  app.ix.worksSorted.sort((a, b) => kana(a).localeCompare(kana(b), 'ja'));
+  app.ix.worksSorted.sort((a, b) => coll.compare(kana(a), kana(b)));
   try { await loadUserData(); }
   catch (e) { fatal(`記録を読み込めませんでした：${e.message}`); return; }
   // ブラウザに「記録を自動で消さない」よう依頼する（認められるかはブラウザ次第）

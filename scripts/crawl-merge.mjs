@@ -29,7 +29,7 @@ export function mergeCrawls(master, crawls, now = new Date()) {
 
   for (const crawl of crawls) {
     const site = crawl.site;
-    if (!master.sites.some(s => s.site_id === site.site_id)) master.sites.push({ site_id: site.site_id, name: site.name, url: site.url });
+    if (!master.sites.some(s => s.site_id === site.site_id)) master.sites.push({ site_id: site.site_id, name: site.name, url: site.url, publisher: site.publisher || '' });
     let added = 0, merged = 0, shots = 0, cands = 0;
     for (const [id, t] of Object.entries(crawl.titles)) {
       const chs = (t.chapters || []).filter(c => !SKIP_CHAPTER.test(c.label) && !SKIP_CHAPTER.test(c.subtitle || ''));
@@ -153,4 +153,23 @@ export function mergeMemo(master, memo, crawls) {
     out('追加（仮）', wid, `${it.site}「${it.title}」を${/読切/.test(it.memo || '') ? '読切' : 'Web連載'}として足しました。題名などは管理表で直せます`);
   }
   return rows;
+}
+
+// 巡回で足した作品を、短い配列の形にまとめる（同じ項目名を何千回も書かないため。アプリ側で元の形に戻す）
+// 並び：[作品ID, 作品名, 作家（タブ区切り）, サイトID, URL（サイトのURLからの続き）, 上の色, 下の色, 最新話, 話数, 最新話の日付, サイト上の全話数, 更新曜日, 完結/一覧から消えた, 仮]
+export const COMPACT_KEYS = ['work_id', 'title', 'authors', 'site_id', 'url', 'cover_color', 'cover_color_bottom', 'latest_chapter', 'ch_n', 'ch_last', 'ch_total', 'schedule', 'finished', 'provisional'];
+export function compactWorks(master) {
+  const site = new Map(master.sites.map(x => [x.site_id, x]));
+  const keep = [], rows = [];
+  for (const w of master.works) {
+    if (!w.from_crawl && !w.from_memo) { keep.push(w); continue; }
+    const base = site.get(w.site_id)?.url || '';
+    const url = w.url && base && w.url.startsWith(base) ? w.url.slice(base.length) : (w.url || '');
+    rows.push([w.work_id, w.title, (w.authors || []).map(a => a.name).join('\t'), w.site_id || '', url,
+      (w.cover_color || '').replace('#', ''), (w.cover_color_bottom || '').replace('#', ''), w.latest_chapter ?? 0,
+      w.ch?.n ?? 0, w.ch?.last || '', w.ch?.total ?? 0, w.schedule || '', w.finished ? 1 : 0, w.provisional ? 1 : 0]);
+  }
+  master.works = keep;
+  master.works_c = { keys: COMPACT_KEYS, rows };
+  return rows.length;
 }

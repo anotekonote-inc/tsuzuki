@@ -10,7 +10,7 @@ import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 import { join } from 'node:path';
 import { parseCSV } from './csv.mjs';
 import { SPEC, checkAll } from './rules.mjs';
-import { loadCrawls, mergeCrawls, splitCrawledChapters, mergeMemo } from './crawl-merge.mjs';
+import { loadCrawls, mergeCrawls, splitCrawledChapters, mergeMemo, compactWorks } from './crawl-merge.mjs';
 import { toCSV } from './csv.mjs';
 
 const config = JSON.parse(await readFile(new URL('../sheet.config.json', import.meta.url), 'utf8'));
@@ -167,5 +167,11 @@ await rm(join(OUT, 'chapters'), { recursive: true, force: true });
 await mkdir(join(OUT, 'chapters'), { recursive: true });
 for (const [wid, list] of chapterFiles) await writeFile(join(OUT, 'chapters', `${wid}.json`), JSON.stringify(list));
 console.log(`話の一覧を作品ごとのファイルに分けました：${chapterFiles.size}件`);
+// 作品を読みの順に並べておく（アプリが開くたびに並べ替えなくて済むように）
+const coll = new Intl.Collator('ja');
+master.works.sort((a, b) => coll.compare(a.title_kana || a.title, b.title_kana || b.title));
+const totalWorks = master.works.length;
+const compacted = compactWorks(master);
+console.log(`巡回で足した作品 ${compacted}件を短い形にまとめました`);
 await writeFile(join(OUT, 'master.json'), JSON.stringify(master) + '\n');
-console.log(`作品 ${master.works.length}・巻 ${master.volumes.length}・話 ${master.chapters.length}・アニメのシーズン ${master.anime_seasons.length}`);
+console.log(`作品 ${totalWorks}・巻 ${master.volumes.length}・話 ${master.chapters.length}・アニメのシーズン ${master.anime_seasons.length}`);

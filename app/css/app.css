@@ -623,3 +623,6 @@ body.is-collect-dragging { user-select: none; -webkit-user-select: none; }
 .chapter-row:hover .btn-upto, .chapter-row .btn-upto:focus-visible { visibility: visible; }
 /* 上下2色の背表紙：題名は上の面（3分の2）に収める */
 .spine-drawn.is-two .spine-title { max-height: 118px; }
+
+/* 一覧の続きを出すボタン（探す） */
+.btn-more { display: block; width: 100%; margin-top: 12px; }

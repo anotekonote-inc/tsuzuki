@@ -11,12 +11,26 @@ let query = '';
 let showHidden = false;
 let tab = 'title'; // 'title'：作品名で探す／'anime'：今期のアニメから探す
 
+// 検索用に、作品名・読み・作家名をつないで整えた文字を、作品ごとに1回だけ作っておく（打つたびに作り直さない）
+const searchText = new WeakMap();
+const textOf = (w) => {
+  let t = searchText.get(w);
+  if (t === undefined) {
+    t = [w.title, w.title_kana || '', ...(w.authors || []).map(a => a.name)].map(normalizeForSearch).join('\u0001');
+    searchText.set(w, t);
+  }
+  return t;
+};
 export function searchWorks(q) {
   const n = normalizeForSearch(q);
   const works = app.ix.worksSorted;
   if (!n) return works;
-  return works.filter(w => normalizeForSearch(w.title).includes(n) || normalizeForSearch(w.title_kana || '').includes(n) || (w.authors || []).some(a => normalizeForSearch(a.name).includes(n)));
+  return works.filter(w => textOf(w).includes(n));
 }
+
+// 一度に描く件数。作品が何千件あっても、画面には少しずつ出す（多数掲載のサービスと同じ考え方）
+const PAGE = 40;
+let shown = PAGE;
 
 // 作家・出版社の行
 const byLine = (w) => h('span', {}, authorLinks(w.authors), publisherOf(w.work_id) ? `・${publisherOf(w.work_id)}` : '');
@@ -40,6 +54,7 @@ export function renderSearch(root) {
   const input = h('input', { type: 'search', class: 'input input-search', placeholder: '作品名・読み・作家名で探す', value: query, 'aria-label': '作品名で検索', enterkeyhint: 'search' });
   const results = h('div', {});
   const update = () => {
+    if (query !== input.value) shown = PAGE;
     query = input.value;
     const found = searchWorks(query);
     // 検索語がないときの一覧では、興味なしにした作品を隠す（検索すれば出る）
@@ -50,7 +65,8 @@ export function renderSearch(root) {
       results.append(h('div', { class: 'list-head' }, h('p', { class: 'note' }, query.trim() ? `${list.length}件見つかりました` : `登録されている作品（${list.length}件）`),
         hiddenToggle(hiddenCount, showHidden, () => { showHidden = !showHidden; update(); })),
         ...[showHidden ? swipeHint('restore') : swipeHint('both')].filter(Boolean),
-        h('ul', { class: 'item-list' }, list.map(resultRow)));
+        h('ul', { class: 'item-list' }, list.slice(0, shown).map(resultRow)),
+        list.length > shown ? h('button', { class: 'btn btn-more', onclick: () => { shown += PAGE * 2; update(); } }, `もっと見る（残り${list.length - shown}件）`) : null);
     } else {
       const q = query.trim();
       results.append(h('div', { class: 'empty box' },
@@ -62,7 +78,9 @@ export function renderSearch(root) {
         } }, '登録待ちに追加')));
     }
   };
-  input.addEventListener('input', update);
+  // 打つたびではなく、手が止まったら探す（文字を打つ途中の無駄な描き直しを減らす）
+  let timer = null;
+  input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(update, 150); });
   update();
   const tabBtn = (v, label) => h('button', { class: 'seg-btn' + (tab === v ? ' is-on' : ''), 'aria-pressed': String(tab === v), onclick: () => { tab = v; app.render(); } }, label);
   root.append(
