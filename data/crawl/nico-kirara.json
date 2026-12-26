@@ -16,7 +16,7 @@
    "kind": "連載",
    "title": "球詠",
    "url": "https://manga.nicovideo.jp/comic/22768",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "マウンテンプクイチ"
    ],
@@ -56,13 +56,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T15:55:47+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/material/0eccc3/8648350qa",
+   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/8648350q",
    "changed": false,
    "colors": [
-    "#7BB5EA",
-    "#95554E"
+    "#94544E",
+    "#FADA94"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/material/0eccc3/8648350qa"
+   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/8648350q"
   },
   "44944": {
    "first_seen_at": "2026-12-25T15:55:47+09:00",
@@ -70,7 +70,7 @@
    "kind": "連載",
    "title": "一畳間まんきつ暮らし！",
    "url": "https://manga.nicovideo.jp/comic/44944",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "ひさまくまこ"
    ],
@@ -159,7 +159,7 @@
    "kind": "連載",
    "title": "星屑テレパス",
    "url": "https://manga.nicovideo.jp/comic/48976",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "大熊らすこ"
    ],
@@ -262,7 +262,7 @@
    "kind": "連載",
    "title": "ばっどがーる",
    "url": "https://manga.nicovideo.jp/comic/53991",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "肉丸"
    ],
@@ -617,14 +617,14 @@
    "kind": "連載",
    "title": "しあわせ鳥見んぐ",
    "url": "https://manga.nicovideo.jp/comic/54000",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "わらびもちきなこ"
    ],
-   "list_date": "11/28更新",
+   "list_date": "12/26更新",
    "schedule": "",
    "next_update": null,
-   "total": 62,
+   "total": 63,
    "chapters": [
     {
      "cid": "mg572133",
@@ -648,22 +648,74 @@
      "badge": null
     },
     {
-     "cid": "mg1171646",
-     "label": "第58話",
+     "cid": "mg1182023",
+     "label": "第59話",
      "subtitle": "",
-     "date": "2026/11/28",
+     "date": "2026/12/26",
      "badge": null
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T15:55:47+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/11803142q?1629211241",
-   "changed": false,
+   "checked_at": "2026-12-27T00:55:26+09:00",
+   "thumb": "https://deliver.cdn.nicomanga.jp/material/f7c84d/11803142qa?1629211241",
    "colors": [
-    "#ECDC74",
-    "#CAB493"
+    "#F1E47C",
+    "#C3AC8B"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/11803142q"
+   "colors_from": "https://deliver.cdn.nicomanga.jp/material/f7c84d/11803142qa"
+  },
+  "54003": {
+   "first_seen_at": "2026-12-27T00:55:26+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ぬるめた",
+   "url": "https://manga.nicovideo.jp/comic/54003",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
+   "thumb": "https://deliver.cdn.nicomanga.jp/material/a81827/11642876qa?1625098684",
+   "authors": [
+    "こかむも"
+   ],
+   "list_date": "12/26更新",
+   "schedule": "",
+   "next_update": null,
+   "total": 78,
+   "chapters": [
+    {
+     "cid": "mg572140",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2021/07/17",
+     "badge": null
+    },
+    {
+     "cid": "mg572141",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2021/07/17",
+     "badge": null
+    },
+    {
+     "cid": "mg572142",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2021/07/17",
+     "badge": null
+    },
+    {
+     "cid": "mg1182028",
+     "label": "第78話",
+     "subtitle": "",
+     "date": "2026/12/26",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T00:55:26+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#F38D92"
+   ],
+   "colors_from": "https://deliver.cdn.nicomanga.jp/material/a81827/11642876qa"
   },
   "59722": {
    "first_seen_at": "2026-12-25T15:55:47+09:00",
@@ -671,7 +723,7 @@
    "kind": "連載",
    "title": "ごきげんよう、一局いかが?",
    "url": "https://manga.nicovideo.jp/comic/59722",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "卯花つかさ"
    ],
@@ -732,14 +784,14 @@
    "kind": "連載",
    "title": "エイティエイトを２でわって",
    "url": "https://manga.nicovideo.jp/comic/62785",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "有馬"
    ],
-   "list_date": "11/28更新",
+   "list_date": "12/26更新",
    "schedule": "",
    "next_update": null,
-   "total": 46,
+   "total": 47,
    "chapters": [
     {
      "cid": "mg731890",
@@ -805,22 +857,21 @@
      "badge": null
     },
     {
-     "cid": "mg1171649",
-     "label": "第46話",
+     "cid": "mg1182032",
+     "label": "第47話",
      "subtitle": "",
-     "date": "2026/11/28",
+     "date": "2026/12/26",
      "badge": null
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T15:55:47+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/13933591q?1682051614",
-   "changed": false,
+   "checked_at": "2026-12-27T00:55:26+09:00",
+   "thumb": "https://deliver.cdn.nicomanga.jp/material/3dffb7/13933591qa?1682051614",
    "colors": [
-    "#ABABB9",
-    "#51455D"
+    "#839DAC",
+    "#4E7B90"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/13933591q"
+   "colors_from": "https://deliver.cdn.nicomanga.jp/material/3dffb7/13933591qa"
   },
   "64462": {
    "first_seen_at": "2026-12-25T15:55:47+09:00",
@@ -828,7 +879,7 @@
    "kind": "連載",
    "title": "アイドルビーバック！",
    "url": "https://manga.nicovideo.jp/comic/64462",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "はんざわかおり"
    ],
@@ -896,7 +947,7 @@
    "kind": "連載",
    "title": "ずんだもんTV!",
    "url": "https://manga.nicovideo.jp/comic/66031",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "ずんずんPJ 卯匡"
    ],
@@ -950,7 +1001,7 @@
    "kind": "連載",
    "title": "ほうかごバスケット",
    "url": "https://manga.nicovideo.jp/comic/66032",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "ルッチーフ"
    ],
@@ -1004,7 +1055,7 @@
    "kind": "連載",
    "title": "このままモブじゃ終われない!",
    "url": "https://manga.nicovideo.jp/comic/67095",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "優しい内臓"
    ],
@@ -1065,7 +1116,7 @@
    "kind": "連載",
    "title": "押しかけ女房、コドモ付き！",
    "url": "https://manga.nicovideo.jp/comic/67280",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "とめきち"
    ],
@@ -1133,13 +1184,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T15:55:47+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/material/aaa629/15203998qa?1781667075",
+   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/15203998q?1781667075",
    "changed": false,
    "colors": [
     "#FECC33",
     "#F3ABB4"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/material/aaa629/15203998qa"
+   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/15203998q"
   },
   "68187": {
    "first_seen_at": "2026-12-25T15:55:47+09:00",
@@ -1193,7 +1244,8 @@
     "#C38D8A",
     "#FAD4D3"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/15413497q"
+   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/15413497q",
+   "unlisted": true
   },
   "68749": {
    "first_seen_at": "2026-12-25T15:55:47+09:00",
@@ -1201,7 +1253,7 @@
    "kind": "連載",
    "title": "はるか咲きそふ、刻どきの",
    "url": "https://manga.nicovideo.jp/comic/68749",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "ぴらそん"
    ],
@@ -1255,7 +1307,7 @@
    "kind": "連載",
    "title": "魔女まじょS-WITCH",
    "url": "https://manga.nicovideo.jp/comic/69333",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "海老川ケイ"
    ],
@@ -1295,13 +1347,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T15:55:47+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/material/4e3e94/15866493qa?1729236868",
+   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/15866491q?1729237567",
    "changed": false,
    "colors": [
-    "#F2A5BD",
-    "#945454"
+    "#F3A5BD",
+    "#935454"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/material/4e3e94/15866493qa"
+   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/15866491q"
   },
   "69334": {
    "first_seen_at": "2026-12-25T15:55:47+09:00",
@@ -1309,7 +1361,7 @@
    "kind": "連載",
    "title": "江口さんちの純情サキュバス",
    "url": "https://manga.nicovideo.jp/comic/69334",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "工藤える"
    ],
@@ -1398,7 +1450,7 @@
    "kind": "連載",
    "title": "魔法柴犬★はなまる",
    "url": "https://manga.nicovideo.jp/comic/69928",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "まるえり"
    ],
@@ -1494,7 +1546,7 @@
    "kind": "連載",
    "title": "ラブかライクか分からない！",
    "url": "https://manga.nicovideo.jp/comic/70757",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "sasa熊"
    ],
@@ -1548,7 +1600,7 @@
    "kind": "連載",
    "title": "保健室の鍵閉めてっ",
    "url": "https://manga.nicovideo.jp/comic/70758",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "蕗屋文字"
    ],
@@ -1616,7 +1668,7 @@
    "kind": "連載",
    "title": "十字トンボは空を飛ばない",
    "url": "https://manga.nicovideo.jp/comic/71834",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "織日ちひろ 虫原"
    ],
@@ -1670,7 +1722,7 @@
    "kind": "連載",
    "title": "海のみちるごはん",
    "url": "https://manga.nicovideo.jp/comic/71836",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "花宮みぃ"
    ],
@@ -1724,7 +1776,7 @@
    "kind": "連載",
    "title": "ラナナさんは厄介エルフ！",
    "url": "https://manga.nicovideo.jp/comic/72311",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "月島マコト"
    ],
@@ -1785,7 +1837,7 @@
    "kind": "連載",
    "title": "運命のヤマダダダダダダダダダダ",
    "url": "https://manga.nicovideo.jp/comic/72312",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "おにぎりパクパク"
    ],
@@ -1846,7 +1898,7 @@
    "kind": "連載",
    "title": "メディアミックス＊ガールズ",
    "url": "https://manga.nicovideo.jp/comic/72635",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "なず"
    ],
@@ -1900,7 +1952,7 @@
    "kind": "連載",
    "title": "きみとボドゲが作りたい！",
    "url": "https://manga.nicovideo.jp/comic/72637",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "赤城ナツイチ"
    ],
@@ -2052,7 +2104,7 @@
    "kind": "連載",
    "title": "子供部屋ドラゴン",
    "url": "https://manga.nicovideo.jp/comic/72638",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "*sow*"
    ],
@@ -2106,7 +2158,7 @@
    "kind": "連載",
    "title": "愛焦がれキャラメリゼ",
    "url": "https://manga.nicovideo.jp/comic/73172",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "杉谷エコ"
    ],
@@ -2153,13 +2205,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T15:55:47+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/material/074b77/16917506qa?1752742962",
+   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/16917504q?1752745622",
    "changed": false,
    "colors": [
-    "#D5DB73",
+    "#D5DB74",
     "#D4B49A"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/material/074b77/16917506qa"
+   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/16917504q"
   },
   "73403": {
    "first_seen_at": "2026-12-25T15:55:47+09:00",
@@ -2167,7 +2219,7 @@
    "kind": "連載",
    "title": "かっさい！",
    "url": "https://manga.nicovideo.jp/comic/73403",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "空くれない"
    ],
@@ -2221,7 +2273,7 @@
    "kind": "連載",
    "title": "ざこのみなさんお大事に",
    "url": "https://manga.nicovideo.jp/comic/74042",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "薗田かんきつ"
    ],
@@ -2275,7 +2327,7 @@
    "kind": "連載",
    "title": "桃色カンパネラ",
    "url": "https://manga.nicovideo.jp/comic/74044",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "リンリココ"
    ],
@@ -2350,7 +2402,7 @@
    "kind": "連載",
    "title": "ガールズ・スキャット・オーケストラ！",
    "url": "https://manga.nicovideo.jp/comic/74195",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "ゐぬゐ"
    ],
@@ -2418,7 +2470,7 @@
    "kind": "連載",
    "title": "わたしにプールは狭すぎた！",
    "url": "https://manga.nicovideo.jp/comic/74196",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "ヒビキさん"
    ],
@@ -2507,7 +2559,7 @@
    "kind": "連載",
    "title": "ゲームセンターのこころ",
    "url": "https://manga.nicovideo.jp/comic/74973",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "けんたうろす"
    ],
@@ -2568,13 +2620,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T15:55:47+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/material/c2dc09/17334209qa?1762942442",
+   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/17334207q?1762942437",
    "changed": false,
    "colors": [
     "#FEFEFD",
-    "#A38574"
+    "#947465"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/material/c2dc09/17334209qa"
+   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/17334207q"
   },
   "74974": {
    "first_seen_at": "2026-12-25T15:55:47+09:00",
@@ -2582,7 +2634,7 @@
    "kind": "連載",
    "title": "初凪ヒメリウム",
    "url": "https://manga.nicovideo.jp/comic/74974",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "鹿冬カト"
    ],
@@ -2650,7 +2702,7 @@
    "kind": "連載",
    "title": "なーんもうまくいかん！",
    "url": "https://manga.nicovideo.jp/comic/75450",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "ミナミト"
    ],
@@ -2704,14 +2756,14 @@
    "kind": "連載",
    "title": "マジック・パニック！",
    "url": "https://manga.nicovideo.jp/comic/76155",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "つさやま"
    ],
-   "list_date": "11/28更新",
+   "list_date": "12/26更新",
    "schedule": "",
    "next_update": null,
-   "total": 12,
+   "total": 13,
    "chapters": [
     {
      "cid": "mg998960",
@@ -2749,29 +2801,21 @@
      "badge": null
     },
     {
-     "cid": "mg1160324",
-     "label": "第11話",
+     "cid": "mg1182034",
+     "label": "第13話",
      "subtitle": "",
-     "date": "2026/10/24",
-     "badge": null
-    },
-    {
-     "cid": "mg1171651",
-     "label": "第12話",
-     "subtitle": "",
-     "date": "2026/11/28",
+     "date": "2026/12/26",
      "badge": null
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T15:55:47+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/17930086q?1771987029",
-   "changed": false,
+   "checked_at": "2026-12-27T00:55:26+09:00",
+   "thumb": "https://deliver.cdn.nicomanga.jp/material/cf9e2f/17930086qa?1771987029",
    "colors": [
-    "#FD8C93",
-    "#ACACAC"
+    "#FD8D93",
+    "#CCCCCC"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/17930086q"
+   "colors_from": "https://deliver.cdn.nicomanga.jp/material/cf9e2f/17930086qa"
   },
   "76545": {
    "first_seen_at": "2026-12-25T15:55:47+09:00",
@@ -2779,7 +2823,7 @@
    "kind": "連載",
    "title": "あくまじょグリモワール",
    "url": "https://manga.nicovideo.jp/comic/76545",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "仮死亡殺"
    ],
@@ -2854,7 +2898,7 @@
    "kind": "連載",
    "title": "明るいミライ",
    "url": "https://manga.nicovideo.jp/comic/76634",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "海法紀光 くらげそ"
    ],
@@ -2915,14 +2959,14 @@
    "kind": "連載",
    "title": "だめユニ！ 〜だめだめなユニコーン娘を召喚してしまいました〜",
    "url": "https://manga.nicovideo.jp/comic/76971",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "まるぜん"
    ],
-   "list_date": "12/19更新",
+   "list_date": "12/26更新",
    "schedule": "",
    "next_update": null,
-   "total": 30,
+   "total": 31,
    "chapters": [
     {
      "cid": "mg1005923",
@@ -2965,17 +3009,23 @@
      "subtitle": "④",
      "date": "2026/12/19",
      "badge": null
+    },
+    {
+     "cid": "mg1181820",
+     "label": "幕間",
+     "subtitle": "",
+     "date": "2026/12/26",
+     "badge": null
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T15:55:47+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/18780675q?1779328481",
-   "changed": false,
+   "checked_at": "2026-12-27T00:55:26+09:00",
+   "thumb": "https://deliver.cdn.nicomanga.jp/material/eaf485/18780675qa?1779328481",
    "colors": [
     "#FEFEFE",
-    "#AEAAAA"
+    "#9A9694"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/18780675q"
+   "colors_from": "https://deliver.cdn.nicomanga.jp/material/eaf485/18780675qa"
   },
   "77613": {
    "first_seen_at": "2026-12-25T15:55:47+09:00",
@@ -2983,14 +3033,14 @@
    "kind": "連載",
    "title": "となりの雪娘はよく溶ける",
    "url": "https://manga.nicovideo.jp/comic/77613",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "さるぴん"
    ],
-   "list_date": "11/28更新",
+   "list_date": "12/26更新",
    "schedule": "",
    "next_update": null,
-   "total": 9,
+   "total": 10,
    "chapters": [
     {
      "cid": "mg1023328",
@@ -3014,22 +3064,21 @@
      "badge": null
     },
     {
-     "cid": "mg1171648",
-     "label": "第9話",
+     "cid": "mg1182026",
+     "label": "第10話",
      "subtitle": "",
-     "date": "2026/11/28",
+     "date": "2026/12/26",
      "badge": null
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-25T15:55:47+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/18530798q?1779241216",
-   "changed": false,
+   "checked_at": "2026-12-27T00:55:26+09:00",
+   "thumb": "https://deliver.cdn.nicomanga.jp/material/a8f56d/18530798qa?1779241216",
    "colors": [
-    "#73F2DD",
-    "#63DC9D"
+    "#72F1DC",
+    "#4A56A3"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/18530798q"
+   "colors_from": "https://deliver.cdn.nicomanga.jp/material/a8f56d/18530798qa"
   },
   "77614": {
    "first_seen_at": "2026-12-25T15:55:47+09:00",
@@ -3037,7 +3086,7 @@
    "kind": "連載",
    "title": "はにーとらっぱー！",
    "url": "https://manga.nicovideo.jp/comic/77614",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "まりたに"
    ],
@@ -3105,7 +3154,7 @@
    "kind": "連載",
    "title": "可愛いはすべてを破壊する",
    "url": "https://manga.nicovideo.jp/comic/78559",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "相崎うたう"
    ],
@@ -3166,7 +3215,7 @@
    "kind": "連載",
    "title": "スチームドリーム",
    "url": "https://manga.nicovideo.jp/comic/78560",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "絵茶漬け"
    ],
@@ -3213,7 +3262,7 @@
    "kind": "連載",
    "title": "アキバこんぷれっくす！",
    "url": "https://manga.nicovideo.jp/comic/78561",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "ウルシノ"
    ],
@@ -3288,7 +3337,7 @@
    "kind": "連載",
    "title": "よいことシスターティターニア",
    "url": "https://manga.nicovideo.jp/comic/78562",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "柏崎うや"
    ],
@@ -3328,13 +3377,13 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-25T15:55:47+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/material/7c8eaf/23585129qa?1795751175",
+   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/23585129q?1795751175",
    "changed": false,
    "colors": [
-    "#FCE3D5",
-    "#C493BD"
+    "#F5BDCD",
+    "#4C3C3B"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/material/7c8eaf/23585129qa"
+   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/23585129q"
   },
   "85067": {
    "first_seen_at": "2026-12-25T15:55:47+09:00",
@@ -3342,7 +3391,7 @@
    "kind": "連載",
    "title": "コール・ミー・フランケンシュタイン",
    "url": "https://manga.nicovideo.jp/comic/85067",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "ハンバーガー"
    ],
@@ -3396,7 +3445,7 @@
    "kind": "連載",
    "title": "AMOR -恋するキューピッドアモル-",
    "url": "https://manga.nicovideo.jp/comic/85068",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "錆々"
    ],
@@ -3450,7 +3499,7 @@
    "kind": "連載",
    "title": "しっぽアカデミーへようこそ！",
    "url": "https://manga.nicovideo.jp/comic/85147",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "せた"
    ],
@@ -3497,7 +3546,7 @@
    "kind": "連載",
    "title": "アオバとカノン",
    "url": "https://manga.nicovideo.jp/comic/85148",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "若葉アオ"
    ],
@@ -3544,7 +3593,7 @@
    "kind": "連載",
    "title": "＠ヤツデイズ｜",
    "url": "https://manga.nicovideo.jp/comic/87116",
-   "last_listed_at": "2026-12-26T03:45:05+09:00",
+   "last_listed_at": "2026-12-27T00:55:26+09:00",
    "authors": [
     "SIAN"
    ],
@@ -3580,15 +3629,15 @@
   }
  },
  "last_run": {
-  "at": "2026-12-26T03:45:05+09:00",
+  "at": "2026-12-27T00:55:26+09:00",
   "mode": "light",
   "listed": 50,
-  "checked": 0,
+  "checked": 6,
   "failed": 0,
   "left": 0
  },
  "colors_run": {
-  "ok": 0,
+  "ok": 12,
   "bad": 0,
   "left": 0
  }
