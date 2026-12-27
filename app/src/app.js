@@ -24,7 +24,7 @@
 import { app } from './state.js';
 import { buildIndex } from './lib/mapping.js';
 import { MASTER_FORMAT } from './lib/validate.js';
-import { loadUserData } from './store.js';
+import { loadUserData, setMoved } from './store.js';
 import { h, icon, logoMark, motif, countUp } from './ui.js';
 import { renderSearch } from './views/search.js';
 import { renderList } from './views/list.js';
@@ -160,6 +160,7 @@ async function boot() {
   const coll = new Intl.Collator('ja');
   const kana = (w) => w.title_kana || w.title;
   app.ix.worksSorted.sort((a, b) => coll.compare(kana(a), kana(b)));
+  setMoved(master.moved);
   try { await loadUserData(); }
   catch (e) { fatal(`記録を読み込めませんでした：${e.message}`); return; }
   // ブラウザに「記録を自動で消さない」よう依頼する（認められるかはブラウザ次第）

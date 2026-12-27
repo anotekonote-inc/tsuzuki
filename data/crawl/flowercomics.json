@@ -1,0 +1,5686 @@
+{
+ "site": {
+  "browser": true,
+  "minList": 5,
+  "readOnce": true,
+  "maxPerRun": 60,
+  "site_id": "flowercomics",
+  "name": "フラコミlike!",
+  "url": "https://flowercomics.jp/",
+  "host": "flowercomics.jp",
+  "publisher": "小学館"
+ },
+ "first_run_at": "2026-12-27T23:53:18+09:00",
+ "titles": {
+  "6": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "青春ヘビーローテーション",
+   "url": "https://flowercomics.jp/title/6",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6.webp?h=XKUoA-JkO884PZ5tARgVmg&e=1798675200",
+   "generic": true,
+   "authors": [
+    "水瀬藍"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "status": "finished",
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#EEE3DD",
+    "#D6A8C7"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6.webp"
+  },
+  "15": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "次はいいよね、先輩",
+   "url": "https://flowercomics.jp/title/15",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/15.webp?h=tOL3d2Q9bGlUvS2B73iv3g&e=1798675200",
+   "generic": true,
+   "authors": [
+    "梅澤麻里奈"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FEDF77",
+    "#DBBBB4"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/15.webp"
+  },
+  "21": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ヤンキーに恋と育児はムズすぎる",
+   "url": "https://flowercomics.jp/title/21",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/21.webp?h=XxrCejmBMHrvQFxQJVeoBQ&e=1798675200",
+   "generic": true,
+   "authors": [
+    "小野ゆりえ 足立原ひかり"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "status": "finished",
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FCC6D1",
+    "#9A847D"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/21.webp"
+  },
+  "39": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "おとなの初恋",
+   "url": "https://flowercomics.jp/title/39",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/39.webp?h=V-pHTMeL_LVYYH4gCZ61XQ&e=1798675200",
+   "generic": true,
+   "authors": [
+    "星森柚稀も"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FE9CD6",
+    "#D2BDA4"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/39.webp"
+  },
+  "69": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "夜伽の双子―贄姫は二人の王子に愛される―",
+   "url": "https://flowercomics.jp/title/69",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/69.webp?h=6B5NMi3wfdQr8kQLvyl6GQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#C30072",
+    "#ED9BA3"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/69.webp"
+  },
+  "81": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ばいばい、おとうと",
+   "url": "https://flowercomics.jp/title/81",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/81.webp?h=75ac6bjdaVrNCiLOIqR73A&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEFEFE",
+    "#4D4D7B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/81.webp"
+  },
+  "84": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "帰ってきたらいっぱいして。～アラサー漫画家、年下リーマンに愛でられる～",
+   "url": "https://flowercomics.jp/title/84",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/84.webp?h=YJzOguCSVDzjfodGQaIcrQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FDF5F2",
+    "#FFA3DC"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/84.webp"
+  },
+  "87": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "お嬢様はお仕置きが好き",
+   "url": "https://flowercomics.jp/title/87",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/87.webp?h=gmIiroSAbvwfkhzQRNFEcw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#A34C43",
+    "#FE5D2B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/87.webp"
+  },
+  "102": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "今日もハジメ先輩が好きすぎる",
+   "url": "https://flowercomics.jp/title/102",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/102.webp?h=OY-nqAp_DcmxCKlWujdknA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#BDAB7B",
+    "#FBEDDA"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/102.webp"
+  },
+  "105": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "うちの犬が子ネコ拾いました。",
+   "url": "https://flowercomics.jp/title/105",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/105.webp?h=5X9s2l07ZU_zjCOkgLah3g&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFFE95",
+    "#F4F4B2"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/105.webp"
+  },
+  "114": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "初恋のつづきは男子寮で",
+   "url": "https://flowercomics.jp/title/114",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/114.webp?h=jz75u-YTLxdgyu-1LE3r8w&e=1798675200",
+   "generic": true,
+   "authors": [
+    "七海月"
+   ],
+   "schedule": "毎週火曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FBF4E3",
+    "#FBF284"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/114.webp"
+  },
+  "120": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "殉国のアルファ～オメガ・ベルサイユ～",
+   "url": "https://flowercomics.jp/title/120",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/120.webp?h=1HXHW9rNTiRQDMo7vALnRw&e=1798675200",
+   "generic": true,
+   "authors": [
+    "嶋木あこ"
+   ],
+   "schedule": "毎週火曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FFFEFE",
+    "#D58D8B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/120.webp"
+  },
+  "144": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "コーヒー＆バニラ black",
+   "url": "https://flowercomics.jp/title/144",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/144.webp?h=nvBNwK1sFtNseSvsTdGu0g&e=1798675200",
+   "generic": true,
+   "authors": [
+    "朱神宝"
+   ],
+   "schedule": "毎週火曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FA529B",
+    "#F565B4"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/144.webp"
+  },
+  "147": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "薔薇色ノ約束",
+   "url": "https://flowercomics.jp/title/147",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/147.webp?h=VDZ-RyLw-MMaxzd9i0BKSQ&e=1798675200",
+   "generic": true,
+   "authors": [
+    "宮坂香帆"
+   ],
+   "schedule": "毎週火曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FEFDFC",
+    "#F6849B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/147.webp"
+  },
+  "210": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "反抗期なカレシboy's side",
+   "url": "https://flowercomics.jp/title/210",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/210.webp?h=nI59uCJ4FM_bQxG4J0iscQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#9D8FC6",
+    "#BC7D7B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/210.webp"
+  },
+  "213": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ラスボス国王陛下はご寵愛がすぎる～推し悲恋キャラに転生したので平穏エンドを目指します～",
+   "url": "https://flowercomics.jp/title/213",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/213.webp?h=D3q0xlzeHc7wbQkrzJFpjg&e=1798675200",
+   "generic": true,
+   "authors": [
+    "大ノ木さよし"
+   ],
+   "schedule": "毎週火曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#C4AA85",
+    "#E5D56B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/213.webp"
+  },
+  "219": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "コールドゲーム",
+   "url": "https://flowercomics.jp/title/219",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/219.webp?h=98wB8d4t4JRJbSGGtvDRkQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#CC3C44",
+    "#957273"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/219.webp"
+  },
+  "222": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "柚木さんちの四兄弟。",
+   "url": "https://flowercomics.jp/title/222",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/222.webp?h=y85cNsvUBiczVKZvQaN7VQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFFEFE",
+    "#FF7533"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/222.webp"
+  },
+  "231": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "AM8：02、はつこい",
+   "url": "https://flowercomics.jp/title/231",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/231.webp?h=xpZLXQFaSc6nXozAB9JIcA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#EDFBFF",
+    "#CBE4B3"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/231.webp"
+  },
+  "252": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "虎王の花嫁さん",
+   "url": "https://flowercomics.jp/title/252",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/252.webp?h=XLpXebIjgKHUd-3RCksHAA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#BB8C94",
+    "#532C3B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/252.webp"
+  },
+  "264": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "さて、来週の佐々江さんは？",
+   "url": "https://flowercomics.jp/title/264",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/264.webp?h=JMBA3ZklksqP0hOV9cjMCQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#EBE3E4",
+    "#FF449C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/264.webp"
+  },
+  "270": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "スーツに性癖",
+   "url": "https://flowercomics.jp/title/270",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/270.webp?h=RwHJGlKeJRWC9ZIk6htl8A&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#D6B49D",
+    "#FB9693"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/270.webp"
+  },
+  "285": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "帰る家には恋がいない",
+   "url": "https://flowercomics.jp/title/285",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/285.webp?h=o1XvEst1gkpTijhs8G2cOQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#C9BDA6",
+    "#AA745D"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/285.webp"
+  },
+  "288": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "虎と花～虎王の花嫁さんスピンオフ～",
+   "url": "https://flowercomics.jp/title/288",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/288.webp?h=ao5swFV3v8axiHg4lZ7_fw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEFEFE",
+    "#B3948C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/288.webp"
+  },
+  "291": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "遼河社長はイケない。",
+   "url": "https://flowercomics.jp/title/291",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/291.webp?h=LZ0kG1pyyOsf60ZMx7ScMA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#F5BBB3",
+    "#E63B3B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/291.webp"
+  },
+  "300": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "王子様と盗賊の蝶",
+   "url": "https://flowercomics.jp/title/300",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/300.webp?h=B4vHxhJYGInYQ8KE2SGbJg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#F4B493",
+    "#932429"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/300.webp"
+  },
+  "306": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "限定偽婚～１年間の夫婦～",
+   "url": "https://flowercomics.jp/title/306",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/306.webp?h=p33bVJV3e6m4eEAe_D-Tzg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#6C82B4",
+    "#F98EA4"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/306.webp"
+  },
+  "309": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "夫婦別生",
+   "url": "https://flowercomics.jp/title/309",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/309.webp?h=zzOWf5EMZtjauHIJYXMewQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FED5CC",
+    "#BCC4EA"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/309.webp"
+  },
+  "312": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "いい弟、悪い弟",
+   "url": "https://flowercomics.jp/title/312",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/312.webp?h=MI4g86QG3xx3yWajoXCHAw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FCDA91",
+    "#E49445"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/312.webp"
+  },
+  "315": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "パパ、ご乱心です",
+   "url": "https://flowercomics.jp/title/315",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/315.webp?h=ZZuHzL_Jckf4Q_nKr6jnFQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FF31FF",
+    "#FF93FE"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/315.webp"
+  },
+  "318": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "＃国民的彼氏にいただかれてます",
+   "url": "https://flowercomics.jp/title/318",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/318.webp?h=p4IuVEYsbFPm6GwaL2FYRg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#755264",
+    "#7D4E44"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/318.webp"
+  },
+  "324": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "甘くて猟奇的な五十嵐くん",
+   "url": "https://flowercomics.jp/title/324",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/324.webp?h=dpl3_yZc3jZs5KKtw2p6_A&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFADBD",
+    "#F4E4E3"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/324.webp"
+  },
+  "354": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "結婚しましょう、恋する前に",
+   "url": "https://flowercomics.jp/title/354",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/354.webp?h=GM9VKnKR4NbYnHM86PTnLA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEFDFD",
+    "#F295AA"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/354.webp"
+  },
+  "363": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "とあるおふたり暮らし",
+   "url": "https://flowercomics.jp/title/363",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/363.webp?h=xhQdsYIaBPlv4cl7SfisYA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEFEFD",
+    "#FCCC8B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/363.webp"
+  },
+  "366": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "セクシー田中さん",
+   "url": "https://flowercomics.jp/title/366",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/366.webp?h=JDnqOOfghURB409GYx31ZQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FAFBF8",
+    "#FFA3A3"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/366.webp"
+  },
+  "369": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "今宵もお待ちしております",
+   "url": "https://flowercomics.jp/title/369",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/369.webp?h=c3pGz414nciijkRiDcDe-w&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#000000",
+    "#A19EAC"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/369.webp"
+  },
+  "372": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "真綿の檻",
+   "url": "https://flowercomics.jp/title/372",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/372.webp?h=9sKxCP00Ss3rNyS8fWQxZg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FCFBFB",
+    "#A2B5EB"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/372.webp"
+  },
+  "375": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "空の音色",
+   "url": "https://flowercomics.jp/title/375",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/375.webp?h=6x0JGcEAGCOXF4_rgkZ-ow&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FAF49E",
+    "#BACAE4"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/375.webp"
+  },
+  "381": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "猫と夜空の下で",
+   "url": "https://flowercomics.jp/title/381",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/381.webp?h=SZOIRQVeFheYTwYf4CMTJQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#E9547C",
+    "#D28402"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/381.webp"
+  },
+  "384": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "レス－ヘタくそなのはお互いさまです。－",
+   "url": "https://flowercomics.jp/title/384",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/384.webp?h=-0QzyTqlUqaGoPfjBAPeUA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#E27C3A",
+    "#EBEC8C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/384.webp"
+  },
+  "387": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "悪し妻かたり",
+   "url": "https://flowercomics.jp/title/387",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/387.webp?h=nBLsEoUfjrjTiTCSudZi1Q&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#791113",
+    "#657CB3"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/387.webp"
+  },
+  "399": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "神無月紫子の優雅な暇潰し",
+   "url": "https://flowercomics.jp/title/399",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/399.webp?h=iXkTr2FLAvWet4h4sAt6WA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FBFBEE",
+    "#C79AEA"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/399.webp"
+  },
+  "402": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "マロニエ王国の七人の騎士",
+   "url": "https://flowercomics.jp/title/402",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/402.webp?h=w2vH-5jCxCs5UjjlWOLCgw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#BCAB76",
+    "#65B482"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/402.webp"
+  },
+  "405": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "数字であそぼ。",
+   "url": "https://flowercomics.jp/title/405",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/405.webp?h=0jV2Wp4BhX5O0929FQreeQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEEE8D",
+    "#A36DAA"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/405.webp"
+  },
+  "408": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "狼の娘",
+   "url": "https://flowercomics.jp/title/408",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/408.webp?h=OISMKE5zePNt44Z3GcZMFg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FDFDFD",
+    "#A4CEA3"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/408.webp"
+  },
+  "414": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "愛しの彼女は隠れオタク",
+   "url": "https://flowercomics.jp/title/414",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/414.webp?h=pgcuSonvRrkKy9UhKdzdUw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEFEFE",
+    "#616395"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/414.webp"
+  },
+  "420": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ミステリと言う勿れ",
+   "url": "https://flowercomics.jp/title/420",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/420.webp?h=hg81uG96ag3ha_wixYLwjQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#040404",
+    "#624A0B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/420.webp"
+  },
+  "426": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ポーの一族 青のパンドラ",
+   "url": "https://flowercomics.jp/title/426",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/426.webp?h=z6x8AH_ibhf-ErKbCbITDA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FCFCFC",
+    "#E67D89"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/426.webp"
+  },
+  "429": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あらあらかしこ",
+   "url": "https://flowercomics.jp/title/429",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/429.webp?h=fml9N9x4Bm6opSIEu0ifiw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#D4D3AC",
+    "#5D595D"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/429.webp"
+  },
+  "432": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "地域の相楽さん",
+   "url": "https://flowercomics.jp/title/432",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/432.webp?h=Nll0ZllFrR7gXW0CKpTHzw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#A0D7D4",
+    "#D5B39C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/432.webp"
+  },
+  "435": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "黒薔薇アリスD．C．al fine",
+   "url": "https://flowercomics.jp/title/435",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/435.webp?h=EmuzAJgPFPztYTPAC-bTOA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#B4944C",
+    "#E42236"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/435.webp"
+  },
+  "438": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "詩歌川百景",
+   "url": "https://flowercomics.jp/title/438",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/438.webp?h=uGNfkKPCnaMhrZKTou4miQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#F5ECD4",
+    "#CCAE91"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/438.webp"
+  },
+  "441": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "新井理恵劇場 猫山さん",
+   "url": "https://flowercomics.jp/title/441",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/441.webp?h=Y9eoN5hQrWsneIoO0o5U9w&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#999999",
+    "#ED9D9D"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/441.webp"
+  },
+  "444": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "グレさんぽ",
+   "url": "https://flowercomics.jp/title/444",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/444.webp?h=d8Bzx6R6dBhdP52cmrJb8g&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFFFFF",
+    "#DBB3E1"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/444.webp"
+  },
+  "447": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "奈知未佐子のショートメルヘン・シリーズ",
+   "url": "https://flowercomics.jp/title/447",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/447.webp?h=pdkKsnLrB4ksW6VPvQFMmA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FAFBFB",
+    "#F6CCAA"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/447.webp"
+  },
+  "453": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "水槽夜曲",
+   "url": "https://flowercomics.jp/title/453",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/453.webp?h=5g9wTToRPekQfOt6g-OOqA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#7D84A3",
+    "#E2E493"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/453.webp"
+  },
+  "456": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "獣医者正宗捕物帳",
+   "url": "https://flowercomics.jp/title/456",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/456.webp?h=HN3NMEHvuGg1t2DPfjsN8w&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#DFC934",
+    "#94841C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/456.webp"
+  },
+  "462": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ＶＳルパン",
+   "url": "https://flowercomics.jp/title/462",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/462.webp?h=sUZg7GpxuqDPIFloTZWMjw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#DAADDA",
+    "#F5E3C6"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/462.webp"
+  },
+  "465": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "猫ｍｉｘ幻奇譚とらじ",
+   "url": "https://flowercomics.jp/title/465",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/465.webp?h=YYUMyo6FecZNsJ_BPA0Siw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#D20000",
+    "#1B9CD6"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/465.webp"
+  },
+  "471": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "公務員猫子の職務",
+   "url": "https://flowercomics.jp/title/471",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/471.webp?h=r7FqzdU_oKKRy1vQd4QA1g&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#F0EEDA",
+    "#B49433"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/471.webp"
+  },
+  "474": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "光の箱",
+   "url": "https://flowercomics.jp/title/474",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/474.webp?h=Ip3uIBEu8uhqPb5vT0R52g&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#211D45",
+    "#C2B50A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/474.webp"
+  },
+  "477": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "煌燿国後宮譚 黒衣の守護",
+   "url": "https://flowercomics.jp/title/477",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/477.webp?h=D95SPHOqeipnwSHMoP4bCg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#F584A2",
+    "#FBA5BA"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/477.webp"
+  },
+  "504": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "転生ギャル勇者と囚われの姫～モラハラ義実家を攻略せよ～",
+   "url": "https://flowercomics.jp/title/504",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/504.webp?h=sbRSpuD1Kd0u3zWR3fESgQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#C30A6D",
+    "#FB93EC"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/504.webp"
+  },
+  "513": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "さようなら、エデン。",
+   "url": "https://flowercomics.jp/title/513",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/513.webp?h=IBWHizKFjlCx1WvY35fyYA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#F3C4AB",
+    "#930404"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/513.webp"
+  },
+  "516": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "恋する星の甘い憂鬱",
+   "url": "https://flowercomics.jp/title/516",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/516.webp?h=K3UbIikTTQjOKORO2v9tAQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FDFCFD",
+    "#FFCBE3"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/516.webp"
+  },
+  "528": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "３０歳になったら結婚しよって言ったよな",
+   "url": "https://flowercomics.jp/title/528",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/528.webp?h=NV64Z_6_frfoOlmsBxXymQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#8CCCFF",
+    "#FFBED1"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/528.webp"
+  },
+  "537": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "パパとダディ",
+   "url": "https://flowercomics.jp/title/537",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/537.webp?h=J1vLwnVYGKJNOaB_W4RXvQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#F6EDDB",
+    "#FFDA8A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/537.webp"
+  },
+  "543": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "99％サキュバスちゃん",
+   "url": "https://flowercomics.jp/title/543",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/543.webp?h=oKvlBY_TNLWj9qF1Raiksg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FCBBBA",
+    "#FF427B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/543.webp"
+  },
+  "552": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "演技だけとかガチ足んない！",
+   "url": "https://flowercomics.jp/title/552",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/552.webp?h=mvdiZmNewGCEt20kksoMgw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEE3CD",
+    "#8A7CAB"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/552.webp"
+  },
+  "564": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "バグってインキュバス",
+   "url": "https://flowercomics.jp/title/564",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/564.webp?h=SHlGbeFc-eO6-XzNtCpJDQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FF369A",
+    "#FEFE00"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/564.webp"
+  },
+  "570": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ヤンキー、推しと運命と出会う",
+   "url": "https://flowercomics.jp/title/570",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/570.webp?h=ARZH79GUP6LJ3Dyoe0xD9g&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFBCD9",
+    "#B55C6B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/570.webp"
+  },
+  "573": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "その男、沼につき。",
+   "url": "https://flowercomics.jp/title/573",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/573.webp?h=c0wVIP9RpR4C27Tgrfj2oA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FDADD2",
+    "#3A292E"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/573.webp"
+  },
+  "594": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "素直じゃないのはハートのせい",
+   "url": "https://flowercomics.jp/title/594",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/594.webp?h=h5ZCYxfEoHzbDGBRC-ioww&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#0D0A39",
+    "#EA6D9A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/594.webp"
+  },
+  "606": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "トロけてもいいですか？",
+   "url": "https://flowercomics.jp/title/606",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/606.webp?h=3BFVUy7sWl2or5mvrodMOQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FDFDFD",
+    "#F3BC8B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/606.webp"
+  },
+  "609": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "甘い媚薬のそそぎかた",
+   "url": "https://flowercomics.jp/title/609",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/609.webp?h=8F_--WOZA33Wkc6zaw4kYA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FBE5F3",
+    "#FAACBB"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/609.webp"
+  },
+  "612": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "清らかクンは高貴な童貞",
+   "url": "https://flowercomics.jp/title/612",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/612.webp?h=GzxOLNZaojRL6iKjWuhgWQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEEBEB",
+    "#FC8351"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/612.webp"
+  },
+  "615": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "依存する女",
+   "url": "https://flowercomics.jp/title/615",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/615.webp?h=ThSDmiP6o7GWKDWgWQP74Q&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#F6E2C9",
+    "#3A011D"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/615.webp"
+  },
+  "621": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "同居人は秘密のSカレ",
+   "url": "https://flowercomics.jp/title/621",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/621.webp?h=GTr6j2-HMPPuKNabM8E-QQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFFEFE",
+    "#EFD39B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/621.webp"
+  },
+  "624": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "マシュマロ体温",
+   "url": "https://flowercomics.jp/title/624",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/624.webp?h=bT6-euQszWWlFv6j0TBgTA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFFEFE",
+    "#FD9BCB"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/624.webp"
+  },
+  "627": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "オレはアイドルをやめたい",
+   "url": "https://flowercomics.jp/title/627",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/627.webp?h=ZvaBXkRGStN_nZJqJNTmPQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FF7D8B",
+    "#961C1A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/627.webp"
+  },
+  "633": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "女の引っ越しの9割は恋のせいである",
+   "url": "https://flowercomics.jp/title/633",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/633.webp?h=cMxEcBhS2KUu6FbmPO2Mxg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#1D2D85",
+    "#6A74AC"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/633.webp"
+  },
+  "651": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "私たち、家族になります",
+   "url": "https://flowercomics.jp/title/651",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/651.webp?h=NVmTCOFx2ZSOlo1r_j-Vyw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FCFCFD",
+    "#FBE1AD"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/651.webp"
+  },
+  "687": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "両手にクズ",
+   "url": "https://flowercomics.jp/title/687",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/687.webp?h=Yk2XSk5TU5Z1fA5DAEzjkw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FBECEB",
+    "#AD8B84"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/687.webp"
+  },
+  "696": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "王と后",
+   "url": "https://flowercomics.jp/title/696",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/696.webp?h=ZoODi1nA0rnpVZv7lT5vFw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#DBC4D4",
+    "#B34A4D"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/696.webp"
+  },
+  "699": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "花は二度咲き乱れる",
+   "url": "https://flowercomics.jp/title/699",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/699.webp?h=runNF0XyLPwHpo_RLgJiNA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#632A24",
+    "#B2525A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/699.webp"
+  },
+  "706": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ヒロインなのに、イケメンアイドル♂になりました!?",
+   "url": "https://flowercomics.jp/title/706",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/706.webp?h=VJwJgFFQlIj5TixMJGRAww&e=1798675200",
+   "generic": true,
+   "authors": [
+    "愛染マナ"
+   ],
+   "schedule": "毎週火曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#836C74",
+    "#FCABAC"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/706.webp"
+  },
+  "736": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "おしゃべり鳥のせいで復縁できない助けてくれ",
+   "url": "https://flowercomics.jp/title/736",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/736.webp?h=qQ8h4X-SipjhfimGkQlZMQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#E9E9E9",
+    "#6C6B6B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/736.webp"
+  },
+  "748": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "黒豹くんは食べちゃいたい。",
+   "url": "https://flowercomics.jp/title/748",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/748.webp?h=5NGxxN2AakA0yjJJUrZh9A&e=1798675200",
+   "generic": true,
+   "authors": [
+    "きみど莉央"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#EEEA05",
+    "#A24D4A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/748.webp"
+  },
+  "757": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ブルーフライト〜グラハン女子物語〜",
+   "url": "https://flowercomics.jp/title/757",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/757.webp?h=LU71LRfsKVHCdOnaM0ZTeQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FDFEFD",
+    "#2E5B9C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/757.webp"
+  },
+  "784": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "お狐ちゃんには青春がたりない",
+   "url": "https://flowercomics.jp/title/784",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/784.webp?h=YqbjQgMr9Q4ap8tZxlnung&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFA277",
+    "#ECCCC4"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/784.webp"
+  },
+  "842": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ぷくことまちお",
+   "url": "https://flowercomics.jp/title/842",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/842.webp?h=DJQ2KKVy1Sl-dlgYlPHPOg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFDDCB",
+    "#E8A135"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/842.webp"
+  },
+  "845": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "今日は何する？",
+   "url": "https://flowercomics.jp/title/845",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/845.webp?h=6ms6P_52cJBmU2XWu4GJgg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FDFDFD",
+    "#FEB046"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/845.webp"
+  },
+  "851": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あなたより好きなもの",
+   "url": "https://flowercomics.jp/title/851",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/851.webp?h=r0bv1W5xtmra5Ebr60vneA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#284A77",
+    "#E4BAB6"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/851.webp"
+  },
+  "860": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "末永く愛でてください",
+   "url": "https://flowercomics.jp/title/860",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/860.webp?h=iA73_s_PmPFmYLe2zwVIYQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFF4F3",
+    "#FF69A3"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/860.webp"
+  },
+  "872": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "帝国軍人の初恋",
+   "url": "https://flowercomics.jp/title/872",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/872.webp?h=iDo80wpfWXMZtRBVqOgtpw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#359B9B",
+    "#6B9D34"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/872.webp"
+  },
+  "875": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "恋愛LOSER",
+   "url": "https://flowercomics.jp/title/875",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/875.webp?h=09IpMMndaE8rAkXqT_V9Qw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFFEFD",
+    "#DA748C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/875.webp"
+  },
+  "890": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "Cake×Bomb",
+   "url": "https://flowercomics.jp/title/890",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/890.webp?h=yagvExrT2bYImGXx7Tq96w&e=1798675200",
+   "generic": true,
+   "authors": [
+    "佐野愛莉"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#DB938D",
+    "#CC7B74"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/890.webp"
+  },
+  "944": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ご褒美は護衛のあとで",
+   "url": "https://flowercomics.jp/title/944",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/944.webp?h=OGMHi-Lb5ELIdl0mLojDqg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#B463AA",
+    "#9383A9"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/944.webp"
+  },
+  "1007": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ほぼ実録！ 限界オタク大学生の日常",
+   "url": "https://flowercomics.jp/title/1007",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1007.webp?h=iiqIoBFwBSB82CDZKsmnGw&e=1798675200",
+   "generic": true,
+   "authors": [
+    "水帆かえる"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#F2E722",
+    "#FCEABD"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1007.webp"
+  },
+  "1010": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "はらぺこ漫画家3000円グルメ日記",
+   "url": "https://flowercomics.jp/title/1010",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1010.webp?h=-dP0xnLstiUtY2ebODEeqA&e=1798675200",
+   "generic": true,
+   "authors": [
+    "華夜"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FCDCF0",
+    "#D58D5A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1010.webp"
+  },
+  "1013": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ネエちゃんのご褒美ぶっかけ調味料",
+   "url": "https://flowercomics.jp/title/1013",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1013.webp?h=EgLHSWTChmF9Mjs8YfMVUQ&e=1798675200",
+   "generic": true,
+   "authors": [
+    "万路とら"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FCE63C",
+    "#FAFA81"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1013.webp"
+  },
+  "1031": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "恋になるとは聞いてない",
+   "url": "https://flowercomics.jp/title/1031",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1031.webp?h=Zx-bD2LEwF9ix-rktLOF7g&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEFDFE",
+    "#D4A49D"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1031.webp"
+  },
+  "1034": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "終の花嫁",
+   "url": "https://flowercomics.jp/title/1034",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1034.webp?h=lHMztmp87ZXH0Q2w57Uffw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FBF4F4",
+    "#730001"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1034.webp"
+  },
+  "1037": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ふしぎ遊戯 白虎仙記",
+   "url": "https://flowercomics.jp/title/1037",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1037.webp?h=mMZnMVwiBOFbxeCmCERl4w&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#C39B7D",
+    "#A63649"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1037.webp"
+  },
+  "1049": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "犬とふたり",
+   "url": "https://flowercomics.jp/title/1049",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1049.webp?h=96tc5a9Jnx0Lq0eo0q8-Hw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#EBD2C5",
+    "#D19D85"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1049.webp"
+  },
+  "1055": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "花嫁に配属されました",
+   "url": "https://flowercomics.jp/title/1055",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1055.webp?h=xCTI4kM1ilheYeAG3veZ3w&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEFEFE",
+    "#FC97D9"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1055.webp"
+  },
+  "1058": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ひとまず猫と休みます 〜OL辞めて猫カフェ店長はじめました〜",
+   "url": "https://flowercomics.jp/title/1058",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1058.webp?h=QKQgcKBB45Esmah4pctjCg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FF4554",
+    "#C46C52"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1058.webp"
+  },
+  "1097": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ハイスクール・オーラバスター・エンゲイジ",
+   "url": "https://flowercomics.jp/title/1097",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/limited/1097.webp?h=8ldIoL9eb6LhZIcsK_wHuQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#BBD5F2",
+    "#EBBDDD"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/limited/1097.webp"
+  },
+  "1142": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "年下彼氏の色気はMAX",
+   "url": "https://flowercomics.jp/title/1142",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1142.webp?h=nGUWgGUTrAbc5xUQaPwPFA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFE5D4",
+    "#CBA96C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1142.webp"
+  },
+  "1145": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "私屋カヲルの漫画家な日々、時々ネコ〜13日のはてなさま〜",
+   "url": "https://flowercomics.jp/title/1145",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1145.webp?h=aEcOYF29LLaOJHarbfufdg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FF8CCA",
+    "#CC9165"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1145.webp"
+  },
+  "1181": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "極と蕾～極道と恋を知らない人妻と～",
+   "url": "https://flowercomics.jp/title/1181",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1181.webp?h=rLtyhDU0Z8DzDjQdZ44-Vg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FCE3D5",
+    "#E60334"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1181.webp"
+  },
+  "1232": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "傾城～花魁ものがたり～",
+   "url": "https://flowercomics.jp/title/1232",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1232.webp?h=7npdmHIvMds3Hr8une46Rg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#E754BB",
+    "#2C2B56"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1232.webp"
+  },
+  "1274": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "しっぽ暮らし ペット可物件の優しい隣人たち",
+   "url": "https://flowercomics.jp/title/1274",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1274.webp?h=RFXxo_sL0AvDrKzSBbsOKg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FED7DB",
+    "#DBB483"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1274.webp"
+  },
+  "1286": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "緋のつがい",
+   "url": "https://flowercomics.jp/title/1286",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1286.webp?h=kT72eD7LUb6iUr-76m_38g&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#DC848C",
+    "#AB95B2"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1286.webp"
+  },
+  "1289": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "上京ラブストーリー",
+   "url": "https://flowercomics.jp/title/1289",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1289.webp?h=784HiYsKf-_bqJlO3JUzTg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#E4CBFF",
+    "#BC8464"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1289.webp"
+  },
+  "1292": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "しんまい♡せいかつ",
+   "url": "https://flowercomics.jp/title/1292",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1292.webp?h=wYgqx7JYBNgwz4gzPRX5oQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFB6BB",
+    "#EB858C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1292.webp"
+  },
+  "1316": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "潤子の日記",
+   "url": "https://flowercomics.jp/title/1316",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1316.webp?h=lXbp38ooMRMe2D5IpurFgQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#F4D5C5",
+    "#DA1935"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1316.webp"
+  },
+  "1319": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "セックスフレンドの女",
+   "url": "https://flowercomics.jp/title/1319",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1319.webp?h=czon8X3zZnOzVyNgUaayZg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#2C6183",
+    "#A3D1FF"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1319.webp"
+  },
+  "1326": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "最推しは灯台下暮らし",
+   "url": "https://flowercomics.jp/title/1326",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1326.webp?h=NRSgRPsyHd5jF3nqCcuJAg&e=1798675200",
+   "generic": true,
+   "authors": [
+    "井上栞"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#F2BDBB",
+    "#FAE394"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1326.webp"
+  },
+  "1346": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "昼夜恋々",
+   "url": "https://flowercomics.jp/title/1346",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1346.webp?h=ZwWcodPFUgNrsMJgIprFlA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEFDFD",
+    "#F4AB9D"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1346.webp"
+  },
+  "1349": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "月見豆とニャン",
+   "url": "https://flowercomics.jp/title/1349",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1349.webp?h=WxhwcMIEEOPMJJmql2VsWg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#E8DFCF",
+    "#DADC7B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1349.webp"
+  },
+  "1373": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "狗月神社",
+   "url": "https://flowercomics.jp/title/1373",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1373.webp?h=5L-9N3_br20S-5kqGfXEpw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#C42443",
+    "#D5637A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1373.webp"
+  },
+  "1436": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "離婚したい夫に溺愛されています",
+   "url": "https://flowercomics.jp/title/1436",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1436.webp?h=kO4TJNNeennNmauonGsGIw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFDBE5",
+    "#C4A683"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1436.webp"
+  },
+  "1481": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "もう好きでしょ、オレのこと",
+   "url": "https://flowercomics.jp/title/1481",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1481.webp?h=NYD-YQ77-9zp7rtotgBaaA&e=1798675200",
+   "generic": true,
+   "authors": [
+    "春宮アン"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "status": "finished",
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FDF3F4",
+    "#73562B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1481.webp"
+  },
+  "1487": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "VS残念ガール",
+   "url": "https://flowercomics.jp/title/1487",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1487.webp?h=Q-UBOLOGVNk0YFAdXmCVZA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#94EDD3",
+    "#3D3D7A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1487.webp"
+  },
+  "1565": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "魔法少女ダンデライオン",
+   "url": "https://flowercomics.jp/title/1565",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1565.webp?h=ZpDdojbYox16QzgI17si1g&e=1798675200",
+   "generic": true,
+   "authors": [
+    "水帆かえる"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#050503",
+    "#8A621E"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1565.webp"
+  },
+  "1631": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "偏食吸血鬼はおあずけ中",
+   "url": "https://flowercomics.jp/title/1631",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1631.webp?h=RyizcDAx60G0pMq7ZkGFNQ&e=1798675200",
+   "generic": true,
+   "authors": [
+    "杉しっぽ"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#DD0272",
+    "#920D0A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1631.webp"
+  },
+  "1649": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ラブファントム",
+   "url": "https://flowercomics.jp/title/1649",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1649.webp?h=VIxMX_ikywPWeukFAJFhCA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FAD6FF",
+    "#DC8A3C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1649.webp"
+  },
+  "1652": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "碧の一閃 ー新選組1863",
+   "url": "https://flowercomics.jp/title/1652",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1652.webp?h=UK93l33M7D-COrPj02ey9g&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#369BD3",
+    "#020202"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1652.webp"
+  },
+  "1661": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "バリ島の箱庭から",
+   "url": "https://flowercomics.jp/title/1661",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1661.webp?h=AJHQqovCihI-LeC55qjwwQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#7CC484",
+    "#E2DD00"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1661.webp"
+  },
+  "1664": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "セックスなしの恋はできますか？",
+   "url": "https://flowercomics.jp/title/1664",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1664.webp?h=sC1H1fCunm_Sy_4ipXrRJw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFFDFE",
+    "#DC837D"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1664.webp"
+  },
+  "1730": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "匠サマは暴きたい～輪廻に甘噛み～",
+   "url": "https://flowercomics.jp/title/1730",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1730.webp?h=vWz29lpxu8GbFTnvnrN6EQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#CCCCE4",
+    "#6B94CB"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1730.webp"
+  },
+  "1781": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "COMPANYースターダムな仲間たちー",
+   "url": "https://flowercomics.jp/title/1781",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1781.webp?h=dQPhcoxcLBHNPIteV9Ebnw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFFFFF",
+    "#A474A4"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1781.webp"
+  },
+  "1787": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "愛して、なじって、氷室くん！",
+   "url": "https://flowercomics.jp/title/1787",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1787.webp?h=vcArKj-L6cDNtslhcCvVjg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#E14B94",
+    "#01163A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1787.webp"
+  },
+  "1790": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "黒澤くんは照れたくない",
+   "url": "https://flowercomics.jp/title/1790",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1790.webp?h=eKV49j4Eb6YOTu9rmrRN-A&e=1798675200",
+   "generic": true,
+   "authors": [
+    "結貴みつる"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FFF7E3",
+    "#BCE8FF"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1790.webp"
+  },
+  "1820": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "蝶は愛執の檻にとらわれる",
+   "url": "https://flowercomics.jp/title/1820",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1820.webp?h=SzZhYp4vqB5Mj-dJOJJEVg&e=1798675200",
+   "generic": true,
+   "authors": [
+    "七海月"
+   ],
+   "schedule": "毎週火曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#F5C3BB",
+    "#231952"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1820.webp"
+  },
+  "1826": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "弱火の魔法",
+   "url": "https://flowercomics.jp/title/1826",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1826.webp?h=Nr7-MizOZROx3ib_AkjMrw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#A4B462",
+    "#C58A74"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1826.webp"
+  },
+  "1829": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "今夜クラブ・アルカナで",
+   "url": "https://flowercomics.jp/title/1829",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1829.webp?h=Sp2xqlvxbbzY5h9HONotyA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#842215",
+    "#C2A46D"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1829.webp"
+  },
+  "1862": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "咲かずの奇話",
+   "url": "https://flowercomics.jp/title/1862",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1862.webp?h=RhIuvmbA-gsV19bkNazP6A&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#D45C83",
+    "#F3E49C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1862.webp"
+  },
+  "1868": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "蜜と劇薬",
+   "url": "https://flowercomics.jp/title/1868",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1868.webp?h=xGJp381OBwHWJbQm71EaEQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#C47B3C",
+    "#D9B36A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1868.webp"
+  },
+  "1874": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "巫の婿探し",
+   "url": "https://flowercomics.jp/title/1874",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1874.webp?h=pEgLjWx4DsDyc7lLqAmnfw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#737594",
+    "#FBFAD2"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1874.webp"
+  },
+  "1901": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "極カノ～極道とカノジョ～",
+   "url": "https://flowercomics.jp/title/1901",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1901.webp?h=NDod1zd8gBiVx5IQvZmd9A&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#F4DBD6",
+    "#8C73AB"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1901.webp"
+  },
+  "1904": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "紅のリリィ",
+   "url": "https://flowercomics.jp/title/1904",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1904.webp?h=_3Fep7tdn2yOSR90upvKgA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FF7683",
+    "#FFCB73"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1904.webp"
+  },
+  "1907": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "異世界で溺愛はビギナーです！ ー無自覚な聖女とエリート辺境伯の恋するスローライフー",
+   "url": "https://flowercomics.jp/title/1907",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1907.webp?h=PJoewb358nku7ib9ZuAmPQ&e=1798675200",
+   "generic": true,
+   "authors": [
+    "柚原テイル えりんご"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#E49C6C",
+    "#8DAC8C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1907.webp"
+  },
+  "1913": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "サレ恋～再会した元カレ～",
+   "url": "https://flowercomics.jp/title/1913",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1913.webp?h=AnvgeINenh-usYnBQZGIFA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#A699FE",
+    "#64537C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1913.webp"
+  },
+  "1922": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ごはん食べたら寝ましょうか",
+   "url": "https://flowercomics.jp/title/1922",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1922.webp?h=s04d02f-hi6APQ9bbDTTkA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFC4BC",
+    "#FF3E4B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1922.webp"
+  },
+  "1925": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "花とメオト -大正溺愛お伽草子-",
+   "url": "https://flowercomics.jp/title/1925",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/limited/1925.webp?h=jYJEAAdDgzstm32VDZBigg&e=1798675200",
+   "generic": true,
+   "authors": [
+    "蜜樹みこ"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "status": "finished",
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FDFDFD",
+    "#8A4C8C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/limited/1925.webp"
+  },
+  "1985": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "愛でて春〜呪われた公爵騎士様は溺愛する〜",
+   "url": "https://flowercomics.jp/title/1985",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/1985.webp?h=M4q67gfczLs8gjRyj-6qoA&e=1798675200",
+   "generic": true,
+   "authors": [
+    "朱神宝"
+   ],
+   "schedule": "毎週火曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#E5DBDB",
+    "#F583B4"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/1985.webp"
+  },
+  "2030": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "少女マンガのヒーローになりたいのにヒロイン扱いされる俺。",
+   "url": "https://flowercomics.jp/title/2030",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2030.webp?h=yR8lGUechzdO1Z5y_itpFQ&e=1798675200",
+   "generic": true,
+   "authors": [
+    "八神千歳"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FFFEFE",
+    "#FF3196"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2030.webp"
+  },
+  "2033": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "好きっていえなくて死ぬ！",
+   "url": "https://flowercomics.jp/title/2033",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2033.webp?h=3lOFut6nlB5ZdC4CnDCffw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FCC4CB",
+    "#543A43"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2033.webp"
+  },
+  "2057": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "疲れた女子と甘ちゃん死神",
+   "url": "https://flowercomics.jp/title/2057",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2057.webp?h=AsZIhMJ2t4oTyDewJ-Z70w&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#3D4C62",
+    "#9BEBFF"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2057.webp"
+  },
+  "2219": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "沼にはまる女たち 読モ沼",
+   "url": "https://flowercomics.jp/title/2219",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2219.webp?h=rEYWCG0D6Awlae-N92gpaA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#ECE4D3",
+    "#B29DDD"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2219.webp"
+  },
+  "2264": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "永久就職はありません！",
+   "url": "https://flowercomics.jp/title/2264",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2264.webp?h=oucOyDrvnNmG4vYpS2Cqmg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFFFFF",
+    "#EA9D9A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2264.webp"
+  },
+  "2291": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "王子と騎士は男装聖女が死ぬほど愛おしい",
+   "url": "https://flowercomics.jp/title/2291",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2291.webp?h=Fw4xt4jNU8peYg0NbnlENw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#9C1926",
+    "#FFC4E4"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2291.webp"
+  },
+  "2306": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "愛ならそんなのいらない",
+   "url": "https://flowercomics.jp/title/2306",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2306.webp?h=2D9APlnZmUtSgKhFK0qF4Q&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FDECD3",
+    "#732B4A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2306.webp"
+  },
+  "2348": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "芸能界を引退した推しとしたい100のこと",
+   "url": "https://flowercomics.jp/title/2348",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2348.webp?h=YEroT6gSch2YYZwIF5gt3Q&e=1798675200",
+   "generic": true,
+   "authors": [
+    "花本麻実"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "status": "finished",
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FBDDEA",
+    "#FEF68E"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2348.webp"
+  },
+  "2375": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "いま吐露するキスがしたい",
+   "url": "https://flowercomics.jp/title/2375",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2375.webp?h=WFCJo2ioxjltxNk3TO6qmg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#CDC2CD",
+    "#83769C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2375.webp"
+  },
+  "2385": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "これは演出です！",
+   "url": "https://flowercomics.jp/title/2385",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2385.webp?h=sNlB7CywUTlnfSroqwNXWw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FF9EB4",
+    "#5C95D4"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2385.webp"
+  },
+  "2388": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "それは不透明なブルー",
+   "url": "https://flowercomics.jp/title/2388",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2388.webp?h=hzT4NA52thADQkjc8sfEDw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFFEFF",
+    "#C59985"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2388.webp"
+  },
+  "2454": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "花妻と宵闇～没落令嬢は純血を捧ぐ～",
+   "url": "https://flowercomics.jp/title/2454",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2454.webp?h=oNkayBs7xhx8m1NV-Ieh1w&e=1798675200",
+   "generic": true,
+   "authors": [
+    "高内藤花"
+   ],
+   "schedule": "毎週火曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#AC3A32",
+    "#CBB58B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2454.webp"
+  },
+  "2457": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "やり直し愛犬は今世も恋する",
+   "url": "https://flowercomics.jp/title/2457",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2457.webp?h=U7DjNgcaX9v0YWm_hWso6Q&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#EB2681",
+    "#44FFDE"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2457.webp"
+  },
+  "2463": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "虎くんは今日もお嬢様に試される",
+   "url": "https://flowercomics.jp/title/2463",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2463.webp?h=Ux9CMNCfpwfHNgFqHrfMqA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#E2D2E3",
+    "#FCFD6B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2463.webp"
+  },
+  "2466": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "箱庭の茶室",
+   "url": "https://flowercomics.jp/title/2466",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2466.webp?h=RlobwvZppPGRFLO-_WJEaA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFFFFF",
+    "#FF6EA6"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2466.webp"
+  },
+  "2508": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "体とピアノだけの関係",
+   "url": "https://flowercomics.jp/title/2508",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2508.webp?h=pc4jc4RXyyj97FzmcfyfWA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEFEFE",
+    "#FEC2DC"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2508.webp"
+  },
+  "2511": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ただいま、椿くん",
+   "url": "https://flowercomics.jp/title/2511",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2511.webp?h=lGnmSZ7bQzGR9qw3d6SsqQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#45759D",
+    "#FF5D4A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2511.webp"
+  },
+  "2514": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ヘビーシロップなキスをして",
+   "url": "https://flowercomics.jp/title/2514",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2514.webp?h=EwWHEmYVtK5V1wdx7L7I0A&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFA7AE",
+    "#D3E2CC"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2514.webp"
+  },
+  "2520": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "不倫キャンセル界隈～別れさせ屋～",
+   "url": "https://flowercomics.jp/title/2520",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2520.webp?h=F3QpkwhNFwz4zxmuL6Mj-g&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFFEFF",
+    "#F4E2FB"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2520.webp"
+  },
+  "2538": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "名もなき魔物と二人の騎士～そして婚約者は困惑する～",
+   "url": "https://flowercomics.jp/title/2538",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/limited/2538.webp?h=1EYGmgoFMFT3G5uOtL1jWw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#BBD38C",
+    "#DC7364"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/limited/2538.webp"
+  },
+  "2541": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "だから私とやましいことしてください！",
+   "url": "https://flowercomics.jp/title/2541",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2541.webp?h=cTUKoPV0fw2tgN32jI_u0g&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFC3EA",
+    "#FBDECC"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2541.webp"
+  },
+  "2559": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "SWEET HACKER",
+   "url": "https://flowercomics.jp/title/2559",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2559.webp?h=ARXziyGnMtSZwgjWltLkyg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FDFDFD",
+    "#FB82CA"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2559.webp"
+  },
+  "2622": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "生まれ変わってやり直させて",
+   "url": "https://flowercomics.jp/title/2622",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2622.webp?h=ep9jg-Gv4SlfYgr0yiKCEg&e=1798675200",
+   "generic": true,
+   "authors": [
+    "七尾美緒"
+   ],
+   "schedule": "毎週火曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#DBFFFD",
+    "#F9E4B3"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2622.webp"
+  },
+  "2643": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "45歳の線香花火",
+   "url": "https://flowercomics.jp/title/2643",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2643.webp?h=NK4pkiqFkLyhxHSlBr0pEA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFAB3F",
+    "#5C4617"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2643.webp"
+  },
+  "2646": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "サイドキック",
+   "url": "https://flowercomics.jp/title/2646",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2646.webp?h=Y6OM0ByLiYB1tZfygxu8CA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#112D44",
+    "#E90103"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2646.webp"
+  },
+  "2652": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "キスしてキラーチューン",
+   "url": "https://flowercomics.jp/title/2652",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2652.webp?h=iGZQClBDBvkqwvdGGeA9gQ&e=1798675200",
+   "generic": true,
+   "authors": [
+    "鈴咲ひかり"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#E7257B",
+    "#FFF024"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2652.webp"
+  },
+  "2688": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あおはるフレグランス",
+   "url": "https://flowercomics.jp/title/2688",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2688.webp?h=0lHzk6eM_fGA9N4SKMcjHQ&e=1798675200",
+   "generic": true,
+   "authors": [
+    "星森柚稀も 岩華すもも"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "status": "finished",
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#DD4A23",
+    "#F3ADC5"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2688.webp"
+  },
+  "2694": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "初恋とサイダー",
+   "url": "https://flowercomics.jp/title/2694",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2694.webp?h=tbWn-QAwoKnm3tPkCb-kZg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FDFDFD",
+    "#EBA48A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2694.webp"
+  },
+  "2697": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あやかし屋敷のまやかし夫婦 ～契約夫婦は鎌倉で妖怪の集う家を守る～",
+   "url": "https://flowercomics.jp/title/2697",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2697.webp?h=eNJtTOygcoSYH315-WkFyA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FF748B",
+    "#DB93A3"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2697.webp"
+  },
+  "2705": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "極悪女帝の後宮",
+   "url": "https://flowercomics.jp/title/2705",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2705.webp?h=gpR4cMpPdAanwJiK2ZJRdw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#522520",
+    "#9C1C2D"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2705.webp"
+  },
+  "2774": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "演技じゃないならズルすぎる",
+   "url": "https://flowercomics.jp/title/2774",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2774.webp?h=7DE2H8mufM54OjOkPPYTVw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FAF4FF",
+    "#FB9C94"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2774.webp"
+  },
+  "2777": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "時給3500円のカノジョ",
+   "url": "https://flowercomics.jp/title/2777",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2777.webp?h=KMtNO5SYnBuUwx4EJZnJJg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#EC43F0",
+    "#A32EA5"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2777.webp"
+  },
+  "2780": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "銀の河に星の城",
+   "url": "https://flowercomics.jp/title/2780",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2780.webp?h=e2b3D_2_zU_Mxo6wBOw7dQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#F2EBCB",
+    "#E5AC83"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2780.webp"
+  },
+  "2840": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "帝都転異奇譚～初恋で推しなあなたと謎解きを～",
+   "url": "https://flowercomics.jp/title/2840",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2840.webp?h=13rfnEkAV9K4mpgHrOXmPQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#ECAB01",
+    "#C5625C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2840.webp"
+  },
+  "2873": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "荒人神の契りが溺愛すぎる～神巫ノ異録～",
+   "url": "https://flowercomics.jp/title/2873",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2873.webp?h=qOYLaaYmxyyuzc2Xl0jf6g&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#634C72",
+    "#F4D3D4"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2873.webp"
+  },
+  "2882": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "推し活の裏いろは",
+   "url": "https://flowercomics.jp/title/2882",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2882.webp?h=xK7CtQ81tGq2Ac8P5GaeAw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFFEFF",
+    "#C66C64"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2882.webp"
+  },
+  "2894": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ストレッチ・ガール",
+   "url": "https://flowercomics.jp/title/2894",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2894.webp?h=l4RnEwAQ1dUTq-mPzibGnQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFCACA",
+    "#DC157A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2894.webp"
+  },
+  "2897": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "負けヒロインですが結婚します〜この中に私の夫がいる！？〜",
+   "url": "https://flowercomics.jp/title/2897",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2897.webp?h=w77_e6XXyWAHOJJWJ3DaSg&e=1798675200",
+   "generic": true,
+   "authors": [
+    "池山田剛"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FFFEFF",
+    "#FF2B79"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2897.webp"
+  },
+  "2912": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "後宮茶妃伝 ～寵妃は愛より茶が欲しい～",
+   "url": "https://flowercomics.jp/title/2912",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2912.webp?h=piFHMyIvDsFbMVCO-cUk2g&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#846B63",
+    "#F1E2BC"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2912.webp"
+  },
+  "2915": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "死神の初恋 〜没落華族の令嬢は愛を知らない死神に嫁ぐ〜",
+   "url": "https://flowercomics.jp/title/2915",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2915.webp?h=4BYSpZo44pTd2gL4dLSfHw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#010101",
+    "#4A021D"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2915.webp"
+  },
+  "2918": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "夢みる神様と千年の呪い",
+   "url": "https://flowercomics.jp/title/2918",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2918.webp?h=IXwoMdqjzzZ2kX9HAD8crQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FDFDFC",
+    "#93A3CA"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2918.webp"
+  },
+  "2921": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "堕悪魔ルシェルの禁断の誘惑",
+   "url": "https://flowercomics.jp/title/2921",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2921.webp?h=aQXb0kYcMJ4rN5yHKPC5QA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#454A52",
+    "#FD5C8D"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2921.webp"
+  },
+  "2927": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ぼくとパパと柴太郎",
+   "url": "https://flowercomics.jp/title/2927",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2927.webp?h=JuMh1ZQ2to8RxHqUZ3cATg&e=1798675200",
+   "generic": true,
+   "authors": [
+    "チキン・ノリコ"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "status": "finished",
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#84CBC8",
+    "#746D6B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2927.webp"
+  },
+  "2930": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "アオハルエール",
+   "url": "https://flowercomics.jp/title/2930",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2930.webp?h=wFFzz2z0tgZ1yg8N75MO_A&e=1798675200",
+   "generic": true,
+   "authors": [
+    "八田愛"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "status": "finished",
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#69C5FE",
+    "#CCE5A5"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2930.webp"
+  },
+  "2945": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "私と星屑とベース",
+   "url": "https://flowercomics.jp/title/2945",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2945.webp?h=42wtj30LDVsMEsQuePlzxg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#278693",
+    "#F30DB6"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2945.webp"
+  },
+  "2951": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "妊活しようとしたら夫が風俗に行ってた話",
+   "url": "https://flowercomics.jp/title/2951",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/2951.webp?h=GJlU2bnD-tw2pPAfcF5dvw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#F2EED4",
+    "#EBBD9B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/2951.webp"
+  },
+  "3005": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "視える２人～霊視専門カウンセラー～",
+   "url": "https://flowercomics.jp/title/3005",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3005.webp?h=IPOROFdXhtvkJKLQoEACyQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#B4B2B5",
+    "#637293"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3005.webp"
+  },
+  "3052": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "カワイイの呪い",
+   "url": "https://flowercomics.jp/title/3052",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3052.webp?h=sskS4VctSI15UROj6NMW0Q&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FF2BAE",
+    "#E2627B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3052.webp"
+  },
+  "3073": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ご指名はヴァンパイアで！！",
+   "url": "https://flowercomics.jp/title/3073",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3073.webp?h=sJX-TgaQZdbwCi3qEkY24Q&e=1798675200",
+   "generic": true,
+   "authors": [
+    "万路とら"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#9C5B73",
+    "#341C43"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3073.webp"
+  },
+  "3076": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "リビドーとラブソング〜ステージ裏の恋愛教室〜",
+   "url": "https://flowercomics.jp/title/3076",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3076.webp?h=8mGVv9NaZQOC498MjFGTKQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#834D3B",
+    "#6D2E52"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3076.webp"
+  },
+  "3091": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "シェアハピ",
+   "url": "https://flowercomics.jp/title/3091",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3091.webp?h=0wldZyKhQAOmR3GvrmGZ2w&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#B58171",
+    "#FEC4DA"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3091.webp"
+  },
+  "3094": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "赤の結婚",
+   "url": "https://flowercomics.jp/title/3094",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3094.webp?h=r9JKlioJiCKxBsZIlFJ7vg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FDFDFD",
+    "#F3C2C3"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3094.webp"
+  },
+  "3097": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "嘘と最愛の品格－命果てるまで愛を誓いますか？－",
+   "url": "https://flowercomics.jp/title/3097",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3097.webp?h=phpd4M1g9xxuvQe1p68YEA&e=1798675200",
+   "generic": true,
+   "authors": [
+    "甘宮ちか"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#230229",
+    "#934C65"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3097.webp"
+  },
+  "3100": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "FLOW GLOW -MAKE IT GLOW-",
+   "url": "https://flowercomics.jp/title/3100",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3100.webp?h=Y_z4uluOSMiL4kNXpcnPzg&e=1798675200",
+   "generic": true,
+   "authors": [
+    "きみど莉央 花まみも © COVER"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FA0194",
+    "#FEF20C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3100.webp"
+  },
+  "3103": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "制服の彼は今夜も待たない",
+   "url": "https://flowercomics.jp/title/3103",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3103.webp?h=Yy_-X-GKobPufVCAZEd9pg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FED2C8",
+    "#949595"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3103.webp"
+  },
+  "3106": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "このハグが甘くなるまで",
+   "url": "https://flowercomics.jp/title/3106",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3106.webp?h=Qu37h6SYrOSnBZ0RJE2SJg&e=1798675200",
+   "generic": true,
+   "authors": [
+    "橘ノゾミ"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#EB6A8F"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3106.webp"
+  },
+  "3176": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "白衣の天使・和泉くんは女医を落とすまで諦めない",
+   "url": "https://flowercomics.jp/title/3176",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3176.webp?h=pVnK1OOGvu779vxU8eQyCw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFFFFF",
+    "#DBB394"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3176.webp"
+  },
+  "3179": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "異形の仕立て屋さん",
+   "url": "https://flowercomics.jp/title/3179",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3179.webp?h=SGmHSKMMzZFAn73iHMF9Ag&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#DCD5C9",
+    "#C39BAE"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3179.webp"
+  },
+  "3182": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "「待て」のデキる後輩くん",
+   "url": "https://flowercomics.jp/title/3182",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3182.webp?h=_A-UH9yHaL6qE75fDu6TIA&e=1798675200",
+   "generic": true,
+   "authors": [
+    "朝黄ひかる"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FFF778",
+    "#FF9CE3"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3182.webp"
+  },
+  "3185": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "拗らせ御曹司は懐かない",
+   "url": "https://flowercomics.jp/title/3185",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3185.webp?h=HUV6PBaYkjx4569PxyZTOg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#C0153F",
+    "#2B3D7B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3185.webp"
+  },
+  "3188": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ミーガンとD卿",
+   "url": "https://flowercomics.jp/title/3188",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3188.webp?h=mPA4KA4RFlqpsfr5ry7wKQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#CCE3CC",
+    "#FCE443"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3188.webp"
+  },
+  "3200": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "恋部は今日もメロエピトークが止まらない！",
+   "url": "https://flowercomics.jp/title/3200",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3200.webp?h=FDS7z6zMT5lBF4OZCK2S3A&e=1798675200",
+   "generic": true,
+   "authors": [
+    "鈴宮とーや"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FF5DB2",
+    "#C58E7C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3200.webp"
+  },
+  "3203": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "クズの噛み跡",
+   "url": "https://flowercomics.jp/title/3203",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/limited/3203.webp?h=VLrDPWghjE8ZtQEBySrURQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#DA1D6C",
+    "#EB8484"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/limited/3203.webp"
+  },
+  "3206": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "おかえり、俺の最愛～男装ホストはエースの寵愛から逃げられない～",
+   "url": "https://flowercomics.jp/title/3206",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3206.webp?h=KvYMAf_NfxBlhrOYeD2s_Q&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#4B0184",
+    "#F4CAA4"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3206.webp"
+  },
+  "3212": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "悪魔は私を紅に染める",
+   "url": "https://flowercomics.jp/title/3212",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3212.webp?h=O5YCXqGGzl2GVA1qD9RdPg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FD002F",
+    "#BD0024"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3212.webp"
+  },
+  "3218": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "天才は蝶の恋に堕ちる",
+   "url": "https://flowercomics.jp/title/3218",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3218.webp?h=uMHMz2u1pRWD7Yy2ZkXmyw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#181922",
+    "#4C5A81"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3218.webp"
+  },
+  "3221": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "因習マリッジ～子だくさん村の秘密～",
+   "url": "https://flowercomics.jp/title/3221",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3221.webp?h=93GvR7hLYClE4-EREHLV0A&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#F3E9DC",
+    "#F4F2EC"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3221.webp"
+  },
+  "3233": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "僕の化け妻",
+   "url": "https://flowercomics.jp/title/3233",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3233.webp?h=GNX1RX2kWupMb6P1QuGcrQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#D3CADB",
+    "#E95384"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3233.webp"
+  },
+  "3272": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "えっちな顔をもう一度見たい！",
+   "url": "https://flowercomics.jp/title/3272",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3272.webp?h=3B3gbRp9r15Ul_qTfHT6kA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#B59A9E",
+    "#E1626F"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3272.webp"
+  },
+  "3287": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "プレミア・リマリッジ",
+   "url": "https://flowercomics.jp/title/3287",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3287.webp?h=Je6Sxvzr_Y7NcBPEGHgetg&e=1798675200",
+   "generic": true,
+   "authors": [
+    "藤原えみ"
+   ],
+   "schedule": "毎週火曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#E60173",
+    "#DC3B52"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3287.webp"
+  },
+  "3329": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "この愛は呪いより重く",
+   "url": "https://flowercomics.jp/title/3329",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3329.webp?h=z_BpxqpjlFSe1KwF89azQw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#392D31",
+    "#5C0033"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3329.webp"
+  },
+  "3350": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "おどれ！南さん",
+   "url": "https://flowercomics.jp/title/3350",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3350.webp?h=dspzRDIngHVT_EDrHaT2RA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEFEFE",
+    "#FFD927"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3350.webp"
+  },
+  "3353": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "３分間の魔法",
+   "url": "https://flowercomics.jp/title/3353",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3353.webp?h=FZ7_4sb0PvQS5zIhZUuVOQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FBABA3",
+    "#BDA365"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3353.webp"
+  },
+  "3356": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "夜行の眼",
+   "url": "https://flowercomics.jp/title/3356",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3356.webp?h=_jXYoiU6m4V815FGqzbzQw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#E4E3CD",
+    "#344303"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3356.webp"
+  },
+  "3362": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "復讐にもえる冷徹社長に、なぜか溺愛されてます",
+   "url": "https://flowercomics.jp/title/3362",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/3362.webp?h=ALu9C8HHrdxtnjueFhtGqg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#CC2BA1",
+    "#841C64"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/3362.webp"
+  },
+  "5610": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "社内エリートの裏の顔は最高です。",
+   "url": "https://flowercomics.jp/title/5610",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5610.webp?h=2Ro8ewvgfe6gdjfIKIc7Wg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FF3EC6",
+    "#4C437B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5610.webp"
+  },
+  "5611": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "１秒先は、恋",
+   "url": "https://flowercomics.jp/title/5611",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5611.webp?h=FgVoGvhZzGBAgjXSkm_RRA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#BCCBE3",
+    "#F4DCCB"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5611.webp"
+  },
+  "5635": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "過ぎたる愛は猛毒",
+   "url": "https://flowercomics.jp/title/5635",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5635.webp?h=_6IUuOBW_57HeC9rIXqL-A&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#5C446A",
+    "#CB8A84"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5635.webp"
+  },
+  "5638": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "祖母姫、ロンドンへ行く！",
+   "url": "https://flowercomics.jp/title/5638",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5638.webp?h=h7ZC_US4iOF6fiQwUTnd9g&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#E72532",
+    "#004F9A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5638.webp"
+  },
+  "5644": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ギャルとクチュール ～有明モモは服を作って優勝することにした～",
+   "url": "https://flowercomics.jp/title/5644",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5644.webp?h=jYdiqEfWN3obGVlznKsqJA&e=1798675200",
+   "generic": true,
+   "authors": [
+    "雨音奈子"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#090AFF",
+    "#FE224D"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5644.webp"
+  },
+  "5647": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ミステリ小説オタクの私が異世界で名探偵になります！？（ただし占い師として）",
+   "url": "https://flowercomics.jp/title/5647",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5647.webp?h=lPq8Wa5K74-PVMLsTypbJg&e=1798675200",
+   "generic": true,
+   "authors": [
+    "野中春樹 華月ひとみ"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "status": "finished",
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#3BF1F1",
+    "#243273"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5647.webp"
+  },
+  "5656": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "竜族と令嬢の番 重すぎる二千年、溺愛",
+   "url": "https://flowercomics.jp/title/5656",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5656.webp?h=r8wnLsMmD_HMpFQew3ik-w&e=1798675200",
+   "generic": true,
+   "authors": [
+    "華夜 柚原テイル"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#03439A",
+    "#5C8BCB"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5656.webp"
+  },
+  "5662": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "好きのひとつも言えないくせに",
+   "url": "https://flowercomics.jp/title/5662",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5662.webp?h=ig3HnYOJOMyQofeEKpY0kQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#C4948D",
+    "#F00E0F"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5662.webp"
+  },
+  "5683": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "拗らせ皇太子の偏愛遊戯",
+   "url": "https://flowercomics.jp/title/5683",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5683.webp?h=TTx3cbCB-JR59HXfmK95lA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FF8B95",
+    "#7A0324"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5683.webp"
+  },
+  "5686": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "新米魔術師の私が手違いで腹黒な王子様を隷属させてしまいました（でも何故か王子はノリノリで私に命令してと言ってきます）",
+   "url": "https://flowercomics.jp/title/5686",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5686.webp?h=xmtO1l2ym38lvQjnO0rRkw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#4C3254",
+    "#7D42A5"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5686.webp"
+  },
+  "5689": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "銃と白百合",
+   "url": "https://flowercomics.jp/title/5689",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5689.webp?h=8AU-jZkt_7K_G5TSoKZTyw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#F3DCB6",
+    "#F38CC2"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5689.webp"
+  },
+  "5701": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "次期社長が言うには恋じゃない",
+   "url": "https://flowercomics.jp/title/5701",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5701.webp?h=mkhrlGCKVzKZllFVQ5OUcw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FDF4EC",
+    "#CB92A3"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5701.webp"
+  },
+  "5704": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "清水くんの透明度",
+   "url": "https://flowercomics.jp/title/5704",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5704.webp?h=HCipv04-Eu8unVefGyGr3w&e=1798675200",
+   "generic": true,
+   "authors": [
+    "黒乃ロク"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FFD2DF",
+    "#858EBB"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5704.webp"
+  },
+  "5707": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "輪廻婚～大正ロマン恋慕～",
+   "url": "https://flowercomics.jp/title/5707",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5707.webp?h=_gWMGJdBNYXexw6HOZ64WQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#373A52",
+    "#FFF79A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5707.webp"
+  },
+  "5740": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "シノダは甘えることにした。",
+   "url": "https://flowercomics.jp/title/5740",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5740.webp?h=NDl7RomDAcirR7TDEfDQUQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#C2A474",
+    "#DDCAE2"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5740.webp"
+  },
+  "5743": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "双子公爵の執心～貧乏令嬢の私が名門公爵家でこんなに溺愛されるなんて～",
+   "url": "https://flowercomics.jp/title/5743",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5743.webp?h=sb1z2195t_XI6g0V6H0l5g&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#949ABD",
+    "#A9545A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5743.webp"
+  },
+  "5749": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "死神は、また恋をする。",
+   "url": "https://flowercomics.jp/title/5749",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5749.webp?h=9NetS6rCBnZ7-_jwdi9HRg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#DBC5AA",
+    "#8B4923"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5749.webp"
+  },
+  "5752": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "やおよろず取扱説明書",
+   "url": "https://flowercomics.jp/title/5752",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/limited/5752.webp?h=vMDjwxcEZEfwrHLt16EQBA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#CBB25A",
+    "#73564B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/limited/5752.webp"
+  },
+  "5758": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "召喚された私が最凶の悪役令嬢に!? いいえ無気力従者を右腕にしてマフィアのボスになります",
+   "url": "https://flowercomics.jp/title/5758",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5758.webp?h=UZhe1_BPIT4QLU3VeJ7wdg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#C39D4B",
+    "#F49B9B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5758.webp"
+  },
+  "5761": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "恋と呪いは秘めやかに",
+   "url": "https://flowercomics.jp/title/5761",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5761.webp?h=oK5YK-RscdwUa2esZC1Dig&e=1798675200",
+   "generic": true,
+   "authors": [
+    "宮坂香帆"
+   ],
+   "schedule": "毎週火曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#B44A4E",
+    "#B6A476"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5761.webp"
+  },
+  "5770": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "今度は私が、あなたたちを壊す",
+   "url": "https://flowercomics.jp/title/5770",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5770.webp?h=vkVOm8PZ2Tir9wV5wBjgfQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#F4EAED",
+    "#D28284"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5770.webp"
+  },
+  "5797": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "花城院家の嫁取り",
+   "url": "https://flowercomics.jp/title/5797",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5797.webp?h=dljvXmmCWngaQExtOSLkEA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#434452",
+    "#E9CE9D"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5797.webp"
+  },
+  "5800": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "工とキャンバス",
+   "url": "https://flowercomics.jp/title/5800",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5800.webp?h=S2kwzC4p7F2Hl7nFokxDNA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#00D8FF",
+    "#01ACFE"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5800.webp"
+  },
+  "5803": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "冷徹騎士様、初夜から幸せにしてください～元ポンコツOLの異世界結婚生活～",
+   "url": "https://flowercomics.jp/title/5803",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5803.webp?h=pjyVAvb_YmCEJ50wgqBwdg&e=1798675200",
+   "generic": true,
+   "authors": [
+    "白鳥マスオ"
+   ],
+   "schedule": "毎週火曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FFB6B6",
+    "#B5A28B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5803.webp"
+  },
+  "5818": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "追放令嬢からの手紙～かつて愛していた皆さまへ 私のことなどお忘れですか？～",
+   "url": "https://flowercomics.jp/title/5818",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5818.webp?h=8lVGxx-t_OCZfji9m73xlg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#01387D",
+    "#82A3DA"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5818.webp"
+  },
+  "5821": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "この電話番号は現世で使われておりません。",
+   "url": "https://flowercomics.jp/title/5821",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5821.webp?h=WMSeBO9cauaQSSEX74-HHA&e=1798675200",
+   "generic": true,
+   "authors": [
+    "七篠ユリ"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "status": "finished",
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#4C1C2C",
+    "#7C1A2D"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5821.webp"
+  },
+  "5833": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "なぞとき遺跡発掘部",
+   "url": "https://flowercomics.jp/title/5833",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5833.webp?h=GmMVRA9YhpurPG7sKDHEQw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEDA15",
+    "#650606"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5833.webp"
+  },
+  "5836": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "この愛は、あたため直せますか？",
+   "url": "https://flowercomics.jp/title/5836",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5836.webp?h=uBYpT1t8Hmf_kvm1OGbcvg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#F97EC2",
+    "#BAF5FC"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5836.webp"
+  },
+  "5854": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "花果つる日",
+   "url": "https://flowercomics.jp/title/5854",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5854.webp?h=bwBdjK0WRGMVV85Kc8GUPg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFFCFD",
+    "#8ABC54"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5854.webp"
+  },
+  "5857": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "東大の三姉妹",
+   "url": "https://flowercomics.jp/title/5857",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5857.webp?h=bhlyj5h1uVy294cXONCOcQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#E3AD54",
+    "#DB5D1B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5857.webp"
+  },
+  "5860": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "北国ゆらゆら紀行",
+   "url": "https://flowercomics.jp/title/5860",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5860.webp?h=PhkrmEIfFp4Lyb-AfErj5A&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#839BFE",
+    "#8C6364"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5860.webp"
+  },
+  "5869": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "されど、ふたりはくされ恋",
+   "url": "https://flowercomics.jp/title/5869",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5869.webp?h=QTJZjSWWPGN-hGvwuHK4CA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#7CCCDC",
+    "#B1AD56"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5869.webp"
+  },
+  "5872": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "結婚してくれなきゃ死んでやる",
+   "url": "https://flowercomics.jp/title/5872",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5872.webp?h=HEe9xlI0JiCjzuC8D9i3Og&e=1798675200",
+   "generic": true,
+   "authors": [
+    "能登山けいこ"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FDFDFD",
+    "#BB826C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5872.webp"
+  },
+  "5893": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "好きバレした幼馴染が翻弄してくる",
+   "url": "https://flowercomics.jp/title/5893",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5893.webp?h=Nxul26zdUiNs0xUVg74utQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#6FECFD",
+    "#C394C4"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5893.webp"
+  },
+  "5896": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "オムファタール先輩",
+   "url": "https://flowercomics.jp/title/5896",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5896.webp?h=XUIeFaQjO1vv5KCsxr4n1A&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#D4EDFA",
+    "#5D72AB"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5896.webp"
+  },
+  "5908": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ガラクタワンダーハウス",
+   "url": "https://flowercomics.jp/title/5908",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5908.webp?h=AnAG4MIpF9vDuusdC4kndQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFCF00",
+    "#F9D7A4"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5908.webp"
+  },
+  "5920": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "闇アカくんの恋は字余り",
+   "url": "https://flowercomics.jp/title/5920",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5920.webp?h=Va0hktUa6WUhy8NJlAlccA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#6C6275",
+    "#C3E8FF"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5920.webp"
+  },
+  "5929": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "はるかちゃんが18歳になったら",
+   "url": "https://flowercomics.jp/title/5929",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5929.webp?h=7LHGg5E1xGXtph_bQQgl0Q&e=1798675200",
+   "generic": true,
+   "authors": [
+    "長谷川さわ"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FFFEFD",
+    "#FF94B3"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5929.webp"
+  },
+  "5941": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ひと吹きでビバーチェ！",
+   "url": "https://flowercomics.jp/title/5941",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5941.webp?h=s7fujsgcJSMj-KSQ7njBug&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FCFAF9",
+    "#B3A4BB"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5941.webp"
+  },
+  "5944": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "3度捨てられた花嫁は呪いの軍人に嫁ぎたい",
+   "url": "https://flowercomics.jp/title/5944",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5944.webp?h=V9Cflm_49T7mEbKobBN_Cg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEFDFD",
+    "#84344C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5944.webp"
+  },
+  "5974": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "普通ってなんですか？",
+   "url": "https://flowercomics.jp/title/5974",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5974.webp?h=27-J8jX5nBeEtkqYzpwT8g&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#F2EDEB",
+    "#337545"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5974.webp"
+  },
+  "5980": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "メゾン・ブルーヘブン301号室",
+   "url": "https://flowercomics.jp/title/5980",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5980.webp?h=noA4W0Vp9Ge1eGaZhRoaoQ&e=1798675200",
+   "generic": true,
+   "authors": [
+    "北条よしの"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "status": "finished",
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#E62E8C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5980.webp"
+  },
+  "5983": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "宿敵夫婦は愛も語れない〜幸福にはほど遠い結婚〜",
+   "url": "https://flowercomics.jp/title/5983",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5983.webp?h=iouhmMEWjf47QoAMatgnvA&e=1798675200",
+   "generic": true,
+   "authors": [
+    "大河きっぷ"
+   ],
+   "schedule": "毎週火曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#4375D2",
+    "#DA9493"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5983.webp"
+  },
+  "5998": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "限界家族",
+   "url": "https://flowercomics.jp/title/5998",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/5998.webp?h=JD6HdRkSe44mcOzQ1hAuqg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#A41414",
+    "#5C728B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/5998.webp"
+  },
+  "6001": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "宝くじで10億円当たったのでモラハラ夫と離婚します",
+   "url": "https://flowercomics.jp/title/6001",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6001.webp?h=5g-oeacx7ws4UdBeW0cRtA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#EA2550",
+    "#CBCA33"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6001.webp"
+  },
+  "6022": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "真夜中、きみとネオンの下で",
+   "url": "https://flowercomics.jp/title/6022",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6022.webp?h=jWkuuR71GvyY_bT3tTQ5lQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#4A1224",
+    "#FECDFF"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6022.webp"
+  },
+  "6046": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "お嬢の初恋を奪いたい",
+   "url": "https://flowercomics.jp/title/6046",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6046.webp?h=dm65TF4MHg1BMaYsrMD0kg&e=1798675200",
+   "generic": true,
+   "authors": [
+    "岩華すもも"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "status": "finished",
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FCFCFC",
+    "#FE9ACA"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6046.webp"
+  },
+  "6052": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あおくんのお姉ちゃん",
+   "url": "https://flowercomics.jp/title/6052",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6052.webp?h=TyG8ieU8xOAB5lSYmmXJmQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEF4F3",
+    "#FFADAA"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6052.webp"
+  },
+  "6055": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "たぶん、恋色ブルー",
+   "url": "https://flowercomics.jp/title/6055",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6055.webp?h=TjSrvff9K13uvfTBoByuGg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#F4C3C4",
+    "#6CC201"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6055.webp"
+  },
+  "6058": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "凛さんのナカはアレでいっぱい",
+   "url": "https://flowercomics.jp/title/6058",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6058.webp?h=X09w4yCkHLaAxL937XFT3A&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEFCFC",
+    "#C6856D"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6058.webp"
+  },
+  "6061": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "お弁当は旦那の愛でできている～ひみつのデカベンレシピ～",
+   "url": "https://flowercomics.jp/title/6061",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6061.webp?h=4zYssUQfuxRdcA6s1BBFqA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEE4B5",
+    "#A92226"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6061.webp"
+  },
+  "6069": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "今日も詐欺師は甘く囁く",
+   "url": "https://flowercomics.jp/title/6069",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6069.webp?h=PlN891kaVbHHOb6mRo4YZw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#530734",
+    "#AB0445"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6069.webp"
+  },
+  "6081": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "黒猫ヤクザの花嫁事情",
+   "url": "https://flowercomics.jp/title/6081",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6081.webp?h=2ZirmyR2F6AeN04k-p2PJA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFFEFE",
+    "#C3514D"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6081.webp"
+  },
+  "6087": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あなたのことが気に入らない",
+   "url": "https://flowercomics.jp/title/6087",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6087.webp?h=6EFDfVwq4cgWKOKR-uPf7g&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#E39546",
+    "#FEF4D4"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6087.webp"
+  },
+  "6102": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "桜の下には陽気な幽霊がいる",
+   "url": "https://flowercomics.jp/title/6102",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6102.webp?h=d9Wq1EQrgUleczXWWLzBfw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FBF2E1",
+    "#FAC6A4"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6102.webp"
+  },
+  "6108": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "パイナップル×ストロベリー",
+   "url": "https://flowercomics.jp/title/6108",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6108.webp?h=JMG3s_VMsN8XHKH0moFpaw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#515050",
+    "#FCAA84"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6108.webp"
+  },
+  "6114": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "乳母の分際で",
+   "url": "https://flowercomics.jp/title/6114",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6114.webp?h=Cil8vnJERBtSIHP7zEIp9A&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FCFEFF",
+    "#4A9BEE"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6114.webp"
+  },
+  "6117": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "舞台裏のヒロイン",
+   "url": "https://flowercomics.jp/title/6117",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6117.webp?h=5O23PMH-DfPe4HFp1mIZJA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFFEFE",
+    "#C49D8C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6117.webp"
+  },
+  "6120": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "フェイク・ブライド～浮気されたので御曹司の婚約者になりました～",
+   "url": "https://flowercomics.jp/title/6120",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6120.webp?h=y_2Z5DZ8yzvhWEyBDdGsvw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#9C8EC3",
+    "#1B2543"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6120.webp"
+  },
+  "6123": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "魔女だんらん",
+   "url": "https://flowercomics.jp/title/6123",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6123.webp?h=6O-kdiUmJjn9nJ2JxpPrQA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#C36D83",
+    "#CCB3D2"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6123.webp"
+  },
+  "6126": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "古書店サンクチュアリ",
+   "url": "https://flowercomics.jp/title/6126",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6126.webp?h=H28ZJXNZObT76E4D_StKRw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEF6F1",
+    "#BB8C6C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6126.webp"
+  },
+  "6129": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "偽祓い屋怪異譚ー視える少女は嘘つきに恋をするー",
+   "url": "https://flowercomics.jp/title/6129",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6129.webp?h=yp0G1YJ7FAiv32TqjFnaUA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#6D275F",
+    "#2A1B2D"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6129.webp"
+  },
+  "6144": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "推しがぬい化しました",
+   "url": "https://flowercomics.jp/title/6144",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6144.webp?h=Fe1P8IPkMn8nw_NGQRZuqg&e=1798675200",
+   "generic": true,
+   "authors": [
+    "モネオ"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "status": "finished",
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FAD4DD",
+    "#F98B45"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6144.webp"
+  },
+  "6147": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "インキュバスが私に都合が良すぎる",
+   "url": "https://flowercomics.jp/title/6147",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6147.webp?h=Orv5sfxngpzYgF2Fih4BDA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFFFFF",
+    "#F492B2"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6147.webp"
+  },
+  "6159": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "バレてるよ、その欲望",
+   "url": "https://flowercomics.jp/title/6159",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6159.webp?h=QXe42FMtgHe9Uzrz57IO4w&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FF14AB",
+    "#BF429A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6159.webp"
+  },
+  "6162": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "私の焦がれる彼女",
+   "url": "https://flowercomics.jp/title/6162",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6162.webp?h=uQzxnuURZIRXvrS3r6Y4Cw&e=1798675200",
+   "generic": true,
+   "authors": [
+    "奥西チエ"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#7494E9",
+    "#D4A48E"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6162.webp"
+  },
+  "6171": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あの子にしか行けない天国",
+   "url": "https://flowercomics.jp/title/6171",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6171.webp?h=NKiqpUNJz_9gxOqTpt-0pA&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FDFEFE",
+    "#E5817B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6171.webp"
+  },
+  "6174": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "先生その反応たまりません",
+   "url": "https://flowercomics.jp/title/6174",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6174.webp?h=_zShaqp8IkYW8zkWyn2yoQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FF5B71",
+    "#FF9C5B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6174.webp"
+  },
+  "6177": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "塩対応なのに、年下御曹司に愛されてます。",
+   "url": "https://flowercomics.jp/title/6177",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6177.webp?h=nWFOLsLTG9t1EbHH_ET84Q&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEE3E5",
+    "#D39D8A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6177.webp"
+  },
+  "6180": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "煩悩背徳エクソシスト",
+   "url": "https://flowercomics.jp/title/6180",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6180.webp?h=v7BXRUOHi7KfOMY4VUma3Q&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#AB61EB",
+    "#A35453"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6180.webp"
+  },
+  "6189": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "天使様の願ひ事ー転生を繰り返す聖女の魂に、天使は何度でも焦がれるー",
+   "url": "https://flowercomics.jp/title/6189",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6189.webp?h=TzxSnZSqIj-gr13v31v5uQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#B39C9B",
+    "#CA8D9A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6189.webp"
+  },
+  "6192": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "私だけが知らない結婚－夫婦はもう一度恋をする－",
+   "url": "https://flowercomics.jp/title/6192",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6192.webp?h=co3qhCbJb04vUHZ5bJm4xg&e=1798675200",
+   "generic": true,
+   "authors": [
+    "秋梨いと"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#FDFCFC",
+    "#CCA2AB"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6192.webp"
+  },
+  "6195": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "この偏愛はご褒美です",
+   "url": "https://flowercomics.jp/title/6195",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週日曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6195.webp?h=iqFitsVEovKvshaheEhaMw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#E196B2",
+    "#831C33"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6195.webp"
+  },
+  "6198": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "薬屋のひとりごと～猫猫の後宮謎解き手帳～",
+   "url": "https://flowercomics.jp/title/6198",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6198.webp?h=QNktYbmygVia0v36TKOn7g&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FAFBFD",
+    "#5B4D72"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6198.webp"
+  },
+  "6213": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "愛で恋〜未完成な君の愛で方～",
+   "url": "https://flowercomics.jp/title/6213",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6213.webp?h=CP5hMQvJAqfNaMG3uFWs3w&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEFEFE",
+    "#FF91B9"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6213.webp"
+  },
+  "6216": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "有閑貴族アリステアの事情",
+   "url": "https://flowercomics.jp/title/6216",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6216.webp?h=8TKvteyGLOmlc80Y7euW1g&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#EBCCBC",
+    "#CC334A"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6216.webp"
+  },
+  "6219": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "琥珀色の魔女たち～神戸紅茶奇譚～",
+   "url": "https://flowercomics.jp/title/6219",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6219.webp?h=nxjsZdhFbnnf8bqw59L8QQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#9B7C6C",
+    "#ECD5BC"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6219.webp"
+  },
+  "6222": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "夢見る乙女じゃいられない",
+   "url": "https://flowercomics.jp/title/6222",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6222.webp?h=hTGT9kdKt28hOM2cSRy43w&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#F4A7A4",
+    "#D4C28B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6222.webp"
+  },
+  "6231": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ほぼほぼ恋です。～ウチの生成AIが言うことには～",
+   "url": "https://flowercomics.jp/title/6231",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6231.webp?h=jZMwoImUzgnDykIsci2Vgg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#F5B2A4",
+    "#F2E5DD"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6231.webp"
+  },
+  "6234": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "斎宮幻視譚-いつきのみやのとこよひめ-",
+   "url": "https://flowercomics.jp/title/6234",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6234.webp?h=q0LuI6sEgI04xPMuXwYhFA&e=1798675200",
+   "generic": true,
+   "authors": [
+    "篠原千絵"
+   ],
+   "schedule": "毎週火曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#BBC5DC",
+    "#037EA9"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6234.webp"
+  },
+  "6237": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "チョコレート・ヴァンパイア Bitter Black",
+   "url": "https://flowercomics.jp/title/6237",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6237.webp?h=b0ih84b1ZWOZegkMVyvRcw&e=1798675200",
+   "generic": true,
+   "authors": [
+    "くまがい杏子"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#BD1C35",
+    "#5C322E"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6237.webp"
+  },
+  "6240": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "青を渡って、巡る春",
+   "url": "https://flowercomics.jp/title/6240",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6240.webp?h=lIgfcZ28k3tFxdc9URb73w&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEFEFE",
+    "#FF9FBD"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6240.webp"
+  },
+  "6264": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "まるまるコーギー",
+   "url": "https://flowercomics.jp/title/6264",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6264.webp?h=KdRad4h1bd67rMHyPXPAdQ&e=1798675200",
+   "generic": true,
+   "authors": [
+    "つじなつみ"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#F3A8B4",
+    "#FFE57E"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6264.webp"
+  },
+  "6267": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "君を彩る空の色",
+   "url": "https://flowercomics.jp/title/6267",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6267.webp?h=MFwwvPdHSFBXEqe3eOGSTw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#399ED3",
+    "#628CF4"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6267.webp"
+  },
+  "6273": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "フレネミー～私の夫を奪った女～",
+   "url": "https://flowercomics.jp/title/6273",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6273.webp?h=3ZIf6mWJ1nvANOWl5vp3vg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#DCB4DC",
+    "#9C8273"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6273.webp"
+  },
+  "6276": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "住んでるふたり～一緒に住むには理由がいる～",
+   "url": "https://flowercomics.jp/title/6276",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6276.webp?h=UFmpI_lUIW1LkESEuSq4tg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FFFEFE",
+    "#A4D6C9"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6276.webp"
+  },
+  "6279": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "リバイバルマリッジ～初彼と偽の夫婦をやりすごす～",
+   "url": "https://flowercomics.jp/title/6279",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6279.webp?h=yjrwhFmMstHd0LjfksBiIQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#ECE5DB",
+    "#F4F6FB"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6279.webp"
+  },
+  "6288": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "死に戻り令嬢はピュアな悪妻です 今世では幸せになりましょう旦那様",
+   "url": "https://flowercomics.jp/title/6288",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週月曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6288.webp?h=EZfua2cdK_LK6K1r7jDkGA&e=1798675200",
+   "generic": true,
+   "authors": [
+    "森猫まりり 柚原テイル"
+   ],
+   "schedule": "毎週月曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#E82486",
+    "#A394EB"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6288.webp"
+  },
+  "6309": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "鈴蘭は破談にしたい",
+   "url": "https://flowercomics.jp/title/6309",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週土曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6309.webp?h=R4TX15aCivOZhhOI6bAzPg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#DCCA76",
+    "#AB6A6C"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6309.webp"
+  },
+  "6312": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "精神安定剤男子",
+   "url": "https://flowercomics.jp/title/6312",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6312.webp?h=q6KiJUXnDd_IErW34Oe9qg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#E91C52",
+    "#D56A8B"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6312.webp"
+  },
+  "6315": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "俺のこと好きになるなよなんて言うんじゃなかった",
+   "url": "https://flowercomics.jp/title/6315",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週水曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6315.webp?h=m7h13IAdH3mu8oIeFxjYNQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FECCCE",
+    "#FCA3E6"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6315.webp"
+  },
+  "6337": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "わんわん会議",
+   "url": "https://flowercomics.jp/title/6337",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6337.webp?h=D2nawYNXyPUIJS-nFjnEpw&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#7AE0CB",
+    "#FCF9F3"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6337.webp"
+  },
+  "6341": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "こんこんちき",
+   "url": "https://flowercomics.jp/title/6341",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週火曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6341.webp?h=GnXlUBX8AO4B6kkVIT7crg&e=1798675200",
+   "generic": true,
+   "authors": [
+    "花緒莉"
+   ],
+   "schedule": "毎週火曜（推定）",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T23:53:18+09:00",
+   "colors": [
+    "#DC7C85",
+    "#B33135"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6341.webp"
+  },
+  "6343": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "なんでも言うこと聞く恋あげる",
+   "url": "https://flowercomics.jp/title/6343",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6343.webp?h=V9Not6KHOYY3t-zv6SKndg&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#85826C",
+    "#E1DDCE"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6343.webp"
+  },
+  "6346": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "サビさんがいる",
+   "url": "https://flowercomics.jp/title/6346",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週金曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6346.webp?h=r-g7yph6UFRwTwxSh156BQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#234384",
+    "#FED454"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6346.webp"
+  },
+  "6361": {
+   "first_seen_at": "2026-12-27T23:53:18+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "底値の私にさようなら～経済的DVのモラハラ夫、損切りします～",
+   "url": "https://flowercomics.jp/title/6361",
+   "last_listed_at": "2026-12-27T23:53:18+09:00",
+   "list_schedule": "毎週木曜（推定）",
+   "thumb": "https://img.flowercomics.jp/title/6361.webp?h=tLp9-EvjiV2cIrKkY3s7eQ&e=1798675200",
+   "generic": true,
+   "colors": [
+    "#FEFEFF",
+    "#394455"
+   ],
+   "colors_from": "https://img.flowercomics.jp/title/6361.webp"
+  }
+ },
+ "colors_run": {
+  "ok": 319,
+  "bad": 0,
+  "left": 0
+ },
+ "last_run": {
+  "at": "2026-12-27T23:53:18+09:00",
+  "mode": "light",
+  "listed": 319,
+  "checked": 60,
+  "failed": 0,
+  "left": 259
+ }
+}

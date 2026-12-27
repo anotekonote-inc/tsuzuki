@@ -33,6 +33,9 @@ export const BLOCKED = {
   'asacomi.jp': 'サイトが自動のアクセスを断っています（403）',
   'mangabox.me': '利用規約で、クローラなど自動化された手段でのアクセス・収集が禁じられています',
   'morning.kodansha.co.jp': '利用規約で、クローラなど自動化された手段でのアクセス・収集が禁じられています',
+  'alphapolis.co.jp': '開くと自動アクセスの確認画面になります',
+  'comicpash.jp': 'サイトが自動のアクセスを断っています（403）',
+  'manga.line.me': 'サイトが自動のアクセスを断っています（412。日本国内からだけ開ける仕組みです）',
   'g-comi.jp': 'サイトが自動のアクセスを断っています（403）',
 };
 export function blockedReason(url) {

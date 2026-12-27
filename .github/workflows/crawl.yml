@@ -20,7 +20,7 @@ on:
         description: '巡回するサイト'
         default: all
         type: choice
-        options: [all, manga-one, magapoke, giga, pixiv, kadocomi, web]
+        options: [all, manga-one, magapoke, giga, pixiv, kadocomi, web, web2]
 
 permissions:
   contents: write   # 巡回の結果をリポジトリに保存するため
@@ -43,7 +43,7 @@ jobs:
           if [ "${{ inputs.mode }}" = "memo" ] || [ "${{ github.event.schedule }}" = "50 */3 * * *" ]; then
             echo 'sites=["memo"]' >> "$GITHUB_OUTPUT"
           elif [ "$SITE" = "all" ]; then
-            echo 'sites=["manga-one","magapoke","giga","pixiv","kadocomi","web"]' >> "$GITHUB_OUTPUT"
+            echo 'sites=["manga-one","magapoke","giga","pixiv","kadocomi","web","web2"]' >> "$GITHUB_OUTPUT"
           else
             echo "sites=[\"$SITE\"]" >> "$GITHUB_OUTPUT"
           fi
@@ -77,8 +77,8 @@ jobs:
           echo "MODE=$MODE" >> "$GITHUB_ENV"
           npm ci
           # URLメモの見回りでは、ブラウザは要るときだけ入れる（crawlers/memo.mjs）
-          # ブラウザが要るのは、マンガワンとマガポケだけ（ジャンプ＋・うぇぶりはRSSを読むだけ。URLメモは要るときだけ入れる）
-          case "${{ matrix.site }}" in manga-one|magapoke|pixiv) npx playwright install --with-deps chromium ;; esac
+          # ブラウザが要るのは下のものだけ（ジャンプ＋・うぇぶりなどはRSSを読むだけ。URLメモは要るときだけ入れる）
+          case "${{ matrix.site }}" in manga-one|magapoke|pixiv|web|web2) npx playwright install --with-deps chromium ;; esac
       - name: 巡回する
         run: |
           # 1ジョブ80分まで読んだら保存する（時間切れで全部むだになるのを防ぎ、無料枠の使いすぎも抑える）

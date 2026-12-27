@@ -79,6 +79,7 @@ export function mergeCrawls(master, crawls, now = new Date()) {
     for (const [id, t] of Object.entries(crawl.titles)) {
       const chs = (t.chapters || []).filter(c => !SKIP_CHAPTER.test(c.label) && !SKIP_CHAPTER.test(c.subtitle || ''));
       // 話の一覧がない作品は載せない。ただしサイトマップから読んだサイト（generic）は、話がなくても作品として載せる
+      if (t.title === '（読み取り待ち）') continue;
       if ((!chs.length && !t.generic && t.kind !== '読切' && !t.ended) || !t.title || SKIP_TITLE.test(t.title)) continue;
       // カドコミは作品数が非常に多いので、いまは連載中の作品だけ載せる（完結作品はデータが軽くなる仕組みができてから）
       if (site.site_id === 'kadocomi' && t.status !== 'ongoing') continue;
@@ -104,7 +105,7 @@ export function mergeCrawls(master, crawls, now = new Date()) {
       const nums = chs.filter(c => c.badge !== '先読').map(c => Number((c.label.match(/第(\d+)話/) || [])[1])).filter(n => n > 0);
       const latest = nums.length ? Math.max(...nums) : null;
       const dates = chs.filter(c => c.badge !== '先読').map(c => isoDate(c.date)).filter(Boolean).sort();
-      const schedule = (t.schedule === '不定期' ? '' : t.schedule) || guessSchedule(dates, today) || t.schedule || '';
+      const schedule = (t.schedule === '不定期' ? '' : t.schedule) || guessSchedule(dates.length ? dates : (t.seen_dates || []).map(isoDate), today) || t.schedule || '';
       const next = nextIso(t.next_update, today);
       if (sheet) {
         if (!sheet.schedule && schedule) sheet.schedule = schedule;
@@ -255,6 +256,8 @@ export function mergeHand(master, table, { fromList = false } = {}) {
       if (!have.schedule && schedule) have.schedule = schedule;
       if (!(have.authors || []).length && names.length) have.authors = names.map(name => ({ name, role: '' }));
       if (!have.title_kana && kana) have.title_kana = kana;
+      // 書き写したリストの作品として記録していた人のために、IDの引っ越し先を残す
+      if (have.from_crawl) (master.moved ||= {})[`hand-${hash(link ? keyOf(link) : plain(title))}`] = have.work_id;
       joined++; continue;
     }
     if (day === '読切' && ((link && shotUrls.has(keyOf(link))) || shotNames.has(plain(title) + '|' + plain(names[0])))) { joined++; continue; }

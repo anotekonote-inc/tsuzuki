@@ -1,0 +1,287 @@
+{
+ "site": {
+  "site_id": "harta-alt",
+  "name": "ハルタオルタ",
+  "url": "https://www.harta.jp/hartaalt/",
+  "host": "www.harta.jp",
+  "publisher": "KADOKAWA",
+  "browser": true,
+  "minList": 1
+ },
+ "first_run_at": "2026-12-28T00:53:23+09:00",
+ "titles": {
+  "magaimono": {
+   "first_seen_at": "2026-12-28T00:53:23+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "贋 まがいもの",
+   "url": "https://www.harta.jp/hartaalt/#magaimono",
+   "last_listed_at": "2026-12-28T00:53:23+09:00",
+   "list_schedule": "毎週月曜",
+   "thumb": "https://www.harta.jp/uploads/magaimono_banner_af4e982872.jpg",
+   "authors": [
+    "黒川裕美"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#6C6B5A",
+    "#F2DCB4"
+   ],
+   "colors_from": "https://www.harta.jp/uploads/magaimono_banner_af4e982872.jpg"
+  },
+  "okamero": {
+   "first_seen_at": "2026-12-28T00:53:23+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "お飾り姫の溺愛計画",
+   "url": "https://www.harta.jp/hartaalt/#okamero",
+   "last_listed_at": "2026-12-28T00:53:23+09:00",
+   "list_schedule": "毎週月曜",
+   "thumb": "https://www.harta.jp/uploads/2_1_97cc384096.jpg",
+   "authors": [
+    "野澤佑季恵"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FDC5CB",
+    "#D6D585"
+   ],
+   "colors_from": "https://www.harta.jp/uploads/2_1_97cc384096.jpg"
+  },
+  "jm": {
+   "first_seen_at": "2026-12-28T00:53:23+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "J⇔M ジェイエム",
+   "url": "https://www.harta.jp/hartaalt/#jm",
+   "last_listed_at": "2026-12-28T00:53:23+09:00",
+   "list_schedule": "毎週月曜",
+   "thumb": "https://www.harta.jp/uploads/JM_banner_gr_7069e106bd.jpg",
+   "authors": [
+    "大武政夫"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#C6DB3B",
+    "#EAF5A3"
+   ],
+   "colors_from": "https://www.harta.jp/uploads/JM_banner_gr_7069e106bd.jpg"
+  },
+  "satoueiko": {
+   "first_seen_at": "2026-12-28T00:53:23+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "佐藤英子(32)はヒーローになれたのか",
+   "url": "https://www.harta.jp/hartaalt/#satoueiko",
+   "last_listed_at": "2026-12-28T00:53:23+09:00",
+   "list_schedule": "毎週月曜",
+   "thumb": "https://www.harta.jp/uploads/_983a75fd3f.jpg",
+   "authors": [
+    "八十八良"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FED300",
+    "#C3AC00"
+   ],
+   "colors_from": "https://www.harta.jp/uploads/_983a75fd3f.jpg"
+  },
+  "wavers": {
+   "first_seen_at": "2026-12-28T00:53:23+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ウェイバーズ",
+   "url": "https://www.harta.jp/hartaalt/#wavers",
+   "last_listed_at": "2026-12-28T00:53:23+09:00",
+   "list_schedule": "毎週月曜",
+   "thumb": "https://www.harta.jp/uploads/_a33edfc3f0.jpg",
+   "authors": [
+    "山本和音"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#E5E9EC",
+    "#7B7D8C"
+   ],
+   "colors_from": "https://www.harta.jp/uploads/_a33edfc3f0.jpg"
+  },
+  "kokufu": {
+   "first_seen_at": "2026-12-28T00:53:23+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "黒巫鏡談",
+   "url": "https://www.harta.jp/hartaalt/#kokufu",
+   "last_listed_at": "2026-12-28T00:53:23+09:00",
+   "list_schedule": "毎週月曜",
+   "thumb": "https://www.harta.jp/uploads/_fe92987fbb.jpg",
+   "authors": [
+    "戸川四餡"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#A33E3B",
+    "#230A0B"
+   ],
+   "colors_from": "https://www.harta.jp/uploads/_fe92987fbb.jpg"
+  },
+  "akitsu": {
+   "first_seen_at": "2026-12-28T00:53:23+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "秋津",
+   "url": "https://www.harta.jp/hartaalt/#akitsu",
+   "last_listed_at": "2026-12-28T00:53:23+09:00",
+   "list_schedule": "毎週月曜",
+   "thumb": "https://www.harta.jp/uploads/_e39156c061.jpg",
+   "authors": [
+    "室井大資"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#C5BCAB",
+    "#83344C"
+   ],
+   "colors_from": "https://www.harta.jp/uploads/_e39156c061.jpg"
+  },
+  "kamichan": {
+   "first_seen_at": "2026-12-28T00:53:23+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "かみちゃんがいればマル",
+   "url": "https://www.harta.jp/hartaalt/#kamichan",
+   "last_listed_at": "2026-12-28T00:53:23+09:00",
+   "list_schedule": "毎週月曜",
+   "thumb": "https://www.harta.jp/uploads/new_3674dba677.jpg",
+   "authors": [
+    "古田青葉"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#4F5B96",
+    "#BD9BB9"
+   ],
+   "colors_from": "https://www.harta.jp/uploads/new_3674dba677.jpg"
+  },
+  "akinomado": {
+   "first_seen_at": "2026-12-28T00:53:23+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "【特別読切】習作「秋の窓」",
+   "url": "https://www.harta.jp/hartaalt/#akinomado",
+   "last_listed_at": "2026-12-28T00:53:23+09:00",
+   "list_schedule": "毎週月曜",
+   "thumb": "https://www.harta.jp/uploads/_d0da56a9fa.jpg",
+   "authors": [
+    "福浪優子"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FCA483",
+    "#FCCC7C"
+   ],
+   "colors_from": "https://www.harta.jp/uploads/_d0da56a9fa.jpg"
+  },
+  "saredofutago": {
+   "first_seen_at": "2026-12-28T00:53:23+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "されどふたご",
+   "url": "https://www.harta.jp/hartaalt/#saredofutago",
+   "last_listed_at": "2026-12-28T00:53:23+09:00",
+   "list_schedule": "毎週月曜",
+   "thumb": "https://www.harta.jp/uploads/_d5ce16218f.jpg",
+   "authors": [
+    "西公平"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FEF340",
+    "#E2C384"
+   ],
+   "colors_from": "https://www.harta.jp/uploads/_d5ce16218f.jpg"
+  },
+  "gunkage": {
+   "first_seen_at": "2026-12-28T00:53:23+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "【特別読切】群青の翳り",
+   "url": "https://www.harta.jp/hartaalt/#gunkage",
+   "last_listed_at": "2026-12-28T00:53:23+09:00",
+   "list_schedule": "毎週月曜",
+   "thumb": "https://www.harta.jp/uploads/_9ec116137b.jpg",
+   "authors": [
+    "髙橋那津子"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#024EA2",
+    "#D37AA9"
+   ],
+   "colors_from": "https://www.harta.jp/uploads/_9ec116137b.jpg"
+  },
+  "misatoshi": {
+   "first_seen_at": "2026-12-28T00:53:23+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "【特別読切】三郷市総合体育館裏階段にて",
+   "url": "https://www.harta.jp/hartaalt/#misatoshi",
+   "last_listed_at": "2026-12-28T00:53:23+09:00",
+   "list_schedule": "毎週月曜",
+   "thumb": "https://www.harta.jp/uploads/3_eefa18b1bd.jpg",
+   "authors": [
+    "山本和音"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FDFBF6",
+    "#BAB4C4"
+   ],
+   "colors_from": "https://www.harta.jp/uploads/3_eefa18b1bd.jpg"
+  },
+  "nihonmukashi": {
+   "first_seen_at": "2026-12-28T00:53:23+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "梅花の想ひ人 日本昔噺選集",
+   "url": "https://www.harta.jp/hartaalt/#nihonmukashi",
+   "last_listed_at": "2026-12-28T00:53:23+09:00",
+   "list_schedule": "毎週月曜",
+   "thumb": "https://www.harta.jp/uploads/_231b3df5f2.jpg",
+   "authors": [
+    "おく"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#7C5A13",
+    "#EBCC6C"
+   ],
+   "colors_from": "https://www.harta.jp/uploads/_231b3df5f2.jpg"
+  }
+ },
+ "colors_run": {
+  "ok": 13,
+  "bad": 0,
+  "left": 0
+ },
+ "last_run": {
+  "at": "2026-12-28T00:53:23+09:00",
+  "mode": "light",
+  "listed": 13,
+  "checked": 0,
+  "failed": 0,
+  "left": 0
+ }
+}

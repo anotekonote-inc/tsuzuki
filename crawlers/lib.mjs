@@ -25,19 +25,19 @@ export async function openBrowser(allowHost) {
   await ctx.route('**/*', route => {
     const req = route.request();
     const host = new URL(req.url()).hostname;
-    const skip = !host.endsWith(allowHost) || ['image', 'media', 'font'].includes(req.resourceType());
+    const skip = ![allowHost].flat().some(h => host.endsWith(h)) || ['image', 'media', 'font'].includes(req.resourceType());
     return skip ? route.abort() : route.continue();
   });
   let last = 0;
   const page = await ctx.newPage();
   // 間をあけてから開く
-  async function visit(url) {
+  async function visit(url, until = 'networkidle') {
     const wait = last + REQUEST_GAP_MS - Date.now();
     if (wait > 0) await sleep(wait);
     last = Date.now();
     for (let i = 0; i < 3; i++) {
       try {
-        const res = await page.goto(url, { waitUntil: 'networkidle', timeout: 45000 });
+        const res = await page.goto(url, { waitUntil: until, timeout: 45000 });
         if (res && res.status() >= 400) throw new Error(`HTTP ${res.status()}`);
         return page;
       } catch (e) {

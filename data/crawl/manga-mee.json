@@ -1,0 +1,1356 @@
+{
+ "site": {
+  "browser": false,
+  "minList": 5,
+  "readOnce": true,
+  "maxPerRun": 60,
+  "site_id": "manga-mee",
+  "name": "マンガMee",
+  "url": "https://manga-mee.jp/",
+  "host": "manga-mee.jp",
+  "publisher": "集英社"
+ },
+ "first_run_at": "2026-12-28T00:08:36+09:00",
+ "titles": {
+  "241": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "君に届け",
+   "url": "https://manga-mee.jp/detail/241",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/8654/title_thumbnail_list_single/8654.webp?hash=stTD8Umfnu-HlP-sADSfeQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "椎名軽穂"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FEFBEC",
+    "#F4FCC4"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/8654/title_thumbnail_list_single/8654.webp"
+  },
+  "247": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ヒロイン失格",
+   "url": "https://manga-mee.jp/detail/247",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/3653/title_thumbnail_list_single/3653.webp?hash=rzReyz8FaiZ8B7BtyKqoDg&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "幸田もも子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#AB5C1C",
+    "#DD0101"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/3653/title_thumbnail_list_single/3653.webp"
+  },
+  "250": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "宇宙を駆けるよだか",
+   "url": "https://manga-mee.jp/detail/250",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700627487/title/3761/title_thumbnail_list_single/3761.webp?hash=A3qIR5r5bLkrFTnPlOeTeg&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "川端志季"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FD7C8C",
+    "#2A3691"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700627487/title/3761/title_thumbnail_list_single/3761.webp"
+  },
+  "268": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "町田くんの世界",
+   "url": "https://manga-mee.jp/detail/268",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700627487/title/1576/title_thumbnail_list_single/1576.webp?hash=0qiUCJYXeEqy4SzNZvi_Kg&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "安藤ゆき"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FFFBEC",
+    "#BC938B"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700627487/title/1576/title_thumbnail_list_single/1576.webp"
+  },
+  "292": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "スイッチガール!!",
+   "url": "https://manga-mee.jp/detail/292",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700627487/title/2504/title_thumbnail_list_single/2504.webp?hash=85SXDgxK2ivn8QpsMg2BHg&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "あいだ夏波"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FE9AB9",
+    "#A44B24"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700627487/title/2504/title_thumbnail_list_single/2504.webp"
+  },
+  "820": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "センセイ君主",
+   "url": "https://manga-mee.jp/detail/820",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/5164/title_thumbnail_list_single/5164.webp?hash=Nzm9WUqwJVehStq9ZworOA&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "幸田もも子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FF8CAC",
+    "#A7CC05"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/5164/title_thumbnail_list_single/5164.webp"
+  },
+  "838": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "婚約生",
+   "url": "https://manga-mee.jp/detail/838",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/3743/title_thumbnail_list_single/3743.webp?hash=oabBYrCUu5OhVSCyNkI_zQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "岩ちか"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#E4AB73",
+    "#C35132"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/3743/title_thumbnail_list_single/3743.webp"
+  },
+  "868": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "from End～自由という名の妄想と殺意～",
+   "url": "https://manga-mee.jp/detail/868",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700627487/title/916/title_thumbnail_list_single/916.webp?hash=nAaJTHi_4FAin0YzddoSsA&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "下北沢ミツオ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#CBEDFA",
+    "#5B79AE"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700627487/title/916/title_thumbnail_list_single/916.webp"
+  },
+  "907": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "きょうは会社休みます。",
+   "url": "https://manga-mee.jp/detail/907",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/7863/title_thumbnail_list_single/7863.webp?hash=U5FFyOpjBn-abm_nylL_qw&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "藤村真理"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FAF5EB",
+    "#FDD4A3"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/7863/title_thumbnail_list_single/7863.webp"
+  },
+  "1018": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "伯爵と妖精",
+   "url": "https://manga-mee.jp/detail/1018",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/1066/title_thumbnail_list_single/1066.webp?hash=ATcvSsCZcczvlH3Zg-GdKQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "香魚子",
+    "谷瑞恵"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#5D010B",
+    "#8C6B43"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/1066/title_thumbnail_list_single/1066.webp"
+  },
+  "50007": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "神風怪盗ジャンヌ",
+   "url": "https://manga-mee.jp/detail/50007",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700627889/title/1128/title_thumbnail_list_single/1128.webp?hash=U2DXnhKIFKn-Rzcx1iTUUw&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "種村有菜"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#E39405",
+    "#FF4443"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700627889/title/1128/title_thumbnail_list_single/1128.webp"
+  },
+  "50122": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "セカイの果て",
+   "url": "https://manga-mee.jp/detail/50122",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700627889/title/1243/title_thumbnail_list_single/1243.webp?hash=FU_mb3GgHpU0eNhdx26vVQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "牧野あおい"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#BA038D",
+    "#E5B491"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700627889/title/1243/title_thumbnail_list_single/1243.webp"
+  },
+  "50161": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "プライド",
+   "url": "https://manga-mee.jp/detail/50161",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700627889/title/10842/title_thumbnail_list_single/10842.webp?hash=UkCR747alt08PgnVqVBbtQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "一条ゆかり"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FAE3A2",
+    "#ED5662"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700627889/title/10842/title_thumbnail_list_single/10842.webp"
+  },
+  "50183": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "愛してるぜベイベ★★",
+   "url": "https://manga-mee.jp/detail/50183",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/9658/title_thumbnail_list_single/9658.webp?hash=I75RGBSebH8tbotQn9zJOQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "槙ようこ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FEDB92",
+    "#CBACFF"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/9658/title_thumbnail_list_single/9658.webp"
+  },
+  "50192": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ビタープリンス",
+   "url": "https://manga-mee.jp/detail/50192",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700627889/title/1313/title_thumbnail_list_single/1313.webp?hash=coNTKn8nuTVh5XA5spnsvQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "中河友里"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FFF68D",
+    "#C5734C"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700627889/title/1313/title_thumbnail_list_single/1313.webp"
+  },
+  "50236": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "情熱のアレ",
+   "url": "https://manga-mee.jp/detail/50236",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/3797/title_thumbnail_list_single/3797.webp?hash=oG34QpyptCG1GMWvE7M3XA&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "花津ハナヨ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FFBACD",
+    "#EC8C43"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/3797/title_thumbnail_list_single/3797.webp"
+  },
+  "50365": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "潔く柔く",
+   "url": "https://manga-mee.jp/detail/50365",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700629234/title/1564/title_thumbnail_list_single/1564.webp?hash=BIwUxtFDCXUrSIsW7nActA&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "いくえみ綾"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#C4EBFF",
+    "#F4C29B"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700629234/title/1564/title_thumbnail_list_single/1564.webp"
+  },
+  "50416": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "恋愛カタログ",
+   "url": "https://manga-mee.jp/detail/50416",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1754019808/title/1660/title_thumbnail_list_single/1660.webp?hash=CCicl5t472-KmCiZ3W9N_g&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "永田正実"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#EBCCAA",
+    "#FB8B9D"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1754019808/title/1660/title_thumbnail_list_single/1660.webp"
+  },
+  "50554": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "学習まんが 日本の歴史",
+   "url": "https://manga-mee.jp/detail/50554",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700632681/title/2759/title_thumbnail_list_single/2759.webp?hash=8xwaM-tytu2zp0dzgSMvDA&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "あおきてつお",
+    "設楽博己",
+    "星井博文 他"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#D70C1A",
+    "#EC6C73"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700632681/title/2759/title_thumbnail_list_single/2759.webp"
+  },
+  "50623": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "たっぷりのキスからはじめて",
+   "url": "https://manga-mee.jp/detail/50623",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/9664/title_thumbnail_list_single/9664.webp?hash=kOmu2EUIoebTaQRvTnMENQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "梨花チマキ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FD8BD4",
+    "#BC55DD"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/9664/title_thumbnail_list_single/9664.webp"
+  },
+  "50709": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "G線上のあなたと私",
+   "url": "https://manga-mee.jp/detail/50709",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700632681/title/2022/title_thumbnail_list_single/2022.webp?hash=3mgzg0eRokKH7SfLuQEleQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "いくえみ綾"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#EDAC7B",
+    "#D37A3D"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700632681/title/2022/title_thumbnail_list_single/2022.webp"
+  },
+  "50897": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ミックスベジタブル",
+   "url": "https://manga-mee.jp/detail/50897",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700633385/title/2291/title_thumbnail_list_single/2291.webp?hash=gNMERFjEW2r1XHPCMqPnTA&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "小村あゆみ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FFEBD4",
+    "#FF6E4A"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700633385/title/2291/title_thumbnail_list_single/2291.webp"
+  },
+  "51041": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "スイート☆ミッション",
+   "url": "https://manga-mee.jp/detail/51041",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700633385/title/2498/title_thumbnail_list_single/2498.webp?hash=HZVFF3i5ML9EsKwHpjRuyg&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "藤井明美"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FEF4C3",
+    "#FECB83"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700633385/title/2498/title_thumbnail_list_single/2498.webp"
+  },
+  "51170": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "夫婦が指輪をはずすとき",
+   "url": "https://manga-mee.jp/detail/51170",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700633892/title/2651/title_thumbnail_list_single/2651.webp?hash=rtKrPdlsDX6RZj7xhypgFw&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "粕谷紀子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#D3011C",
+    "#A47CFC"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700633892/title/2651/title_thumbnail_list_single/2651.webp"
+  },
+  "51332": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "路地裏しっぽ診療所",
+   "url": "https://manga-mee.jp/detail/51332",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700633892/title/2918/title_thumbnail_list_single/2918.webp?hash=qTh-cP6jhkHnl7MIsqnGig&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "斉藤倫"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FCF5E3",
+    "#BCBCBD"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700633892/title/2918/title_thumbnail_list_single/2918.webp"
+  },
+  "51515": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "少女は漂流する",
+   "url": "https://manga-mee.jp/detail/51515",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/3446/title_thumbnail_list_single/3446.webp?hash=-KrhqeeyZdhKtyvlQC3E0Q&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "長浜幸子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#CC8B5B",
+    "#E5153D"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/3446/title_thumbnail_list_single/3446.webp"
+  },
+  "51566": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "パフェちっく！",
+   "url": "https://manga-mee.jp/detail/51566",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700634229/title/3260/title_thumbnail_list_single/3260.webp?hash=_uwREEjjqYtKYXMJEu5MoA&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "ななじ眺"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FFF999",
+    "#E52313"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700634229/title/3260/title_thumbnail_list_single/3260.webp"
+  },
+  "51698": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "天使は二度、嘘をつく",
+   "url": "https://manga-mee.jp/detail/51698",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700634229/title/3434/title_thumbnail_list_single/3434.webp?hash=RI53oPFAItl88U0r1Nt9FQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "望月深冬"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#EA2012",
+    "#FB928C"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700634229/title/3434/title_thumbnail_list_single/3434.webp"
+  },
+  "51782": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "紅色HERO",
+   "url": "https://manga-mee.jp/detail/51782",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700634893/title/3566/title_thumbnail_list_single/3566.webp?hash=Lg-HSnWIMJPLdPwMiaJskw&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "高梨みつば"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#CD020A",
+    "#FB8E93"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700634893/title/3566/title_thumbnail_list_single/3566.webp"
+  },
+  "51812": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "私がいてもいなくても",
+   "url": "https://manga-mee.jp/detail/51812",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700634893/title/3698/title_thumbnail_list_single/3698.webp?hash=CmO5w2gjioncwthlt4sAjA&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "いくえみ綾"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FDDAAC",
+    "#FE8DBB"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700634893/title/3698/title_thumbnail_list_single/3698.webp"
+  },
+  "51923": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "白衣の王子に脱がされてます～媚薬と秘密の実験室～",
+   "url": "https://manga-mee.jp/detail/51923",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/4007/title_thumbnail_list_single/4007.webp?hash=2lxLSVD3PAKPZBOerORXZg&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "橘えいこ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FEB6BD",
+    "#F4D59C"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/4007/title_thumbnail_list_single/4007.webp"
+  },
+  "51932": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "コリドー街の女たち～日本最高のナンパスポットで恋を貪る～",
+   "url": "https://manga-mee.jp/detail/51932",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700634893/title/4016/title_thumbnail_list_single/4016.webp?hash=DvlH2SCcNW2mF7-vy3DpCA&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "アン・ミツコ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#F571A1",
+    "#947554"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700634893/title/4016/title_thumbnail_list_single/4016.webp"
+  },
+  "51982": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "抱きしめて ついでにキスも",
+   "url": "https://manga-mee.jp/detail/51982",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1793927736/title/11538/title_thumbnail_list_single/11538.webp?hash=S12_DHoQaXhg-tXaydDHag&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "美森青"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FFCDC1",
+    "#DB837C"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1793927736/title/11538/title_thumbnail_list_single/11538.webp"
+  },
+  "52015": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "センチメンタル キス",
+   "url": "https://manga-mee.jp/detail/52015",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/10902/title_thumbnail_list_single/10902.webp?hash=c4D5NOFgc4pqHyMVGKeIdQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "小森みっこ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FECACC",
+    "#BCF2CD"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/10902/title_thumbnail_list_single/10902.webp"
+  },
+  "52078": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "苺シンドローム",
+   "url": "https://manga-mee.jp/detail/52078",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700634893/title/4354/title_thumbnail_list_single/4354.webp?hash=hsP-jA2yffqvDwPrl6XGcQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "柚木こむぎ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FCCDB9",
+    "#937C74"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700634893/title/4354/title_thumbnail_list_single/4354.webp"
+  },
+  "52093": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "青春ロケーション",
+   "url": "https://manga-mee.jp/detail/52093",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700634893/title/4399/title_thumbnail_list_single/4399.webp?hash=uR9U4Cc_y_zDdILdrXKYhA&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "田島みみ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FDEBED",
+    "#FEBADD"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700634893/title/4399/title_thumbnail_list_single/4399.webp"
+  },
+  "52141": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "花になれっ！",
+   "url": "https://manga-mee.jp/detail/52141",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700635830/title/4570/title_thumbnail_list_single/4570.webp?hash=Zvb8d-kzmmpYbMZ9oDISJw&expires=2145884400",
+   "generic": true,
+   "authors": [],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FCDD84",
+    "#ED7494"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700635830/title/4570/title_thumbnail_list_single/4570.webp"
+  },
+  "52408": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "濡れ恋艶舞 年下皇子の一途な求愛",
+   "url": "https://manga-mee.jp/detail/52408",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700635830/title/4927/title_thumbnail_list_single/4927.webp?hash=9wUOxXCq18DVh4M4BP0Fiw&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "松元陽",
+    "葉月エリカ",
+    "椎名咲月"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FE3D3E",
+    "#F98A8C"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700635830/title/4927/title_thumbnail_list_single/4927.webp"
+  },
+  "52468": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "春と嵐",
+   "url": "https://manga-mee.jp/detail/52468",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700635830/title/5065/title_thumbnail_list_single/5065.webp?hash=neiyNxcQpDfw63G-jHf9FA&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "香魚子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FDFCFD",
+    "#A3DCFF"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700635830/title/5065/title_thumbnail_list_single/5065.webp"
+  },
+  "52642": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "今夜、小説家先生とナイショで",
+   "url": "https://manga-mee.jp/detail/52642",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700635830/title/5488/title_thumbnail_list_single/5488.webp?hash=SGxUvMNax-8CIRTu8NfgVA&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "田島みみ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#EBDAFE",
+    "#F2E4A3"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700635830/title/5488/title_thumbnail_list_single/5488.webp"
+  },
+  "52651": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "怒濤の少女",
+   "url": "https://manga-mee.jp/detail/52651",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1701066304/title/5509/title_thumbnail_list_single/5509.webp?hash=1Xibfetwsgo87Wgkzz6_Iw&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "長浜幸子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#ECB46B",
+    "#4B1415"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1701066304/title/5509/title_thumbnail_list_single/5509.webp"
+  },
+  "52702": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "アドニス",
+   "url": "https://manga-mee.jp/detail/52702",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700637137/title/5599/title_thumbnail_list_single/5599.webp?hash=XsmfHLSsymyH6MScKbga0w&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "ナム・ヘイン",
+    "Team Adonis",
+    "キョルジョン ©DCCENT"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#B44253",
+    "#E9B97D"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700637137/title/5599/title_thumbnail_list_single/5599.webp"
+  },
+  "52780": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "やりなおしのキス、初恋のつづき。",
+   "url": "https://manga-mee.jp/detail/52780",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700637137/title/5737/title_thumbnail_list_single/5737.webp?hash=H7E5skcP1L3y4F21qQpQkw&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "しょうゆ",
+    "佐々木みお"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#484F6B",
+    "#FFDBBA"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700637137/title/5737/title_thumbnail_list_single/5737.webp"
+  },
+  "53139": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "春は短し恋せよ男子。",
+   "url": "https://manga-mee.jp/detail/53139",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700637756/title/6533/title_thumbnail_list_single/6533.webp?hash=m8uukcLMnKI7U4vbAk669Q&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "椎葉ナナ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#D4D2C2",
+    "#7A332B"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700637756/title/6533/title_thumbnail_list_single/6533.webp"
+  },
+  "53161": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "うちらのはなし 木村恭子デジタル短編集",
+   "url": "https://manga-mee.jp/detail/53161",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700637756/title/6583/title_thumbnail_list_single/6583.webp?hash=4UK5GzdF9Ob2K98N3qqQFw&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "木村恭子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FFCBF9",
+    "#EB9BF5"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700637756/title/6583/title_thumbnail_list_single/6583.webp"
+  },
+  "53312": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "お姉ちゃんの翠くん",
+   "url": "https://manga-mee.jp/detail/53312",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1790299544/title/11495/title_thumbnail_list_single/11495.webp?hash=6hLKS-NMZvqoJ94_h8ihcg&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "目黒あむ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FDEBED",
+    "#5A2522"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1790299544/title/11495/title_thumbnail_list_single/11495.webp"
+  },
+  "53501": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "内緒のかわい子ちゃん",
+   "url": "https://manga-mee.jp/detail/53501",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1705565786/title/7661/title_thumbnail_list_single/7661.webp?hash=B05QQhxQtcnP1VacG1TWLg&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "小坂奈津希"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FFAADA",
+    "#799EFA"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1705565786/title/7661/title_thumbnail_list_single/7661.webp"
+  },
+  "53526": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ふつうの恋子ちゃん",
+   "url": "https://manga-mee.jp/detail/53526",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1783041203/title/10016/title_thumbnail_list_single/10016.webp?hash=Kq-c50TOfUkkCI7y-l9koQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "ななじ眺"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FFE3DC",
+    "#E37B8A"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1783041203/title/10016/title_thumbnail_list_single/10016.webp"
+  },
+  "53607": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ピンクの契約書♂にサインします！",
+   "url": "https://manga-mee.jp/detail/53607",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1785460677/title/8858/title_thumbnail_list_single/8858.webp?hash=9leYtyrEkT4jPyVov2_pZg&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "姫なっつん"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FFDAF5",
+    "#F3A4EA"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1785460677/title/8858/title_thumbnail_list_single/8858.webp"
+  },
+  "54257": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "愛だけ知らない",
+   "url": "https://manga-mee.jp/detail/54257",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1798160731/title/10370/title_thumbnail_list_single/10370.webp?hash=4fupiYwhJQl6VBc2oGzdqQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "山本カエル"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FB00AB",
+    "#A50174"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1798160731/title/10370/title_thumbnail_list_single/10370.webp"
+  },
+  "54467": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "押してダメならシてみます？",
+   "url": "https://manga-mee.jp/detail/54467",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1796347244/title/11189/title_thumbnail_list_single/11189.webp?hash=GBuVqJoFPNrttz8WgMujcg&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "姫宮あかね"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FFE4E4",
+    "#746BCD"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1796347244/title/11189/title_thumbnail_list_single/11189.webp"
+  },
+  "54481": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "マンガMeets新人賞デビュー作読みきり集",
+   "url": "https://manga-mee.jp/detail/54481",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1792975399/title/11236/title_thumbnail_list_single/11236.webp?hash=3wFFBAMEKiSYulgFjin7Ug&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "マンガMeets"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FFDCE6",
+    "#FDABB4"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1792975399/title/11236/title_thumbnail_list_single/11236.webp"
+  },
+  "54491": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "彼女は私の親友だった",
+   "url": "https://manga-mee.jp/detail/54491",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1797415280/title_trend/1463.webp?hash=jjaHgT7iAZIOnfqqYRUSPQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "ポリン"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#9B3D8E",
+    "#F4B6A3"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1797415280/title_trend/1463.webp"
+  },
+  "54515": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "通い男子の南くん",
+   "url": "https://manga-mee.jp/detail/54515",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1795145445/title/11426/title_thumbnail_list_single/11426.webp?hash=luvekzua6aXVmuugzd3ecA&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "漆目いわし"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#FECDB5",
+    "#FEDA5C"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1795145445/title/11426/title_thumbnail_list_single/11426.webp"
+  },
+  "54551": {
+   "first_seen_at": "2026-12-28T00:08:36+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "倫理をなくした女たち",
+   "url": "https://manga-mee.jp/detail/54551",
+   "last_listed_at": "2026-12-28T00:08:36+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1798160655/title/11582/title_thumbnail_list_single/11582.webp?hash=vcgKU06-wKixNV-NMrW6Fg&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "月島珊瑚",
+    "さいマサ（エブリスタ）"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-28T00:08:36+09:00",
+   "colors": [
+    "#F4EDFD",
+    "#B49CDB"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1798160655/title/11582/title_thumbnail_list_single/11582.webp"
+  }
+ },
+ "colors_run": {
+  "ok": 55,
+  "bad": 0,
+  "left": 0
+ },
+ "last_run": {
+  "at": "2026-12-28T00:08:36+09:00",
+  "mode": "light",
+  "listed": 55,
+  "checked": 55,
+  "failed": 0,
+  "left": 0
+ }
+}

@@ -10,7 +10,7 @@ const keyOf = u => u.replace(/[?#].*$/, '');
 export async function colorize(state, limit = 400) {
   const wait = Object.values(state.titles).filter(t => t.thumb && t.colors_from !== keyOf(t.thumb));
   // 連載と新しい読切を先に。前からある読切は数が多いので、1サイト1回40件ずつ少しずつ取る
-  const todo = [...wait.filter(t => !t.list_only), ...wait.filter(t => t.list_only).slice(0, 40)].slice(0, limit);
+  const todo = [...wait.filter(t => !t.list_only || t.kind === '連載'), ...wait.filter(t => t.list_only && t.kind !== '連載').slice(0, 40)].slice(0, limit);
   let ok = 0, bad = 0;
   const deadline = Number(process.env.CRAWL_DEADLINE || 0) * 1000;
   for (const t of todo) {

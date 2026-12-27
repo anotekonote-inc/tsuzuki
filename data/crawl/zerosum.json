@@ -1,0 +1,2561 @@
+{
+ "site": {
+  "browser": true,
+  "minList": 5,
+  "site_id": "zerosum",
+  "name": "ゼロサムオンライン",
+  "url": "https://zerosumonline.com/",
+  "host": "zerosumonline.com",
+  "publisher": "一迅社"
+ },
+ "first_run_at": "2026-12-28T00:12:03+09:00",
+ "titles": {
+  "akukon": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "悪役令嬢、今度はもっとうまくやる ところでお義兄様、ちょっと距離が近すぎませんか？",
+   "url": "https://zerosumonline.com/detail/akukon",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/226.webp",
+   "authors": [
+    "さくら真呂",
+    "柊一葉",
+    "桜花舞"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/25"
+   ],
+   "list_only": true,
+   "colors": [
+    "#B4A3E3",
+    "#DD6CBB"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/226.webp"
+  },
+  "rien": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "馬鹿な女は愛せない、と離縁されましたので……！",
+   "url": "https://zerosumonline.com/detail/rien",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/224.webp",
+   "authors": [
+    "アズマミドリ",
+    "一分咲",
+    "夏葉じゅん"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/25"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FC8B44",
+    "#FBC3A4"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/224.webp"
+  },
+  "futsuoya": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ふつつかな悪女ではございますが おやすみ前の読み聞かせ",
+   "url": "https://zerosumonline.com/detail/futsuoya",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/217.webp",
+   "authors": [
+    "なむ76",
+    "中村颯希",
+    "ゆき哉・尾羊英"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/25"
+   ],
+   "list_only": true,
+   "colors": [
+    "#E1B483",
+    "#FDEC8B"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/217.webp"
+  },
+  "imoutoakujo": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "俺の妹は悪女だったらしい",
+   "url": "https://zerosumonline.com/detail/imoutoakujo",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/202.webp",
+   "authors": [
+    "幕アケ",
+    "野原耳子",
+    "凩はとば"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/25"
+   ],
+   "list_only": true,
+   "colors": [
+    "#D30134",
+    "#E46C84"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/202.webp"
+  },
+  "gakeppuchi": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "崖っぷち令嬢は冷血皇帝のお世話係〜侍女のはずが皇帝妃になるみたいです〜",
+   "url": "https://zerosumonline.com/detail/gakeppuchi",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/207.webp",
+   "authors": [
+    "うゆな",
+    "束原ミヤコ",
+    "Shabon"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/25"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FDC3D3",
+    "#CAE5F2"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/207.webp"
+  },
+  "single": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "悪役令嬢はシングルマザーになりました 双子を引き取りましたが公爵様からの溺愛は想定外です",
+   "url": "https://zerosumonline.com/detail/single",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/166.webp",
+   "authors": [
+    "星川きづき",
+    "北里のえ",
+    "双葉はづき"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/25"
+   ],
+   "list_only": true,
+   "colors": [
+    "#741B24",
+    "#EC5BAB"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/166.webp"
+  },
+  "takabisya": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "高飛車皇女は黙ってない",
+   "url": "https://zerosumonline.com/detail/takabisya",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/89.webp",
+   "authors": [
+    "月煮ゆう",
+    "柊と灯",
+    "くろでこ"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/25"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FDFEFD",
+    "#CA53A5"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/89.webp"
+  },
+  "dokuyaku": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "毒薬変じて愛となる～転生したら男の嫁がいるクズ貴族～",
+   "url": "https://zerosumonline.com/detail/dokuyaku",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/203.webp",
+   "authors": [
+    "あるけ"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/25"
+   ],
+   "list_only": true,
+   "colors": [
+    "#4B3C73",
+    "#C4B3EA"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/203.webp"
+  },
+  "ryuujutsushi": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "コーセルテルの竜術士～子竜冒険記～",
+   "url": "https://zerosumonline.com/detail/ryuujutsushi",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/57.webp",
+   "authors": [
+    "石動あゆま"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/25"
+   ],
+   "list_only": true,
+   "colors": [
+    "#7BA3CB",
+    "#DCCB14"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/57.webp"
+  },
+  "otaishihi2": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "王太子妃になんてなりたくない!! 婚約者編",
+   "url": "https://zerosumonline.com/detail/otaishihi2",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/100.webp",
+   "authors": [
+    "鴨野れな",
+    "月神サキ",
+    "蔦森えん"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/25"
+   ],
+   "list_only": true,
+   "colors": [
+    "#846CA4",
+    "#E51473"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/100.webp"
+  },
+  "maousama": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "魔王さまに教えてあげる",
+   "url": "https://zerosumonline.com/detail/maousama",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/181.webp",
+   "authors": [
+    "Jicco・夏野なえ"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/25"
+   ],
+   "list_only": true,
+   "colors": [
+    "#C3964C",
+    "#84655B"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/181.webp"
+  },
+  "akuyakunogoreisoku": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "悪役のご令息のどうにかしたい日常",
+   "url": "https://zerosumonline.com/detail/akuyakunogoreisoku",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/74.webp",
+   "authors": [
+    "ふわい にむ",
+    "馬のこえが聞こえる",
+    "コウキ。"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/25"
+   ],
+   "list_only": true,
+   "colors": [
+    "#F5B5BB",
+    "#FC6A79"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/74.webp"
+  },
+  "himegimiha": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "姫君は若き将軍に溺れる",
+   "url": "https://zerosumonline.com/detail/himegimiha",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/70.webp",
+   "authors": [
+    "縞ゆづき",
+    "逢矢沙希"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/25"
+   ],
+   "list_only": true,
+   "colors": [
+    "#D3ECF4",
+    "#AD94B3"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/70.webp"
+  },
+  "shinai": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "深愛 煌華宮の檻",
+   "url": "https://zerosumonline.com/detail/shinai",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/186.webp",
+   "authors": [
+    "夜子",
+    "菊川あすか",
+    "syo5"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/25"
+   ],
+   "list_only": true,
+   "colors": [
+    "#EC3C23",
+    "#E47C72"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/186.webp"
+  },
+  "futsuakujo": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～",
+   "url": "https://zerosumonline.com/detail/futsuakujo",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/38.webp",
+   "authors": [
+    "尾羊英",
+    "中村颯希",
+    "ゆき哉"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/25"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FA1C44",
+    "#C59334"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/38.webp"
+  },
+  "kamikuzu": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "神クズ☆アイドル",
+   "url": "https://zerosumonline.com/detail/kamikuzu",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/3.webp",
+   "authors": [
+    "いそふらぼん肘樹"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/25"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFD",
+    "#C6D504"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/3.webp"
+  },
+  "hametu": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "乙女ゲームの破滅フラグしかない悪役令嬢に転生してしまった…",
+   "url": "https://zerosumonline.com/detail/hametu",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/2.webp",
+   "authors": [
+    "ひだかなみ",
+    "山口悟"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/25"
+   ],
+   "list_only": true,
+   "colors": [
+    "#DCB2A4",
+    "#FEBB6B"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/2.webp"
+  },
+  "ryukishinookiniiri": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "竜騎士のお気に入り",
+   "url": "https://zerosumonline.com/detail/ryukishinookiniiri",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/9.webp",
+   "authors": [
+    "蒼崎律",
+    "織川あさぎ",
+    "伊藤明十"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/25"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FD8BAC",
+    "#FCCCA3"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/9.webp"
+  },
+  "kimikon": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "「君とは結婚しない」と言った白騎士様が、なぜか聖女ではなく私に求婚してくる件",
+   "url": "https://zerosumonline.com/detail/kimikon",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/223.webp",
+   "authors": [
+    "うたの",
+    "百門一新",
+    "ウエハラ蜂"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/18"
+   ],
+   "list_only": true,
+   "colors": [
+    "#ABB3FB",
+    "#FCABC9"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/223.webp"
+  },
+  "maybe": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "メイビーロット ーあわよくば運命でありたいー",
+   "url": "https://zerosumonline.com/detail/maybe",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/220.webp",
+   "authors": [
+    "由村"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/18"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFD",
+    "#ECCBA3"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/220.webp"
+  },
+  "kuuki": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "空気が「読める」新入社員と無愛想な先輩",
+   "url": "https://zerosumonline.com/detail/kuuki",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/20.webp",
+   "authors": [
+    "鳥原 習"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/18"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#F3ACCB"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/20.webp"
+  },
+  "rakuen": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ようこそ修道院へ、ここは追放された女たちの楽園よ",
+   "url": "https://zerosumonline.com/detail/rakuen",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/192.webp",
+   "authors": [
+    "サコ",
+    "一ノ谷鈴",
+    "whimhalooo"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/18"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#8CADDB"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/192.webp"
+  },
+  "akusai": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "公爵様、悪妻の私はもう放っておいてください",
+   "url": "https://zerosumonline.com/detail/akusai",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/157.webp",
+   "authors": [
+    "桜乃みか",
+    "琴子"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/18"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FDB3E2",
+    "#744362"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/157.webp"
+  },
+  "kichikukishi": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "悪役令嬢と鬼畜騎士",
+   "url": "https://zerosumonline.com/detail/kichikukishi",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/51.webp",
+   "authors": [
+    "生還",
+    "猫田",
+    "旭炬"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/18"
+   ],
+   "list_only": true,
+   "colors": [
+    "#D2D4FD",
+    "#7475DC"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/51.webp"
+  },
+  "purikisu": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "プリエールキス～王子様の呪いを解く魔法〜",
+   "url": "https://zerosumonline.com/detail/purikisu",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/165.webp",
+   "authors": [
+    "ぽんぬ"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/18"
+   ],
+   "list_only": true,
+   "colors": [
+    "#337DBC",
+    "#2B345B"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/165.webp"
+  },
+  "aikure": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "愛してる、俺と一緒に死んでくれ～前世で私を殺した夫がなぜかぐいぐい迫ってきます～",
+   "url": "https://zerosumonline.com/detail/aikure",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/201.webp",
+   "authors": [
+    "さもいち",
+    "マチバリ"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/18"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FCCCDB",
+    "#FC75A4"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/201.webp"
+  },
+  "rachael": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "レイチェル・ジーンは踊らない",
+   "url": "https://zerosumonline.com/detail/rachael",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/162.webp",
+   "authors": [
+    "村上ゆいち",
+    "Moonshine",
+    "ボダックス"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/18"
+   ],
+   "list_only": true,
+   "colors": [
+    "#8B93CB",
+    "#EAD3AB"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/162.webp"
+  },
+  "Violette": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "侯爵令嬢ヴィオレットは今日も元気に高笑う",
+   "url": "https://zerosumonline.com/detail/Violette",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/218.webp",
+   "authors": [
+    "瓜田ノヒト",
+    "文月黒"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/18"
+   ],
+   "list_only": true,
+   "colors": [
+    "#E49AEB",
+    "#CD5DDC"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/218.webp"
+  },
+  "jamamono": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "邪魔者のようですが、王子の昼食は私が作るようです",
+   "url": "https://zerosumonline.com/detail/jamamono",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/58.webp",
+   "authors": [
+    "田中ててて",
+    "天の葉",
+    "花綵いおり"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/18"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FB9294",
+    "#FDFD5C"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/58.webp"
+  },
+  "gokujo": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "極上ヤンデレ紳士とツンデレお嬢様。",
+   "url": "https://zerosumonline.com/detail/gokujo",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/215.webp",
+   "authors": [
+    "日々野ねむり",
+    "三月べに"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/18"
+   ],
+   "list_only": true,
+   "colors": [
+    "#8B113B",
+    "#FF7DB2"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/215.webp"
+  },
+  "wataera": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "私は選ばれない",
+   "url": "https://zerosumonline.com/detail/wataera",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/131.webp",
+   "authors": [
+    "鈴宮ユニコ",
+    "碧貴子",
+    "whimhalooo"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/18"
+   ],
+   "list_only": true,
+   "colors": [
+    "#E4E3DC",
+    "#B4B38C"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/131.webp"
+  },
+  "kaikei": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "王子様の訳あり会計士 なりすまし令嬢は処刑回避のため円満退職したい！",
+   "url": "https://zerosumonline.com/detail/kaikei",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/143.webp",
+   "authors": [
+    "押川いい",
+    "小津カヲル",
+    "iyutani"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/18"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FDF3F4",
+    "#FDAD43"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/143.webp"
+  },
+  "tenseikouzyo": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "転生公女は今さら傷つかない 姉の婚約者に嫌われていると思ったのに、溺愛されているようです?",
+   "url": "https://zerosumonline.com/detail/tenseikouzyo",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/138.webp",
+   "authors": [
+    "葉月",
+    "そらほし",
+    "m",
+    "g"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/18"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFDFD",
+    "#FCAA1D"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/138.webp"
+  },
+  "kimidoku": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "君はいつしか毒になる",
+   "url": "https://zerosumonline.com/detail/kimidoku",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/196.webp",
+   "authors": [
+    "朝賀庵"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/18"
+   ],
+   "list_only": true,
+   "colors": [
+    "#845681",
+    "#C37B8D"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/196.webp"
+  },
+  "murasakishikibu": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "神作家・紫式部のありえない日々",
+   "url": "https://zerosumonline.com/detail/murasakishikibu",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/61.webp",
+   "authors": [
+    "D・キッサン"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/18"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FAEE0E",
+    "#8C3B8D"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/61.webp"
+  },
+  "seimei": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "晴明様のおっしゃることには 平安陰陽診療録",
+   "url": "https://zerosumonline.com/detail/seimei",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/206.webp",
+   "authors": [
+    "いなる",
+    "田井ノエル 医療監修：山科 章"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/18"
+   ],
+   "list_only": true,
+   "colors": [
+    "#35448C",
+    "#94CCE2"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/206.webp"
+  },
+  "yurusenai": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "私は許せない～聖女の愛が憎しみに変わる時～",
+   "url": "https://zerosumonline.com/detail/yurusenai",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/225.webp",
+   "authors": [
+    "森野なか",
+    "頼爾"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/11"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FCF4E3",
+    "#817C9D"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/225.webp"
+  },
+  "bikeiinfr": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "美形インフレ世界で化物令嬢と恋がしたい！",
+   "url": "https://zerosumonline.com/detail/bikeiinfr",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/195.webp",
+   "authors": [
+    "深山キリ",
+    "菊月ランララン"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/11"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FDCB3B",
+    "#FD5BF2"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/195.webp"
+  },
+  "hikikomori": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "引きこもり令嬢は話のわかる聖獣番",
+   "url": "https://zerosumonline.com/detail/hikikomori",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/17.webp",
+   "authors": [
+    "大庭そと",
+    "山田桐子",
+    "まち"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/11"
+   ],
+   "list_only": true,
+   "colors": [
+    "#949293",
+    "#FE739C"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/17.webp"
+  },
+  "henjin": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "婚約破棄された令嬢は変人公爵に嫁がされる 王太子が迎えにきたけど、夫がかわゆすぎてそれどころじゃない",
+   "url": "https://zerosumonline.com/detail/henjin",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/210.webp",
+   "authors": [
+    "コヤマナユ",
+    "杓子ねこ",
+    "ねぎしきょうこ"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/11"
+   ],
+   "list_only": true,
+   "colors": [
+    "#F2A2C5",
+    "#EDB56A"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/210.webp"
+  },
+  "midorinoyubi": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "緑の指を持つ娘～魔術師様と田舎娘と癒しの温室～",
+   "url": "https://zerosumonline.com/detail/midorinoyubi",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/199.webp",
+   "authors": [
+    "風都ノリ",
+    "Moonshine",
+    "御子柴リョウ"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/11"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FE9440",
+    "#FD4573"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/199.webp"
+  },
+  "soutyou": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "最強総長はいつわりの悪女を溺愛する",
+   "url": "https://zerosumonline.com/detail/soutyou",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/213.webp",
+   "authors": [
+    "オギタオギ",
+    "柊乃なや"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/11"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FC599B",
+    "#D49DC3"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/213.webp"
+  },
+  "tensai": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "天才悪女は嘘を見破る",
+   "url": "https://zerosumonline.com/detail/tensai",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/188.webp",
+   "authors": [
+    "環",
+    "里海慧",
+    "條"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/11"
+   ],
+   "list_only": true,
+   "colors": [
+    "#AC3463",
+    "#A45DB1"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/188.webp"
+  },
+  "nekomede": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "君を愛することはできないと言われたので猫を愛でることにしました 黒猫さんをもふもふしていたら、あら？ 旦那様のご様子が…？",
+   "url": "https://zerosumonline.com/detail/nekomede",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/189.webp",
+   "authors": [
+    "まつ春",
+    "中村くらら",
+    "まち"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/11"
+   ],
+   "list_only": true,
+   "colors": [
+    "#745A6B",
+    "#FB8AB3"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/189.webp"
+  },
+  "shinirei": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "死神と令嬢",
+   "url": "https://zerosumonline.com/detail/shinirei",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/191.webp",
+   "authors": [
+    "宮本福助",
+    "別府マコト"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/11"
+   ],
+   "list_only": true,
+   "colors": [
+    "#8DC5D4",
+    "#B47A64"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/191.webp"
+  },
+  "giselle": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ジゼル・オデットの流儀 －禍の令嬢と13番目の王子－",
+   "url": "https://zerosumonline.com/detail/giselle",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/198.webp",
+   "authors": [
+    "にび"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/11"
+   ],
+   "list_only": true,
+   "colors": [
+    "#841B35",
+    "#F6B384"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/198.webp"
+  },
+  "akumakazoku": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "悪魔家族－デモリア－",
+   "url": "https://zerosumonline.com/detail/akumakazoku",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/200.webp",
+   "authors": [
+    "野分なか実"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/11"
+   ],
+   "list_only": true,
+   "colors": [
+    "#757294",
+    "#F23A23"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/200.webp"
+  },
+  "keiyaku": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "侯爵家の悪妻は契約です",
+   "url": "https://zerosumonline.com/detail/keiyaku",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/174.webp",
+   "authors": [
+    "椎名明 ネーム構成：村井ナギサ",
+    "もり",
+    "すがはら竜"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/11"
+   ],
+   "list_only": true,
+   "colors": [
+    "#EBECE3",
+    "#F4D495"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/174.webp"
+  },
+  "jyukai": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "樹海の魔女",
+   "url": "https://zerosumonline.com/detail/jyukai",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/172.webp",
+   "authors": [
+    "遊行寺たま"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/11"
+   ],
+   "list_only": true,
+   "colors": [
+    "#CCBD84",
+    "#8494C4"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/172.webp"
+  },
+  "VDP": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ヴァンパイア♡溺愛パラダイス",
+   "url": "https://zerosumonline.com/detail/VDP",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/177.webp",
+   "authors": [
+    "へき",
+    "碧井こなつ"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/11"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FE94E3",
+    "#FD7CFD"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/177.webp"
+  },
+  "niemiko": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "にえみこ",
+   "url": "https://zerosumonline.com/detail/niemiko",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/168.webp",
+   "authors": [
+    "アラスカぱん"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/11"
+   ],
+   "list_only": true,
+   "colors": [
+    "#DB3119",
+    "#7A1405"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/168.webp"
+  },
+  "dogs": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "女王の狗",
+   "url": "https://zerosumonline.com/detail/dogs",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/152.webp",
+   "authors": [
+    "ヨシカズ"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/11"
+   ],
+   "list_only": true,
+   "colors": [
+    "#C4955A",
+    "#BC0341"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/152.webp"
+  },
+  "kashoku": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "花燭の白",
+   "url": "https://zerosumonline.com/detail/kashoku",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/34.webp",
+   "authors": [
+    "高山しのぶ"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/11"
+   ],
+   "list_only": true,
+   "colors": [
+    "#E60101",
+    "#EB5D5B"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/34.webp"
+  },
+  "luche": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ルーチェと白の契約",
+   "url": "https://zerosumonline.com/detail/luche",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/104.webp",
+   "authors": [
+    "御巫桃也"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/11"
+   ],
+   "list_only": true,
+   "colors": [
+    "#A32425",
+    "#BC5D5A"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/104.webp"
+  },
+  "shishohime": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "皇帝陛下の専属司書姫",
+   "url": "https://zerosumonline.com/detail/shishohime",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/129.webp",
+   "authors": [
+    "綾瀬きょうな",
+    "やしろ慧",
+    "なま"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/04"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FC1494",
+    "#F9AAC4"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/129.webp"
+  },
+  "dekiai": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "王子様に溺愛されて困ってます～転生ヒロイン、乙女ゲーム奮闘記～",
+   "url": "https://zerosumonline.com/detail/dekiai",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/29.webp",
+   "authors": [
+    "三浦ひらく",
+    "月神サキ",
+    "アオイ冬子"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/04"
+   ],
+   "list_only": true,
+   "colors": [
+    "#D4D2E4",
+    "#E24DBA"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/29.webp"
+  },
+  "shinryu": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "神竜の後継者 出来損ないと二人の守護竜",
+   "url": "https://zerosumonline.com/detail/shinryu",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/197.webp",
+   "authors": [
+    "刹那魁",
+    "透",
+    "円陣闇丸"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/04"
+   ],
+   "list_only": true,
+   "colors": [
+    "#E53544",
+    "#8B4251"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/197.webp"
+  },
+  "seshiru": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "落ちこぼれ白魔導士セシルは対象外のはずでした",
+   "url": "https://zerosumonline.com/detail/seshiru",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/107.webp",
+   "authors": [
+    "笹原智映",
+    "千石かのん",
+    "駒田ハチ"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/04"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FC8BDA",
+    "#AA9AF5"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/107.webp"
+  },
+  "yousuokashii": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "聖女の身代わりとしてやってきた婚約者殿の様子がおかしい",
+   "url": "https://zerosumonline.com/detail/yousuokashii",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/187.webp",
+   "authors": [
+    "うき太郎",
+    "西井けい",
+    "雲屋ゆきお"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/04"
+   ],
+   "list_only": true,
+   "colors": [
+    "#D2FE5A",
+    "#FC7CBC"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/187.webp"
+  },
+  "yokoreijo": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あやかし華族の妖狐令嬢、陰陽師と政略結婚する",
+   "url": "https://zerosumonline.com/detail/yokoreijo",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/113.webp",
+   "authors": [
+    "芳川カズ",
+    "江本マシメサ",
+    "桜花舞"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/04"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FC9CAB",
+    "#FDDCC4"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/113.webp"
+  },
+  "lastame-tsp": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "悲劇の元凶となる最強外道ラスボス女王は民の為に尽くします。 The Savior's Pride",
+   "url": "https://zerosumonline.com/detail/lastame-tsp",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/171.webp",
+   "authors": [
+    "かわのあきこ",
+    "ネーム構成：瀬上あきら",
+    "天壱",
+    "鈴ノ助"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/04"
+   ],
+   "list_only": true,
+   "colors": [
+    "#6C151A",
+    "#F4E2B4"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/171.webp"
+  },
+  "saikyoushu": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "敵国に嫁いで孤立無援ですが、どうやらわたしは最強種の魔女らしいですよ？",
+   "url": "https://zerosumonline.com/detail/saikyoushu",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/212.webp",
+   "authors": [
+    "高岡れん ネーム構成：安斎アキラ",
+    "十夜",
+    "セレン"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/04"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FDABC5",
+    "#FDFD7D"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/212.webp"
+  },
+  "sennenokoku": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "わたしの創った千年王国 天才魔導師の自由気ままな転生無双譚",
+   "url": "https://zerosumonline.com/detail/sennenokoku",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/182.webp",
+   "authors": [
+    "森野リエタ",
+    "クレハ",
+    "緋原ヨウ"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/04"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FCFCFC",
+    "#FD23BD"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/182.webp"
+  },
+  "akunohanamichi": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "悪の華道を行きましょう",
+   "url": "https://zerosumonline.com/detail/akunohanamichi",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/48.webp",
+   "authors": [
+    "やましろ梅太",
+    "真冬日"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/04"
+   ],
+   "list_only": true,
+   "colors": [
+    "#AB0C2C",
+    "#320313"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/48.webp"
+  },
+  "kurihime": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "繰り巫女あやかし夜噺",
+   "url": "https://zerosumonline.com/detail/kurihime",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/176.webp",
+   "authors": [
+    "提灯あんこ",
+    "日向夏"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/04"
+   ],
+   "list_only": true,
+   "colors": [
+    "#F38C83",
+    "#FCDB74"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/176.webp"
+  },
+  "cesuca": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "祝福のチェスカ",
+   "url": "https://zerosumonline.com/detail/cesuca",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/144.webp",
+   "authors": [
+    "乃原美隆"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/04"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FBD5C5",
+    "#9C7CDB"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/144.webp"
+  },
+  "kasei": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "家政魔導士の異世界生活～冒険中の家政婦業承ります！～",
+   "url": "https://zerosumonline.com/detail/kasei",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/13.webp",
+   "authors": [
+    "おの秋人",
+    "文庫 妖",
+    "なま"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/04"
+   ],
+   "list_only": true,
+   "colors": [
+    "#4D4EAB",
+    "#A4A3D3"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/13.webp"
+  },
+  "soujinin": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "怪異の掃除人・曽根崎慎司の事件ファイル",
+   "url": "https://zerosumonline.com/detail/soujinin",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/184.webp",
+   "authors": [
+    "八橋はち",
+    "長埜恵"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/04"
+   ],
+   "list_only": true,
+   "colors": [
+    "#44342B",
+    "#A3826C"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/184.webp"
+  },
+  "ranking": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "令嬢ランキング～ランク圏外の落ちこぼれ令嬢、伝説の聖女と入れ替わる～",
+   "url": "https://zerosumonline.com/detail/ranking",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/205.webp",
+   "authors": [
+    "黒コマリ",
+    "別府マコト"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/12/04"
+   ],
+   "list_only": true,
+   "colors": [
+    "#A31E33",
+    "#EDB33C"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/205.webp"
+  },
+  "fukurou": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "梟と番様",
+   "url": "https://zerosumonline.com/detail/fukurou",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/169.webp",
+   "authors": [
+    "よねやませつこ",
+    "藤森フクロウ",
+    "笹原亜美"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/11/20"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FDFCFD",
+    "#FC7BBC"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/169.webp"
+  },
+  "kurousa": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "黒兎伯爵の溺愛求婚",
+   "url": "https://zerosumonline.com/detail/kurousa",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/190.webp",
+   "authors": [
+    "chany",
+    "百門一新",
+    "春が野かおる"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/11/20"
+   ],
+   "list_only": true,
+   "colors": [
+    "#D38CBC",
+    "#B3E98C"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/190.webp"
+  },
+  "ningenhushin": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "人間不信の捨てられ聖女は恋する心を見ないふり",
+   "url": "https://zerosumonline.com/detail/ningenhushin",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/185.webp",
+   "authors": [
+    "貴一みや",
+    "杜来リノ",
+    "サマミヤアカザ"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/11/20"
+   ],
+   "list_only": true,
+   "colors": [
+    "#4D4A65",
+    "#BB6CB3"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/185.webp"
+  },
+  "niseseizyo7": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "【お試し読み】偽聖女だと言われましたが、どうやら私が本物のようですよ？ アンソロジーコミック 7",
+   "url": "https://zerosumonline.com/detail/niseseizyo7",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/222.webp",
+   "authors": [
+    "カバーイラスト：桜花舞",
+    "やきたて＆Megumi",
+    "鼓屋稀＆石河 翠",
+    "八巻たみ＆槙村まき"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/11/20"
+   ],
+   "list_only": true,
+   "colors": [
+    "#BA5D93",
+    "#7B7C94"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/222.webp"
+  },
+  "hakikarano": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "婚約破棄からの溺愛生活 竜人皇太子の番に選ばれました",
+   "url": "https://zerosumonline.com/detail/hakikarano",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/194.webp",
+   "authors": [
+    "むぎちゃぽよこ",
+    "彩戸ゆめ",
+    "小田すずか"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/11/06"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FC9694",
+    "#FDA2C3"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/194.webp"
+  },
+  "ottogaoujodenka": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "夫が王女殿下の護衛騎士に任命されて帰ってこないので助けに行こうと思います",
+   "url": "https://zerosumonline.com/detail/ottogaoujodenka",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/221.webp",
+   "authors": [
+    "野々垣里の",
+    "立花みどり"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/10/23"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FCFCFC",
+    "#D4ACC3"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/221.webp"
+  },
+  "suterare": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "捨てられ男爵令嬢は黒騎士様のお気に入り",
+   "url": "https://zerosumonline.com/detail/suterare",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/30.webp",
+   "authors": [
+    "野津川香",
+    "水野沙彰",
+    "宵マチ"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/10/23"
+   ],
+   "list_only": true,
+   "colors": [
+    "#141A2D",
+    "#EA54AC"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/30.webp"
+  },
+  "teito": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "帝都あやかし屋敷の契約花嫁",
+   "url": "https://zerosumonline.com/detail/teito",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/116.webp",
+   "authors": [
+    "はま",
+    "江本マシメサ",
+    "とき間"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/10/23"
+   ],
+   "list_only": true,
+   "colors": [
+    "#D25A63",
+    "#9B7C6D"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/116.webp"
+  },
+  "yatsuzaki": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "八つ裂きループ令嬢は累計人生百年目に、初めての恋をした。",
+   "url": "https://zerosumonline.com/detail/yatsuzaki",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/147.webp",
+   "authors": [
+    "戸山こま",
+    "天ノ瀬",
+    "くろこだわに"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/10/23"
+   ],
+   "list_only": true,
+   "colors": [
+    "#9B65AD",
+    "#73B3FA"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/147.webp"
+  },
+  "imaore5": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "【お試し読み】悪役令嬢が婚約破棄されたので、いまから俺が幸せにします。 アンソロジーコミック 5",
+   "url": "https://zerosumonline.com/detail/imaore5",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/219.webp",
+   "authors": [
+    "カバーイラスト：ゆき哉",
+    "西実さく＆瀬嵐しるん",
+    "淡谷こむぎ",
+    "四季島しま＆夏つばき"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/10/16"
+   ],
+   "list_only": true,
+   "colors": [
+    "#BC2B33",
+    "#D46365"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/219.webp"
+  },
+  "migawari3": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "【お試し読み】身代わり花嫁は、旦那様から溺愛されるようです。アンソロジーコミック 3",
+   "url": "https://zerosumonline.com/detail/migawari3",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/216.webp",
+   "authors": [
+    "カバーイラスト：紫藤むらさき",
+    "森野なか＆春野スミレ",
+    "祈里咲杜＆cfmoka",
+    "七槻＆瀬上あきら"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/09/11"
+   ],
+   "list_only": true,
+   "colors": [
+    "#E395AC",
+    "#E4D5AB"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/216.webp"
+  },
+  "akuyaku17": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "【お試し読み】悪役令嬢ですが、幸せになってみせますわ！アンソロジーコミック17",
+   "url": "https://zerosumonline.com/detail/akuyaku17",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/211.webp",
+   "authors": [
+    "カバーイラスト：まろ",
+    "Jicco・夏野なえ",
+    "川添真理子＆紫嶋桜花",
+    "神江ちず"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/08/14"
+   ],
+   "list_only": true,
+   "colors": [
+    "#F45B7C",
+    "#E30B2B"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/211.webp"
+  },
+  "shiitagerare7": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "【お試し読み】虐げられ乙女の幸せな嫁入り アンソロジーコミック 7",
+   "url": "https://zerosumonline.com/detail/shiitagerare7",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/209.webp",
+   "authors": [
+    "カバーイラスト：白谷ゆう",
+    "ちゃま＆彩瀬あいり",
+    "乙丑＆関谷れい",
+    "雪永カズマ"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/07/03"
+   ],
+   "list_only": true,
+   "colors": [
+    "#D4736C",
+    "#3B2C4D"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/209.webp"
+  },
+  "konyakuhaki10": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "【お試し読み】婚約破棄されましたが、幸せに暮らしておりますわ！アンソロジーコミック10",
+   "url": "https://zerosumonline.com/detail/konyakuhaki10",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/204.webp",
+   "authors": [
+    "カバーイラスト：おの秋人",
+    "水菊じむ＆久遠れん",
+    "茶ノ木あん＆深冬かよ",
+    "宇小芽里晴矢"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/06/05"
+   ],
+   "list_only": true,
+   "colors": [
+    "#A57342",
+    "#E58B64"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/204.webp"
+  },
+  "itsuwarino": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "偽りの王女は、竜人の国の宰相に溺愛される",
+   "url": "https://zerosumonline.com/detail/itsuwarino",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/170.webp",
+   "authors": [
+    "里美ゆえ",
+    "椎名さえら",
+    "北沢きょう"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/04/03"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FCE3C3",
+    "#FBCC61"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/170.webp"
+  },
+  "akuyaku16": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "【お試し読み】悪役令嬢ですが、幸せになってみせますわ！アンソロジーコミック16",
+   "url": "https://zerosumonline.com/detail/akuyaku16",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/193.webp",
+   "authors": [
+    "カバーイラスト：まろ",
+    "夏野なえ",
+    "藤村あゆみ＆満原こもじ",
+    "杏乃＆春樹凜"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/02/06"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEF4DC",
+    "#C23B76"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/193.webp"
+  },
+  "yumesame": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "夢なら醒めてよ",
+   "url": "https://zerosumonline.com/detail/yumesame",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/160.webp",
+   "authors": [
+    "片瀬りた"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2026/01/16"
+   ],
+   "list_only": true,
+   "colors": [
+    "#73658C",
+    "#C57373"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/160.webp"
+  },
+  "syotakensei": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "転生してショタ王子になった剣聖は、かつての弟子には絶対にバレたくないっ",
+   "url": "https://zerosumonline.com/detail/syotakensei",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/137.webp",
+   "authors": [
+    "おだやか",
+    "ぽんこつ少尉",
+    "しあびす"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2025/12/12"
+   ],
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#558AD4",
+    "#FBDD74"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/137.webp"
+  },
+  "fukushu": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "復讐は合法的に",
+   "url": "https://zerosumonline.com/detail/fukushu",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/183.webp",
+   "authors": [
+    "和サン",
+    "三日市零"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2025/10/03"
+   ],
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#C5124A",
+    "#946A1B"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/183.webp"
+  },
+  "wataoshi": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "私の推しが今日も最高に尊いので、全力で幸せにする！",
+   "url": "https://zerosumonline.com/detail/wataoshi",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/128.webp",
+   "authors": [
+    "深月アンネ",
+    "飴月",
+    "Tsubasa.v"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2025/07/25"
+   ],
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#FEFFDA",
+    "#C4D39B"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/128.webp"
+  },
+  "mahokon": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "魔法使いの婚約者 ～Eternally Yours～",
+   "url": "https://zerosumonline.com/detail/mahokon",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/32.webp",
+   "authors": [
+    "はいいろ",
+    "中村朱里",
+    "サカノ景子"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2025/07/18"
+   ],
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#A2CCDC",
+    "#3574CB"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/32.webp"
+  },
+  "deretsun": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "王子のデレはツンの底。～婚約破棄も悪役令嬢も難しい～",
+   "url": "https://zerosumonline.com/detail/deretsun",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/155.webp",
+   "authors": [
+    "梅乃梅",
+    "来栖 もよりーぬ",
+    "ワカツキ"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2025/02/14"
+   ],
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#B58992",
+    "#B36B4C"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/155.webp"
+  },
+  "rekka": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "烈火の血族",
+   "url": "https://zerosumonline.com/detail/rekka",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/161.webp",
+   "authors": [
+    "honomi",
+    "夜光花",
+    "奈良千春"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2025/01/10"
+   ],
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#141214",
+    "#5C151B"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/161.webp"
+  },
+  "saiyukirb": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "最遊記RELOAD BLAST",
+   "url": "https://zerosumonline.com/detail/saiyukirb",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/77.webp",
+   "authors": [
+    "峰倉かずや"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2024/11/22"
+   ],
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#93632D",
+    "#B47D24"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/77.webp"
+  },
+  "kamikatari": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "神騙りにさよならを",
+   "url": "https://zerosumonline.com/detail/kamikatari",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/124.webp",
+   "authors": [
+    "紅蜜ゆず"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2024/09/27"
+   ],
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#5C5B73",
+    "#B955B5"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/124.webp"
+  },
+  "vrobasan": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "VRおばさんの暴力",
+   "url": "https://zerosumonline.com/detail/vrobasan",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/140.webp",
+   "authors": [
+    "暴力とも子"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2024/08/02"
+   ],
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#8E151D",
+    "#B48DFE"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/140.webp"
+  },
+  "seijosyokan": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "聖女召喚に巻き込まれましたが、異世界の居心地は案外悪くもない？",
+   "url": "https://zerosumonline.com/detail/seijosyokan",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/148.webp",
+   "authors": [
+    "瀬澤ゆうこ",
+    "みぃ",
+    "芦原モカ"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2024/07/12"
+   ],
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#2B3443",
+    "#137D45"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/148.webp"
+  },
+  "wakiyaku": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "即退場したい脇役なのに、寝取ってしまった王子様が逃がしてくれません",
+   "url": "https://zerosumonline.com/detail/wakiyaku",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/127.webp",
+   "authors": [
+    "一花夜",
+    "琴子"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2024/05/17"
+   ],
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#CCECFE",
+    "#DCC4FD"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/127.webp"
+  },
+  "usoaya": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ウソつき夫婦のあやかし婚姻事情～旦那さまは最強の天邪鬼!?～",
+   "url": "https://zerosumonline.com/detail/usoaya",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/130.webp",
+   "authors": [
+    "御巫史",
+    "編乃肌",
+    "漣ミサ"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2024/01/19"
+   ],
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#EC3B54",
+    "#F4BCCC"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/130.webp"
+  },
+  "koute": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "皇帝つき女官は花嫁として望まれ中",
+   "url": "https://zerosumonline.com/detail/koute",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/125.webp",
+   "authors": [
+    "千種あかり",
+    "佐槻奏多",
+    "一花夜"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2023/12/01"
+   ],
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#FDFCFC",
+    "#A57A64"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/125.webp"
+  },
+  "lastame-tts": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "悲劇の元凶となる最強外道ラスボス女王は民の為に尽くします。 To The Savior",
+   "url": "https://zerosumonline.com/detail/lastame-tts",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/117.webp",
+   "authors": [
+    "かわのあきこ",
+    "ネーム構成：こがわみさき",
+    "天壱",
+    "鈴ノ助"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2023/07/07"
+   ],
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#B42224",
+    "#FDACEB"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/117.webp"
+  },
+  "akugyaku": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "悪虐聖女ですが、愛する旦那さまのお役に立ちたいです。（とはいえ、嫌われているのですが）",
+   "url": "https://zerosumonline.com/detail/akugyaku",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/97.webp",
+   "authors": [
+    "提灯あんこ",
+    "雨川透子",
+    "小田すずか"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2022/10/28"
+   ],
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#F5DC8B",
+    "#F3A4AA"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/97.webp"
+  },
+  "nanjinanpun": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "何時何分地球が何回まわったら",
+   "url": "https://zerosumonline.com/detail/nanjinanpun",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/93.webp",
+   "authors": [
+    "星野詞",
+    "待田堂子",
+    "DMM music・40mP"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2022/09/16"
+   ],
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#FEFEFE",
+    "#F3CCBC"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/93.webp"
+  },
+  "kotonakarereijo": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "事なかれ令嬢のおいしい契約事情 ～婚約破棄をされたら、王太子殿下とごはん屋をすることになりました!?～",
+   "url": "https://zerosumonline.com/detail/kotonakarereijo",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/52.webp",
+   "authors": [
+    "アオノキ",
+    "しっぽタヌキ",
+    "一花 夜"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2021/08/06"
+   ],
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#D6EEFE",
+    "#F4D4A2"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/52.webp"
+  },
+  "haigakura": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ハイガクラ",
+   "url": "https://zerosumonline.com/detail/haigakura",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/1.webp",
+   "authors": [
+    "高山しのぶ"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2021/05/21"
+   ],
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#C11B22",
+    "#F4D13D"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/1.webp"
+  },
+  "zyujin": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "獣人隊長の（仮）婚約事情",
+   "url": "https://zerosumonline.com/detail/zyujin",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/18.webp",
+   "authors": [
+    "春が野かおる",
+    "百門一新",
+    "晩亭シロ"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2019/12/13"
+   ],
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#6A2C45",
+    "#EB9CB3"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/18.webp"
+  },
+  "musikaburihime": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "虫かぶり姫",
+   "url": "https://zerosumonline.com/detail/musikaburihime",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/5.webp",
+   "authors": [
+    "喜久田ゆい",
+    "由唯",
+    "椎名咲月"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2018/10/15"
+   ],
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#EDDED4",
+    "#8A8D94"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/5.webp"
+  },
+  "kareniirai": {
+   "first_seen_at": "2026-12-28T00:12:03+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "彼に依頼してはいけません",
+   "url": "https://zerosumonline.com/detail/kareniirai",
+   "last_listed_at": "2026-12-28T00:12:03+09:00",
+   "thumb": "https://contents.zerosumonline.com/title_thumbnail/8.webp",
+   "authors": [
+    "雪広うたこ"
+   ],
+   "generic": true,
+   "seen_dates": [
+    "2018/09/18"
+   ],
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#FB6DEE",
+    "#5C33BD"
+   ],
+   "colors_from": "https://contents.zerosumonline.com/title_thumbnail/8.webp"
+  }
+ },
+ "colors_run": {
+  "ok": 107,
+  "bad": 0,
+  "left": 0
+ },
+ "last_run": {
+  "at": "2026-12-28T00:12:03+09:00",
+  "mode": "light",
+  "listed": 86,
+  "checked": 0,
+  "failed": 0,
+  "left": 0
+ }
+}

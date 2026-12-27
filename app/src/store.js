@@ -16,6 +16,27 @@ export const user = {
   settings: DEFAULT_SETTINGS(),
 };
 
+// 作品のIDが変わったとき（書き写したリストの作品が、サイトの巡回で見つかった作品に置きかわったとき）の対応表。{ 前のID: 今のID }
+let moved = {};
+export const setMoved = (m) => { moved = m || {}; };
+async function moveRecords() {
+  const ops = [];
+  for (const [id, w] of [...user.works]) {
+    const to = moved[id];
+    if (!to) continue;
+    const next = user.works.get(to) || { ...w, work_id: to };
+    ops.push({ store: 'user_works', put: next }, { store: 'user_works', del: id });
+    user.works.delete(id); user.works.set(to, next);
+  }
+  for (const l of user.log) if (moved[l.work_id]) { l.work_id = moved[l.work_id]; ops.push({ store: 'user_log', put: l }); }
+  const swap = (k) => { const to = moved[k.replace(/^work:/, '')]; return to ? k.replace(/^work:.*/, `work:${to}`) : k; };
+  if (user.settings.collections.some(c => c.items.some(k => swap(k) !== k))) {
+    user.settings = { ...user.settings, collections: user.settings.collections.map(c => ({ ...c, items: [...new Set(c.items.map(swap))] })) };
+    ops.push({ store: 'settings', put: user.settings });
+  }
+  if (ops.length) await write(ops);
+}
+
 export async function loadUserData() {
   const [works, volumes, seasons, notes, settings, oneshots, candidates, favorites, authors, chapters, log] = await Promise.all([
     getAll('user_works'), getAll('user_volumes'), getAll('user_seasons'), getAll('wishlist_notes'), getAll('settings'),
@@ -34,6 +55,7 @@ export async function loadUserData() {
   user.notes = new Map(notes.map(o => [o.note_id, o]));
   const s = settings.find(o => o.key === 'main');
   user.settings = s ? { ...DEFAULT_SETTINGS(), ...s } : DEFAULT_SETTINGS();
+  await moveRecords();
   // 昔の作品を記録・お気に入りにしている人だけ、そのデータも読む
   const ids = [...user.works.keys(), ...user.settings.collections.flatMap(c => c.items.map(k => k.replace(/^work:/, '')))].filter(isClassicId);
   if (ids.length) { try { await loadClassics(); ids.forEach(ensureVolumes); } catch (e) { console.warn(e.message); } }

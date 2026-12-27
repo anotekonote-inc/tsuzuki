@@ -1,0 +1,700 @@
+{
+ "site": {
+  "browser": false,
+  "minList": 5,
+  "site_id": "manga-5",
+  "name": "マンガ5",
+  "url": "https://manga-5.com/",
+  "host": "manga-5.com",
+  "publisher": "レベルファイブ"
+ },
+ "first_run_at": "2026-12-28T00:32:42+09:00",
+ "titles": {
+  "00220001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ほのスト！ ～豪炎寺のひとりごと～",
+   "url": "https://manga-5.com/content/00220001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "list_schedule": "毎週日曜",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00220001_kv_th.jpg",
+   "authors": [
+    "あさだみほ",
+    "レベルファイブ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#4AFDFE",
+    "#E55A0B"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00220001_kv_th.jpg"
+  },
+  "00100001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "エンマの休日",
+   "url": "https://manga-5.com/content/00100001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "list_schedule": "毎週土曜",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00100001_kv_th.jpg",
+   "authors": [
+    "須藤ゆみこ",
+    "レベルファイブ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#C56454",
+    "#B4242D"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00100001_kv_th.jpg"
+  },
+  "00900001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ごえたむの採って、作って、戦って ～ファンタジーライフi プレイ日記～",
+   "url": "https://manga-5.com/content/00900001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "list_schedule": "毎週金曜",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00900001_kv_th_1035x1035.jpg",
+   "authors": [
+    "ごえたむ",
+    "レベルファイブ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FEEAD5",
+    "#FB8253"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00900001_kv_th_1035x1035.jpg"
+  },
+  "00430001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "レベルファイブ大喜利",
+   "url": "https://manga-5.com/content/00430001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "list_schedule": "毎週水曜",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00430001_kv_th.jpg",
+   "authors": [
+    "レベルファイブ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#F6A402",
+    "#BB8102"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00430001_kv_th.jpg"
+  },
+  "00850001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あんバタ絵巻",
+   "url": "https://manga-5.com/content/00850001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "list_schedule": "毎週火曜",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00850001_kv_th.jpg",
+   "authors": [
+    "餅月あんこ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FEBC01",
+    "#EDDC92"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00850001_kv_th.jpg"
+  },
+  "00860001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ゾンビキーパー",
+   "url": "https://manga-5.com/content/00860001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00860001_kv_th_1035x1035.jpg",
+   "authors": [
+    "稲船敬二",
+    "レベルファイブ",
+    "竹谷州史"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#F6E070",
+    "#BC6E3E"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00860001_kv_th_1035x1035.jpg"
+  },
+  "00760001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "レイトンブラザーズ・ミステリールーム 完全犯罪のパズル【単行本】",
+   "url": "https://manga-5.com/content/00760001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00760001_kv_th.jpg",
+   "authors": [
+    "闇鍋テルミン"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FBFCF3",
+    "#BBEC9B"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00760001_kv_th.jpg"
+  },
+  "00910001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "よろず鍵屋の事件帖【単行本】",
+   "url": "https://manga-5.com/content/00910001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00910001_kv_th.jpg",
+   "authors": [
+    "柴本翔"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#2B253A",
+    "#BBAB8C"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00910001_kv_th.jpg"
+  },
+  "00730001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "大丈夫倶楽部【単行本】",
+   "url": "https://manga-5.com/content/00730001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00730001_kv_th.jpg",
+   "authors": [
+    "井上まい"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#0043B4",
+    "#F4823B"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00730001_kv_th.jpg"
+  },
+  "00310001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "マンガ5 マンガコンテスト受賞作品",
+   "url": "https://manga-5.com/content/00310001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00310001_kv_th.jpg",
+   "authors": [
+    "コンテスト受賞者"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FEF401",
+    "#FFB400"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00310001_kv_th.jpg"
+  },
+  "00920001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ゾンビキーパー【単行本】",
+   "url": "https://manga-5.com/content/00920001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00920001_kv_th.jpg",
+   "authors": [
+    "稲船敬二",
+    "レベルファイブ",
+    "竹谷州史"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#F3D434",
+    "#935243"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00920001_kv_th.jpg"
+  },
+  "00790001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ふぅとぎゃくてんのまほう【単行本】",
+   "url": "https://manga-5.com/content/00790001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00790001_kv_th.jpg",
+   "authors": [
+    "石山もり"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FAFEB3",
+    "#EAFF74"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00790001_kv_th.jpg"
+  },
+  "00580001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "浜村通信のあっぱれ！ニノクロ世界紀行",
+   "url": "https://manga-5.com/content/00580001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00580001_kv_th.jpg",
+   "authors": [
+    "浜村通信"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#A24D13",
+    "#E31B34"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00580001_kv_th.jpg"
+  },
+  "00490001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "1%ORANGE×妖怪ウォッチ ～青春に妖怪がいる！？～",
+   "url": "https://manga-5.com/content/00490001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00490001_kv_th.jpg",
+   "authors": [
+    "羊の目。",
+    "レベルファイブ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FDF789",
+    "#FEB484"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00490001_kv_th.jpg"
+  },
+  "00070001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "株式会社 極道ゲーム組",
+   "url": "https://manga-5.com/content/00070001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00070001_kv_th.jpg",
+   "authors": [
+    "モンキー・チョップ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#6B95F6",
+    "#843E1D"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00070001_kv_th.jpg"
+  },
+  "00870001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ニタククエスト",
+   "url": "https://manga-5.com/content/00870001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "list_schedule": "毎週木曜",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00870001_kv_th_1035x1035.jpg",
+   "authors": [
+    "石山もり",
+    "レベルファイブ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#C5ED8D",
+    "#D4DB95"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00870001_kv_th_1035x1035.jpg"
+  },
+  "00400001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ごえたむのまったりニノクロ生活",
+   "url": "https://manga-5.com/content/00400001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00400001_kv_th.jpg",
+   "authors": [
+    "ごえたむ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#7BD1FF",
+    "#C48344"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00400001_kv_th.jpg"
+  },
+  "00670001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ふぅとぎゃくてんのまほう",
+   "url": "https://manga-5.com/content/00670001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00670001_kv_th.jpg",
+   "authors": [
+    "石山もり"
+   ],
+   "generic": true,
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#B4F6CC",
+    "#FEEA8C"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00670001_kv_th.jpg"
+  },
+  "00820001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "まんが 半妖の滅龍士",
+   "url": "https://manga-5.com/content/00820001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00820001_kv_th.jpg",
+   "authors": [
+    "三越はるは"
+   ],
+   "generic": true,
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#5C4B6B",
+    "#8D3625"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00820001_kv_th.jpg"
+  },
+  "00610001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "レイトンブラザーズ・ミステリールーム 完全犯罪のパズル",
+   "url": "https://manga-5.com/content/00610001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00610001_kv_th.jpg",
+   "authors": [
+    "闇鍋テルミン",
+    "レベルファイブ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#A5B2A3",
+    "#B57C65"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00610001_kv_th.jpg"
+  },
+  "00130001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "大丈夫倶楽部",
+   "url": "https://manga-5.com/content/00130001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00130001_kv_th.jpg",
+   "authors": [
+    "井上まい"
+   ],
+   "generic": true,
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#556ED2",
+    "#E3A59D"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00130001_kv_th.jpg"
+  },
+  "00700001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "バトルコンポーザー 紫音楽人",
+   "url": "https://manga-5.com/content/00700001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00700001_kv_th.jpg",
+   "authors": [
+    "浅利英里",
+    "G-angle",
+    "花山道楽",
+    "TSCR"
+   ],
+   "generic": true,
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#24244A",
+    "#7453CA"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00700001_kv_th.jpg"
+  },
+  "00370001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ピンキーパーキーズ 区画世界の旅",
+   "url": "https://manga-5.com/content/00370001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00370001_kv_th.jpg",
+   "authors": [
+    "千賀史貴",
+    "北大路みみ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#DCA4C5",
+    "#AA72A9"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00370001_kv_th.jpg"
+  },
+  "00460001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "空想劇場 ぷちっと級ムサシ",
+   "url": "https://manga-5.com/content/00460001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00460001_kv_th.jpg",
+   "authors": [
+    "レベルファイブ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#B38362",
+    "#56497F"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00460001_kv_th.jpg"
+  },
+  "00550001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "まんが ニャーサー王物語",
+   "url": "https://manga-5.com/content/00550001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00550001_kv_th.jpg",
+   "authors": [
+    "古岸 三"
+   ],
+   "generic": true,
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#DAB672",
+    "#FC422C"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00550001_kv_th.jpg"
+  },
+  "00340001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "FLO 4コマ劇場",
+   "url": "https://manga-5.com/content/00340001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00340001_kv_th.jpg",
+   "authors": [
+    "レベルファイブ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#FBDC63",
+    "#DCC483"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00340001_kv_th.jpg"
+  },
+  "00520001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あつまれ！ともだち妖怪",
+   "url": "https://manga-5.com/content/00520001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00520001_kv_th.jpg",
+   "authors": [
+    "須藤ゆみこ",
+    "レベルファイブ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#C42221",
+    "#CC841A"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00520001_kv_th.jpg"
+  },
+  "00040001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "The MapMakers",
+   "url": "https://manga-5.com/content/00040001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00040001_kv_th.jpg",
+   "authors": [
+    "小森陽一",
+    "竹谷州史"
+   ],
+   "generic": true,
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#D2ABBC",
+    "#6B7AFB"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00040001_kv_th.jpg"
+  },
+  "00160001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "よろず鍵屋の事件帖",
+   "url": "https://manga-5.com/content/00160001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00160001_kv_th.jpg",
+   "authors": [
+    "柴本翔"
+   ],
+   "generic": true,
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#5C444B",
+    "#FDC301"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00160001_kv_th.jpg"
+  },
+  "00010001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "オトメ勇者～next adventure～",
+   "url": "https://manga-5.com/content/00010001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00010001_kv_th.jpg",
+   "authors": [
+    "冴木ちさ",
+    "倉花千夏",
+    "近藤嶺"
+   ],
+   "generic": true,
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#ECD384",
+    "#C2755C"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00010001_kv_th.jpg"
+  },
+  "00190001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "極みのシイナ",
+   "url": "https://manga-5.com/content/00190001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00190001_kv_th.jpg",
+   "authors": [
+    "渡辺大樹",
+    "Ume"
+   ],
+   "generic": true,
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#C52D32",
+    "#4C0B1A"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00190001_kv_th.jpg"
+  },
+  "00250001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "クレオと不死者の森",
+   "url": "https://manga-5.com/content/00250001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00250001_kv_th.jpg",
+   "authors": [
+    "梅木泰祐"
+   ],
+   "generic": true,
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#EA8C3B",
+    "#84A4D3"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00250001_kv_th.jpg"
+  },
+  "00280001": {
+   "first_seen_at": "2026-12-28T00:32:42+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "オトメ勇者～character story～",
+   "url": "https://manga-5.com/content/00280001",
+   "last_listed_at": "2026-12-28T00:32:42+09:00",
+   "thumb": "https://cdn.manga-5.com/contents/thum/00280001_kv_th.jpg",
+   "authors": [
+    "冴木ちさ",
+    "倉花千夏",
+    "近藤嶺"
+   ],
+   "generic": true,
+   "list_only": true,
+   "ended": true,
+   "colors": [
+    "#FDFEFE",
+    "#B3D5FD"
+   ],
+   "colors_from": "https://cdn.manga-5.com/contents/thum/00280001_kv_th.jpg"
+  }
+ },
+ "colors_run": {
+  "ok": 33,
+  "bad": 0,
+  "left": 0
+ },
+ "last_run": {
+  "at": "2026-12-28T00:32:42+09:00",
+  "mode": "light",
+  "listed": 14,
+  "checked": 0,
+  "failed": 0,
+  "left": 0
+ }
+}

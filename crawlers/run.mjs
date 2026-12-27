@@ -34,7 +34,7 @@ if (GROUPS[siteId]) {
 // --mode memo：「URLメモ」タブのURLだけを読む
 if (mode === 'memo') {
   const { runMemo } = await import('./memo.mjs');
-  const adapters = await Promise.all(['manga-one', 'magapoke', 'kadocomi', ...GROUPS.giga, ...GROUPS.pixiv, ...GROUPS.web].map(id => import(`./sites/${id}.mjs`)));
+  const adapters = await Promise.all(['manga-one', 'magapoke', 'kadocomi', ...GROUPS.giga, ...GROUPS.pixiv, ...GROUPS.web, ...GROUPS.web2].map(id => import(`./sites/${id}.mjs`)));
   const n = await runMemo(adapters);
   console.log(`URLメモ：${n}件を読みました`);
   process.exit(0);
@@ -48,10 +48,10 @@ state.site = site;
 const firstRun = !state.first_run_at;
 const now = nowJst();
 
-const b = site.browser === false ? openFetcher() : await openBrowser(site.host);
+const b = site.browser === false ? openFetcher() : await openBrowser(site.hosts ? [site.host, ...site.hosts] : site.host);
 let checked = 0, failed = 0;
 try {
-  const serials = await mod.listSerials(b, state.titles);
+  const serials = await mod.listSerials(b, state.titles, mode === 'full' || firstRun ? 'full' : 'light');
   const oneshots = mod.listOneshots ? await mod.listOneshots(b) : new Map();
   // 連載の一覧と中身がほとんど同じなら、読切だけの一覧ではないとみなして使わない
   const both = [...oneshots.keys()].filter(id => serials.has(id)).length;
@@ -64,16 +64,20 @@ try {
   const touch = (id, info, kind) => {
     const old = state.titles[id];
     const t = old || { first_seen_at: now, baseline: firstRun };
-    Object.assign(t, { kind: t.from_memo && t.kind === '読切' ? '読切' : kind, title: info.title || t.title || '', url: info.url, last_listed_at: now });
+    Object.assign(t, { kind: t.from_memo && t.kind === '読切' ? '読切' : kind, title: (info.title === '（読み取り待ち）' && t.title) || info.title || t.title || '', url: info.url, last_listed_at: now });
     if (info.schedule) t.list_schedule = info.schedule;
     if (info.thumb) t.thumb = info.thumb;
     if (info.rss && !t.rss) t.rss = info.rss; // 一度調べ直したRSSの場所は上書きしない
     if (info.author && !t.authors) t.authors = info.author.split(/[/／,、]/).map(s => s.trim()).filter(Boolean);
+    if (kind === '連載' && (info.listOnly || site.readOnce)) t.generic = true; // 話の一覧がなくても、連載として載せる
+    // 一覧に出ている更新日を控えておく（何回分かたまると、更新の曜日を推定できる）
+    if (info.date) t.seen_dates = [...new Set([...(t.seen_dates || []), info.date])].sort().slice(-12);
     if (info.listOnly) t.list_only = true; else delete t.list_only;
     if (info.list_date !== undefined) { t.changed = t.list_date !== info.list_date; t.list_date = info.list_date; }
     state.titles[id] = t;
     // 前からある読切は、一覧に出ている情報だけ使う（1つずつ開かない）。読切は一度読めば変わらないので、総点検でも読み直さない
     if (info.listOnly || (kind === '読切' && t.checked_at && site.browser === false)) return;
+    if (site.readOnce) { if (!t.checked_at) todo.push(id); return; } // 作品ページは1回だけ読むサイト
     if (mode === 'full' || !old || !old.checked_at || t.changed || (site.thumbVersion && old.thumb_v !== site.thumbVersion) || (site.readsEveryDay && !info.list_date)) todo.push(id);
   };
   for (const [id, info] of serials) touch(id, info, oneshots.has(id) ? '読切' : '連載');
@@ -82,18 +86,19 @@ try {
   for (const [id, info] of finished) if (!serials.has(id) && !oneshots.has(id)) { touch(id, info, '連載'); state.titles[id].ended = true; }
   for (const id of serials.keys()) delete state.titles[id].ended;
   // 一覧から消えた作品は消さずに印を付ける（完結・掲載終了の可能性）
-  for (const [id, t] of Object.entries(state.titles)) if (t.last_listed_at && t.last_listed_at !== now) t.unlisted = true; else delete t.unlisted;
+  // （一覧の先頭だけを見た日は、消えたかどうか分からないので何もしない）
+  if (!serials.partial) for (const [id, t] of Object.entries(state.titles)) if (t.last_listed_at && t.last_listed_at !== now) t.unlisted = true; else delete t.unlisted;
 
   const cap = Math.min(limit, site.maxPerRun || Infinity);
   for (const id of todo.slice(0, cap)) {
     if (late()) { console.log('  時間の上限に達したので、残りは次回に読みます'); break; }
     const t = state.titles[id];
     try {
-      const d = await mod.readTitle(b, t.url, { rss: t.rss, schedule: t.list_schedule });
+      const d = await mod.readTitle(b, t.url, { rss: t.rss, schedule: t.list_schedule, title: t.title });
       Object.assign(t, {
         authors: d.authors.length ? d.authors : (t.authors || []), schedule: d.schedule || t.list_schedule || '', next_update: d.next_update, total: d.total,
         ...(d.rss ? { rss: d.rss } : {}),
-        ...(d.title && !t.title ? { title: d.title } : {}),
+        ...(d.title && (!t.title || t.title === '（読み取り待ち）') ? { title: d.title } : {}),
         ...(d.thumb ? { thumb: d.thumb } : {}),
         ...(d.status ? { status: d.status } : {}),
         ...(d.generic ? { generic: true } : {}),
