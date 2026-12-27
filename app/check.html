@@ -12,9 +12,9 @@
   for (const [name, opt] of [['サーバーの作品データ（最新）', { cache: 'no-store' }], ['ふつうに読んだ作品データ', {}]]) {
     try { const r = await fetch('data/master.json' + (opt.cache ? '?check=' + Date.now() : ''), opt); add(name, summary(await r.json())); } catch (e) { add(name, '失敗 ' + e.message); }
   }
-  for (const [name, opt] of [['アプリ本体（最新）', { cache: 'no-store' }], ['アプリ本体（ふつう）', {}]]) {
-    try { const t = await (await fetch('js/app.js' + (opt.cache ? '?check=' + Date.now() : ''), opt)).text(); add(name, t.includes('expandCompactWorks') ? '新しい' : '古い'); } catch (e) { add(name, '失敗 ' + e.message); }
-  }
+  try { const t = await (await fetch('src/app.js?check=' + Date.now(), { cache: 'no-store' })).text(); add('アプリ本体（いまの場所）', t.includes('expandCompactWorks') ? '新しい' : '古い'); } catch (e) { add('アプリ本体（いまの場所）', '失敗 ' + e.message); }
+  // 前の場所（js/）はサーバーから消してある。ここで読めたら、スマホに残った古い控え
+  try { const r = await fetch('js/app.js'); add('前の場所の控え', r.ok ? ((await r.text()).includes('expandCompactWorks') ? '残っている（新しめ）' : '残っている（古い）') + '／期限 ' + (r.headers.get('expires') || r.headers.get('cache-control') || '不明') : 'なし（' + r.status + '）'); } catch (e) { add('前の場所の控え', '失敗 ' + e.message); }
   try { for (const key of await caches.keys()) { const c = await caches.open(key); const hit = await c.match('data/master.json'); add('控え ' + key, `${(await c.keys()).length}ファイル` + (hit ? '／' + summary(await hit.json()) : '')); } } catch (e) { add('控え', '調べられません'); }
   add('調べ終わり', new Date().toLocaleString('ja-JP'));
 })();

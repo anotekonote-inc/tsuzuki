@@ -9,14 +9,14 @@
 //
 // 控えの形を変えたときだけ VERSION を上げる（古い控えはまとめて消える）
 
-const VERSION = 'v1';
+const VERSION = 'v2';
 const SHELL = `tsuzuki-shell-${VERSION}`;
 const CHAPTERS = `tsuzuki-chapters-${VERSION}`;
 const STATIC = `tsuzuki-static-${VERSION}`;
 const CHAPTER_LIMIT = 300;
 
 // 最初に入れておく、開くのに最低限必要なもの（ないものがあっても入れられた分だけ使う）
-const PRECACHE = ['./', 'index.html', 'css/app.css', 'js/app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'data/master.json'];
+const PRECACHE = ['./', 'index.html', 'css/main.css', 'src/app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'data/master.json'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
