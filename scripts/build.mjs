@@ -166,6 +166,9 @@ try { memo = JSON.parse(await readFile('data/crawl/memo.json', 'utf8')); } catch
 const memoRows = mergeMemo(master, memo, crawls);
 // 「手入力」タブ（作品名・作者・サイト名・URL・連載曜日）
 mergeHand(master, await optionalTab(16)).forEach(l => console.log('手入力：' + l));
+// 手元で書き写した作品リスト（data/hand-list.csv）。「手入力」タブに同じ作品があれば、そちらを優先する。ファイルを消せば丸ごと外れる
+const handList = await readFile('data/hand-list.csv', 'utf8').then(t => parseCSV(t).slice(1), () => []);
+mergeHand(master, handList, { fromList: true }).forEach(l => console.log('作品リスト：' + l));
 await writeFile(join(OUT, 'memo-status.csv'), toCSV(memoRows));
 console.log(`URLメモ：${memoRows.length - 1}行の結果を書きました`);
 // 巡回で足した話は作品ごとのファイルへ（dist/chapters/<作品ID>.json）
@@ -181,7 +184,7 @@ const totalWorks = master.works.length;
 // 昔の作品（data/classic.json）。管理表・巡回の作品と、作品名も作者も同じものは除いて別のファイルにする（アプリは検索のときだけ読む）
 const plain = s => (s || '').normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{S}]+/gu, '');
 const taken = new Map();
-for (const w of master.works) { const k = plain(w.title); if (!taken.has(k)) taken.set(k, new Set()); for (const a of w.authors || []) taken.get(k).add(plain(a.name)); }
+for (const w of master.works) { if (w.from_list) continue; const k = plain(w.title); if (!taken.has(k)) taken.set(k, new Set()); for (const a of w.authors || []) taken.get(k).add(plain(a.name)); }
 const classic = JSON.parse(await readFile('data/classic.json', 'utf8'));
 classic.rows = classic.rows.filter(r => { const t = taken.get(plain(r[1])); return !t || !r[3].split('、').some(a => t.has(plain(a))); });
 // 除いた作品の読みがなは、巡回の作品に移す（「ワンピース」で ONE PIECE が見つかるように）
