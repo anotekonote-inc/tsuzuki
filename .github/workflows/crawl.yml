@@ -52,7 +52,7 @@ jobs:
   crawl:
     needs: plan
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       max-parallel: 2
@@ -81,6 +81,8 @@ jobs:
           case "${{ matrix.site }}" in manga-one|magapoke|pixiv) npx playwright install --with-deps chromium ;; esac
       - name: 巡回する
         run: |
+          # 1ジョブ80分まで読んだら保存する（時間切れで全部むだになるのを防ぎ、無料枠の使いすぎも抑える）
+          export CRAWL_DEADLINE=$(( $(date +%s) + 80 * 60 ))
           node crawlers/run.mjs --site "${{ matrix.site }}" --mode "$MODE"
           # 管理表の作品の色（1巻の書影から）。RSSのサイトのジョブでついでに行う
           if [ "${{ matrix.site }}" = "giga" ]; then node scripts/build.mjs >/dev/null && node crawlers/sheet-colors.mjs dist/master.json || true; fi

@@ -10,7 +10,9 @@ const keyOf = u => u.replace(/[?#].*$/, '');
 export async function colorize(state, limit = 400) {
   const todo = Object.values(state.titles).filter(t => t.thumb && t.colors_from !== keyOf(t.thumb)).slice(0, limit);
   let ok = 0, bad = 0;
+  const deadline = Number(process.env.CRAWL_DEADLINE || 0) * 1000;
   for (const t of todo) {
+    if (deadline > 0 && Date.now() > deadline) break; // 時間の上限（run.mjs と同じ）
     try {
       const res = await fetch(t.thumb, { headers: { 'user-agent': USER_AGENT }, signal: AbortSignal.timeout(30000) });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);

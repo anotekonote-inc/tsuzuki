@@ -14,10 +14,15 @@ const limit = Number(opt('--limit', 0)) || Infinity;
 
 // --site giga のようにまとめの名前なら、中のサイトを1つずつ順に回す（1つが失敗しても次へ進む）
 const { GROUPS } = await import('./groups.mjs');
+// 時間の上限（CRAWL_DEADLINE＝この時刻〔秒〕を過ぎたら、新しく読むのをやめて保存する）。
+// ジョブが時間切れで止められると、それまで読んだ分も保存されないため
+const DEADLINE = Number(process.env.CRAWL_DEADLINE || 0) * 1000;
+const late = () => DEADLINE > 0 && Date.now() > DEADLINE;
 if (GROUPS[siteId]) {
   const { spawnSync } = await import('node:child_process');
   let bad = 0;
   for (const id of GROUPS[siteId]) {
+    if (late()) { console.log(`\n=== ${id} ===\n  時間の上限に達したので、次回に回します`); continue; }
     console.log(`\n=== ${id} ===`);
     const r = spawnSync(process.execPath, [new URL(import.meta.url).pathname, '--site', id, '--mode', mode, ...(Number.isFinite(limit) ? ['--limit', String(limit)] : [])], { stdio: 'inherit' });
     if (r.status !== 0) bad++;
@@ -71,6 +76,7 @@ try {
 
   const cap = Math.min(limit, site.maxPerRun || Infinity);
   for (const id of todo.slice(0, cap)) {
+    if (late()) { console.log('  時間の上限に達したので、残りは次回に読みます'); break; }
     const t = state.titles[id];
     try {
       const d = await mod.readTitle(b, t.url, { rss: t.rss, schedule: t.list_schedule });
