@@ -5,7 +5,7 @@
 // ・更新の見分けはサイトマップの更新日時（lastmod）。
 import { decodeHtml } from '../lib.mjs';
 
-export function makeSitemapSite(site, { sitemaps, workRe, keyOf = m => m[1], parse, sameWork }) {
+export function makeSitemapSite(site, { sitemaps, workRe, keyOf = m => m[1], parse, pickImage }) {
   const idFromUrl = (url) => { const m = url.match(workRe); return m ? keyOf(m) : null; };
 
   async function listSerials(b) {
@@ -32,9 +32,10 @@ export function makeSitemapSite(site, { sitemaps, workRe, keyOf = m => m[1], par
     const og = (k) => decodeHtml((html.match(new RegExp(`<meta[^>]+property=["']og:${k}["'][^>]+content=["']([^"']*)["']`)) || html.match(new RegExp(`<meta[^>]+content=["']([^"']*)["'][^>]+property=["']og:${k}["']`)) || [])[1] || '');
     const p = parse(og('title'), html) || {};
     if (!p.title) throw new Error('作品名を読み取れませんでした');
-    const image = og('image');
+    // 色を取る画像。サイト共通の宣伝画像は作品の色にならないので使わない（サイトごとの見分け方があれば pickImage）
+    const image = pickImage ? pickImage(og('image'), html, url) : (/ogp|card\.png|shareOGP|opengraph|twitter_card|default/i.test(og('image')) ? '' : og('image'));
     return { title: p.title, authors: p.authors || [], total: null, schedule: '', next_update: null, chapters: [], volumes: [],
-      thumb: image && !/ogp|card\.png|shareOGP|opengraph|twitter_card|default/i.test(image) ? image : undefined, generic: true };
+      thumb: image || undefined, generic: true };
   }
 
   return { site: { ...site, browser: false, minList: 1, maxPerRun: site.maxPerRun || 800 }, idFromUrl, listSerials, readTitle };

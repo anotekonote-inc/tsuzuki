@@ -67,7 +67,7 @@ try {
     if (info.author && !t.authors) t.authors = info.author.split(/[/／,、]/).map(s => s.trim()).filter(Boolean);
     if (info.list_date !== undefined) { t.changed = t.list_date !== info.list_date; t.list_date = info.list_date; }
     state.titles[id] = t;
-    if (mode === 'full' || !old || !old.checked_at || t.changed || (site.readsEveryDay && !info.list_date)) todo.push(id);
+    if (mode === 'full' || !old || !old.checked_at || t.changed || (site.thumbVersion && old.thumb_v !== site.thumbVersion) || (site.readsEveryDay && !info.list_date)) todo.push(id);
   };
   for (const [id, info] of serials) touch(id, info, oneshots.has(id) ? '読切' : '連載');
   for (const [id, info] of oneshots) if (!serials.has(id)) touch(id, info, '読切');
@@ -92,6 +92,7 @@ try {
         ...(d.oneshot ? { kind: '読切' } : {}),
         chapters: d.chapters, volumes: d.volumes, checked_at: now,
       });
+      if (site.thumbVersion) t.thumb_v = site.thumbVersion; // 画像の読み方を直したサイトは、読み直し済みの印を付ける
       delete t.changed; delete t.error;
       checked++;
       console.log(`  ✓ ${t.title}：${d.chapters.length}話${d.total && d.total !== d.chapters.length ? `（サイト上は全${d.total}話）` : ''}`);
