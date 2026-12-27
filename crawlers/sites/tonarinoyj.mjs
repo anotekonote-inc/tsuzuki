@@ -3,4 +3,4 @@
 // GigaViewer のサイトなので、公式のRSSだけを読む（共通部品：gigaviewer.mjs）。
 import { makeGigaViewer } from './gigaviewer.mjs';
 const g = makeGigaViewer({ site_id: 'tonarinoyj', name: 'となりのヤングジャンプ', url: 'https://tonarinoyj.jp/', host: 'tonarinoyj.jp', publisher: '集英社' });
-export const { site, idFromUrl, listSerials, listOneshots, readTitle } = g;
+export const { site, idFromUrl, listSerials, listOneshots, listFinished, readTitle } = g;

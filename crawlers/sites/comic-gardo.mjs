@@ -3,4 +3,4 @@
 // GigaViewer のサイトなので、公式のRSSだけを読む（共通部品：gigaviewer.mjs）。
 import { makeGigaViewer } from './gigaviewer.mjs';
 const g = makeGigaViewer({ site_id: 'comic-gardo', name: 'コミックガルド', url: 'https://comic-gardo.com/', host: 'comic-gardo.com', publisher: 'オーバーラップ' });
-export const { site, idFromUrl, listSerials, listOneshots, readTitle } = g;
+export const { site, idFromUrl, listSerials, listOneshots, listFinished, readTitle } = g;

@@ -3,4 +3,4 @@
 //   収益化の前に確認するのが安全。robots.txt：なし（404）。公式のRSSだけを読む。
 import { makeGigaViewer } from './gigaviewer.mjs';
 const g = makeGigaViewer({ site_id: 'sunday-webry', name: 'サンデーうぇぶり', url: 'https://www.sunday-webry.com/', host: 'sunday-webry.com', publisher: '小学館' });
-export const { site, idFromUrl, listSerials, listOneshots, readTitle } = g;
+export const { site, idFromUrl, listSerials, listOneshots, listFinished, readTitle } = g;

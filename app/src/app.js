@@ -128,7 +128,7 @@ function expandCompactWorks(master) {
     const s = site.get(r[at.site_id]);
     const url = r[at.url];
     master.works.push({
-      work_id: r[at.work_id], title: r[at.title], title_kana: '', format: 'Web連載', volumes_complete: false,
+      work_id: r[at.work_id], title: r[at.title], title_kana: r[at.kana] || '', format: 'Web連載', volumes_complete: false,
       latest_chapter: r[at.latest_chapter] || null,
       authors: r[at.authors] ? r[at.authors].split('\t').map(name => ({ name, role: '' })) : [],
       publisher: s?.publisher || '', magazine: s?.name || '',

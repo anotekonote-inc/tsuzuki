@@ -1,5 +1,6 @@
 // 利用者の記録（ユーザーデータ）の読み書き。マスターとは分けて保存する。
 // 保存に成功してから画面上の状態を変える（失敗時に成功したように見せない）。
+import { isClassicId, loadClassics, ensureVolumes } from './classics.js';
 import { getAll, write } from './db.js';
 
 export const USER_DATA_VERSION = 1;
@@ -33,6 +34,9 @@ export async function loadUserData() {
   user.notes = new Map(notes.map(o => [o.note_id, o]));
   const s = settings.find(o => o.key === 'main');
   user.settings = s ? { ...DEFAULT_SETTINGS(), ...s } : DEFAULT_SETTINGS();
+  // 昔の作品を記録・お気に入りにしている人だけ、そのデータも読む
+  const ids = [...user.works.keys(), ...user.settings.collections.flatMap(c => c.items.map(k => k.replace(/^work:/, '')))].filter(isClassicId);
+  if (ids.length) { try { await loadClassics(); ids.forEach(ensureVolumes); } catch (e) { console.warn(e.message); } }
   // はじめての設定は「いちばん古い」扱いにする（ログインしたとき、クラウドの設定を上書きしないため）
   if (!s) await write([{ store: 'settings', put: user.settings }], { local: true });
 }

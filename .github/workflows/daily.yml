@@ -60,6 +60,8 @@ jobs:
           if [ -d dist/chapters ]; then
             rsync -rlt --delete -e "$SSH" dist/chapters/ "$DEST:$XSERVER_PATH/data/chapters/"
           fi
+          scp -P 10022 -i ~/.ssh/xserver dist/classic.json "$DEST:$XSERVER_PATH/data/classic.json.new"
+          $SSH "$DEST" "mv '$XSERVER_PATH/data/classic.json.new' '$XSERVER_PATH/data/classic.json'"
           $SSH "$DEST" "mv '$XSERVER_PATH/data/master.json.new' '$XSERVER_PATH/data/master.json'"
           # 「URLメモ」の結果（管理表が IMPORTDATA で読む）
           if [ -f dist/memo-status.csv ]; then

@@ -1,6 +1,14 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
+    // 運営者（「探す」に並べる作品を決める人）。
+    // このリポジトリは公開しているので、メールアドレスはここに書かない。Firebase コンソールに貼るときに書き換える
+    function isOwner() {
+      return request.auth != null
+        && request.auth.token.email_verified == true
+        && request.auth.token.email == 'ここを運営者のGmailアドレスに書き換える';
+    }
+
     // 利用者ごとの記録：users/{利用者ID}/{記録の種類}/{記録のID}
     // ログインした本人だけが、決まった種類の記録だけを読み書きできる。それ以外はすべて拒否
     match /users/{uid}/{kind}/{id} {
@@ -9,6 +17,27 @@ service cloud.firestore {
         && kind in ['user_works', 'user_volumes', 'user_seasons', 'wishlist_notes', 'settings',
                     'user_oneshots', 'user_candidates', 'user_favorites', 'user_authors',
                     'user_chapters', 'user_log'];
+    }
+
+    // お気に入りの集計用：作品のIDだけ。本人が書き、運営者だけが読める
+    match /fav_votes/{uid} {
+      allow create, update: if request.auth != null
+        && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['works', 'at'])
+        && request.resource.data.works is list
+        && request.resource.data.works.size() <= 1000;
+      allow read: if isOwner();
+    }
+
+    // 「探す」に並べる作品：だれでも読めて、運営者だけが書ける
+    match /public/picks {
+      allow read: if true;
+      allow write: if isOwner();
+    }
+
+    // 運営者かどうかを見分けるための場所（中身はない）
+    match /owner/me {
+      allow read: if isOwner();
     }
   }
 }

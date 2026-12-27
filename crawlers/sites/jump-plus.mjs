@@ -4,4 +4,4 @@
 // robots.txt：なし（404）。公式のRSSだけを読む。
 import { makeGigaViewer } from './gigaviewer.mjs';
 const g = makeGigaViewer({ site_id: 'jump-plus', name: '少年ジャンプ＋', url: 'https://shonenjumpplus.com/', host: 'shonenjumpplus.com', publisher: '集英社' });
-export const { site, idFromUrl, listSerials, listOneshots, readTitle } = g;
+export const { site, idFromUrl, listSerials, listOneshots, listFinished, readTitle } = g;

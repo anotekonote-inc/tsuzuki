@@ -1,4 +1,5 @@
 // S-04 作品詳細：状態、きっかけ、入手方法、アニメから原作を読む、巻一覧／話一覧
+import { isClassicId, classicsReady, loadClassics, ensureVolumes } from '../classics.js';
 import { app, LABEL } from '../state.js';
 import { h, coverTile, sectionHead, toast, errorToast, confirmSheet, openSheet, bindLongPress, helpToggle, icon, isPointerFine } from '../ui.js';
 import { user, setSeasonWatched, deleteWorkRecord, markWorkSeen } from '../store.js';
@@ -202,6 +203,13 @@ function originalRow(items, position) {
 }
 
 export function renderDetail(root, workId) {
+  // 昔の作品は、データを読んでから描き直す
+  if (isClassicId(workId) && !classicsReady()) {
+    root.append(backButton(), h('p', { class: 'note' }, '作品のデータを読み込んでいます…'));
+    loadClassics().then(() => app.render()).catch(errorToast);
+    return;
+  }
+  ensureVolumes(workId);
   const work = app.ix.works.get(workId);
   if (!work) {
     root.append(backButton(), hero('作品が見つかりません', 'データの更新で作品のIDが変わったか、削除された可能性があります。あなたの記録は消さずに残しています。'));
@@ -296,8 +304,9 @@ export function renderDetail(root, workId) {
     fresh.vols || fresh.chs ? h('div', { class: 'box box-point' }, h('p', { class: 'body strong' }, `${[fresh.vols ? `まだ読んでいない新刊が${fresh.vols}冊` : '', fresh.chs ? `前回見たあとに最新話が${fresh.chs}話` : ''].filter(Boolean).join('・')}あります`)) : null,
     readPlaces(work));
   root.append(backButton(),
-    h('div', { class: 'detail-hero' }, coverTile(work.title, { src: coverOf(workId), color: colorOf(workId) }), hero(work.title, work.format === 'Web連載' ? 'Web連載（巻なし）' : '単行本'), favStar(`work:${workId}`, work.title)),
+    h('div', { class: 'detail-hero' }, coverTile(work.title, { src: coverOf(workId), color: colorOf(workId) }), hero(work.title, work.format === 'Web連載' ? 'Web連載（巻なし）' : work.is_classic ? ['単行本', work.publisher, work.year ? `${work.year}年〜` : ''].filter(Boolean).join('・') : '単行本'), favStar(`work:${workId}`, work.title)),
     ...(authorLinks(work.authors || work.author) ? [h('p', { class: 'section-s body' }, authorLinks(work.authors || work.author))] : []),
+    ...(work.is_classic ? [h('p', { class: 'note section-s' }, '巻数は2022年ごろまでの情報です。その後に出た巻は入っていません。')] : []),
     ...(info.childElementCount ? [info] : []),
     ...sections);
   // 開いたので「新刊あり」「更新あり」の印を消す（この画面の表示はそのまま）

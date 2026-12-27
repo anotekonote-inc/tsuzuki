@@ -3,6 +3,8 @@ import { app } from '../state.js';
 import { h, coverTile, sectionHead, toast, errorToast } from '../ui.js';
 import { user, addNote, deleteNote } from '../store.js';
 import { normalizeForSearch } from '../lib/normalize.js';
+import { classicsReady, loadClassics, ensureVolumes, isClassicId } from '../classics.js';
+import { getPicks, refreshPicks } from '../picks.js';
 import { itemRow, hiddenToggle, swipeHint } from './rows.js';
 import { isHidden } from '../store.js';
 import { hero, statusLabel, workLink, readStatusText, authorLinks, coverOf, publisherOf } from './common.js';
@@ -21,11 +23,17 @@ const textOf = (w) => {
   }
   return t;
 };
+// 何も打っていないときに並べる作品：運営者のお気に入り（picks.js）。まだ1つもないときは、すべての連載・単行本
+const pickWorks = () => getPicks().map(id => app.ix.works.get(id)).filter(Boolean);
+const defaultWorks = () => { const p = pickWorks(); return p.length ? p : app.ix.worksSorted; };
+
 export function searchWorks(q) {
   const n = normalizeForSearch(q);
-  if (!n) return app.ix.worksSorted;
-  // 何も打っていない一覧には連載だけを並べ、検索したときは読切も探す
-  return [...app.ix.worksSorted, ...app.ix.oneshots.map(o => app.ix.works.get(o.oneshot_id))].filter(w => textOf(w).includes(n));
+  if (!n) return defaultWorks();
+  // 検索したときは、連載・単行本・読切・昔の作品のすべてから探す。作品名が同じもの、作品名の始まりが同じもの、の順に先に出す
+  const all = [...app.ix.worksSorted, ...app.ix.oneshots.map(o => app.ix.works.get(o.oneshot_id)), ...(app.ix.classics || [])];
+  const rank = (w) => { const [t, k] = textOf(w).split('\u0001'); return t === n || k === n ? 0 : t.startsWith(n) || k.startsWith(n) ? 1 : t.includes(n) || k.includes(n) ? 2 : 3; };
+  return all.filter(w => textOf(w).includes(n)).map((w, i) => [rank(w), i, w]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
 }
 
 // 一度に描く件数。作品が何千件あっても、画面には少しずつ出す（多数掲載のサービスと同じ考え方）
@@ -36,8 +44,9 @@ let shown = PAGE;
 const byLine = (w) => h('span', {}, authorLinks(w.authors), publisherOf(w.work_id) ? `・${publisherOf(w.work_id)}` : '');
 
 function resultRow(w) {
+  ensureVolumes(w.work_id);
   const st = statusLabel(w.work_id);
-  return itemRow(w, { meta: [byLine(w), [w.is_oneshot ? '読切' : '', st === '未登録' ? '未登録' : `登録：${st}`, readStatusText(w.work_id)].filter(Boolean).join('　')] });
+  return itemRow(w, { meta: [byLine(w), [w.is_oneshot ? '読切' : w.is_classic ? `単行本${w.year ? `・${w.year}年〜` : ''}` : '', st === '未登録' ? '未登録' : `登録：${st}`, readStatusText(w.work_id)].filter(Boolean).join('　')] });
 }
 
 export function notesList() {
@@ -50,23 +59,31 @@ export function notesList() {
     } }, '削除'))));
 }
 
+// 検索できる作品の数（100件単位の目安。昔の作品は検索を始めてから読むので、数だけ先に受け取っている）
+const allCount = () => (Math.floor((app.ix.worksSorted.length + app.ix.oneshots.length + (app.master.classic_count || 0)) / 100) * 100).toLocaleString('ja-JP');
+
 export function renderSearch(root) {
   const input = h('input', { type: 'search', class: 'input input-search', placeholder: '作品名・読み・作家名で探す', value: query, 'aria-label': '作品名で検索', enterkeyhint: 'search' });
   const results = h('div', {});
+  refreshPicks(() => { if (input.isConnected && !query.trim()) update(); });
   const update = () => {
     if (query !== input.value) shown = PAGE;
     query = input.value;
+    // 検索を始めたら（または並べる作品に昔の作品があれば）、昔の作品のデータを読み、届いたら並べ直す
+    if (!classicsReady() && (query.trim() || getPicks().some(isClassicId))) loadClassics().then(() => { if (input.isConnected) update(); }).catch(errorToast);
     const found = searchWorks(query);
     // 検索語がないときの一覧では、興味なしにした作品を隠す（検索すれば出る）
     const hiddenCount = query.trim() ? 0 : found.filter(w => isHidden(w.work_id)).length;
     const list = query.trim() || showHidden ? found : found.filter(w => !isHidden(w.work_id));
     results.replaceChildren();
     if (list.length) {
-      results.append(h('div', { class: 'list-head' }, h('p', { class: 'note' }, query.trim() ? `${list.length}件見つかりました` : `登録されている連載・単行本（${list.length}件）。読切${app.ix.oneshots.length}件は、検索すると出ます`),
+      results.append(h('div', { class: 'list-head' }, h('p', { class: 'note' }, query.trim() ? `${list.length}件見つかりました` : `作品名や作家名を入れると、約${allCount()}作品から探せます`),
         hiddenToggle(hiddenCount, showHidden, () => { showHidden = !showHidden; update(); })),
         ...[showHidden ? swipeHint('restore') : swipeHint('both')].filter(Boolean),
         h('ul', { class: 'item-list' }, list.slice(0, shown).map(resultRow)),
         list.length > shown ? h('button', { class: 'btn btn-more', onclick: () => { shown += PAGE * 2; update(); } }, `もっと見る（残り${list.length - shown}件）`) : '');
+    } else if (!classicsReady() && query.trim()) {
+      results.append(h('p', { class: 'note' }, '探しています…'));
     } else {
       const q = query.trim();
       results.append(h('div', { class: 'empty box' },

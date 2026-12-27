@@ -36,6 +36,18 @@ export async function listOneshots(b) {
   return out;
 }
 
+// 完結した連載（/completion/）。一覧に出ている作品名と画像だけを使う
+export async function listFinished(b) {
+  const out = new Map();
+  let html = '';
+  try { html = await b.get(`${BASE}/completion/index.html`); } catch { return out; }
+  for (const m of html.matchAll(/<a href="\/([\w-]+)\/index\.html">\s*<div[^>]*>\s*<img src="([^"]+)"[\s\S]*?<strong>([\s\S]*?)<\/strong>/g)) {
+    const title = decodeHtml(m[3]);
+    if (!NOT_WORK.test(m[1]) && title) out.set(m[1], { title, url: `${BASE}/${m[1]}/index.html`, thumb: new URL(m[2], BASE).href, listOnly: true });
+  }
+  return out;
+}
+
 const people = s => decodeHtml(s).split(/[／/]/).map(x => x.replace(/[（(［\[][^）)］\]]*[）)］\]]/g, '').replace(/^\s*(原作イラストレーター|キャラクター原案|キャラクターデザイン|原作|原案|作画|漫画|構成|脚本|著|作|画)[\s　:：]+/, '').trim()).filter(x => x && !/^(原作|原案|作画|漫画|構成|脚本|著者?|キャラクター原案)$/.test(x)).slice(0, 4);
 
 export async function readTitle(b, url) {

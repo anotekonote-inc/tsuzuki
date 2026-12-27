@@ -174,6 +174,21 @@ console.log(`話の一覧を作品ごとのファイルに分けました：${ch
 const coll = new Intl.Collator('ja');
 master.works.sort((a, b) => coll.compare(a.title_kana || a.title, b.title_kana || b.title));
 const totalWorks = master.works.length;
+// 昔の作品（data/classic.json）。管理表・巡回の作品と、作品名も作者も同じものは除いて別のファイルにする（アプリは検索のときだけ読む）
+const plain = s => (s || '').normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{S}]+/gu, '');
+const taken = new Map();
+for (const w of master.works) { const k = plain(w.title); if (!taken.has(k)) taken.set(k, new Set()); for (const a of w.authors || []) taken.get(k).add(plain(a.name)); }
+const classic = JSON.parse(await readFile('data/classic.json', 'utf8'));
+classic.rows = classic.rows.filter(r => { const t = taken.get(plain(r[1])); return !t || !r[3].split('、').some(a => t.has(plain(a))); });
+// 除いた作品の読みがなは、巡回の作品に移す（「ワンピース」で ONE PIECE が見つかるように）
+const kanaOf = new Map(JSON.parse(await readFile('data/classic.json', 'utf8')).rows.map(r => [plain(r[1]), r]));
+for (const w of master.works) {
+  const r = !w.title_kana && kanaOf.get(plain(w.title));
+  if (r && r[2] && plain(r[2]) !== plain(w.title) && (w.authors || []).some(a => r[3].split('、').map(plain).includes(plain(a.name)))) w.title_kana = r[2];
+}
+master.classic_count = classic.rows.length;
+await writeFile(join(OUT, 'classic.json'), JSON.stringify(classic));
+console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けました`);
 const compacted = compactWorks(master);
 console.log(`巡回で足した作品 ${compacted}件を短い形にまとめました`);
 await writeFile(join(OUT, 'master.json'), JSON.stringify(master) + '\n');

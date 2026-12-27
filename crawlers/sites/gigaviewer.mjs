@@ -93,15 +93,13 @@ export function makeGigaViewer(site) {
   //   画像のURLに付いた登録日時（?17…）で新しさを見分け、直近 RECENT_DAYS 日の読切だけRSSを読んで公開日を調べる。
   //   それより前の読切は、一覧に出ている作品名・作者・URLだけを使う（1つずつ開かない。サイトの負担を増やさないため）
   const RECENT_DAYS = 45;
-  async function listOneshots(b) {
+  // 作品の画像を手がかりに、一覧の1作品ずつ（作品名・作者・URL・画像）を取り出す。keep(位置) が false の作品は飛ばす
+  function cards(page, keep = () => true) {
     const out = new Map();
-    let page;
-    try { page = await b.get(`${BASE}/series/oneshot`); } catch { return out; }
-    if (!/読切|読み切り/.test(page.replace(/<nav[\s\S]*?<\/nav>/g, ''))) return out;
     const marks = [...page.matchAll(/series-[\w-]*thumbnail[\w-]*(?:%2F|\/)(\d+)-[0-9a-f]+(?:(?:%3F|\?)(\d{10}))?/g)];
     for (const [n, m] of marks.entries()) {
       const sid = m[1];
-      if (out.has(sid)) continue;
+      if (out.has(sid) || !keep(m.index)) continue;
       const before = page.slice(Math.max(0, m.index - 3000), m.index);
       if (/^<link\b/.test(before.slice(before.lastIndexOf('<')))) continue;
       const imgStart = m.index - (before.length - before.lastIndexOf('<img'));
@@ -115,12 +113,34 @@ export function makeGigaViewer(site) {
       const title = (/^(|作品サムネイル|サムネイル|thumbnail)$/i.test(alt) ? '' : alt)
         || pick(/class="[^"]*title[^"]*"[^>]*>([\s\S]{0,300}?)<\/(?:h\d|p|div|span)>/) || pick(/<h[2-4][^>]*>([\s\S]{0,300}?)<\/h[2-4]>/);
       if (!title || !url) continue;
-      const at = m[2] ? Number(m[2]) * 1000 : 0;
       const src = decodeHtml((tag.match(/data-src="([^"]+)"/) || tag.match(/\ssrc="(https?:[^"]+series-[^"]+)"/) || [])[1] || '');
       out.set(sid, { title, url, author: pick(/class="[^"]*author[^"]*"[^>]*>([\s\S]{0,200}?)<\/(?:h\d|p|div|span)>/),
-        rss: `${new URL(url).origin}/rss/series/${sid}`, thumb: /^https?:/.test(src) ? src : undefined,
-        listOnly: !(at && Date.now() - at < RECENT_DAYS * 864e5) });
+        rss: `${new URL(url).origin}/rss/series/${sid}`, thumb: /^https?:/.test(src) ? src : undefined, at: m[2] ? Number(m[2]) * 1000 : 0 });
     }
+    return out;
+  }
+
+  async function listOneshots(b) {
+    let page;
+    try { page = await b.get(`${BASE}/series/oneshot`); } catch { return new Map(); }
+    if (!/読切|読み切り/.test(page.replace(/<nav[\s\S]*?<\/nav>/g, ''))) return new Map();
+    const out = cards(page);
+    for (const v of out.values()) { v.listOnly = !(v.at && Date.now() - v.at < RECENT_DAYS * 864e5); delete v.at; }
+    return out;
+  }
+
+  // 完結した連載。完結だけの一覧ページ（/series/finished）か、連載一覧の「完結」の見出しの下から拾う。
+  // 一覧に出ている作品名・作者・URLだけを使い、1作品ずつは開かない
+  async function listFinished(b) {
+    let out = new Map();
+    try { out = cards(await b.get(`${BASE}/series/finished`)); } catch {
+      try {
+        const page = await b.get(`${BASE}/series`);
+        const heads = [...page.matchAll(/<h[1-4][^>]*>([\s\S]{0,120}?)<\/h[1-4]>/g)].map(m => [m.index, decodeHtml(m[1])]).filter(([, t]) => t && t.length < 40);
+        out = cards(page, i => { let t = ''; for (const [at, h] of heads) { if (at > i) break; if (/曜|完結|終了|読切|読み切り|連載|作品|月刊|短期|ほか/.test(h)) t = h; } return /完結|連載終了|終了作品/.test(t); });
+      } catch { /* 一覧がなければ飛ばす */ }
+    }
+    for (const v of out.values()) { v.listOnly = true; delete v.at; }
     return out;
   }
 
@@ -169,5 +189,5 @@ export function makeGigaViewer(site) {
     return { title, authors: [...authors], chapters, volumes: [], total: chapters.length, rss, schedule: known.schedule || '', next_update: null };
   }
 
-  return { site: { ...site, browser: false }, idFromUrl, listSerials, listOneshots, readTitle };
+  return { site: { ...site, browser: false }, idFromUrl, listSerials, listOneshots, listFinished, readTitle };
 }

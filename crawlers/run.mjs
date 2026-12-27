@@ -56,8 +56,9 @@ try {
   // 連載の一覧と中身がほとんど同じなら、読切だけの一覧ではないとみなして使わない
   const both = [...oneshots.keys()].filter(id => serials.has(id)).length;
   if (both > serials.size * 0.5) { console.log('読切の一覧が連載の一覧と同じ内容なので使いません'); oneshots.clear(); }
+  const finished = mod.listFinished ? await mod.listFinished(b) : new Map();
   if (serials.size < (site.minList ?? 10)) throw new Error(`連載一覧が ${serials.size} 件しか読めませんでした。画面の作りが変わった可能性があります`);
-  console.log(`連載 ${serials.size}件・読切 ${oneshots.size}件を一覧で見つけました`);
+  console.log(`連載 ${serials.size}件・読切 ${oneshots.size}件・完結 ${finished.size}件を一覧で見つけました`);
 
   const todo = [];
   const touch = (id, info, kind) => {
@@ -77,6 +78,9 @@ try {
   };
   for (const [id, info] of serials) touch(id, info, oneshots.has(id) ? '読切' : '連載');
   for (const [id, info] of oneshots) if (!serials.has(id)) touch(id, info, '読切');
+  // 完結した連載（連載中の一覧にも出ている作品は、連載中として扱う）
+  for (const [id, info] of finished) if (!serials.has(id) && !oneshots.has(id)) { touch(id, info, '連載'); state.titles[id].ended = true; }
+  for (const id of serials.keys()) delete state.titles[id].ended;
   // 一覧から消えた作品は消さずに印を付ける（完結・掲載終了の可能性）
   for (const [id, t] of Object.entries(state.titles)) if (t.last_listed_at && t.last_listed_at !== now) t.unlisted = true; else delete t.unlisted;
 
@@ -96,6 +100,7 @@ try {
         ...(d.rating ? { rating: d.rating } : {}),
         ...(d.language ? { language: d.language } : {}),
         ...(d.oneshot ? { kind: '読切' } : {}),
+        ...(d.magazine ? { magazine: d.magazine } : {}),
         chapters: d.chapters, volumes: d.volumes, checked_at: now,
       });
       if (site.thumbVersion) t.thumb_v = site.thumbVersion; // 画像の読み方を直したサイトは、読み直し済みの印を付ける

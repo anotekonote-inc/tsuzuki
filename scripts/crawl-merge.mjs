@@ -79,7 +79,7 @@ export function mergeCrawls(master, crawls, now = new Date()) {
     for (const [id, t] of Object.entries(crawl.titles)) {
       const chs = (t.chapters || []).filter(c => !SKIP_CHAPTER.test(c.label) && !SKIP_CHAPTER.test(c.subtitle || ''));
       // 話の一覧がない作品は載せない。ただしサイトマップから読んだサイト（generic）は、話がなくても作品として載せる
-      if ((!chs.length && !t.generic && t.kind !== '読切') || !t.title || SKIP_TITLE.test(t.title)) continue;
+      if ((!chs.length && !t.generic && t.kind !== '読切' && !t.ended) || !t.title || SKIP_TITLE.test(t.title)) continue;
       // カドコミは作品数が非常に多いので、いまは連載中の作品だけ載せる（完結作品はデータが軽くなる仕組みができてから）
       if (site.site_id === 'kadocomi' && t.status !== 'ongoing') continue;
       // 成人向け（R18）と示された作品は載せない。カドコミの「adult」は大人向け（青年向けなど）で、成人向けではないので載せる
@@ -121,7 +121,7 @@ export function mergeCrawls(master, crawls, now = new Date()) {
         work_id: wid, title: t.title, title_kana: '', format: 'Web連載', volumes_complete: false, latest_chapter: latest,
         authors: (t.authors || []).map(name => ({ name, role: '' })), publisher: site.publisher || '', magazine: site.name,
         cover_color: t.colors?.[0] || null, cover_color_bottom: t.colors?.[1] || null, read_at: [], site_id: site.site_id, url: t.url,
-        schedule, next, finished: !!t.unlisted || t.schedule === '完結' || t.status === 'finished', provisional: false, from_crawl: true,
+        schedule, next, finished: !!t.unlisted || !!t.ended || t.schedule === '完結' || t.status === 'finished', provisional: false, from_crawl: true,
         site_total: t.total && t.total > chs.length ? t.total : null,
       });
       master.chapters.push(...toChapters());
@@ -134,7 +134,7 @@ export function mergeCrawls(master, crawls, now = new Date()) {
       const newDate = isFirst && !first ? '' : first ? (first >= cut && (isFirst || !t.baseline) ? first : '') : (!t.baseline && seen >= cut ? seen : '');
       // 話数だけが大きい作品（1話と最新の数話だけ公開し直したもの）は、前からある連載の再掲載なので除く
       const relisted = latest && latest > chs.length + 10;
-      if (newDate && !relisted) {
+      if (newDate && !relisted && !t.ended) {
         master.candidates.push({ candidate_id: wid, title: t.title, site_id: site.site_id, url: t.url, author, first_seen_at: newDate, cover: null });
         cands++;
       }
@@ -216,7 +216,7 @@ export function mergeMemo(master, memo, crawls) {
 
 // 巡回で足した作品を、短い配列の形にまとめる（同じ項目名を何千回も書かないため。アプリ側で元の形に戻す）
 // 並び：[作品ID, 作品名, 作家（タブ区切り）, サイトID, URL（サイトのURLからの続き）, 上の色, 下の色, 最新話, 話数, 最新話の日付, サイト上の全話数, 更新曜日, 完結/一覧から消えた, 仮]
-export const COMPACT_KEYS = ['work_id', 'title', 'authors', 'site_id', 'url', 'cover_color', 'cover_color_bottom', 'latest_chapter', 'ch_n', 'ch_last', 'ch_total', 'schedule', 'finished', 'provisional', 'next'];
+export const COMPACT_KEYS = ['work_id', 'title', 'authors', 'site_id', 'url', 'cover_color', 'cover_color_bottom', 'latest_chapter', 'ch_n', 'ch_last', 'ch_total', 'schedule', 'finished', 'provisional', 'next', 'kana'];
 export function compactWorks(master) {
   const site = new Map(master.sites.map(x => [x.site_id, x]));
   const keep = [], rows = [];
@@ -226,7 +226,7 @@ export function compactWorks(master) {
     const url = w.url && base && w.url.startsWith(base) ? w.url.slice(base.length) : (w.url || '');
     rows.push([w.work_id, w.title, (w.authors || []).map(a => a.name).join('\t'), w.site_id || '', url,
       (w.cover_color || '').replace('#', ''), (w.cover_color_bottom || '').replace('#', ''), w.latest_chapter ?? 0,
-      w.ch?.n ?? 0, w.ch?.last || '', w.ch?.total ?? 0, w.schedule || '', w.finished ? 1 : 0, w.provisional ? 1 : 0, w.next || '']);
+      w.ch?.n ?? 0, w.ch?.last || '', w.ch?.total ?? 0, w.schedule || '', w.finished ? 1 : 0, w.provisional ? 1 : 0, w.next || '', w.title_kana || '']);
   }
   master.works = keep;
   master.works_c = { keys: COMPACT_KEYS, rows };

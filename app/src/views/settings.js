@@ -86,7 +86,7 @@ function accountSection() {
     if (st.phase === 'loading') rows.push(h('p', { class: 'note' }, 'ログインの状態を確かめています…'));
     if (st.phase === 'error' || st.phase === 'expired') rows.push(h('div', { class: 'box box-warn' }, h('p', { class: 'body' }, st.error)));
     rows.push(h('p', { class: 'body' }, 'Googleでログインすると、記録がクラウドにも保存され、スマホとパソコンで同じ記録を使えます。ログインしなくても、この端末だけで使えます。'));
-    rows.push(h('p', { class: 'note' }, 'はじめてログインしたときは、この端末の記録とクラウドの記録を合わせます（同じ作品は新しく記録した方を残します）。'));
+    rows.push(h('p', { class: 'note' }, 'はじめてログインしたときは、この端末の記録とクラウドの記録を合わせます（同じ作品は新しく記録した方を残します）。お気に入りの作品名は「探す」の並び順の集計に使います（だれのものかは、ほかの利用者には見えません）。'));
     const inApp = inAppBrowser();
     if (inApp) {
       // アプリの中の画面ではGoogleがログインを断るので、ボタンの代わりにブラウザで開く案内を出す
@@ -165,6 +165,7 @@ export function renderSettings(root) {
       syncState.user
         ? h('div', { class: 'box stack-s' },
           h('p', { class: 'body strong' }, '記録はこの端末と、あなた専用のクラウドの両方に保存されています'),
+          h('p', { class: 'note' }, 'お気に入りの作品名は、「探す」の並び順を決めるための集計に使います。だれのお気に入りかは、ほかの利用者には見えません。'),
           h('p', { class: 'body' }, '通信できないときも記録でき、つながったときにクラウドへ送ります。機種変更しても、同じGoogleアカウントでログインすれば記録が戻ります。'))
         : h('div', { class: 'box box-warn stack-s' },
           h('p', { class: 'body strong' }, '注意：記録はこの端末のこのブラウザの中にだけ保存されています'),
@@ -182,7 +183,7 @@ export function renderSettings(root) {
         h('dt', {}, 'アプリ'), h('dd', {}, h('span', { class: 'num' }, `v${APP_VERSION}`)),
         h('dt', {}, '作品データ'), h('dd', {}, `${app.ix.works.size}作品（作成：${(app.master.generated_at || '').slice(0, 10) || '不明'}）`),
         h('dt', {}, '保存場所'), h('dd', {}, syncState.user ? 'このブラウザのIndexedDB／クラウド（Firebase・東京）' : 'このブラウザのIndexedDB'),
-        h('dt', {}, 'データの出典'), h('dd', {}, h('a', { href: 'https://ndlsearch.ndl.go.jp/', target: '_blank', rel: 'noopener' }, 'NDLサーチ'), 'のAPIを使っています（巻のISBN・発売年月）'),
+        h('dt', {}, 'データの出典'), h('dd', {}, h('a', { href: 'https://ndlsearch.ndl.go.jp/', target: '_blank', rel: 'noopener' }, 'NDLサーチ'), 'のAPIを使っています（巻のISBN・発売年月）。昔の作品は、', h('a', { href: 'https://github.com/mediaarts-db/dataset', target: '_blank', rel: 'noopener' }, 'メディア芸術データベースデータセット'), '（国立アートリサーチセンター。自由に二次利用できるデータ）を編集・加工して使っています'),
         h('dt', {}, 'フォント'), h('dd', {}, 'Zen Maru Gothic、Montserrat（SIL Open Font License 1.1／Google Fonts）')),
       h('p', { class: 'note' }, '作品データの対応表には、確認中の仮データが含まれます。')));
 }
