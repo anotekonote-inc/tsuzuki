@@ -15,8 +15,8 @@
    "kind": "連載",
    "title": "おかあさんクエスト",
    "url": "https://bunshun.jp/category/saho_quest",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/a/1/1200wm/img_a14b0c054c735ff422e6e47a726b826f223520.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/a/1/360/img_a14b0c054c735ff422e6e47a726b826f223520.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -220,7 +220,9 @@
     "#4E7EFC",
     "#D2B43C"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/a/1/1200wm/img_a14b0c054c735ff422e6e47a726b826f223520.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/a/1/1200wm/img_a14b0c054c735ff422e6e47a726b826f223520.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "unders": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -228,8 +230,8 @@
    "kind": "連載",
    "title": "アンダーズ〈里奈の物語〉",
    "url": "https://bunshun.jp/category/unders",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/a/6/1200wm/img_a61367c6143f2ef7ea2fa37148d2a358265794.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/a/6/400/img_a61367c6143f2ef7ea2fa37148d2a358265794.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -363,7 +365,9 @@
     "#E83D9E",
     "#35549C"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/a/6/1200wm/img_a61367c6143f2ef7ea2fa37148d2a358265794.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/a/6/1200wm/img_a61367c6143f2ef7ea2fa37148d2a358265794.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "oniheicomic": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -371,8 +375,8 @@
    "kind": "連載",
    "title": "鬼平犯科帳",
    "url": "https://bunshun.jp/category/oniheicomic",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/2/1/1200wm/img_212af96c24042cb313f62fcec1dbb16d252991.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/2/1/360/img_212af96c24042cb313f62fcec1dbb16d252991.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -555,7 +559,9 @@
     "#F3A364",
     "#E50413"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/2/1/1200wm/img_212af96c24042cb313f62fcec1dbb16d252991.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/2/1/1200wm/img_212af96c24042cb313f62fcec1dbb16d252991.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "shotai": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -563,8 +569,8 @@
    "kind": "連載",
    "title": "小隊",
    "url": "https://bunshun.jp/category/shotai",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/a/7/1200wm/img_a7568f90b110b766a5982158a565ac9d316858.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/a/7/360/img_a7568f90b110b766a5982158a565ac9d316858.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -719,7 +725,9 @@
     "#016401",
     "#FD1B01"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/a/7/1200wm/img_a7568f90b110b766a5982158a565ac9d316858.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/a/7/1200wm/img_a7568f90b110b766a5982158a565ac9d316858.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "tinystories": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -727,8 +735,8 @@
    "kind": "連載",
    "title": "マンガ タイニーストーリーズ",
    "url": "https://bunshun.jp/category/tinystories",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/b/a/1200wm/img_bac16b532ffad6e098699f3ea9d5568e172484.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/b/a/360/img_bac16b532ffad6e098699f3ea9d5568e172484.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -820,7 +828,9 @@
     "#A30A5C",
     "#594D11"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/b/a/1200wm/img_bac16b532ffad6e098699f3ea9d5568e172484.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/b/a/1200wm/img_bac16b532ffad6e098699f3ea9d5568e172484.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "ichiichikyuu": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -828,8 +838,8 @@
    "kind": "連載",
    "title": "イチイチキュ!!!",
    "url": "https://bunshun.jp/category/ichiichikyuu",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/3/0/1200wm/img_306cd4d7b31dab0af1ca88a59b9cb1a1493038.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/3/0/400/img_306cd4d7b31dab0af1ca88a59b9cb1a1493038.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -956,7 +966,9 @@
     "#F40000",
     "#F96363"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/3/0/1200wm/img_306cd4d7b31dab0af1ca88a59b9cb1a1493038.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/3/0/1200wm/img_306cd4d7b31dab0af1ca88a59b9cb1a1493038.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "hinako": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -964,8 +976,8 @@
    "kind": "連載",
    "title": "ひよっこ社労士のヒナコ",
    "url": "https://bunshun.jp/category/hinako",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/5/a/1200wm/img_5a0e4c50c057541bf97506366b296f0e246102.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/5/a/400/img_5a0e4c50c057541bf97506366b296f0e246102.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -1085,7 +1097,9 @@
     "#FAF669",
     "#9DEF8B"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/5/a/1200wm/img_5a0e4c50c057541bf97506366b296f0e246102.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/5/a/1200wm/img_5a0e4c50c057541bf97506366b296f0e246102.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "getback": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -1093,8 +1107,8 @@
    "kind": "連載",
    "title": "ゲットバック",
    "url": "https://bunshun.jp/category/getback",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/6/9/1200wm/img_69498e2f441ddbc4abf249f30c4bdfa0167266.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/6/9/400/img_69498e2f441ddbc4abf249f30c4bdfa0167266.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -1193,7 +1207,9 @@
     "#FAD5C2",
     "#9ADCFD"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/6/9/1200wm/img_69498e2f441ddbc4abf249f30c4bdfa0167266.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/6/9/1200wm/img_69498e2f441ddbc4abf249f30c4bdfa0167266.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "akujo": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -1201,8 +1217,8 @@
    "kind": "連載",
    "title": "灰汁女",
    "url": "https://bunshun.jp/category/akujo",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/f/6/1200wm/img_f6e107aada445084a9f74416fffdfcb81485364.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/f/6/400/img_f6e107aada445084a9f74416fffdfcb81485364.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -1287,7 +1303,9 @@
     "#244B64",
     "#941B3A"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/f/6/1200wm/img_f6e107aada445084a9f74416fffdfcb81485364.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/f/6/1200wm/img_f6e107aada445084a9f74416fffdfcb81485364.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "Michael_kodou": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -1295,8 +1313,8 @@
    "kind": "連載",
    "title": "ミカエルの鼓動",
    "url": "https://bunshun.jp/category/Michael_kodou",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/d/6/1200wm/img_d6f041e867287edd7209d3975285ea3c252381.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/d/6/400/img_d6f041e867287edd7209d3975285ea3c252381.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -1374,7 +1392,9 @@
     "#D90D19",
     "#E5646B"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/d/6/1200wm/img_d6f041e867287edd7209d3975285ea3c252381.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/d/6/1200wm/img_d6f041e867287edd7209d3975285ea3c252381.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "consultantsurvive": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -1382,8 +1402,8 @@
    "kind": "連載",
    "title": "コンサル・サバイブ",
    "url": "https://bunshun.jp/category/consultantsurvive",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/9/2/1200wm/img_929e99a6827004010c171c3ecada884e169533.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/9/2/400/img_929e99a6827004010c171c3ecada884e169533.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -1475,7 +1495,9 @@
     "#6C3A6B",
     "#FE01FE"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/9/2/1200wm/img_929e99a6827004010c171c3ecada884e169533.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/9/2/1200wm/img_929e99a6827004010c171c3ecada884e169533.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "blessedchildren": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -1483,8 +1505,8 @@
    "kind": "連載",
    "title": "ブレスド・チルドレン",
    "url": "https://bunshun.jp/category/blessedchildren",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/7/2/1200wm/img_72502ddc9acd87753e692f6c9507b29f1622223.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/7/2/400/img_72502ddc9acd87753e692f6c9507b29f1622223.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -1569,7 +1591,9 @@
     "#FEBA6C",
     "#4B0202"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/7/2/1200wm/img_72502ddc9acd87753e692f6c9507b29f1622223.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/7/2/1200wm/img_72502ddc9acd87753e692f6c9507b29f1622223.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "sasada": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -1577,8 +1601,8 @@
    "kind": "連載",
    "title": "佐々田は友達",
    "url": "https://bunshun.jp/category/sasada",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/0/f/1200wm/img_0fd0f0b73954804f695caed5fd525279185126.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/0/f/400/img_0fd0f0b73954804f695caed5fd525279185126.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -1691,7 +1715,9 @@
     "#FEFEFE",
     "#8464AA"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/0/f/1200wm/img_0fd0f0b73954804f695caed5fd525279185126.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/0/f/1200wm/img_0fd0f0b73954804f695caed5fd525279185126.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "isyaryou-kicchiri": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -1699,8 +1725,8 @@
    "kind": "連載",
    "title": "慰謝料きっちりいただきます",
    "url": "https://bunshun.jp/category/isyaryou-kicchiri",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/9/3/1200wm/img_9335b0833852507cbd8f8764828df54c251668.png",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/9/3/400/img_9335b0833852507cbd8f8764828df54c251668.png",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -1778,7 +1804,9 @@
     "#F6C9DD",
     "#E1636C"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/9/3/1200wm/img_9335b0833852507cbd8f8764828df54c251668.png"
+   "colors_from": "https://bunshun.jp/mwimgs/9/3/1200wm/img_9335b0833852507cbd8f8764828df54c251668.png",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "sahoo": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -1786,8 +1814,8 @@
    "kind": "連載",
    "title": "きょうも厄日です",
    "url": "https://bunshun.jp/category/sahoo",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/b/6/1200wm/img_b6cd79c76fe216e51ccfb3bcb910cad997057.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/b/6/360/img_b6cd79c76fe216e51ccfb3bcb910cad997057.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -1991,7 +2019,9 @@
     "#53BCE9",
     "#3A84A3"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/b/6/1200wm/img_b6cd79c76fe216e51ccfb3bcb910cad997057.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/b/6/1200wm/img_b6cd79c76fe216e51ccfb3bcb910cad997057.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "hebo-samurai": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -1999,8 +2029,8 @@
    "kind": "連載",
    "title": "へぼ侍",
    "url": "https://bunshun.jp/category/hebo-samurai",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/c/3/1200wm/img_c3f479a997bb406e8b80313ec0649b36285335.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/c/3/400/img_c3f479a997bb406e8b80313ec0649b36285335.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -2099,7 +2129,9 @@
     "#F26C6C",
     "#DBBB01"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/c/3/1200wm/img_c3f479a997bb406e8b80313ec0649b36285335.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/c/3/1200wm/img_c3f479a997bb406e8b80313ec0649b36285335.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "ryoumagayuku": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -2107,8 +2139,8 @@
    "kind": "連載",
    "title": "竜馬がゆく",
    "url": "https://bunshun.jp/category/ryoumagayuku",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/a/2/1200wm/img_a22d81d86786149596195498ef63652e279089.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/a/2/400/img_a22d81d86786149596195498ef63652e279089.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -2277,7 +2309,9 @@
     "#FCD4A5",
     "#FE7653"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/a/2/1200wm/img_a22d81d86786149596195498ef63652e279089.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/a/2/1200wm/img_a22d81d86786149596195498ef63652e279089.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "nyanoongaeshi": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -2285,8 +2319,8 @@
    "kind": "連載",
    "title": "にゃーの恩返し",
    "url": "https://bunshun.jp/category/nyanoongaeshi",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/a/a/1200wm/img_aaf774699f15401fbbdf357c3e7ce0f7228203.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/a/a/400/img_aaf774699f15401fbbdf357c3e7ce0f7228203.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -2385,7 +2419,9 @@
     "#FFCC3B",
     "#FDF4BB"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/a/a/1200wm/img_aaf774699f15401fbbdf357c3e7ce0f7228203.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/a/a/1200wm/img_aaf774699f15401fbbdf357c3e7ce0f7228203.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "ohayou-shippo": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -2393,8 +2429,8 @@
    "kind": "連載",
    "title": "おはようしっぽ",
    "url": "https://bunshun.jp/category/ohayou-shippo",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/8/0/1200wm/img_80ba2ea443d85c8d779129d3aba9e976148256.png",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/8/0/400/img_80ba2ea443d85c8d779129d3aba9e976148256.png",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -2514,7 +2550,9 @@
     "#F9CABB",
     "#3D3432"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/8/0/1200wm/img_80ba2ea443d85c8d779129d3aba9e976148256.png"
+   "colors_from": "https://bunshun.jp/mwimgs/8/0/1200wm/img_80ba2ea443d85c8d779129d3aba9e976148256.png",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "hu_toko": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -2522,8 +2560,8 @@
    "kind": "連載",
    "title": "大原さんちの不登校",
    "url": "https://bunshun.jp/category/hu_toko",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/0/3/1200wm/img_03f3acc239a291ea25b1f544eff0a018212205.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/0/3/400/img_03f3acc239a291ea25b1f544eff0a018212205.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -2629,7 +2667,9 @@
     "#FEECC2",
     "#82D8E4"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/0/3/1200wm/img_03f3acc239a291ea25b1f544eff0a018212205.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/0/3/1200wm/img_03f3acc239a291ea25b1f544eff0a018212205.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "nigerua": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -2637,8 +2677,8 @@
    "kind": "連載",
    "title": "逃げるA",
    "url": "https://bunshun.jp/category/nigerua",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/2/0/1200wm/img_20de5d4fad54c777fbd3cafaa945995d86094.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/2/0/400/img_20de5d4fad54c777fbd3cafaa945995d86094.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -2716,7 +2756,9 @@
     "#5D1C35",
     "#A42E5A"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/2/0/1200wm/img_20de5d4fad54c777fbd3cafaa945995d86094.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/2/0/1200wm/img_20de5d4fad54c777fbd3cafaa945995d86094.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "chotto": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -2724,8 +2766,8 @@
    "kind": "連載",
    "title": "人生ちょっと休んだら〜あちこち逃げる車中泊",
    "url": "https://bunshun.jp/category/chotto",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/f/e/1200wm/img_fe8947b2fadf05a4ae1624ed69d3e1a586127.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/f/e/400/img_fe8947b2fadf05a4ae1624ed69d3e1a586127.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -2817,7 +2859,9 @@
     "#5A6D94",
     "#532C1A"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/f/e/1200wm/img_fe8947b2fadf05a4ae1624ed69d3e1a586127.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/f/e/1200wm/img_fe8947b2fadf05a4ae1624ed69d3e1a586127.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "kabukityo0630_1": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -2825,8 +2869,8 @@
    "kind": "連載",
    "title": "【マンガ】歌舞伎町で、1千万円ホストに貢いだ末路",
    "url": "https://bunshun.jp/category/kabukityo0630_1",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/5/a/1200wm/img_5a6a8c053a8cb9801993152ad328a214167333.png",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/5/a/400/img_5a6a8c053a8cb9801993152ad328a214167333.png",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -2849,7 +2893,9 @@
     "#FED3FE",
     "#BE73C3"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/5/a/1200wm/img_5a6a8c053a8cb9801993152ad328a214167333.png"
+   "colors_from": "https://bunshun.jp/mwimgs/5/a/1200wm/img_5a6a8c053a8cb9801993152ad328a214167333.png",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "kamisamanoiruie": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -2857,8 +2903,8 @@
    "kind": "連載",
    "title": "「神様」のいる家で育ちました～宗教2世な私たち～",
    "url": "https://bunshun.jp/category/kamisamanoiruie",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/f/e/1200wm/img_fee6dd3c0d04158d3cee66c74bf0862a400250.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/f/e/400/img_fee6dd3c0d04158d3cee66c74bf0862a400250.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -2943,7 +2989,9 @@
     "#FEFEFE",
     "#FACCA3"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/f/e/1200wm/img_fee6dd3c0d04158d3cee66c74bf0862a400250.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/f/e/1200wm/img_fee6dd3c0d04158d3cee66c74bf0862a400250.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "todaijoshi": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -2951,8 +2999,8 @@
    "kind": "連載",
    "title": "東大女子という生き方",
    "url": "https://bunshun.jp/category/todaijoshi",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/0/5/1200wm/img_05fc9de47287715aec08fa5b40e17805229331.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/0/5/400/img_05fc9de47287715aec08fa5b40e17805229331.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -3030,7 +3078,9 @@
     "#FEFEFE",
     "#EA638B"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/0/5/1200wm/img_05fc9de47287715aec08fa5b40e17805229331.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/0/5/1200wm/img_05fc9de47287715aec08fa5b40e17805229331.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "hirowaretaotoko": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -3038,8 +3088,8 @@
    "kind": "連載",
    "title": "拾われた男",
    "url": "https://bunshun.jp/category/hirowaretaotoko",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/2/f/1200wm/img_2f058d5c9d6fea8444f7370d57bac7f6232895.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/2/f/400/img_2f058d5c9d6fea8444f7370d57bac7f6232895.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -3152,7 +3202,9 @@
     "#5EB592",
     "#9EBB73"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/2/f/1200wm/img_2f058d5c9d6fea8444f7370d57bac7f6232895.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/2/f/1200wm/img_2f058d5c9d6fea8444f7370d57bac7f6232895.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "rikeikunno": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -3160,8 +3212,8 @@
    "kind": "連載",
    "title": "理系クンの日々ステイホーム育児",
    "url": "https://bunshun.jp/category/rikeikunno",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/6/6/1200wm/img_6663ad0f0502139e263052c97346ed15127738.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/6/6/400/img_6663ad0f0502139e263052c97346ed15127738.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -3295,7 +3347,9 @@
     "#D2DE4C",
     "#42441C"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/6/6/1200wm/img_6663ad0f0502139e263052c97346ed15127738.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/6/6/1200wm/img_6663ad0f0502139e263052c97346ed15127738.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "nanzan": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -3303,8 +3357,8 @@
    "kind": "連載",
    "title": "大難産",
    "url": "https://bunshun.jp/category/nanzan",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/f/a/1200wm/img_fab13de31bc083d24fa3f211a8fc243c238419.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/f/a/400/img_fab13de31bc083d24fa3f211a8fc243c238419.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -3403,7 +3457,9 @@
     "#E52D64",
     "#F4A425"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/f/a/1200wm/img_fab13de31bc083d24fa3f211a8fc243c238419.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/f/a/1200wm/img_fab13de31bc083d24fa3f211a8fc243c238419.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "piripiritobiribiri": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -3411,8 +3467,8 @@
    "kind": "連載",
    "title": "ピリピリとビリビリ",
    "url": "https://bunshun.jp/category/piripiritobiribiri",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/a/2/1200wm/img_a247481c862961b99c85eb66bd5cc8192811346.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/a/2/400/img_a247481c862961b99c85eb66bd5cc8192811346.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -3525,7 +3581,9 @@
     "#FCDA01",
     "#956403"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/a/2/1200wm/img_a247481c862961b99c85eb66bd5cc8192811346.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/a/2/1200wm/img_a247481c862961b99c85eb66bd5cc8192811346.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "shinsengumi": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -3533,8 +3591,8 @@
    "kind": "連載",
    "title": "新選組血風録",
    "url": "https://bunshun.jp/category/shinsengumi",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/d/c/1200wm/img_dc401a0828e7d41e6d3f15f9071a79ea311389.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/d/c/400/img_dc401a0828e7d41e6d3f15f9071a79ea311389.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -3745,7 +3803,9 @@
     "#34B9B6",
     "#74CB7B"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/d/c/1200wm/img_dc401a0828e7d41e6d3f15f9071a79ea311389.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/d/c/1200wm/img_dc401a0828e7d41e6d3f15f9071a79ea311389.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "shonen": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -3753,8 +3813,8 @@
    "kind": "連載",
    "title": "少年と犬",
    "url": "https://bunshun.jp/category/shonen",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/d/3/1200wm/img_d32df2c3b6052d522fa111a950ea2475303203.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/d/3/400/img_d32df2c3b6052d522fa111a950ea2475303203.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -3839,7 +3899,9 @@
     "#247CAA",
     "#C30D25"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/d/3/1200wm/img_d32df2c3b6052d522fa111a950ea2475303203.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/d/3/1200wm/img_d32df2c3b6052d522fa111a950ea2475303203.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "lageri": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -3847,8 +3909,8 @@
    "kind": "連載",
    "title": "ラーゲリ　収容所から来た遺書",
    "url": "https://bunshun.jp/category/lageri",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/0/8/1200wm/img_08d9157c676c7cf79e24be031858231d304081.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/0/8/400/img_08d9157c676c7cf79e24be031858231d304081.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -3933,7 +3995,9 @@
     "#85454C",
     "#ECBBC1"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/0/8/1200wm/img_08d9157c676c7cf79e24be031858231d304081.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/0/8/1200wm/img_08d9157c676c7cf79e24be031858231d304081.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "bankisha": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -3941,8 +4005,8 @@
    "kind": "連載",
    "title": "盤記者！",
    "url": "https://bunshun.jp/category/bankisha",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/5/8/1200wm/img_587a7a2a4ab7e64100cb239c33236e97273191.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/5/8/400/img_587a7a2a4ab7e64100cb239c33236e97273191.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -4020,7 +4084,9 @@
     "#D58B2D",
     "#A22D54"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/5/8/1200wm/img_587a7a2a4ab7e64100cb239c33236e97273191.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/5/8/1200wm/img_587a7a2a4ab7e64100cb239c33236e97273191.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "soshitebatonhawatasareta": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -4028,8 +4094,8 @@
    "kind": "連載",
    "title": "そして、バトンは渡された",
    "url": "https://bunshun.jp/category/soshitebatonhawatasareta",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/a/c/1200wm/img_ac121c6232730fb06cc449c2546ca1d9213149.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/a/c/400/img_ac121c6232730fb06cc449c2546ca1d9213149.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -4121,7 +4187,9 @@
     "#015D3E",
     "#C35303"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/a/c/1200wm/img_ac121c6232730fb06cc449c2546ca1d9213149.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/a/c/1200wm/img_ac121c6232730fb06cc449c2546ca1d9213149.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "bakumatsu": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -4129,8 +4197,8 @@
    "kind": "連載",
    "title": "幕末",
    "url": "https://bunshun.jp/category/bakumatsu",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/1/2/1200wm/img_12c146360e2da0f4089ccfc15af0986c249554.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/1/2/400/img_12c146360e2da0f4089ccfc15af0986c249554.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -4257,7 +4325,9 @@
     "#C3AC74",
     "#C40D23"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/1/2/1200wm/img_12c146360e2da0f4089ccfc15af0986c249554.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/1/2/1200wm/img_12c146360e2da0f4089ccfc15af0986c249554.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "bokugaottonideaumade": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -4265,8 +4335,8 @@
    "kind": "連載",
    "title": "マンガ 僕が夫に出会うまで",
    "url": "https://bunshun.jp/category/bokugaottonideaumade",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/2/8/1200wm/img_28fe65e0b22bc554e5419e5fba3dd411190459.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/2/8/400/img_28fe65e0b22bc554e5419e5fba3dd411190459.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -4358,7 +4428,9 @@
     "#FEFDFD",
     "#F6BBCE"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/2/8/1200wm/img_28fe65e0b22bc554e5419e5fba3dd411190459.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/2/8/1200wm/img_28fe65e0b22bc554e5419e5fba3dd411190459.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "azarashinekowokau": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -4366,8 +4438,8 @@
    "kind": "連載",
    "title": "あざらし、猫をかう。",
    "url": "https://bunshun.jp/category/azarashinekowokau",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/7/1/1200wm/img_711f08bfa76e4873a4c4e4e9f68b13c3219809.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/7/1/400/img_711f08bfa76e4873a4c4e4e9f68b13c3219809.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -4459,7 +4531,9 @@
     "#FCEC74",
     "#FFFBAD"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/7/1/1200wm/img_711f08bfa76e4873a4c4e4e9f68b13c3219809.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/7/1/1200wm/img_711f08bfa76e4873a4c4e4e9f68b13c3219809.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "fusedyyy": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -4467,8 +4541,8 @@
    "kind": "連載",
    "title": "明日、世界が滅びるかもなので、本日は帰りません。",
    "url": "https://bunshun.jp/category/fusedyyy",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/3/b/1200wm/img_3bbaad3188804ebda863d15974c05601149978.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/3/b/400/img_3bbaad3188804ebda863d15974c05601149978.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -4574,7 +4648,9 @@
     "#DDDCE3",
     "#FEEBAB"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/3/b/1200wm/img_3bbaad3188804ebda863d15974c05601149978.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/3/b/1200wm/img_3bbaad3188804ebda863d15974c05601149978.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "musukogaijime": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -4582,8 +4658,8 @@
    "kind": "連載",
    "title": "息子がいじめの加害者に？",
    "url": "https://bunshun.jp/category/musukogaijime",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/1/6/1200wm/img_16dc7fe4d7d1999e03d614caaa1d882d133140.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/1/6/400/img_16dc7fe4d7d1999e03d614caaa1d882d133140.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -4689,7 +4765,9 @@
     "#BCE3EA",
     "#D4B466"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/1/6/1200wm/img_16dc7fe4d7d1999e03d614caaa1d882d133140.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/1/6/1200wm/img_16dc7fe4d7d1999e03d614caaa1d882d133140.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "murakami": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -4697,8 +4775,8 @@
    "kind": "連載",
    "title": "生涯投資家",
    "url": "https://bunshun.jp/category/murakami",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/9/c/1200wm/img_9c598114f0b93b280538f1daf599decb93191.png",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/9/c/400/img_9c598114f0b93b280538f1daf599decb93191.png",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -4783,7 +4861,9 @@
     "#1284AC",
     "#FDF200"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/9/c/1200wm/img_9c598114f0b93b280538f1daf599decb93191.png"
+   "colors_from": "https://bunshun.jp/mwimgs/9/c/1200wm/img_9c598114f0b93b280538f1daf599decb93191.png",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "utsubyou-kudan": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -4791,8 +4871,8 @@
    "kind": "連載",
    "title": "マンガ うつ病九段",
    "url": "https://bunshun.jp/category/utsubyou-kudan",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/2/4/1200wm/img_24d4c240c9dce5c33ded81553321de79135987.png",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/2/4/400/img_24d4c240c9dce5c33ded81553321de79135987.png",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -4891,7 +4971,9 @@
     "#241916",
     "#4976FF"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/2/4/1200wm/img_24d4c240c9dce5c33ded81553321de79135987.png"
+   "colors_from": "https://bunshun.jp/mwimgs/2/4/1200wm/img_24d4c240c9dce5c33ded81553321de79135987.png",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "20seikikaijikenannai": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -4899,8 +4981,8 @@
    "kind": "連載",
    "title": "20世紀怪事件案内",
    "url": "https://bunshun.jp/category/20seikikaijikenannai",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/a/e/1200wm/img_ae88b7f4e2b8388516fa7e011d574711261392.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/a/e/400/img_ae88b7f4e2b8388516fa7e011d574711261392.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -4999,7 +5081,9 @@
     "#C48CFB",
     "#9469B4"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/a/e/1200wm/img_ae88b7f4e2b8388516fa7e011d574711261392.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/a/e/1200wm/img_ae88b7f4e2b8388516fa7e011d574711261392.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "sherlock": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -5007,8 +5091,8 @@
    "kind": "連載",
    "title": "シャーロック＋アカデミー",
    "url": "https://bunshun.jp/category/sherlock",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/2/4/1200wm/img_24461b09be1eaa2450db4e544ef11543255901.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/2/4/400/img_24461b09be1eaa2450db4e544ef11543255901.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -5093,7 +5177,9 @@
     "#11192C",
     "#1E839B"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/2/4/1200wm/img_24461b09be1eaa2450db4e544ef11543255901.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/2/4/1200wm/img_24461b09be1eaa2450db4e544ef11543255901.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "datte-karappo": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -5101,8 +5187,8 @@
    "kind": "連載",
    "title": "だって私は空っぽだから",
    "url": "https://bunshun.jp/category/datte-karappo",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/0/1/1200wm/img_0134c1a27682c3689a9f26d0df478f8d143581.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/0/1/400/img_0134c1a27682c3689a9f26d0df478f8d143581.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -5201,7 +5287,9 @@
     "#AA4B7C",
     "#C3A3AB"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/0/1/1200wm/img_0134c1a27682c3689a9f26d0df478f8d143581.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/0/1/1200wm/img_0134c1a27682c3689a9f26d0df478f8d143581.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "sitaihakataru": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -5209,8 +5297,8 @@
    "kind": "連載",
    "title": "死体は語る",
    "url": "https://bunshun.jp/category/sitaihakataru",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/7/d/1200wm/img_7d82d4f4e7fb1f2803284fd1e2b62231184553.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/7/d/400/img_7d82d4f4e7fb1f2803284fd1e2b62231184553.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -5295,7 +5383,9 @@
     "#9A0101",
     "#BD5C5A"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/7/d/1200wm/img_7d82d4f4e7fb1f2803284fd1e2b62231184553.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/7/d/1200wm/img_7d82d4f4e7fb1f2803284fd1e2b62231184553.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "renai-saiban": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -5303,8 +5393,8 @@
    "kind": "連載",
    "title": "恋愛裁判",
    "url": "https://bunshun.jp/category/renai-saiban",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/8/8/1200wm/img_88d9e240af092f7f130a8a2a2c0db777411205.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/8/8/400/img_88d9e240af092f7f130a8a2a2c0db777411205.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -5382,7 +5472,9 @@
     "#A6816A",
     "#952C44"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/8/8/1200wm/img_88d9e240af092f7f130a8a2a2c0db777411205.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/8/8/1200wm/img_88d9e240af092f7f130a8a2a2c0db777411205.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "emdmsyndrome": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -5390,8 +5482,8 @@
    "kind": "連載",
    "title": "EMDM症候群",
    "url": "https://bunshun.jp/category/emdmsyndrome",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/7/4/1200wm/img_74a441a11a7715c072222d579430488c902546.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/7/4/400/img_74a441a11a7715c072222d579430488c902546.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -5469,7 +5561,9 @@
     "#8D9B53",
     "#C53C56"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/7/4/1200wm/img_74a441a11a7715c072222d579430488c902546.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/7/4/1200wm/img_74a441a11a7715c072222d579430488c902546.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "shinubazu": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -5477,8 +5571,8 @@
    "kind": "連載",
    "title": "死ぬまでバズってろ!!",
    "url": "https://bunshun.jp/category/shinubazu",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/6/0/1200wm/img_604002587bc1559b4b49e45c273d57dd259451.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/6/0/400/img_604002587bc1559b4b49e45c273d57dd259451.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -5556,7 +5650,9 @@
     "#ECE39C",
     "#45F1C9"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/6/0/1200wm/img_604002587bc1559b4b49e45c273d57dd259451.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/6/0/1200wm/img_604002587bc1559b4b49e45c273d57dd259451.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "sukuuoni": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -5564,8 +5660,8 @@
    "kind": "連載",
    "title": "棲くう鬼",
    "url": "https://bunshun.jp/category/sukuuoni",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/9/c/1200wm/img_9ce08a044339cd41f3dfa147305002b12947058.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/9/c/400/img_9ce08a044339cd41f3dfa147305002b12947058.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -5643,7 +5739,9 @@
     "#740103",
     "#826A04"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/9/c/1200wm/img_9ce08a044339cd41f3dfa147305002b12947058.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/9/c/1200wm/img_9ce08a044339cd41f3dfa147305002b12947058.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "showakaijikenannai": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -5651,8 +5749,8 @@
    "kind": "連載",
    "title": "昭和怪事件案内",
    "url": "https://bunshun.jp/category/showakaijikenannai",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/a/5/1200wm/img_a5a7cf5c34684310d763254ab3753f31325058.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/a/5/400/img_a5a7cf5c34684310d763254ab3753f31325058.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -5758,7 +5856,9 @@
     "#DDCA01",
     "#CC1205"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/a/5/1200wm/img_a5a7cf5c34684310d763254ab3753f31325058.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/a/5/1200wm/img_a5a7cf5c34684310d763254ab3753f31325058.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "all_greens": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -5766,8 +5866,8 @@
    "kind": "連載",
    "title": "万事快調",
    "url": "https://bunshun.jp/category/all_greens",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/d/0/1200wm/img_d02c4781f2f114d47b88b6fd9326ca8e1725399.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/d/0/400/img_d02c4781f2f114d47b88b6fd9326ca8e1725399.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -5859,7 +5959,9 @@
     "#3A821B",
     "#FD2B34"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/d/0/1200wm/img_d02c4781f2f114d47b88b6fd9326ca8e1725399.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/d/0/1200wm/img_d02c4781f2f114d47b88b6fd9326ca8e1725399.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "sekigannosyoujyo": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -5867,8 +5969,8 @@
    "kind": "連載",
    "title": "隻眼の少女",
    "url": "https://bunshun.jp/category/sekigannosyoujyo",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/3/b/1200wm/img_3b7a37f01c338144729e54740a812a6e294931.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/3/b/400/img_3b7a37f01c338144729e54740a812a6e294931.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -5981,7 +6083,9 @@
     "#6B73B3",
     "#6B0104"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/3/b/1200wm/img_3b7a37f01c338144729e54740a812a6e294931.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/3/b/1200wm/img_3b7a37f01c338144729e54740a812a6e294931.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "sonorei-genkaku": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -5989,8 +6093,8 @@
    "kind": "連載",
    "title": "その霊、幻覚です。",
    "url": "https://bunshun.jp/category/sonorei-genkaku",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/6/6/1200wm/img_66835e072bb93f1dfc460ea0f40860c3111461.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/6/6/400/img_66835e072bb93f1dfc460ea0f40860c3111461.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -6075,7 +6179,9 @@
     "#FEFEFE",
     "#C3ACD2"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/6/6/1200wm/img_66835e072bb93f1dfc460ea0f40860c3111461.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/6/6/1200wm/img_66835e072bb93f1dfc460ea0f40860c3111461.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "kaidan-osho": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -6083,8 +6189,8 @@
    "kind": "連載",
    "title": "怪談和尚",
    "url": "https://bunshun.jp/category/kaidan-osho",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/e/9/1200wm/img_e9c34f8a0220398cb34deab94aed9a1f285904.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/e/9/400/img_e9c34f8a0220398cb34deab94aed9a1f285904.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -6190,7 +6296,9 @@
     "#6B6D9D",
     "#D9D56D"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/e/9/1200wm/img_e9c34f8a0220398cb34deab94aed9a1f285904.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/e/9/1200wm/img_e9c34f8a0220398cb34deab94aed9a1f285904.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "uzugawamura": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -6198,8 +6306,8 @@
    "kind": "連載",
    "title": "鵜頭川村事件",
    "url": "https://bunshun.jp/category/uzugawamura",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/7/4/1200wm/img_746755a641ccb89ee3e8838aadc7f75f205466.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/7/4/400/img_746755a641ccb89ee3e8838aadc7f75f205466.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -6347,7 +6455,9 @@
     "#040505",
     "#B41C06"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/7/4/1200wm/img_746755a641ccb89ee3e8838aadc7f75f205466.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/7/4/1200wm/img_746755a641ccb89ee3e8838aadc7f75f205466.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "shylocks": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -6355,8 +6465,8 @@
    "kind": "連載",
    "title": "シャイロックの子供たち",
    "url": "https://bunshun.jp/category/shylocks",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/4/f/1200wm/img_4f6a0f2acacb3a8d9becb2f2fa26955771423.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/4/f/400/img_4f6a0f2acacb3a8d9becb2f2fa26955771423.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -6434,7 +6544,9 @@
     "#FBE9C9",
     "#D4433A"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/4/f/1200wm/img_4f6a0f2acacb3a8d9becb2f2fa26955771423.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/4/f/1200wm/img_4f6a0f2acacb3a8d9becb2f2fa26955771423.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "scoopnotamago": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -6442,8 +6554,8 @@
    "kind": "連載",
    "title": "スクープのたまご",
    "url": "https://bunshun.jp/category/scoopnotamago",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/1/d/1200wm/img_1d5c954245c2dc71fb3697b4ab13d308325263.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/1/d/400/img_1d5c954245c2dc71fb3697b4ab13d308325263.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -6535,7 +6647,9 @@
     "#FE3201",
     "#FE7A5B"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/1/d/1200wm/img_1d5c954245c2dc71fb3697b4ab13d308325263.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/1/d/1200wm/img_1d5c954245c2dc71fb3697b4ab13d308325263.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "waruinohaanatadesu": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -6543,8 +6657,8 @@
    "kind": "連載",
    "title": "悪いのはあなたです",
    "url": "https://bunshun.jp/category/waruinohaanatadesu",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/c/4/1200wm/img_c40576ec5e9640d7b70e7878e46e45d1613644.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/c/4/400/img_c40576ec5e9640d7b70e7878e46e45d1613644.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -6622,7 +6736,9 @@
     "#DCA4AA",
     "#9A2361"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/c/4/1200wm/img_c40576ec5e9640d7b70e7878e46e45d1613644.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/c/4/1200wm/img_c40576ec5e9640d7b70e7878e46e45d1613644.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "nagaihi": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -6630,8 +6746,8 @@
    "kind": "連載",
    "title": "日本のいちばん長い日",
    "url": "https://bunshun.jp/category/nagaihi",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/8/c/1200wm/img_8c585725bce5079c41158d7c82f8b322324420.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/8/c/400/img_8c585725bce5079c41158d7c82f8b322324420.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -6709,7 +6825,9 @@
     "#BC0201",
     "#03016E"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/8/c/1200wm/img_8c585725bce5079c41158d7c82f8b322324420.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/8/c/1200wm/img_8c585725bce5079c41158d7c82f8b322324420.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "hanasaka": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -6717,8 +6835,8 @@
    "kind": "連載",
    "title": "花もサカりのお年頃",
    "url": "https://bunshun.jp/category/hanasaka",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/0/2/1200wm/img_0232d389979a5fb22cbd16753b63cfe1267191.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/0/2/400/img_0232d389979a5fb22cbd16753b63cfe1267191.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -6810,7 +6928,9 @@
     "#C3CCE4",
     "#62ACF4"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/0/2/1200wm/img_0232d389979a5fb22cbd16753b63cfe1267191.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/0/2/1200wm/img_0232d389979a5fb22cbd16753b63cfe1267191.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "masamune": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -6818,8 +6938,8 @@
    "kind": "連載",
    "title": "幸せになりたいマサムネ君",
    "url": "https://bunshun.jp/category/masamune",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/1/5/1200wm/img_15e1af28964ac0db8242ece64a771853221044.png",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/1/5/400/img_15e1af28964ac0db8242ece64a771853221044.png",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -6897,7 +7017,9 @@
     "#FED5D9",
     "#9A93D3"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/1/5/1200wm/img_15e1af28964ac0db8242ece64a771853221044.png"
+   "colors_from": "https://bunshun.jp/mwimgs/1/5/1200wm/img_15e1af28964ac0db8242ece64a771853221044.png",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "koimato": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -6905,8 +7027,8 @@
    "kind": "連載",
    "title": "恋愛マトリョシカガール",
    "url": "https://bunshun.jp/category/koimato",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/3/0/1200wm/img_30e55301b572b8870390209c4ce942d9752603.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/3/0/400/img_30e55301b572b8870390209c4ce942d9752603.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -7005,7 +7127,9 @@
     "#E4B7D4",
     "#E0616E"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/3/0/1200wm/img_30e55301b572b8870390209c4ce942d9752603.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/3/0/1200wm/img_30e55301b572b8870390209c4ce942d9752603.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "hoshifuruyoruni": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -7013,8 +7137,8 @@
    "kind": "連載",
    "title": "甘い恋は星ふる夜に",
    "url": "https://bunshun.jp/category/hoshifuruyoruni",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/6/7/1200wm/img_671d0835dbbd75fe297c25d7738064f9151485.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/6/7/400/img_671d0835dbbd75fe297c25d7738064f9151485.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -7099,7 +7223,9 @@
     "#1B6CA5",
     "#1C3BAB"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/6/7/1200wm/img_671d0835dbbd75fe297c25d7738064f9151485.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/6/7/1200wm/img_671d0835dbbd75fe297c25d7738064f9151485.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "tabi-ama": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -7107,8 +7233,8 @@
    "kind": "連載",
    "title": "旅は愛いもの甘いもの",
    "url": "https://bunshun.jp/category/tabi-ama",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/7/5/1200wm/img_75f6b7ddf075b85e707c26750175dd7a114815.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/7/5/400/img_75f6b7ddf075b85e707c26750175dd7a114815.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -7200,7 +7326,9 @@
     "#FEFBC6",
     "#ED83AA"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/7/5/1200wm/img_75f6b7ddf075b85e707c26750175dd7a114815.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/7/5/1200wm/img_75f6b7ddf075b85e707c26750175dd7a114815.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "yamakoi": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -7208,8 +7336,8 @@
    "kind": "連載",
    "title": "やまとは恋のまほろば",
    "url": "https://bunshun.jp/category/yamakoi",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/6/5/1200wm/img_65f70f216cb9a78055407e83c59d37f0787049.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/6/5/400/img_65f70f216cb9a78055407e83c59d37f0787049.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -7336,7 +7464,9 @@
     "#FDFDFD",
     "#A3AD93"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/6/5/1200wm/img_65f70f216cb9a78055407e83c59d37f0787049.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/6/5/1200wm/img_65f70f216cb9a78055407e83c59d37f0787049.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "shigatsu": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -7344,8 +7474,8 @@
    "kind": "連載",
    "title": "四月になれば彼女は",
    "url": "https://bunshun.jp/category/shigatsu",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/6/f/1200wm/img_6fc2840ab234d58c924c44de824d992654991.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/6/f/400/img_6fc2840ab234d58c924c44de824d992654991.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -7423,7 +7553,9 @@
     "#BCCAF6",
     "#9C3B45"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/6/f/1200wm/img_6fc2840ab234d58c924c44de824d992654991.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/6/f/1200wm/img_6fc2840ab234d58c924c44de824d992654991.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "ryuunoishidan": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -7431,8 +7563,8 @@
    "kind": "連載",
    "title": "竜の医師団",
    "url": "https://bunshun.jp/category/ryuunoishidan",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/c/9/1200wm/img_c9e24a21cfc31cf40c6b1f5f35a595a8199638.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/c/9/400/img_c9e24a21cfc31cf40c6b1f5f35a595a8199638.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -7510,7 +7642,9 @@
     "#8CA473",
     "#DD646B"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/c/9/1200wm/img_c9e24a21cfc31cf40c6b1f5f35a595a8199638.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/c/9/1200wm/img_c9e24a21cfc31cf40c6b1f5f35a595a8199638.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "rapisu": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -7518,8 +7652,8 @@
    "kind": "連載",
    "title": "ラピスの心臓",
    "url": "https://bunshun.jp/category/rapisu",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/d/2/1200wm/img_d21080780db3456f48ed8085fac26cab315680.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/d/2/400/img_d21080780db3456f48ed8085fac26cab315680.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -7597,7 +7731,9 @@
     "#DAACF2",
     "#8B84C4"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/d/2/1200wm/img_d21080780db3456f48ed8085fac26cab315680.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/d/2/1200wm/img_d21080780db3456f48ed8085fac26cab315680.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "kemonogari": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -7605,8 +7741,8 @@
    "kind": "連載",
    "title": "ラドゥと旅路と獣狩り",
    "url": "https://bunshun.jp/category/kemonogari",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/e/8/1200wm/img_e808de132680705c93563a201296d768264644.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/e/8/400/img_e808de132680705c93563a201296d768264644.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -7684,7 +7820,9 @@
     "#2B2A2A",
     "#CC0C1C"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/e/8/1200wm/img_e808de132680705c93563a201296d768264644.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/e/8/1200wm/img_e808de132680705c93563a201296d768264644.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "tennimahou": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -7692,8 +7830,8 @@
    "kind": "連載",
    "title": "ある日から使えるようになった転移魔法が万能で生きるのが楽しくなりました",
    "url": "https://bunshun.jp/category/tennimahou",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/3/c/1200wm/img_3cd6e2e5b42f7d43349923d6cd7d1a8d285651.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/3/c/400/img_3cd6e2e5b42f7d43349923d6cd7d1a8d285651.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -7771,7 +7909,9 @@
     "#BDC4F4",
     "#EA2377"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/3/c/1200wm/img_3cd6e2e5b42f7d43349923d6cd7d1a8d285651.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/3/c/1200wm/img_3cd6e2e5b42f7d43349923d6cd7d1a8d285651.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "isekaioutyou": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -7779,8 +7919,8 @@
    "kind": "連載",
    "title": "異世界王朝物語　～転生したらネクロマンサー扱いされているわけだがそれも悪くないかと思い始めた～",
    "url": "https://bunshun.jp/category/isekaioutyou",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/c/9/1200wm/img_c96cc891cec448cb115bd04c9bc128ad259452.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/c/9/400/img_c96cc891cec448cb115bd04c9bc128ad259452.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -7858,7 +7998,9 @@
     "#74CBD2",
     "#D36D39"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/c/9/1200wm/img_c96cc891cec448cb115bd04c9bc128ad259452.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/c/9/1200wm/img_c96cc891cec448cb115bd04c9bc128ad259452.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "sagishi": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -7866,8 +8008,8 @@
    "kind": "連載",
    "title": "詐欺師的異世界生活～詐欺の技術で世界一の商人を目指します～",
    "url": "https://bunshun.jp/category/sagishi",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/6/4/1200wm/img_64b2790eeffc0fd757762f2561f73862287657.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/6/4/400/img_64b2790eeffc0fd757762f2561f73862287657.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -7945,7 +8087,9 @@
     "#FEFBB4",
     "#D5ED02"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/6/4/1200wm/img_64b2790eeffc0fd757762f2561f73862287657.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/6/4/1200wm/img_64b2790eeffc0fd757762f2561f73862287657.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "yuusyasama": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -7953,8 +8097,8 @@
    "kind": "連載",
    "title": "勇者様、昨夜もお楽しみでしたね。",
    "url": "https://bunshun.jp/category/yuusyasama",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/9/e/1200wm/img_9e0a1cadfd7a0e7a4531ec9b449ca1de253366.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/9/e/400/img_9e0a1cadfd7a0e7a4531ec9b449ca1de253366.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -8032,7 +8176,9 @@
     "#EDC6DB",
     "#FE8CAA"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/9/e/1200wm/img_9e0a1cadfd7a0e7a4531ec9b449ca1de253366.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/9/e/1200wm/img_9e0a1cadfd7a0e7a4531ec9b449ca1de253366.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "persianevoker": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -8040,8 +8186,8 @@
    "kind": "連載",
    "title": "ペルシャの幻術師",
    "url": "https://bunshun.jp/category/persianevoker",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/6/c/1200wm/img_6cf46b99224cdaed90ae40e974811620391279.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/6/c/400/img_6cf46b99224cdaed90ae40e974811620391279.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -8126,7 +8272,9 @@
     "#234C7A",
     "#F3DC61"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/6/c/1200wm/img_6cf46b99224cdaed90ae40e974811620391279.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/6/c/1200wm/img_6cf46b99224cdaed90ae40e974811620391279.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "akuyakureijo": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -8134,8 +8282,8 @@
    "kind": "連載",
    "title": "悪役令嬢バトルロワイヤル",
    "url": "https://bunshun.jp/category/akuyakureijo",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/9/a/1200wm/img_9aaaeae77316a97076641688b5ec4f1c880137.png",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/9/a/400/img_9aaaeae77316a97076641688b5ec4f1c880137.png",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -8227,7 +8375,9 @@
     "#DB828A",
     "#DD93CC"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/9/a/1200wm/img_9aaaeae77316a97076641688b5ec4f1c880137.png"
+   "colors_from": "https://bunshun.jp/mwimgs/9/a/1200wm/img_9aaaeae77316a97076641688b5ec4f1c880137.png",
+   "changed": false,
+   "colors_error": "HTTP 403"
   },
   "ore-yuushajyanai": {
    "first_seen_at": "2026-12-27T23:07:10+09:00",
@@ -8235,8 +8385,8 @@
    "kind": "連載",
    "title": "俺、勇者じゃないですから。～VR世界の頂点に君臨せし男。転生し、レベル１の無職からリスタートする～",
    "url": "https://bunshun.jp/category/ore-yuushajyanai",
-   "last_listed_at": "2026-12-27T23:07:10+09:00",
-   "thumb": "https://bunshun.jp/mwimgs/a/3/1200wm/img_a39cd534e683f3995caf62cd9eda0450236089.jpg",
+   "last_listed_at": "2026-12-28T01:11:45+09:00",
+   "thumb": "https://bunshun.ismcdn.jp/mwimgs/a/3/400/img_a39cd534e683f3995caf62cd9eda0450236089.jpg",
    "list_date": "",
    "authors": [],
    "schedule": "",
@@ -8335,19 +8485,21 @@
     "#DDEE2C",
     "#24437A"
    ],
-   "colors_from": "https://bunshun.jp/mwimgs/a/3/1200wm/img_a39cd534e683f3995caf62cd9eda0450236089.jpg"
+   "colors_from": "https://bunshun.jp/mwimgs/a/3/1200wm/img_a39cd534e683f3995caf62cd9eda0450236089.jpg",
+   "changed": false,
+   "colors_error": "HTTP 403"
   }
  },
  "colors_run": {
-  "ok": 76,
-  "bad": 0,
-  "left": 0
+  "ok": 0,
+  "bad": 76,
+  "left": 76
  },
  "last_run": {
-  "at": "2026-12-27T23:07:10+09:00",
+  "at": "2026-12-28T01:11:45+09:00",
   "mode": "light",
   "listed": 76,
-  "checked": 76,
+  "checked": 0,
   "failed": 0,
   "left": 0
  }

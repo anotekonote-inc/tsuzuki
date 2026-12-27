@@ -18,7 +18,7 @@
    "kind": "連載",
    "title": "グランブルーファンタジー",
    "url": "https://cycomi.com/title/1",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -34,7 +34,8 @@
     "#94A3C3",
     "#E3C1B1"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/9e7a30b95144912c9877d58da58a8c06.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/9e7a30b95144912c9877d58da58a8c06.png",
+   "changed": false
   },
   "2": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -42,7 +43,7 @@
    "kind": "連載",
    "title": "神撃のバハムート ミスタルシアサーガ",
    "url": "https://cycomi.com/title/2",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -58,7 +59,8 @@
     "#4AB3FE",
     "#9C6E41"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/320600ba0844e1232e0872af54ebc195.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/320600ba0844e1232e0872af54ebc195.png",
+   "changed": false
   },
   "3": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -66,7 +68,7 @@
    "kind": "連載",
    "title": "ＳＨＡＤＯＷＶＥＲＳＥ ありさデュエルバース",
    "url": "https://cycomi.com/title/3",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -82,7 +84,8 @@
     "#6A2D49",
     "#EA74AD"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/53c32ce46dfae0f5dcd4046d753d470c.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/53c32ce46dfae0f5dcd4046d753d470c.png",
+   "changed": false
   },
   "5": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -90,7 +93,7 @@
    "kind": "連載",
    "title": "２５５の５コマ",
    "url": "https://cycomi.com/title/5",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -102,7 +105,8 @@
    "checked_at": "2026-12-27T18:16:17+09:00",
    "thumb": "https://assets-web-prd.akamaized.net/images/png/twitter_card/4fb8654940f83d63baf6192fe7c92c69.png?ver=1772591132",
    "thumb_v": 2,
-   "colors_error": "HTTP 403"
+   "colors_error": "HTTP 403",
+   "changed": false
   },
   "8": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -110,7 +114,7 @@
    "kind": "連載",
    "title": "あいどるスマッシュ！",
    "url": "https://cycomi.com/title/8",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -126,7 +130,8 @@
     "#FEF629",
     "#FFD45B"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/8cdd5b358d3f88ef378ea580a00cbb9a.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/8cdd5b358d3f88ef378ea580a00cbb9a.png",
+   "changed": false
   },
   "9": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -134,7 +139,7 @@
    "kind": "連載",
    "title": "待機列ガール",
    "url": "https://cycomi.com/title/9",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -146,7 +151,8 @@
    "checked_at": "2026-12-27T18:16:17+09:00",
    "thumb": "https://assets-web-prd.akamaized.net/images/png/twitter_card/b8ba038555f2dcebeafe5e4bcc01620c.png?ver=1772591132",
    "thumb_v": 2,
-   "colors_error": "HTTP 403"
+   "colors_error": "HTTP 403",
+   "changed": false
   },
   "12": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -154,7 +160,7 @@
    "kind": "連載",
    "title": "群れなせ！シートン学園",
    "url": "https://cycomi.com/title/12",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -170,7 +176,8 @@
     "#FBD2C4",
     "#F39B54"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/6422eb7660466a5b73c464aa624aaec8.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/6422eb7660466a5b73c464aa624aaec8.png",
+   "changed": false
   },
   "20": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -178,7 +185,7 @@
    "kind": "連載",
    "title": "神撃のバハムート マナリアフレンズ",
    "url": "https://cycomi.com/title/20",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -190,7 +197,8 @@
    "checked_at": "2026-12-27T18:16:17+09:00",
    "thumb": "https://assets-web-prd.akamaized.net/images/png/twitter_card/dfaaacfc2a3fa99793cb0cf05d508278.png?ver=1772702001",
    "thumb_v": 2,
-   "colors_error": "HTTP 403"
+   "colors_error": "HTTP 403",
+   "changed": false
   },
   "22": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -198,7 +206,7 @@
    "kind": "連載",
    "title": "ぐらぶるっ！",
    "url": "https://cycomi.com/title/22",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -214,7 +222,8 @@
     "#DCEBFE",
     "#95A2CB"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/3e3f3de113bc9841a2f5d193556bde00.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/3e3f3de113bc9841a2f5d193556bde00.png",
+   "changed": false
   },
   "31": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -222,7 +231,7 @@
    "kind": "連載",
    "title": "妖怪ごはん～神饌の料理人～",
    "url": "https://cycomi.com/title/31",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -238,7 +247,8 @@
     "#5A0084",
     "#A519DC"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/f216a18c3086b20c871518cb4fbd585f.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/f216a18c3086b20c871518cb4fbd585f.png",
+   "changed": false
   },
   "37": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -246,7 +256,7 @@
    "kind": "連載",
    "title": "神撃のバハムート ＴＷＩＮ ＨＥＡＤＳ",
    "url": "https://cycomi.com/title/37",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -262,7 +272,8 @@
     "#E2653C",
     "#12193C"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/825f17013d62ffb96122d07b0a412c5f.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/825f17013d62ffb96122d07b0a412c5f.png",
+   "changed": false
   },
   "39": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -270,7 +281,7 @@
    "kind": "連載",
    "title": "テアトル最終回",
    "url": "https://cycomi.com/title/39",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -282,7 +293,8 @@
    "checked_at": "2026-12-27T18:16:17+09:00",
    "thumb": "https://assets-web-prd.akamaized.net/images/png/twitter_card/b03613890d5b9ab545195404b145182d.png?ver=1772702015",
    "thumb_v": 2,
-   "colors_error": "HTTP 403"
+   "colors_error": "HTTP 403",
+   "changed": false
   },
   "45": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -290,7 +302,7 @@
    "kind": "連載",
    "title": "ふたりモノローグ",
    "url": "https://cycomi.com/title/45",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -306,7 +318,8 @@
     "#FEFEFE",
     "#8D6284"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/fd204f48006d2f1c0165a5ad6f69e59f.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/fd204f48006d2f1c0165a5ad6f69e59f.png",
+   "changed": false
   },
   "46": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -314,7 +327,7 @@
    "kind": "連載",
    "title": "アイドルマスター シンデレラガールズ U149",
    "url": "https://cycomi.com/title/46",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -330,7 +343,8 @@
     "#FEFEFE",
     "#6D5B61"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/c4a8efb9a16d822a4d5ab5835dee7bde.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/c4a8efb9a16d822a4d5ab5835dee7bde.png",
+   "changed": false
   },
   "51": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -338,7 +352,7 @@
    "kind": "連載",
    "title": "ＳＴＡＲＴＩＮＧ ＧＡＴＥ！ －ウマ娘プリティーダービー－",
    "url": "https://cycomi.com/title/51",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -354,7 +368,8 @@
     "#FEFEFE",
     "#FCD38B"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ecc4dbf08fe933504de09b65012f8e26.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ecc4dbf08fe933504de09b65012f8e26.png",
+   "changed": false
   },
   "52": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -362,7 +377,7 @@
    "kind": "連載",
    "title": "かみさまのいる景色",
    "url": "https://cycomi.com/title/52",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -378,7 +393,8 @@
     "#C58B3A",
     "#0A6DE1"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/cf39520afc20062d9f7c960337448548.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/cf39520afc20062d9f7c960337448548.png",
+   "changed": false
   },
   "53": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -386,7 +402,7 @@
    "kind": "連載",
    "title": "ハデスさまはお気の毒さま",
    "url": "https://cycomi.com/title/53",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -402,7 +418,8 @@
     "#F7F1DB",
     "#8C2322"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/af8b84afa3a0120941915e5931d3aad4.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/af8b84afa3a0120941915e5931d3aad4.png",
+   "changed": false
   },
   "59": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -410,7 +427,7 @@
    "kind": "連載",
    "title": "それでも彼らは嘘をつく",
    "url": "https://cycomi.com/title/59",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -422,7 +439,8 @@
    "checked_at": "2026-12-27T18:16:17+09:00",
    "thumb": "https://assets-web-prd.akamaized.net/images/png/twitter_card/3280f51baaee5a00c2be6b59c93ff521.png?ver=1772591132",
    "thumb_v": 2,
-   "colors_error": "HTTP 403"
+   "colors_error": "HTTP 403",
+   "changed": false
   },
   "61": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -430,7 +448,7 @@
    "kind": "連載",
    "title": "黒影のジャンク",
    "url": "https://cycomi.com/title/61",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -446,7 +464,8 @@
     "#947B7C",
     "#BAC2CA"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/6a9eb71a18e3860463a9b8bfe0937700.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/6a9eb71a18e3860463a9b8bfe0937700.png",
+   "changed": false
   },
   "64": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -454,7 +473,7 @@
    "kind": "連載",
    "title": "宝灯堂機譚",
    "url": "https://cycomi.com/title/64",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -470,7 +489,8 @@
     "#A3524B",
     "#9BB384"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/2234e0d78e33d5f6147e8835f8a008bf.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/2234e0d78e33d5f6147e8835f8a008bf.png",
+   "changed": false
   },
   "67": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -478,7 +498,7 @@
    "kind": "連載",
    "title": "せせらぎ荘のこころちゃん",
    "url": "https://cycomi.com/title/67",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -490,7 +510,8 @@
    "checked_at": "2026-12-27T18:16:17+09:00",
    "thumb": "https://assets-web-prd.akamaized.net/images/png/twitter_card/400673160db34b020adfa78f731129bf.png?ver=1772591132",
    "thumb_v": 2,
-   "colors_error": "HTTP 403"
+   "colors_error": "HTTP 403",
+   "changed": false
   },
   "68": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -498,7 +519,7 @@
    "kind": "連載",
    "title": "泣かないで 魔王ちゃん",
    "url": "https://cycomi.com/title/68",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -514,7 +535,8 @@
     "#FFC101",
     "#ED767C"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/f6b580cfa792c584abe00b9882afd6f3.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/f6b580cfa792c584abe00b9882afd6f3.png",
+   "changed": false
   },
   "69": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -522,7 +544,7 @@
    "kind": "連載",
    "title": "恋するはぐるま",
    "url": "https://cycomi.com/title/69",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -534,7 +556,8 @@
    "checked_at": "2026-12-27T18:16:17+09:00",
    "thumb": "https://assets-web-prd.akamaized.net/images/png/twitter_card/8981417c9afca33874115476da8e7251.png?ver=1772591132",
    "thumb_v": 2,
-   "colors_error": "HTTP 403"
+   "colors_error": "HTTP 403",
+   "changed": false
   },
   "72": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -542,7 +565,7 @@
    "kind": "連載",
    "title": "来世のお越しを！",
    "url": "https://cycomi.com/title/72",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -558,7 +581,8 @@
     "#FCA4C5",
     "#FDAA6D"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/31c9f494cd66d9e26adb2ff21609f0b3.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/31c9f494cd66d9e26adb2ff21609f0b3.png",
+   "changed": false
   },
   "75": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -566,7 +590,7 @@
    "kind": "連載",
    "title": "シスコン兄とブラコン妹が正直になったら",
    "url": "https://cycomi.com/title/75",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -582,7 +606,8 @@
     "#2200FF",
     "#FE74D7"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/a2aa5e83ccd8bfe37339b37c9cd28efc.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/a2aa5e83ccd8bfe37339b37c9cd28efc.png",
+   "changed": false
   },
   "76": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -590,7 +615,7 @@
    "kind": "連載",
    "title": "いわかける！　―Climbing Girls―",
    "url": "https://cycomi.com/title/76",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -606,7 +631,8 @@
     "#F2AB9C",
     "#2C1935"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/6a81eaf01221681157cde246b242db8c.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/6a81eaf01221681157cde246b242db8c.png",
+   "changed": false
   },
   "79": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -614,7 +640,7 @@
    "kind": "連載",
    "title": "アイドルマスター シンデレラガールズ After20",
    "url": "https://cycomi.com/title/79",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -630,7 +656,8 @@
     "#FEFEFE",
     "#736C55"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/64ea20affd23f9728aa002b3a1702291.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/64ea20affd23f9728aa002b3a1702291.png",
+   "changed": false
   },
   "81": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -638,7 +665,7 @@
    "kind": "連載",
    "title": "プリンセスコネクト！Re:Dive",
    "url": "https://cycomi.com/title/81",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -654,7 +681,8 @@
     "#BBCDEE",
     "#FBACC9"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ae059b3ed1ab248e284c23ce83c7c379.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ae059b3ed1ab248e284c23ce83c7c379.png",
+   "changed": false
   },
   "87": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -662,7 +690,7 @@
    "kind": "連載",
    "title": "今どきの若いモンは",
    "url": "https://cycomi.com/title/87",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -678,7 +706,8 @@
     "#FDAD8B",
     "#8B3324"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/76f8e6c31522c8cf04ac5e58f1aa7891.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/76f8e6c31522c8cf04ac5e58f1aa7891.png",
+   "changed": false
   },
   "88": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -686,7 +715,7 @@
    "kind": "連載",
    "title": "イグナイトエイト",
    "url": "https://cycomi.com/title/88",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -702,7 +731,8 @@
     "#6CAACE",
     "#BB5552"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/621184b0cdb9f147dd980e009fdfa459.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/621184b0cdb9f147dd980e009fdfa459.png",
+   "changed": false
   },
   "90": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -710,7 +740,7 @@
    "kind": "連載",
    "title": "君と僕のホールシェア",
    "url": "https://cycomi.com/title/90",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -726,7 +756,8 @@
     "#F6FEBC",
     "#BD4342"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/03f3ca7e96b90bee523a5ca5802af157.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/03f3ca7e96b90bee523a5ca5802af157.png",
+   "changed": false
   },
   "92": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -734,7 +765,7 @@
    "kind": "連載",
    "title": "少女巡礼",
    "url": "https://cycomi.com/title/92",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -750,7 +781,8 @@
     "#FEFDFE",
     "#FFDBF1"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/9b45e5c0ba243838151aa99325f5ad32.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/9b45e5c0ba243838151aa99325f5ad32.png",
+   "changed": false
   },
   "95": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -758,7 +790,7 @@
    "kind": "連載",
    "title": "ゾンビランドサガ",
    "url": "https://cycomi.com/title/95",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -774,7 +806,8 @@
     "#F06C54",
     "#BC74F9"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/540e6a3564183a3dd214faf8a574a6f3.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/540e6a3564183a3dd214faf8a574a6f3.png",
+   "changed": false
   },
   "96": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -782,7 +815,7 @@
    "kind": "連載",
    "title": "TSUYOSHI 誰も勝てない、アイツには",
    "url": "https://cycomi.com/title/96",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -798,7 +831,8 @@
     "#DEBA85",
     "#5B3E2A"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/50c88bf81aa42252fad38ad751116529.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/50c88bf81aa42252fad38ad751116529.png",
+   "changed": false
   },
   "97": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -806,7 +840,7 @@
    "kind": "連載",
    "title": "VS EVIL",
    "url": "https://cycomi.com/title/97",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -822,7 +856,8 @@
     "#7A3234",
     "#A41914"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/3f5d2e3e98a67444ff0b42aa16c34d95.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/3f5d2e3e98a67444ff0b42aa16c34d95.png",
+   "changed": false
   },
   "98": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -830,7 +865,7 @@
    "kind": "連載",
    "title": "Forward!－フォワード!－",
    "url": "https://cycomi.com/title/98",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -846,7 +881,8 @@
     "#336DB3",
     "#9595B4"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/bba8b1a2e3474d05c5e8a4bfa63b767d.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/bba8b1a2e3474d05c5e8a4bfa63b767d.png",
+   "changed": false
   },
   "99": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -854,7 +890,7 @@
    "kind": "連載",
    "title": "剣に焦ぐ",
    "url": "https://cycomi.com/title/99",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -870,7 +906,8 @@
     "#949494",
     "#EF6A72"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/2526d38a9f9babf90c50887c1b8b6d82.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/2526d38a9f9babf90c50887c1b8b6d82.png",
+   "changed": false
   },
   "100": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -878,7 +915,7 @@
    "kind": "連載",
    "title": "恋はオタ活のあとで",
    "url": "https://cycomi.com/title/100",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -894,7 +931,8 @@
     "#F4CB43",
     "#FCEBB4"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/de48ae0db715be80d8f37d8d7da4b329.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/de48ae0db715be80d8f37d8d7da4b329.png",
+   "changed": false
   },
   "101": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -902,7 +940,7 @@
    "kind": "連載",
    "title": "スリースター",
    "url": "https://cycomi.com/title/101",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -918,7 +956,8 @@
     "#FFFE01",
     "#FCFC6D"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/fa0ff5d332d72c0c915deff6ef654ec4.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/fa0ff5d332d72c0c915deff6ef654ec4.png",
+   "changed": false
   },
   "102": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -926,7 +965,7 @@
    "kind": "連載",
    "title": "やまんば飯",
    "url": "https://cycomi.com/title/102",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -942,7 +981,8 @@
     "#FBA13D",
     "#B5737A"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/48a25293e564582985b4710dc6287e26.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/48a25293e564582985b4710dc6287e26.png",
+   "changed": false
   },
   "103": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -950,7 +990,7 @@
    "kind": "連載",
    "title": "RENAISSANCE OVERKILL",
    "url": "https://cycomi.com/title/103",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -966,7 +1006,8 @@
     "#FFFFFF",
     "#010202"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/a97833ca336221f5f0d9cba98e9d92b3.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/a97833ca336221f5f0d9cba98e9d92b3.png",
+   "changed": false
   },
   "104": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -974,7 +1015,7 @@
    "kind": "連載",
    "title": "ケモノギガ",
    "url": "https://cycomi.com/title/104",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -990,7 +1031,8 @@
     "#C58B3A",
     "#0A6DE1"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/87a7f0ddac05946366eeaaf50fe3526f.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/87a7f0ddac05946366eeaaf50fe3526f.png",
+   "changed": false
   },
   "105": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -998,7 +1040,7 @@
    "kind": "連載",
    "title": "だらけハヤブサとだらだら生活",
    "url": "https://cycomi.com/title/105",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1014,7 +1056,8 @@
     "#FFFFFF",
     "#EDA83F"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/aeb872baa731ae15f9e1f1e2f0b9d056.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/aeb872baa731ae15f9e1f1e2f0b9d056.png",
+   "changed": false
   },
   "106": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1022,7 +1065,7 @@
    "kind": "連載",
    "title": "シンパチ ‐西郷の右腕‐",
    "url": "https://cycomi.com/title/106",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1038,7 +1081,8 @@
     "#FEFEFE",
     "#4B536B"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/e32fc72680f0a113592bd5d3da104c07.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/e32fc72680f0a113592bd5d3da104c07.png",
+   "changed": false
   },
   "107": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1046,7 +1090,7 @@
    "kind": "連載",
    "title": "異世界で神様になったので、だいたい何でもできる!!",
    "url": "https://cycomi.com/title/107",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1062,7 +1106,8 @@
     "#C2B3B3",
     "#9EDD6A"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/edebb24546a1cf767a98e73c15724360.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/edebb24546a1cf767a98e73c15724360.png",
+   "changed": false
   },
   "109": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1070,7 +1115,7 @@
    "kind": "連載",
    "title": "GGWP！ －グッドゲームウェルプレイド！－",
    "url": "https://cycomi.com/title/109",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1086,7 +1131,8 @@
     "#EBCDAA",
     "#2D97DA"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/507d30ea59733e20749c6fe9641986d0.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/507d30ea59733e20749c6fe9641986d0.png",
+   "changed": false
   },
   "110": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1094,7 +1140,7 @@
    "kind": "連載",
    "title": "真説ゲームクリエイター伝",
    "url": "https://cycomi.com/title/110",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1110,7 +1156,8 @@
     "#020202",
     "#8A8C8D"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/a201eb6a0572b5e90ee45ae852b93b4a.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/a201eb6a0572b5e90ee45ae852b93b4a.png",
+   "changed": false
   },
   "111": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1118,7 +1165,7 @@
    "kind": "連載",
    "title": "ヒナ 値付けされた子役たち",
    "url": "https://cycomi.com/title/111",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1134,7 +1181,8 @@
     "#FDECD5",
     "#4C649D"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/3e471260848943b168667916218aac56.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/3e471260848943b168667916218aac56.png",
+   "changed": false
   },
   "112": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1142,7 +1190,7 @@
    "kind": "連載",
    "title": "龍と極北",
    "url": "https://cycomi.com/title/112",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1158,7 +1206,8 @@
     "#FEFEFE",
     "#6D8C44"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/78560e86cfee82c56a60f54c89e32cc3.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/78560e86cfee82c56a60f54c89e32cc3.png",
+   "changed": false
   },
   "113": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1166,7 +1215,7 @@
    "kind": "連載",
    "title": "カワイロステップアップ",
    "url": "https://cycomi.com/title/113",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1182,7 +1231,8 @@
     "#B6242A",
     "#ED4C9E"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/5026687577eb4cae754354d3a056c5f4.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/5026687577eb4cae754354d3a056c5f4.png",
+   "changed": false
   },
   "114": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1190,7 +1240,7 @@
    "kind": "連載",
    "title": "【復刻】サイコミバレンタイン2019",
    "url": "https://cycomi.com/title/114",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1206,7 +1256,8 @@
     "#A3D3FE",
     "#A41C1B"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/0fe97d590b727cd965a2028737a17d88.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/0fe97d590b727cd965a2028737a17d88.png",
+   "changed": false
   },
   "115": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1214,7 +1265,7 @@
    "kind": "連載",
    "title": "【復刻】サイコミホワイトデー2019",
    "url": "https://cycomi.com/title/115",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1230,7 +1281,8 @@
     "#A3D3FE",
     "#A41C1B"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/c816d8f66910725383fdabc2168966fb.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/c816d8f66910725383fdabc2168966fb.png",
+   "changed": false
   },
   "116": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1238,7 +1290,7 @@
    "kind": "連載",
    "title": "あっ、次の仕事はバケモノ退治です。",
    "url": "https://cycomi.com/title/116",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1254,7 +1306,8 @@
     "#333C04",
     "#04223A"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/0da3e5546f43e400a4a6b882593f7823.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/0da3e5546f43e400a4a6b882593f7823.png",
+   "changed": false
   },
   "117": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1262,7 +1315,7 @@
    "kind": "連載",
    "title": "不死の楽園 -13人の異能-",
    "url": "https://cycomi.com/title/117",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1278,7 +1331,8 @@
     "#FEFFFD",
     "#FFFE01"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ea2e70ca0b93b45324d88ba59b9032a5.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ea2e70ca0b93b45324d88ba59b9032a5.png",
+   "changed": false
   },
   "118": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1286,7 +1340,7 @@
    "kind": "連載",
    "title": "明日、私は誰かのカノジョ",
    "url": "https://cycomi.com/title/118",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1302,7 +1356,8 @@
     "#FFFFFF",
     "#5C5A7D"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/7bec68f1c834620da5cdbf34f4faf078.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/7bec68f1c834620da5cdbf34f4faf078.png",
+   "changed": false
   },
   "119": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1310,7 +1365,7 @@
    "kind": "連載",
    "title": "歌舞伎町ブルーフィルムの花嫁",
    "url": "https://cycomi.com/title/119",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1326,7 +1381,8 @@
     "#DD017A",
     "#B53C59"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/796fa6cc309e0819b69525e383000a0d.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/796fa6cc309e0819b69525e383000a0d.png",
+   "changed": false
   },
   "120": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1334,7 +1390,7 @@
    "kind": "連載",
    "title": "誰も教えてくれない友達を作る100の方法",
    "url": "https://cycomi.com/title/120",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1350,7 +1406,8 @@
     "#FEA3E3",
     "#5D4D92"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/1e02bca4bd69737f9ce3787845242680.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/1e02bca4bd69737f9ce3787845242680.png",
+   "changed": false
   },
   "121": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1358,7 +1415,7 @@
    "kind": "連載",
    "title": "DMD",
    "url": "https://cycomi.com/title/121",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1374,7 +1431,8 @@
     "#703D25",
     "#D4D4D4"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/c85845743d17bc7be622e0c3ae30d4a8.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/c85845743d17bc7be622e0c3ae30d4a8.png",
+   "changed": false
   },
   "122": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1382,7 +1440,7 @@
    "kind": "連載",
    "title": "クールでオタクな後輩女子が気になる",
    "url": "https://cycomi.com/title/122",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1398,7 +1456,8 @@
     "#E60111",
     "#B4000C"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/78cc6f1f1fc4100db3a39d5871b61ac6.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/78cc6f1f1fc4100db3a39d5871b61ac6.png",
+   "changed": false
   },
   "123": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1406,7 +1465,7 @@
    "kind": "連載",
    "title": "大正殉愛　金魚撩乱",
    "url": "https://cycomi.com/title/123",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1422,7 +1481,8 @@
     "#C40201",
     "#CC5E59"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/a67a0df7fe70e9fe8681bc69d001f9ff.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/a67a0df7fe70e9fe8681bc69d001f9ff.png",
+   "changed": false
   },
   "124": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1430,7 +1490,7 @@
    "kind": "連載",
    "title": "君に足りないのは筋肉だ！",
    "url": "https://cycomi.com/title/124",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1446,7 +1506,8 @@
     "#CD3321",
     "#2C62A4"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/7016ac1f6d4bf73b69bb2e4b73796bca.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/7016ac1f6d4bf73b69bb2e4b73796bca.png",
+   "changed": false
   },
   "125": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1454,7 +1515,7 @@
    "kind": "連載",
    "title": "屍者管理局　ブラッドサーヴァント",
    "url": "https://cycomi.com/title/125",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1470,7 +1531,8 @@
     "#FEFEFE",
     "#BA252C"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/4e03c53d8f3e10807c1d162ff61960cf.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/4e03c53d8f3e10807c1d162ff61960cf.png",
+   "changed": false
   },
   "126": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1478,7 +1540,7 @@
    "kind": "連載",
    "title": "いわかける!! -Try a new climbing-",
    "url": "https://cycomi.com/title/126",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1494,7 +1556,8 @@
     "#9D5A8D",
     "#FFCA52"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/c381c9272b9487edd7a9b88833348622.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/c381c9272b9487edd7a9b88833348622.png",
+   "changed": false
   },
   "127": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1502,7 +1565,7 @@
    "kind": "連載",
    "title": "TRPGカフェにようこそ!!",
    "url": "https://cycomi.com/title/127",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1518,7 +1581,8 @@
     "#C58B3A",
     "#0A6DE1"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/9db59d1af25ea7f3a9f5a383f177a5e9.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/9db59d1af25ea7f3a9f5a383f177a5e9.png",
+   "changed": false
   },
   "128": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1526,7 +1590,7 @@
    "kind": "連載",
    "title": "プリンセスに転生したけどあまりに向いてないのでひきこもります",
    "url": "https://cycomi.com/title/128",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1542,7 +1606,8 @@
     "#FDBBDB",
     "#FFA2CC"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/77d88b94b0ee1305547828b88d5134f0.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/77d88b94b0ee1305547828b88d5134f0.png",
+   "changed": false
   },
   "129": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1550,7 +1615,7 @@
    "kind": "連載",
    "title": "サイコミびしょびしょ感謝祭",
    "url": "https://cycomi.com/title/129",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1566,7 +1631,8 @@
     "#7BBDED",
     "#D4B2AB"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/344c4c06262c929186e7abf350f9f015.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/344c4c06262c929186e7abf350f9f015.png",
+   "changed": false
   },
   "130": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1574,7 +1640,7 @@
    "kind": "連載",
    "title": "バリボー！",
    "url": "https://cycomi.com/title/130",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1590,7 +1656,8 @@
     "#F2CCBB",
     "#3232A4"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/fa4e048782da020874331d741cd958ae.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/fa4e048782da020874331d741cd958ae.png",
+   "changed": false
   },
   "131": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1598,7 +1665,7 @@
    "kind": "連載",
    "title": "青嵐のエース",
    "url": "https://cycomi.com/title/131",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1614,7 +1681,8 @@
     "#868DDA",
     "#9A9CCA"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/16278827b0f7cf197214c6926dc4ed91.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/16278827b0f7cf197214c6926dc4ed91.png",
+   "changed": false
   },
   "132": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1622,7 +1690,7 @@
    "kind": "連載",
    "title": "彷牢のハイジ",
    "url": "https://cycomi.com/title/132",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1638,7 +1706,8 @@
     "#F4BBD5",
     "#AC5373"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/7c52df4d059cf0a7cc2fdee7e1844a70.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/7c52df4d059cf0a7cc2fdee7e1844a70.png",
+   "changed": false
   },
   "133": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1646,7 +1715,7 @@
    "kind": "連載",
    "title": "異世界社長　魔王軍で成り上がる！",
    "url": "https://cycomi.com/title/133",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1662,7 +1731,8 @@
     "#D07A5D",
     "#4B5D81"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/28e4f7e95a249b3241d018666376665d.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/28e4f7e95a249b3241d018666376665d.png",
+   "changed": false
   },
   "134": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1670,7 +1740,7 @@
    "kind": "連載",
    "title": "第一回!!サイコミ水着総選挙!!",
    "url": "https://cycomi.com/title/134",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1686,7 +1756,8 @@
     "#F6BC94",
     "#FC346A"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/65467cf30ba5fa2d773d66a79e22cbaf.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/65467cf30ba5fa2d773d66a79e22cbaf.png",
+   "changed": false
   },
   "135": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1694,7 +1765,7 @@
    "kind": "連載",
    "title": "サイコミドキドキハロウィン",
    "url": "https://cycomi.com/title/135",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1710,7 +1781,8 @@
     "#FD932B",
     "#4C068F"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/c4796506575bfd73b24f767c42510999.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/c4796506575bfd73b24f767c42510999.png",
+   "changed": false
   },
   "137": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1718,7 +1790,7 @@
    "kind": "連載",
    "title": "ネノちゃんは××したい!!",
    "url": "https://cycomi.com/title/137",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1734,7 +1806,8 @@
     "#FEFEFF",
     "#7DCAF3"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/06c4e54358ee0682b8464ce66556629c.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/06c4e54358ee0682b8464ce66556629c.png",
+   "changed": false
   },
   "138": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1742,7 +1815,7 @@
    "kind": "連載",
    "title": "異世界美少女受肉おじさんと",
    "url": "https://cycomi.com/title/138",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1758,7 +1831,8 @@
     "#231A3D",
     "#CCB5A3"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/b4b07e1489f425a246d7acb03c976624.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/b4b07e1489f425a246d7acb03c976624.png",
+   "changed": false
   },
   "139": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1766,7 +1840,7 @@
    "kind": "連載",
    "title": "終の退魔師―エンダーガイスター―",
    "url": "https://cycomi.com/title/139",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1782,7 +1856,8 @@
     "#E73082",
     "#8B2B55"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ae56e6a109795d925a51d528fc579520.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ae56e6a109795d925a51d528fc579520.png",
+   "changed": false
   },
   "142": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1790,7 +1865,7 @@
    "kind": "連載",
    "title": "絶頂武闘伝バルト -バカでもなれる人類最強-",
    "url": "https://cycomi.com/title/142",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1806,7 +1881,8 @@
     "#AC7D72",
     "#F3DAC5"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/3ebe3aa8254bcbba1f272bb0931e9464.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/3ebe3aa8254bcbba1f272bb0931e9464.png",
+   "changed": false
   },
   "143": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1814,7 +1890,7 @@
    "kind": "連載",
    "title": "サイコミホワイトデー2020",
    "url": "https://cycomi.com/title/143",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1830,7 +1906,8 @@
     "#A3D3FE",
     "#A41C1B"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/cde86828fa3e2f2b51a49d82e03cff71.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/cde86828fa3e2f2b51a49d82e03cff71.png",
+   "changed": false
   },
   "145": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1838,7 +1915,7 @@
    "kind": "連載",
    "title": "SHADOW NEWT　再生能力で目指すS級最強！",
    "url": "https://cycomi.com/title/145",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1854,7 +1931,8 @@
     "#740D1B",
     "#63337C"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ffa7505832ad6666d0cf6cd8fc86566d.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ffa7505832ad6666d0cf6cd8fc86566d.png",
+   "changed": false
   },
   "146": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1862,7 +1940,7 @@
    "kind": "連載",
    "title": "シャーリー　私を守る君を、守りたいから。",
    "url": "https://cycomi.com/title/146",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1878,7 +1956,8 @@
     "#DCAC94",
     "#342434"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/4a91925a0ddcda161518b96c06d94b4b.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/4a91925a0ddcda161518b96c06d94b4b.png",
+   "changed": false
   },
   "147": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1886,7 +1965,7 @@
    "kind": "連載",
    "title": "JACK FOX　キツネ男と鋼鉄の女",
    "url": "https://cycomi.com/title/147",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1902,7 +1981,8 @@
     "#E34242",
     "#6C7BFE"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/d8fa0c87a6fd84989cf48f9b1ad12d81.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/d8fa0c87a6fd84989cf48f9b1ad12d81.png",
+   "changed": false
   },
   "150": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1910,7 +1990,7 @@
    "kind": "連載",
    "title": "メテオノーツ",
    "url": "https://cycomi.com/title/150",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1926,7 +2006,8 @@
     "#2B3B7D",
     "#071324"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/7b792640abff4a27f0a8036ab97d50b7.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/7b792640abff4a27f0a8036ab97d50b7.png",
+   "changed": false
   },
   "153": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1934,7 +2015,7 @@
    "kind": "連載",
    "title": "第２回!!サイコミ水着総選挙!!",
    "url": "https://cycomi.com/title/153",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1950,7 +2031,8 @@
     "#6AE4FF",
     "#FAAC7C"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/3655ddd32f8c147addf7cdc39545fa26.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/3655ddd32f8c147addf7cdc39545fa26.png",
+   "changed": false
   },
   "154": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1958,7 +2040,7 @@
    "kind": "連載",
    "title": "最強無双の異世界機兵-アルカンシェル-",
    "url": "https://cycomi.com/title/154",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1974,7 +2056,8 @@
     "#FEFEFE",
     "#AD2327"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/32d817b15292d3ae380de98624a938f7.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/32d817b15292d3ae380de98624a938f7.png",
+   "changed": false
   },
   "155": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -1982,7 +2065,7 @@
    "kind": "連載",
    "title": "Ｙ田の伝説",
    "url": "https://cycomi.com/title/155",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -1998,7 +2081,8 @@
     "#DB13FE",
     "#33053C"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/c92317cc8e52b2d7919c28cf553e3992.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/c92317cc8e52b2d7919c28cf553e3992.png",
+   "changed": false
   },
   "156": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2006,7 +2090,7 @@
    "kind": "連載",
    "title": "あなたは私におとされたい",
    "url": "https://cycomi.com/title/156",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2022,7 +2106,8 @@
     "#6E4D8A",
     "#C27BF4"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/60dab98a40d7516abe86964e610ea3e2.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/60dab98a40d7516abe86964e610ea3e2.png",
+   "changed": false
   },
   "157": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2030,7 +2115,7 @@
    "kind": "連載",
    "title": "バレンタイン総選挙2021！",
    "url": "https://cycomi.com/title/157",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2046,7 +2131,8 @@
     "#FDCCC2",
     "#CB5373"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/c3147f684bb1438aefe6133e19515461.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/c3147f684bb1438aefe6133e19515461.png",
+   "changed": false
   },
   "158": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2054,7 +2140,7 @@
    "kind": "連載",
    "title": "ワイルドクォーター",
    "url": "https://cycomi.com/title/158",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2070,7 +2156,8 @@
     "#FF456D",
     "#5B1C4C"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/aff46a29c0210f0b864855954983ea36.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/aff46a29c0210f0b864855954983ea36.png",
+   "changed": false
   },
   "159": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2078,7 +2165,7 @@
    "kind": "連載",
    "title": "レッドマスク-The first MASKMEN-",
    "url": "https://cycomi.com/title/159",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2094,7 +2181,8 @@
     "#DC332A",
     "#742223"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/e18da182f3ceb6a5ead417253bdb944c.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/e18da182f3ceb6a5ead417253bdb944c.png",
+   "changed": false
   },
   "160": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2102,7 +2190,7 @@
    "kind": "連載",
    "title": "グレイテストアンダードッグ",
    "url": "https://cycomi.com/title/160",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2118,7 +2206,8 @@
     "#950101",
     "#933C3B"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/604165d0d58f3ce309a099d5da336743.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/604165d0d58f3ce309a099d5da336743.png",
+   "changed": false
   },
   "161": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2126,7 +2215,7 @@
    "kind": "連載",
    "title": "サイコミホワイトデー2021",
    "url": "https://cycomi.com/title/161",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2142,7 +2231,8 @@
     "#EBF5FC",
     "#9500F7"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/d7f87ff7ef618f15a1c0a53a671e6ae2.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/d7f87ff7ef618f15a1c0a53a671e6ae2.png",
+   "changed": false
   },
   "162": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2150,7 +2240,7 @@
    "kind": "連載",
    "title": "獣攻遊撃隊　アカツキ",
    "url": "https://cycomi.com/title/162",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2166,7 +2256,8 @@
     "#C58B3A",
     "#0A6DE1"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/bcb976d0e64d1b19612db70ebb00757f.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/bcb976d0e64d1b19612db70ebb00757f.png",
+   "changed": false
   },
   "163": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2174,7 +2265,7 @@
    "kind": "連載",
    "title": "まさかな恋になりました。",
    "url": "https://cycomi.com/title/163",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2190,7 +2281,8 @@
     "#FEFEFE",
     "#CAC5DA"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/27d3c16325c0ad7b7d5f2312bd61025b.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/27d3c16325c0ad7b7d5f2312bd61025b.png",
+   "changed": false
   },
   "164": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2198,7 +2290,7 @@
    "kind": "連載",
    "title": "第三の召喚師",
    "url": "https://cycomi.com/title/164",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2214,7 +2306,8 @@
     "#B4B3B3",
     "#E26E6E"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/2b5b556ef5a4aa3b078d2f44b6df3cf8.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/2b5b556ef5a4aa3b078d2f44b6df3cf8.png",
+   "changed": false
   },
   "165": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2222,7 +2315,7 @@
    "kind": "連載",
    "title": "サイコミサマーコンテスト2021",
    "url": "https://cycomi.com/title/165",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2238,7 +2331,8 @@
     "#FFAC43",
     "#DDBB35"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/d318448918ead0d9f3fa71a4ba5667c6.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/d318448918ead0d9f3fa71a4ba5667c6.png",
+   "changed": false
   },
   "166": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2246,7 +2340,7 @@
    "kind": "連載",
    "title": "君に染まるモノクローム",
    "url": "https://cycomi.com/title/166",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2262,7 +2356,8 @@
     "#FE68FF",
     "#AA7D94"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/428131b2026ca2956755cc4fc5396c20.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/428131b2026ca2956755cc4fc5396c20.png",
+   "changed": false
   },
   "167": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2270,7 +2365,7 @@
    "kind": "連載",
    "title": "異世界カウント2.99　―転生したからここで最強の団体を目指す―",
    "url": "https://cycomi.com/title/167",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2286,7 +2381,8 @@
     "#92543D",
     "#ECC5B3"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/27b61034c1a087fd2158ca565a72c597.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/27b61034c1a087fd2158ca565a72c597.png",
+   "changed": false
   },
   "168": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2294,7 +2390,7 @@
    "kind": "連載",
    "title": "東京深夜少女",
    "url": "https://cycomi.com/title/168",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2310,7 +2406,8 @@
     "#FEABFF",
     "#9B7AD9"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/cb97a0f040ef46245cb086b2c985331b.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/cb97a0f040ef46245cb086b2c985331b.png",
+   "changed": false
   },
   "169": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2318,7 +2415,7 @@
    "kind": "連載",
    "title": "エドデッド",
    "url": "https://cycomi.com/title/169",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2334,7 +2431,8 @@
     "#1B1515",
     "#333A5B"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/84f73de44554b2388eada0a3931f7787.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/84f73de44554b2388eada0a3931f7787.png",
+   "changed": false
   },
   "170": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2342,7 +2440,7 @@
    "kind": "連載",
    "title": "バレンタイン総選挙2022",
    "url": "https://cycomi.com/title/170",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2358,7 +2456,8 @@
     "#FDCBDA",
     "#FD8BBB"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/723c855dbfad2d721eab4b42c3995a21.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/723c855dbfad2d721eab4b42c3995a21.png",
+   "changed": false
   },
   "171": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2366,7 +2465,7 @@
    "kind": "連載",
    "title": "ホワイトデー2022",
    "url": "https://cycomi.com/title/171",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2382,7 +2481,8 @@
     "#566AD6",
     "#9DD3FE"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ba09876d29fd934b995c2e26ca444a0f.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ba09876d29fd934b995c2e26ca444a0f.png",
+   "changed": false
   },
   "172": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2390,7 +2490,7 @@
    "kind": "連載",
    "title": "私がわたしを売る理由",
    "url": "https://cycomi.com/title/172",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2406,7 +2506,8 @@
     "#F4CCC3",
     "#AC847B"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/abd4e323b3bf380d766c3b30328d910f.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/abd4e323b3bf380d766c3b30328d910f.png",
+   "changed": false
   },
   "173": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2414,7 +2515,7 @@
    "kind": "連載",
    "title": "リプライズ　2周目のピアニスト",
    "url": "https://cycomi.com/title/173",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2430,7 +2531,8 @@
     "#AA0202",
     "#EB9C6C"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/1cb4cc9f20306d69df9d1ad6bd7d88fe.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/1cb4cc9f20306d69df9d1ad6bd7d88fe.png",
+   "changed": false
   },
   "174": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2438,7 +2540,7 @@
    "kind": "連載",
    "title": "この裏アカ、先生でしょ？",
    "url": "https://cycomi.com/title/174",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2454,7 +2556,8 @@
     "#F6BAE3",
     "#B373D4"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/4c00952c4b1e506d768ecf8f8fe1930b.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/4c00952c4b1e506d768ecf8f8fe1930b.png",
+   "changed": false
   },
   "175": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2462,7 +2565,7 @@
    "kind": "連載",
    "title": "黒魔無双～堕ちた聖騎士と復讐の黒魔道士～",
    "url": "https://cycomi.com/title/175",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2478,7 +2581,8 @@
     "#343333",
     "#A5A2A4"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/6bc4a7702cba0bf28b2d07faf56cdf3e.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/6bc4a7702cba0bf28b2d07faf56cdf3e.png",
+   "changed": false
   },
   "176": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2486,7 +2590,7 @@
    "kind": "連載",
    "title": "婚約者と三人の元カレ",
    "url": "https://cycomi.com/title/176",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2502,7 +2606,8 @@
     "#FFFEFE",
     "#FDCCEA"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/54c360e65d29608ae7d63d6796dc6277.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/54c360e65d29608ae7d63d6796dc6277.png",
+   "changed": false
   },
   "177": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2510,7 +2615,7 @@
    "kind": "連載",
    "title": "異世界日本～暗殺一家の三男は異界化した日本で無双する～",
    "url": "https://cycomi.com/title/177",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2526,7 +2631,8 @@
     "#32246C",
     "#6C9DE3"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/841b64ee28609f737017ce94265a9b3d.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/841b64ee28609f737017ce94265a9b3d.png",
+   "changed": false
   },
   "178": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2534,7 +2640,7 @@
    "kind": "連載",
    "title": "怖れ -令和怪談-",
    "url": "https://cycomi.com/title/178",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2550,7 +2656,8 @@
     "#FFFFFF",
     "#B4B3B3"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/bc6bfe5e65d84d3de1983c675998a652.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/bc6bfe5e65d84d3de1983c675998a652.png",
+   "changed": false
   },
   "179": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2558,7 +2665,7 @@
    "kind": "連載",
    "title": "付き合えなくていいのに",
    "url": "https://cycomi.com/title/179",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2574,7 +2681,8 @@
     "#4E516C",
     "#B38B7C"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/50c36c105f63336ac9fcd1a91aa37d76.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/50c36c105f63336ac9fcd1a91aa37d76.png",
+   "changed": false
   },
   "180": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2582,7 +2690,7 @@
    "kind": "連載",
    "title": "アクアリウム大作戦！",
    "url": "https://cycomi.com/title/180",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2598,7 +2706,8 @@
     "#3471C5",
     "#55BBE3"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/731a432d895d4c7858b095b074279015.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/731a432d895d4c7858b095b074279015.png",
+   "changed": false
   },
   "181": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2606,7 +2715,7 @@
    "kind": "連載",
    "title": "バツイチがモテるなんて聞いてません",
    "url": "https://cycomi.com/title/181",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2622,7 +2731,8 @@
     "#FFFFFF",
     "#4C456C"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/f537ca93fd37c8a3f619e054f30517a1.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/f537ca93fd37c8a3f619e054f30517a1.png",
+   "changed": false
   },
   "182": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2630,7 +2740,7 @@
    "kind": "連載",
    "title": "re:take",
    "url": "https://cycomi.com/title/182",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2646,7 +2756,8 @@
     "#FEFEFE",
     "#F2D502"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/865f45a42c3e775700683c5a3775a4b3.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/865f45a42c3e775700683c5a3775a4b3.png",
+   "changed": false
   },
   "183": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2654,7 +2765,7 @@
    "kind": "連載",
    "title": "アカデミックSOS",
    "url": "https://cycomi.com/title/183",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2670,7 +2781,8 @@
     "#95B2E4",
     "#0A0A0D"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/f9548f65ecf2065707971f82cee41d27.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/f9548f65ecf2065707971f82cee41d27.png",
+   "changed": false
   },
   "184": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2678,7 +2790,7 @@
    "kind": "連載",
    "title": "売られた辺境伯令嬢は隣国の王太子に溺愛される",
    "url": "https://cycomi.com/title/184",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2694,7 +2806,8 @@
     "#EB6C83",
     "#ECB4AC"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/4a9d5be7c0eebfa71afecf25f70898d5.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/4a9d5be7c0eebfa71afecf25f70898d5.png",
+   "changed": false
   },
   "185": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2702,7 +2815,7 @@
    "kind": "連載",
    "title": "俺と兄弟の恋愛戦争",
    "url": "https://cycomi.com/title/185",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2718,7 +2831,8 @@
     "#FCFCFC",
     "#EBCCB4"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/f1ddee31219aba36ab33eb88a31c0e72.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/f1ddee31219aba36ab33eb88a31c0e72.png",
+   "changed": false
   },
   "186": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2726,7 +2840,7 @@
    "kind": "連載",
    "title": "かみさまの贖罪",
    "url": "https://cycomi.com/title/186",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2742,7 +2856,8 @@
     "#8A4C93",
     "#23132B"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/099e3e0b815d938239b2ccf784961d60.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/099e3e0b815d938239b2ccf784961d60.png",
+   "changed": false
   },
   "187": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2750,7 +2865,7 @@
    "kind": "連載",
    "title": "サラリーマン TAKE2",
    "url": "https://cycomi.com/title/187",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2766,7 +2881,8 @@
     "#BBB502",
     "#AD0003"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/3a91d9145d1fc51a983fa9ec12f5eeca.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/3a91d9145d1fc51a983fa9ec12f5eeca.png",
+   "changed": false
   },
   "188": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2774,7 +2890,7 @@
    "kind": "連載",
    "title": "本能寺の娘　戦国一不幸な姫に転生しました",
    "url": "https://cycomi.com/title/188",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2790,7 +2906,8 @@
     "#9C635C",
     "#BB9C75"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/f8f74e33fb54a023b78df048dcee26a6.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/f8f74e33fb54a023b78df048dcee26a6.png",
+   "changed": false
   },
   "189": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2798,7 +2915,7 @@
    "kind": "連載",
    "title": "サイコミ読み切りセレクション",
    "url": "https://cycomi.com/title/189",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2814,7 +2931,8 @@
     "#FEDC53",
     "#B2DD63"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/062964ed75e04e70045a047772274a77.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/062964ed75e04e70045a047772274a77.png",
+   "changed": false
   },
   "190": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2822,7 +2940,7 @@
    "kind": "連載",
    "title": "蟲毒の雀士",
    "url": "https://cycomi.com/title/190",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2838,7 +2956,8 @@
     "#721A29",
     "#C4213E"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/0d2324bdcd89c22cccac2675eb9b98a8.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/0d2324bdcd89c22cccac2675eb9b98a8.png",
+   "changed": false
   },
   "191": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2846,7 +2965,7 @@
    "kind": "連載",
    "title": "ウマ娘 プリティーダービー うまむすめし",
    "url": "https://cycomi.com/title/191",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2862,7 +2981,8 @@
     "#FEFEFE",
     "#73353D"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/310dd5fd5d449c0d6ac9da6c48efe6d5.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/310dd5fd5d449c0d6ac9da6c48efe6d5.png",
+   "changed": false
   },
   "192": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2870,7 +2990,7 @@
    "kind": "連載",
    "title": "ハート&ハッスル",
    "url": "https://cycomi.com/title/192",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2886,7 +3006,8 @@
     "#320C7B",
     "#DB0302"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/5e088e79ce60ae9f8905c8465de958e4.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/5e088e79ce60ae9f8905c8465de958e4.png",
+   "changed": false
   },
   "193": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2894,7 +3015,7 @@
    "kind": "連載",
    "title": "すきだから、だよ",
    "url": "https://cycomi.com/title/193",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2910,7 +3031,8 @@
     "#E24EA8",
     "#B193E9"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/8f3a4464976baf471f1985f9523c8b77.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/8f3a4464976baf471f1985f9523c8b77.png",
+   "changed": false
   },
   "194": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2918,7 +3040,7 @@
    "kind": "連載",
    "title": "明日、私は誰かのカノジョ　関西弁バージョン",
    "url": "https://cycomi.com/title/194",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2934,7 +3056,8 @@
     "#FCC1BB",
     "#FE5DAB"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ff1f1c5ead457fcb0201d46d768da043.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ff1f1c5ead457fcb0201d46d768da043.png",
+   "changed": false
   },
   "195": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2942,7 +3065,7 @@
    "kind": "連載",
    "title": "追放皇子の帝位奪還",
    "url": "https://cycomi.com/title/195",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2958,7 +3081,8 @@
     "#FEFEFE",
     "#E18BEE"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/88641c9866f409aa67c078ba93b27f99.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/88641c9866f409aa67c078ba93b27f99.png",
+   "changed": false
   },
   "196": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2966,7 +3090,7 @@
    "kind": "連載",
    "title": "クレイジーラン",
    "url": "https://cycomi.com/title/196",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -2982,7 +3106,8 @@
     "#014096",
     "#F4CBB4"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/105b1ae47ae9a1b9e7dd23112588aa3f.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/105b1ae47ae9a1b9e7dd23112588aa3f.png",
+   "changed": false
   },
   "197": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -2990,7 +3115,7 @@
    "kind": "連載",
    "title": "母を殺す",
    "url": "https://cycomi.com/title/197",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3006,7 +3131,8 @@
     "#C58B3A",
     "#0A6DE1"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/8f4b6238128769ae7ad20b4b12963457.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/8f4b6238128769ae7ad20b4b12963457.png",
+   "changed": false
   },
   "198": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3014,7 +3140,7 @@
    "kind": "連載",
    "title": "感受点",
    "url": "https://cycomi.com/title/198",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3030,7 +3156,8 @@
     "#CDBB83",
     "#934A43"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/f57f90bd586455018c1ef0d6406e9f40.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/f57f90bd586455018c1ef0d6406e9f40.png",
+   "changed": false
   },
   "199": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3038,7 +3165,7 @@
    "kind": "連載",
    "title": "明日カノ キャラクター人気投票 結果発表",
    "url": "https://cycomi.com/title/199",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3054,7 +3181,8 @@
     "#C5C3C7",
     "#EB7C6D"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/70596e0ce91481ed174748bc6623853d.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/70596e0ce91481ed174748bc6623853d.png",
+   "changed": false
   },
   "200": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3062,7 +3190,7 @@
    "kind": "連載",
    "title": "革命のタクト",
    "url": "https://cycomi.com/title/200",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3078,7 +3206,8 @@
     "#FE9BB3",
     "#FEFE02"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/609cb6e023d0b88480a8711834a7cdec.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/609cb6e023d0b88480a8711834a7cdec.png",
+   "changed": false
   },
   "201": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3086,7 +3215,7 @@
    "kind": "連載",
    "title": "結婚してよ、和仁くん",
    "url": "https://cycomi.com/title/201",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3102,7 +3231,8 @@
     "#F9F2D1",
     "#F66F49"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/8d49f9d622460cc6c2a61fc8a9ac2934.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/8d49f9d622460cc6c2a61fc8a9ac2934.png",
+   "changed": false
   },
   "202": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3110,7 +3240,7 @@
    "kind": "連載",
    "title": "先生と生徒は、愛を知らない。",
    "url": "https://cycomi.com/title/202",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3126,7 +3256,8 @@
     "#FFFFFF",
     "#263664"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/2b1218188c54f210b6696469512db9c3.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/2b1218188c54f210b6696469512db9c3.png",
+   "changed": false
   },
   "203": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3134,7 +3265,7 @@
    "kind": "連載",
    "title": "放課後H研究会",
    "url": "https://cycomi.com/title/203",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3150,7 +3281,8 @@
     "#CE8A64",
     "#482122"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/89e77e226cc76957f81fad22034a7948.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/89e77e226cc76957f81fad22034a7948.png",
+   "changed": false
   },
   "204": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3158,7 +3290,7 @@
    "kind": "連載",
    "title": "ロストエンド",
    "url": "https://cycomi.com/title/204",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3174,7 +3306,8 @@
     "#7C0303",
     "#4A2423"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/15dfea3d639a583f4599e447a35daa37.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/15dfea3d639a583f4599e447a35daa37.png",
+   "changed": false
   },
   "205": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3182,7 +3315,7 @@
    "kind": "連載",
    "title": "BLUES SPRINTER",
    "url": "https://cycomi.com/title/205",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3198,7 +3331,8 @@
     "#E54D62",
     "#A2B2D5"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/2508bf3b812e8a3332ffe1c773d3d664.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/2508bf3b812e8a3332ffe1c773d3d664.png",
+   "changed": false
   },
   "206": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3206,7 +3340,7 @@
    "kind": "連載",
    "title": "奏のララ",
    "url": "https://cycomi.com/title/206",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3222,7 +3356,8 @@
     "#F5E3B3",
     "#FE95AC"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/19a48bb2dfeea0bd82311dc918ca6aef.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/19a48bb2dfeea0bd82311dc918ca6aef.png",
+   "changed": false
   },
   "207": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3230,7 +3365,7 @@
    "kind": "連載",
    "title": "都市伝説が殺ってくる",
    "url": "https://cycomi.com/title/207",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3246,7 +3381,8 @@
     "#BB0002",
     "#AB0103"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ecabcea765220025ddee73dee6723cdf.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ecabcea765220025ddee73dee6723cdf.png",
+   "changed": false
   },
   "208": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3254,7 +3390,7 @@
    "kind": "連載",
    "title": "ちくわ戦記～おれのカワイイで地球侵略～",
    "url": "https://cycomi.com/title/208",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3270,7 +3406,8 @@
     "#240F36",
     "#DAA462"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/042e202b38ac86053f05a3d366b67679.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/042e202b38ac86053f05a3d366b67679.png",
+   "changed": false
   },
   "209": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3278,7 +3415,7 @@
    "kind": "連載",
    "title": "みなみちゃんの恋",
    "url": "https://cycomi.com/title/209",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3294,7 +3431,8 @@
     "#F2C4E4",
     "#F66144"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/cef173d4df1c7dc4db735842b3f4005b.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/cef173d4df1c7dc4db735842b3f4005b.png",
+   "changed": false
   },
   "210": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3302,7 +3440,7 @@
    "kind": "連載",
    "title": "Alive",
    "url": "https://cycomi.com/title/210",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3318,7 +3456,8 @@
     "#FE0836",
     "#BC0735"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/8c62644a9f5960b02ce5b8257d6177c5.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/8c62644a9f5960b02ce5b8257d6177c5.png",
+   "changed": false
   },
   "211": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3326,7 +3465,7 @@
    "kind": "連載",
    "title": "賭龍",
    "url": "https://cycomi.com/title/211",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3342,7 +3481,8 @@
     "#AE526A",
     "#3B2442"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/5f077f99066802e17a6c7786119bb829.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/5f077f99066802e17a6c7786119bb829.png",
+   "changed": false
   },
   "212": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3350,7 +3490,7 @@
    "kind": "連載",
    "title": "推し活デッドライン",
    "url": "https://cycomi.com/title/212",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3366,7 +3506,8 @@
     "#23237C",
     "#5E6185"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/44e2a05c9c55b8605c36ca0fea585b0f.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/44e2a05c9c55b8605c36ca0fea585b0f.png",
+   "changed": false
   },
   "213": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3374,7 +3515,7 @@
    "kind": "連載",
    "title": "京で男は嘘をつく",
    "url": "https://cycomi.com/title/213",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3390,7 +3531,8 @@
     "#C58B3A",
     "#0A6DE1"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/34ed39f5962b2eed8ce0d2682e86a55b.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/34ed39f5962b2eed8ce0d2682e86a55b.png",
+   "changed": false
   },
   "215": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3398,7 +3540,7 @@
    "kind": "連載",
    "title": "渋谷第６屍防衛隊",
    "url": "https://cycomi.com/title/215",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3414,7 +3556,8 @@
     "#FFFFFF",
     "#9B9A9B"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/0fb01e01f858a0b8e7c75f9f52de71ed.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/0fb01e01f858a0b8e7c75f9f52de71ed.png",
+   "changed": false
   },
   "216": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3422,7 +3565,7 @@
    "kind": "連載",
    "title": "婚活マッチトゥザフューチャー",
    "url": "https://cycomi.com/title/216",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3438,7 +3581,8 @@
     "#FDFCFD",
     "#FD92E5"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/7bcba324d7bd84f527b751801b53b770.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/7bcba324d7bd84f527b751801b53b770.png",
+   "changed": false
   },
   "217": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3446,7 +3590,7 @@
    "kind": "連載",
    "title": "SHOWTIME!!",
    "url": "https://cycomi.com/title/217",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3462,7 +3606,8 @@
     "#BCF5FF",
     "#1B2999"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/7be725ce3bffcb24f70f6a99db43502b.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/7be725ce3bffcb24f70f6a99db43502b.png",
+   "changed": false
   },
   "218": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3470,7 +3615,7 @@
    "kind": "連載",
    "title": "後輩君",
    "url": "https://cycomi.com/title/218",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3486,7 +3631,8 @@
     "#FFFFFF",
     "#FD4534"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/adc069db72f8668d23eee118f79d6759.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/adc069db72f8668d23eee118f79d6759.png",
+   "changed": false
   },
   "219": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3494,7 +3640,7 @@
    "kind": "連載",
    "title": "キズとも",
    "url": "https://cycomi.com/title/219",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3510,7 +3656,8 @@
     "#744B44",
     "#C39A8D"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/f19921874c1b1a7dede0e24a3a62f12f.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/f19921874c1b1a7dede0e24a3a62f12f.png",
+   "changed": false
   },
   "220": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3518,7 +3665,7 @@
    "kind": "連載",
    "title": "日日是罪日～義兄と私の不倫日記～",
    "url": "https://cycomi.com/title/220",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3534,7 +3681,8 @@
     "#CDB3A3",
     "#636D7D"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/314a4799f78974e659949e32f2a1bea4.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/314a4799f78974e659949e32f2a1bea4.png",
+   "changed": false
   },
   "221": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3542,7 +3690,7 @@
    "kind": "連載",
    "title": "能ある夫人は離縁届けを叩きつける",
    "url": "https://cycomi.com/title/221",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3558,7 +3706,8 @@
     "#FC333B",
     "#B3745B"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/7f969ad65ced1f12d1ad4f97a67ee531.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/7f969ad65ced1f12d1ad4f97a67ee531.png",
+   "changed": false
   },
   "222": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3566,7 +3715,7 @@
    "kind": "連載",
    "title": "これって愛なんですか？",
    "url": "https://cycomi.com/title/222",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3582,7 +3731,8 @@
     "#FBEDE3",
     "#A54CF9"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/35d4c37e3dcbf6039ed2603f9d5122aa.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/35d4c37e3dcbf6039ed2603f9d5122aa.png",
+   "changed": false
   },
   "223": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3590,7 +3740,7 @@
    "kind": "連載",
    "title": "ごくまま～極道だったオレがママになった話～",
    "url": "https://cycomi.com/title/223",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3606,7 +3756,8 @@
     "#FFAAE2",
     "#AB7C21"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/8db140c7cf089ccbb5e7422e15d1b3c2.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/8db140c7cf089ccbb5e7422e15d1b3c2.png",
+   "changed": false
   },
   "224": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3614,7 +3765,7 @@
    "kind": "連載",
    "title": "デストらないで！妹めろちゃん",
    "url": "https://cycomi.com/title/224",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3630,7 +3781,8 @@
     "#BBD5E4",
     "#01CE02"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/33b43a2be05b241c3910cab5f6961893.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/33b43a2be05b241c3910cab5f6961893.png",
+   "changed": false
   },
   "225": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3638,7 +3790,7 @@
    "kind": "連載",
    "title": "電騎装鋼 ライジン",
    "url": "https://cycomi.com/title/225",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3654,7 +3806,8 @@
     "#4A5CB3",
     "#9AD200"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/b6309459ba2f3e80b73388973d390172.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/b6309459ba2f3e80b73388973d390172.png",
+   "changed": false
   },
   "226": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3662,7 +3815,7 @@
    "kind": "連載",
    "title": "鶴子はまだ四十五だから！",
    "url": "https://cycomi.com/title/226",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3678,7 +3831,8 @@
     "#FFFFFF",
     "#EDD2C3"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/bcf062de72d661b475a2fb126a332169.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/bcf062de72d661b475a2fb126a332169.png",
+   "changed": false
   },
   "227": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3686,7 +3840,7 @@
    "kind": "連載",
    "title": "日陰者でもやり直していいですか？",
    "url": "https://cycomi.com/title/227",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3702,7 +3856,8 @@
     "#244D5B",
     "#DAAD7E"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/e1427a07f787bebbbbb11dd26cb416e1.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/e1427a07f787bebbbbb11dd26cb416e1.png",
+   "changed": false
   },
   "228": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3710,7 +3865,7 @@
    "kind": "連載",
    "title": "ファミリー・ショー",
    "url": "https://cycomi.com/title/228",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3726,7 +3881,8 @@
     "#D38CBA",
     "#1B295C"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/23b9fb21ff4ea27b3ad283762f56326d.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/23b9fb21ff4ea27b3ad283762f56326d.png",
+   "changed": false
   },
   "229": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3734,7 +3890,7 @@
    "kind": "連載",
    "title": "パーフェクトグリッター",
    "url": "https://cycomi.com/title/229",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3750,7 +3906,8 @@
     "#7C8A3C",
     "#F4BE8D"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/b664d6caded1a10b3636930e361d55c7.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/b664d6caded1a10b3636930e361d55c7.png",
+   "changed": false
   },
   "231": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3758,7 +3915,7 @@
    "kind": "連載",
    "title": "ビリオン ブレイク",
    "url": "https://cycomi.com/title/231",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3774,7 +3931,8 @@
     "#C965DC",
     "#542A5D"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/3e89733fe15a7818b4ed0030d7e5ceb8.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/3e89733fe15a7818b4ed0030d7e5ceb8.png",
+   "changed": false
   },
   "232": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3782,7 +3940,7 @@
    "kind": "連載",
    "title": "めっちゃ召喚された件【フルカラー】【タテヨミ】",
    "url": "https://cycomi.com/title/232",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3798,7 +3956,8 @@
     "#44141E",
     "#A22A34"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/faeda16d4831a61dfeaaba2667d7fbb7.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/faeda16d4831a61dfeaaba2667d7fbb7.png",
+   "changed": false
   },
   "233": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3806,7 +3965,7 @@
    "kind": "連載",
    "title": "貴族の娘に転生したのに暗殺者のメイドになりました～早くも死亡フラグのようです～",
    "url": "https://cycomi.com/title/233",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3822,7 +3981,8 @@
     "#FCC3C3",
     "#E38CA3"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/13d7ec437b683a6a4f6788773c8d6070.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/13d7ec437b683a6a4f6788773c8d6070.png",
+   "changed": false
   },
   "234": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3830,7 +3990,7 @@
    "kind": "連載",
    "title": "顔整いには理解らない",
    "url": "https://cycomi.com/title/234",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3846,7 +4006,8 @@
     "#E2F2FB",
     "#63BBAC"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/b39757a4ddd8e637d548210c15172961.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/b39757a4ddd8e637d548210c15172961.png",
+   "changed": false
   },
   "235": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3854,7 +4015,7 @@
    "kind": "連載",
    "title": "異世界魔喰〜王国に捨てられた魔物喰らいの叛逆譚〜",
    "url": "https://cycomi.com/title/235",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3870,7 +4031,8 @@
     "#FDFDFC",
     "#A31E1F"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/e73a479eb8b49793f2300a0c417f1c74.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/e73a479eb8b49793f2300a0c417f1c74.png",
+   "changed": false
   },
   "236": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3878,7 +4040,7 @@
    "kind": "連載",
    "title": "化物JKミクロちゃん！",
    "url": "https://cycomi.com/title/236",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3894,7 +4056,8 @@
     "#F4FCC5",
     "#95CC44"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/3cd1693a60f33be91904cc6a4043c45c.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/3cd1693a60f33be91904cc6a4043c45c.png",
+   "changed": false
   },
   "237": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3902,7 +4065,7 @@
    "kind": "連載",
    "title": "ハピネス　願望成就アプリ",
    "url": "https://cycomi.com/title/237",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3918,7 +4081,8 @@
     "#341B3E",
     "#EA1493"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/7a28997149184de59e787ee709cb6ac9.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/7a28997149184de59e787ee709cb6ac9.png",
+   "changed": false
   },
   "238": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3926,7 +4090,7 @@
    "kind": "連載",
    "title": "センセイ、魔王を殺して",
    "url": "https://cycomi.com/title/238",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3942,7 +4106,8 @@
     "#E5859A",
     "#F3A5B1"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/fb6473fbce70258f06f7e2bf91de736f.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/fb6473fbce70258f06f7e2bf91de736f.png",
+   "changed": false
   },
   "239": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3950,7 +4115,7 @@
    "kind": "連載",
    "title": "ブレイクニューワールド",
    "url": "https://cycomi.com/title/239",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3966,7 +4131,8 @@
     "#030303",
     "#810A4E"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/18bf7f4f542ce2d8062769d0be770c7d.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/18bf7f4f542ce2d8062769d0be770c7d.png",
+   "changed": false
   },
   "240": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3974,7 +4140,7 @@
    "kind": "連載",
    "title": "要注意彼女　夢見ちゃん",
    "url": "https://cycomi.com/title/240",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -3990,7 +4156,8 @@
     "#E36EA3",
     "#A28CD8"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/7cf66cacf4f1b70246fe84b02ce5a448.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/7cf66cacf4f1b70246fe84b02ce5a448.png",
+   "changed": false
   },
   "241": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -3998,7 +4165,7 @@
    "kind": "連載",
    "title": "リア小姓",
    "url": "https://cycomi.com/title/241",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4014,7 +4181,8 @@
     "#DC5C94",
     "#8A84FC"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ebfabe9fbcf6db6ef3f53cdaec0b4152.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ebfabe9fbcf6db6ef3f53cdaec0b4152.png",
+   "changed": false
   },
   "242": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4022,7 +4190,7 @@
    "kind": "連載",
    "title": "ヤクザはサウナに入れますか？",
    "url": "https://cycomi.com/title/242",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4038,7 +4206,8 @@
     "#DC9352",
     "#E58B7C"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/79ec46682bcdc9f1624d4f45c79d5373.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/79ec46682bcdc9f1624d4f45c79d5373.png",
+   "changed": false
   },
   "243": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4046,7 +4215,7 @@
    "kind": "連載",
    "title": "Mommy~復讐の条件~",
    "url": "https://cycomi.com/title/243",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4062,7 +4231,8 @@
     "#8B8C8C",
     "#D44B3D"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/b66eebde5d48ca450b4e033de6cce85f.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/b66eebde5d48ca450b4e033de6cce85f.png",
+   "changed": false
   },
   "244": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4070,7 +4240,7 @@
    "kind": "連載",
    "title": "弱男 -僕とモラ妻-",
    "url": "https://cycomi.com/title/244",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4086,7 +4256,8 @@
     "#D49A8C",
     "#33CBE3"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/197668f1eee2a84ed3b8ed449b09d3c0.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/197668f1eee2a84ed3b8ed449b09d3c0.png",
+   "changed": false
   },
   "245": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4094,7 +4265,7 @@
    "kind": "連載",
    "title": "飛んでけ聖剣",
    "url": "https://cycomi.com/title/245",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4110,7 +4281,8 @@
     "#A284EB",
     "#BC9AE4"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/b4bbdf64535893baeb3110f93c09a44b.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/b4bbdf64535893baeb3110f93c09a44b.png",
+   "changed": false
   },
   "246": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4118,7 +4290,7 @@
    "kind": "連載",
    "title": "お嬢様の捕まえ方",
    "url": "https://cycomi.com/title/246",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4134,7 +4306,8 @@
     "#FEFCFE",
     "#9C756B"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ecd93c789426bc4798d59dc273d83317.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ecd93c789426bc4798d59dc273d83317.png",
+   "changed": false
   },
   "247": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4142,7 +4315,7 @@
    "kind": "連載",
    "title": "あの日から、答えはすべて君になった。",
    "url": "https://cycomi.com/title/247",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4158,7 +4331,8 @@
     "#FEFBF3",
     "#BB3D42"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/75061312a4be86c684e2ace1342bbbba.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/75061312a4be86c684e2ace1342bbbba.png",
+   "changed": false
   },
   "248": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4166,7 +4340,7 @@
    "kind": "連載",
    "title": "ジャスティス・サーガ　―我の創りし理想の世界で幼女無双―",
    "url": "https://cycomi.com/title/248",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4182,7 +4356,8 @@
     "#D4D3D3",
     "#9D8D74"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/f553ecf5e06f9eb257c62831de898bd2.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/f553ecf5e06f9eb257c62831de898bd2.png",
+   "changed": false
   },
   "250": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4190,7 +4365,7 @@
    "kind": "連載",
    "title": "最強医師の暗殺ミッション～ブラックサージ～【フルカラー】【タテヨミ】",
    "url": "https://cycomi.com/title/250",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4206,7 +4381,8 @@
     "#2363E6",
     "#84B2F3"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/6d5e16fdad5bd4794b73948511667519.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/6d5e16fdad5bd4794b73948511667519.png",
+   "changed": false
   },
   "251": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4214,7 +4390,7 @@
    "kind": "連載",
    "title": "悪喰魔辞典【フルカラー】【タテヨミ】",
    "url": "https://cycomi.com/title/251",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4230,7 +4406,8 @@
     "#3C0A5C",
     "#932DA2"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/e99ff67fd7f116b3d9df14c4bf806bd7.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/e99ff67fd7f116b3d9df14c4bf806bd7.png",
+   "changed": false
   },
   "252": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4238,7 +4415,7 @@
    "kind": "連載",
    "title": "無限覚醒【フルカラー】【タテヨミ】",
    "url": "https://cycomi.com/title/252",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4254,7 +4431,8 @@
     "#FC3A91",
     "#DC21C5"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ccaae117f838172f35fb7708aaa87bbd.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ccaae117f838172f35fb7708aaa87bbd.png",
+   "changed": false
   },
   "253": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4262,7 +4440,7 @@
    "kind": "連載",
    "title": "底辺騎士、禁忌の炎で無双する【フルカラー】【タテヨミ】",
    "url": "https://cycomi.com/title/253",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4278,7 +4456,8 @@
     "#05013A",
     "#4F4ED3"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/3e81ff468368354892f721d706ab6ab5.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/3e81ff468368354892f721d706ab6ab5.png",
+   "changed": false
   },
   "254": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4286,7 +4465,7 @@
    "kind": "連載",
    "title": "社畜ちゃんと生活改善系ショタ悪魔",
    "url": "https://cycomi.com/title/254",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4302,7 +4481,8 @@
     "#FEA3DD",
     "#FE5555"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/6fb150a94ab54910251e01d762ab49ab.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/6fb150a94ab54910251e01d762ab49ab.png",
+   "changed": false
   },
   "255": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4310,7 +4490,7 @@
    "kind": "連載",
    "title": "暴れん坊プリンセス　‐セーラー服を纏いし姫のステゴロ世直し譚‐",
    "url": "https://cycomi.com/title/255",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4326,7 +4506,8 @@
     "#F5ED4B",
     "#FD7472"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/cce6cbce7947ffc82a4ecc5e403087bd.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/cce6cbce7947ffc82a4ecc5e403087bd.png",
+   "changed": false
   },
   "256": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4334,7 +4515,7 @@
    "kind": "連載",
    "title": "頂点捕食者～地球最弱の俺が宇宙最強～ 【フルカラー】【タテヨミ】",
    "url": "https://cycomi.com/title/256",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4350,7 +4531,8 @@
     "#392376",
     "#D582FE"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/1c59a626e06c7cc9a4ae4396d88d8346.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/1c59a626e06c7cc9a4ae4396d88d8346.png",
+   "changed": false
   },
   "257": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4358,7 +4540,7 @@
    "kind": "連載",
    "title": "BAD ASS BUDDIES",
    "url": "https://cycomi.com/title/257",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4374,7 +4556,8 @@
     "#1B253B",
     "#C346B4"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/3aa06c3f3eba1ef2e08c2ca5e1b03e7c.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/3aa06c3f3eba1ef2e08c2ca5e1b03e7c.png",
+   "changed": false
   },
   "258": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4382,7 +4565,7 @@
    "kind": "連載",
    "title": "地味異世界～魔法ナシで化物の大群と戦えってブラックすぎません？～",
    "url": "https://cycomi.com/title/258",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4398,7 +4581,8 @@
     "#9A2B34",
     "#A3656D"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/bff0a3471953a4ed1d0c882a3f66fcbc.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/bff0a3471953a4ed1d0c882a3f66fcbc.png",
+   "changed": false
   },
   "259": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4406,7 +4590,7 @@
    "kind": "連載",
    "title": "みんな大っ嫌い、だからすべて壊してあげる～用済み聖女は一途な王子と復讐する～",
    "url": "https://cycomi.com/title/259",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4422,7 +4606,8 @@
     "#A45F6A",
     "#421245"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/9e9bf129788123b50cd6b5e74f27de21.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/9e9bf129788123b50cd6b5e74f27de21.png",
+   "changed": false
   },
   "260": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4430,7 +4615,7 @@
    "kind": "連載",
    "title": "ホメちょろ無双〜こじらせ最強女達をホメただけで最強PTに〜",
    "url": "https://cycomi.com/title/260",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4446,7 +4631,8 @@
     "#9D74C5",
     "#FE6C7B"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/6b0fb938d825a80762cb68ff519d8c1b.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/6b0fb938d825a80762cb68ff519d8c1b.png",
+   "changed": false
   },
   "261": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4454,7 +4640,7 @@
    "kind": "連載",
    "title": "痛風ダ・ヴィンチ",
    "url": "https://cycomi.com/title/261",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4470,7 +4656,8 @@
     "#FED603",
     "#F59C73"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ea5d6c8f784d27aaa24a8c16894a8f57.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ea5d6c8f784d27aaa24a8c16894a8f57.png",
+   "changed": false
   },
   "262": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4478,7 +4665,7 @@
    "kind": "連載",
    "title": "かわいい君と今日もデキない",
    "url": "https://cycomi.com/title/262",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4494,7 +4681,8 @@
     "#FEACDB",
     "#E38EEA"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/e35cfff893baef43f4c3137267a45de7.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/e35cfff893baef43f4c3137267a45de7.png",
+   "changed": false
   },
   "263": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4502,7 +4690,7 @@
    "kind": "連載",
    "title": "黒衣の妹は私を許さない",
    "url": "https://cycomi.com/title/263",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4518,7 +4706,8 @@
     "#3D444C",
     "#CACAD4"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ba69cd2de88069828ba75efade4f584f.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/ba69cd2de88069828ba75efade4f584f.png",
+   "changed": false
   },
   "264": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4526,7 +4715,7 @@
    "kind": "連載",
    "title": "モブおじさんの転生者対処マニュアル",
    "url": "https://cycomi.com/title/264",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4542,7 +4731,8 @@
     "#FFFFFF",
     "#641316"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/dab965237c0950c6c3b88da731892cfe.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/dab965237c0950c6c3b88da731892cfe.png",
+   "changed": false
   },
   "265": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4550,7 +4740,7 @@
    "kind": "連載",
    "title": "厄狩り",
    "url": "https://cycomi.com/title/265",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4566,7 +4756,8 @@
     "#FCA693",
     "#22043E"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/73e0417c69b4db49739a9b3e38b78eb9.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/73e0417c69b4db49739a9b3e38b78eb9.png",
+   "changed": false
   },
   "266": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4574,7 +4765,7 @@
    "kind": "連載",
    "title": "愛はいらない 恋させてよ",
    "url": "https://cycomi.com/title/266",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4590,7 +4781,8 @@
     "#A38DBC",
     "#6BBCE5"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/c828f91cd92143ab02756b5e8bc2d45c.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/c828f91cd92143ab02756b5e8bc2d45c.png",
+   "changed": false
   },
   "267": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4598,7 +4790,7 @@
    "kind": "連載",
    "title": "信仰2.0",
    "url": "https://cycomi.com/title/267",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4614,7 +4806,8 @@
     "#BCBBBC",
     "#FEFEFE"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/d95a624af1d0bebbb1e8b74f53811df4.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/d95a624af1d0bebbb1e8b74f53811df4.png",
+   "changed": false
   },
   "268": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4622,7 +4815,7 @@
    "kind": "連載",
    "title": "全員イケメンにしてやる！〜ロボオタ男子 改造計画〜",
    "url": "https://cycomi.com/title/268",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4638,7 +4831,8 @@
     "#FEFEFE",
     "#FC9CD2"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/7c127ad891d6dd0858ff3a91458c707e.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/7c127ad891d6dd0858ff3a91458c707e.png",
+   "changed": false
   },
   "269": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4646,7 +4840,7 @@
    "kind": "連載",
    "title": "ずれ恋日和",
    "url": "https://cycomi.com/title/269",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4662,7 +4856,8 @@
     "#ECCCBB",
     "#FAAA85"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/74914fe5cf0ab1182c837f18769ac571.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/74914fe5cf0ab1182c837f18769ac571.png",
+   "changed": false
   },
   "270": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4670,7 +4865,7 @@
    "kind": "連載",
    "title": "台湾グルメ怪異録",
    "url": "https://cycomi.com/title/270",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4686,7 +4881,8 @@
     "#D49655",
     "#6A120E"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/caf4ec50e5e059ba9d6018ad1f0c6303.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/caf4ec50e5e059ba9d6018ad1f0c6303.png",
+   "changed": false
   },
   "271": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4694,7 +4890,7 @@
    "kind": "連載",
    "title": "今日から使える異世界恋愛マニュアル",
    "url": "https://cycomi.com/title/271",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4710,7 +4906,8 @@
     "#EFE0DB",
     "#8C5C54"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/f8ec4f3f57fdaec27cda1cdec1ede7a5.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/f8ec4f3f57fdaec27cda1cdec1ede7a5.png",
+   "changed": false
   },
   "272": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4718,7 +4915,7 @@
    "kind": "連載",
    "title": "見捨てられたトラップマスターの成り上がり",
    "url": "https://cycomi.com/title/272",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4734,7 +4931,8 @@
     "#22212D",
     "#CC7B7E"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/c3bb48c65bdf92b2aee3b82b806bca67.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/c3bb48c65bdf92b2aee3b82b806bca67.png",
+   "changed": false
   },
   "273": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4742,7 +4940,7 @@
    "kind": "連載",
    "title": "前世魔王、今世勇者の指南役 ～生まれ変わった転生魔王は衰退した世界で新たな勇者を教育する～",
    "url": "https://cycomi.com/title/273",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4758,7 +4956,8 @@
     "#545B84",
     "#FA9393"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/43deff57160a3f600eca94325931939d.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/43deff57160a3f600eca94325931939d.png",
+   "changed": false
   },
   "274": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4766,7 +4965,7 @@
    "kind": "連載",
    "title": "万年草むしりと蔑まれているEランク冒険者、実は世界最強の”植物魔術”で無双する",
    "url": "https://cycomi.com/title/274",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4782,7 +4981,8 @@
     "#A4B274",
     "#9D91D4"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/fe25b8ee4db9589e8cb27dd7b9c23c24.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/fe25b8ee4db9589e8cb27dd7b9c23c24.png",
+   "changed": false
   },
   "275": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4790,7 +4990,7 @@
    "kind": "連載",
    "title": "はずれスキル念動力（ただしレベルＭＡＸ）で無双する～手をかざすだけです。詠唱とか必殺技とかいりません。念じるだけで倒せます～",
    "url": "https://cycomi.com/title/275",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4806,7 +5006,8 @@
     "#FFAD2B",
     "#FFEDCE"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/079cb54a3903cd96a566c42f8e076123.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/079cb54a3903cd96a566c42f8e076123.png",
+   "changed": false
   },
   "276": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4814,7 +5015,7 @@
    "kind": "連載",
    "title": "カースト上位に遊ばれて!! 〜ギャル3人に翻弄されてワタシどうなっちゃうの!?〜",
    "url": "https://cycomi.com/title/276",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4830,7 +5031,8 @@
     "#F2C3C3",
     "#CB626C"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/328acf5f72f16167f74d371249075b54.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/328acf5f72f16167f74d371249075b54.png",
+   "changed": false
   },
   "277": {
    "first_seen_at": "2026-12-26T10:58:06+09:00",
@@ -4838,7 +5040,7 @@
    "kind": "連載",
    "title": "メイデンパノプリア 鎧う乙女と聖刻文字",
    "url": "https://cycomi.com/title/277",
-   "last_listed_at": "2026-12-27T18:16:17+09:00",
+   "last_listed_at": "2026-12-28T01:15:16+09:00",
    "list_date": "2026-12-21T05:50:23.466Z",
    "authors": [],
    "schedule": "",
@@ -4854,19 +5056,20 @@
     "#E5BAB4",
     "#9A644B"
    ],
-   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/9744b80533b9ba728c81c3d1a2d0cbf1.png"
+   "colors_from": "https://assets-web-prd.akamaized.net/images/png/twitter_card/9744b80533b9ba728c81c3d1a2d0cbf1.png",
+   "changed": false
   }
  },
  "colors_run": {
-  "ok": 196,
+  "ok": 0,
   "bad": 7,
   "left": 7
  },
  "last_run": {
-  "at": "2026-12-27T18:16:17+09:00",
+  "at": "2026-12-28T01:15:16+09:00",
   "mode": "light",
   "listed": 203,
-  "checked": 203,
+  "checked": 0,
   "failed": 0,
   "left": 0
  }
