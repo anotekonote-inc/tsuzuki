@@ -10,7 +10,7 @@ import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 import { join } from 'node:path';
 import { parseCSV } from './csv.mjs';
 import { SPEC, checkAll } from './rules.mjs';
-import { loadCrawls, mergeCrawls, splitCrawledChapters, mergeMemo, compactWorks, borrowColors } from './crawl-merge.mjs';
+import { loadCrawls, mergeCrawls, splitCrawledChapters, mergeMemo, compactWorks, borrowColors, sheetSchedules } from './crawl-merge.mjs';
 import { toCSV } from './csv.mjs';
 
 const config = JSON.parse(await readFile(new URL('../sheet.config.json', import.meta.url), 'utf8'));
@@ -146,6 +146,7 @@ const crawls = (await loadCrawls()).filter(c => c.site && c.titles);
 const crawlNotes = mergeCrawls(master, crawls, now);
 // 管理表の作品でまだ色がないものは、同じ作品名の巡回データ（完結などで一覧に載せないものも含む）の色を借りる
 borrowColors(master, crawls);
+sheetSchedules(master); // 管理表の作品の連載日（雑誌の発売日）
 const hexOk = v => /^#[0-9A-Fa-f]{6}$/.test((v || '').trim());
 const overrides = await colorOverrides();
 for (const [wid, , top, bottom] of overrides) {

@@ -29,7 +29,7 @@ export function buildIndex(master) {
   // 第1.1版（試作）：取得元サイト・新着候補・読切
   ix.sites = new Map((master.sites || []).map(x => [x.site_id, x]));
   ix.candidates = new Map((master.candidates || []).map(x => [x.candidate_id, x]));
-  ix.oneshots = [...(master.oneshots || [])].sort((a, b) => b.published_at.localeCompare(a.published_at));
+  ix.oneshots = [...(master.oneshots || [])].sort((a, b) => (b.published_at || '').localeCompare(a.published_at || ''));
   // 新着候補は、作品と同じIDの仕組みでKEEP／CHECKできるようにする（検索には出さない）
   for (const c of ix.candidates.values()) {
     if (!ix.works.has(c.candidate_id)) ix.works.set(c.candidate_id, { work_id: c.candidate_id, title: c.title, format: 'Web連載', is_candidate: true, site_id: c.site_id, url: c.url, author: c.author, cover: c.cover });
@@ -42,7 +42,7 @@ export function buildIndex(master) {
   for (const l of ix.episodesBySeason.values()) { l.sort(byNum('sort_order')); l.forEach((e, i) => ix.episodePos.set(e.episode_id, i)); }
   // 読切も作品と同じようにKEEP／CHECKできるようにする（検索の一覧には出さない）
   for (const o of ix.oneshots) {
-    if (!ix.works.has(o.oneshot_id)) ix.works.set(o.oneshot_id, { work_id: o.oneshot_id, title: o.title, format: '読切', is_oneshot: true, site_id: o.site_id, url: o.url, author: o.author, published_at: o.published_at, award_name: o.award_name, award_rank: o.award_rank, cover: o.cover });
+    if (!ix.works.has(o.oneshot_id)) ix.works.set(o.oneshot_id, { work_id: o.oneshot_id, title: o.title, format: '読切', is_oneshot: true, site_id: o.site_id, url: o.url, author: o.author, authors: (o.author || '').split('、').filter(Boolean).map(name => ({ name, role: '' })), cover_color: o.cover_color, cover_color_bottom: o.cover_color_bottom, published_at: o.published_at, award_name: o.award_name, award_rank: o.award_rank, cover: o.cover });
   }
   ix.worksSorted = [...ix.works.values()].filter(w => !w.is_candidate && !w.is_oneshot);
   return ix;

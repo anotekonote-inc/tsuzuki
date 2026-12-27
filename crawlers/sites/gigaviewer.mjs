@@ -89,6 +89,41 @@ export function makeGigaViewer(site) {
     return out;
   }
 
+  // 読切の一覧（/series/oneshot）。ページは1枚だけで、新しい順に並んでいる。
+  //   画像のURLに付いた登録日時（?17…）で新しさを見分け、直近 RECENT_DAYS 日の読切だけRSSを読んで公開日を調べる。
+  //   それより前の読切は、一覧に出ている作品名・作者・URLだけを使う（1つずつ開かない。サイトの負担を増やさないため）
+  const RECENT_DAYS = 45;
+  async function listOneshots(b) {
+    const out = new Map();
+    let page;
+    try { page = await b.get(`${BASE}/series/oneshot`); } catch { return out; }
+    if (!/読切|読み切り/.test(page.replace(/<nav[\s\S]*?<\/nav>/g, ''))) return out;
+    const marks = [...page.matchAll(/series-[\w-]*thumbnail[\w-]*(?:%2F|\/)(\d+)-[0-9a-f]+(?:(?:%3F|\?)(\d{10}))?/g)];
+    for (const [n, m] of marks.entries()) {
+      const sid = m[1];
+      if (out.has(sid)) continue;
+      const before = page.slice(Math.max(0, m.index - 3000), m.index);
+      if (/^<link\b/.test(before.slice(before.lastIndexOf('<')))) continue;
+      const imgStart = m.index - (before.length - before.lastIndexOf('<img'));
+      const tag = page.slice(imgStart, page.indexOf('>', m.index) + 1);
+      // 次の作品の画像が始まるところまでを、この作品の説明とみなす
+      const nextMark = marks.slice(n + 1).find(x => x[1] !== sid);
+      const after = page.slice(m.index, Math.min(m.index + 3000, nextMark ? nextMark.index : Infinity));
+      const url = [...before.matchAll(/href="(https?:\/\/[^"]+\/episode\/\d+)"/g)].at(-1)?.[1] || (after.match(/href="(https?:\/\/[^"]+\/episode\/\d+)"/) || [])[1];
+      const pick = re => decodeHtml((after.match(re) || [])[1] || '');
+      const alt = decodeHtml((tag.match(/alt="([^"]*)"/) || [])[1] || '');
+      const title = (/^(|作品サムネイル|サムネイル|thumbnail)$/i.test(alt) ? '' : alt)
+        || pick(/class="[^"]*title[^"]*"[^>]*>([\s\S]{0,300}?)<\/(?:h\d|p|div|span)>/) || pick(/<h[2-4][^>]*>([\s\S]{0,300}?)<\/h[2-4]>/);
+      if (!title || !url) continue;
+      const at = m[2] ? Number(m[2]) * 1000 : 0;
+      const src = decodeHtml((tag.match(/data-src="([^"]+)"/) || tag.match(/\ssrc="(https?:[^"]+series-[^"]+)"/) || [])[1] || '');
+      out.set(sid, { title, url, author: pick(/class="[^"]*author[^"]*"[^>]*>([\s\S]{0,200}?)<\/(?:h\d|p|div|span)>/),
+        rss: `${new URL(url).origin}/rss/series/${sid}`, thumb: /^https?:/.test(src) ? src : undefined,
+        listOnly: !(at && Date.now() - at < RECENT_DAYS * 864e5) });
+    }
+    return out;
+  }
+
   // 作品のRSSを読む。作品IDが分からなければ、話のページを1回開いてRSSの場所を調べる
   async function readTitle(b, url, known = {}) {
     // 一覧から推した作品IDのRSSが見つからないとき（画像のIDと作品IDが違う作品がある）は、話のページでRSSの場所を調べ直す
@@ -134,5 +169,5 @@ export function makeGigaViewer(site) {
     return { title, authors: [...authors], chapters, volumes: [], total: chapters.length, rss, schedule: known.schedule || '', next_update: null };
   }
 
-  return { site: { ...site, browser: false }, idFromUrl, listSerials, readTitle };
+  return { site: { ...site, browser: false }, idFromUrl, listSerials, listOneshots, readTitle };
 }

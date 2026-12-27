@@ -23,9 +23,9 @@ const textOf = (w) => {
 };
 export function searchWorks(q) {
   const n = normalizeForSearch(q);
-  const works = app.ix.worksSorted;
-  if (!n) return works;
-  return works.filter(w => textOf(w).includes(n));
+  if (!n) return app.ix.worksSorted;
+  // 何も打っていない一覧には連載だけを並べ、検索したときは読切も探す
+  return [...app.ix.worksSorted, ...app.ix.oneshots.map(o => app.ix.works.get(o.oneshot_id))].filter(w => textOf(w).includes(n));
 }
 
 // 一度に描く件数。作品が何千件あっても、画面には少しずつ出す（多数掲載のサービスと同じ考え方）
@@ -37,7 +37,7 @@ const byLine = (w) => h('span', {}, authorLinks(w.authors), publisherOf(w.work_i
 
 function resultRow(w) {
   const st = statusLabel(w.work_id);
-  return itemRow(w, { meta: [byLine(w), [st === '未登録' ? '未登録' : `登録：${st}`, readStatusText(w.work_id)].filter(Boolean).join('　')] });
+  return itemRow(w, { meta: [byLine(w), [w.is_oneshot ? '読切' : '', st === '未登録' ? '未登録' : `登録：${st}`, readStatusText(w.work_id)].filter(Boolean).join('　')] });
 }
 
 export function notesList() {
@@ -62,7 +62,7 @@ export function renderSearch(root) {
     const list = query.trim() || showHidden ? found : found.filter(w => !isHidden(w.work_id));
     results.replaceChildren();
     if (list.length) {
-      results.append(h('div', { class: 'list-head' }, h('p', { class: 'note' }, query.trim() ? `${list.length}件見つかりました` : `登録されている作品（${list.length}件）`),
+      results.append(h('div', { class: 'list-head' }, h('p', { class: 'note' }, query.trim() ? `${list.length}件見つかりました` : `登録されている連載・単行本（${list.length}件）。読切${app.ix.oneshots.length}件は、検索すると出ます`),
         hiddenToggle(hiddenCount, showHidden, () => { showHidden = !showHidden; update(); })),
         ...[showHidden ? swipeHint('restore') : swipeHint('both')].filter(Boolean),
         h('ul', { class: 'item-list' }, list.slice(0, shown).map(resultRow)),

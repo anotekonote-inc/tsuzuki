@@ -9,7 +9,7 @@ import { itemRow, swipeHint } from './rows.js';
 export function renderAuthor(root, name) {
   const works = [...app.ix.works.values()].filter(w => !w.is_candidate && (w.authors || []).some(a => a.name === name));
   const cands = [...app.ix.candidates.values()].filter(c => c.author === name);
-  const shots = app.ix.oneshots.filter(o => o.author === name);
+  const shots = app.ix.oneshots.filter(o => (o.author || '').split('、').includes(name));
   const following = user.authors.has(name);
   const roleOf = (w) => (w.authors || []).find(a => a.name === name)?.role || '';
 

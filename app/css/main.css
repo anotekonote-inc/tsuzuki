@@ -550,9 +550,10 @@ body.is-collect-dragging { user-select: none; -webkit-user-select: none; }
 .spine-shelf li { flex: none; display: flex; flex-direction: column; align-items: center; }
 .spine-link { display: block; text-decoration: none; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; }
 .spine { position: relative; height: 200px; display: flex; align-items: flex-end; }
-.spine-drawn { height: 200px; border-radius: 2px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: var(--m) 0 var(--s); overflow: hidden; }
-.spine-title { writing-mode: vertical-rl; text-orientation: mixed; font-weight: 700; font-size: 13px; line-height: 1.1; letter-spacing: 0.08em; max-height: 150px; overflow: hidden; }
-.spine-author { writing-mode: vertical-rl; font-size: 11px; line-height: 1; max-height: 44px; white-space: nowrap; overflow: hidden; opacity: 0.85; }
+.spine-drawn { height: 200px; border-radius: 2px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: var(--m) 0 3px; overflow: hidden; }
+.spine-title { writing-mode: vertical-rl; text-orientation: mixed; font-weight: 700; font-size: 13px; line-height: 1.1; letter-spacing: 0.08em; max-height: 132px; overflow: hidden; }
+.spine-author { height: 44px; flex: none; display: flex; flex-direction: row-reverse; align-items: center; justify-content: center; gap: 1px; line-height: 1.05; letter-spacing: 0; }
+.spine-author > span { writing-mode: vertical-rl; white-space: nowrap; }
 
 /* ===== 2026-12-24 その5：まとめはShelf風のカード（この節だけデザインルールの例外：大きな角丸・うっすら影・傾き） ===== */
 .sum-cards { list-style: none; margin: 0; padding: var(--s) 2px var(--l); display: grid; grid-auto-flow: column; grid-auto-columns: 80%; gap: var(--m); overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; }
@@ -632,3 +633,17 @@ body.is-collect-dragging { user-select: none; -webkit-user-select: none; }
 
 /* 背表紙の下の ☆ */
 .spine-shelf li > .fav, .spine-shelf li > .fav-pair .fav { min-width: 34px; }
+
+/* ☆：作品の詳しい画面・探す・新着 */
+.detail-hero { position: relative; }
+.news-card { position: relative; }
+.news-card > .fav, .news-card > .fav-pair { position: absolute; top: 2px; right: 2px; z-index: 1; background: var(--bg); border-radius: var(--r); }
+.news-card > .fav { min-width: 32px; min-height: 32px; }
+/* 新着の切り替え（4つ）と、私の本棚 */
+.seg-4 .seg-btn { font-size: 13px; padding: 0 2px; white-space: nowrap; letter-spacing: 0; }
+.news-when { margin: 0; font-size: 13px; color: var(--sub); }
+.news-cover { text-decoration: none; }
+.my-actions { flex-direction: row; flex-wrap: nowrap; display: flex; gap: var(--s); }
+.my-actions .btn { width: auto; flex: 1 1 0; min-width: 0; padding: 0 var(--s); white-space: nowrap; justify-content: center; text-align: center; }
+.chips-scroll { flex-wrap: nowrap; overflow-x: auto; padding-bottom: var(--s); overscroll-behavior-x: contain; }
+.chips-scroll .chip { flex: none; }

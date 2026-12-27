@@ -10,7 +10,7 @@ import {
   placeOriginals, volumeLabel,
 } from '../lib/mapping.js';
 import { needsChapterFile, loadChapterFile, chaptersState } from '../lib/chapters.js';
-import { hero, readStats, readStatusText, backButton, newSince, autoMark, authorLinks, coverOf, colorOf } from './common.js';
+import { hero, readStats, readStatusText, backButton, newSince, autoMark, authorLinks, coverOf, colorOf, favStar } from './common.js';
 
 // 作品ごとに「どの話を選んでいるか」（調べるための操作。保存しない＝視聴記録にしない）
 const picked = new Map();
@@ -296,7 +296,7 @@ export function renderDetail(root, workId) {
     fresh.vols || fresh.chs ? h('div', { class: 'box box-point' }, h('p', { class: 'body strong' }, `${[fresh.vols ? `まだ読んでいない新刊が${fresh.vols}冊` : '', fresh.chs ? `前回見たあとに最新話が${fresh.chs}話` : ''].filter(Boolean).join('・')}あります`)) : null,
     readPlaces(work));
   root.append(backButton(),
-    h('div', { class: 'detail-hero' }, coverTile(work.title, { src: coverOf(workId), color: colorOf(workId) }), hero(work.title, work.format === 'Web連載' ? 'Web連載（巻なし）' : '単行本')),
+    h('div', { class: 'detail-hero' }, coverTile(work.title, { src: coverOf(workId), color: colorOf(workId) }), hero(work.title, work.format === 'Web連載' ? 'Web連載（巻なし）' : '単行本'), favStar(`work:${workId}`, work.title)),
     ...(authorLinks(work.authors || work.author) ? [h('p', { class: 'section-s body' }, authorLinks(work.authors || work.author))] : []),
     ...(info.childElementCount ? [info] : []),
     ...sections);
@@ -308,10 +308,10 @@ export function renderDetail(root, workId) {
 function renderOneshotDetail(root, work, uw) {
   const site = work.site_id ? app.ix.sites.get(work.site_id) : null;
   root.append(backButton(),
-    h('div', { class: 'detail-hero' }, coverTile(work.title, { src: work.cover, color: colorOf(work.oneshot_id || work.work_id) }), hero(work.title, '読切')),
+    h('div', { class: 'detail-hero' }, coverTile(work.title, { src: work.cover, color: colorOf(work.oneshot_id || work.work_id) }), hero(work.title, '読切'), favStar(`work:${work.work_id}`, work.title)),
     h('div', { class: 'section stack-s' },
-      authorLinks(work.author) ? h('p', { class: 'body' }, authorLinks(work.author)) : null,
-      h('p', { class: 'note' }, `${(work.published_at || '').replaceAll('-', '/')} 公開・${site ? site.name : ''}`),
+      authorLinks(work.authors) ? h('p', { class: 'body' }, authorLinks(work.authors)) : null,
+      h('p', { class: 'note' }, [work.published_at ? `${work.published_at.replaceAll('-', '/')} 公開` : '', site ? site.name : ''].filter(Boolean).join('・')),
       work.award_name ? h('p', { class: 'tag-award' }, `受賞：${work.award_name} ${work.award_rank}`) : null,
       h('div', { class: 'choice-row' }, statusButtons(work.work_id, { small: false })),
       h('p', { class: 'note' }, uw ? (uw.status === 'CHECK' ? '読んだ読切です。' : 'あとで読む読切です。') + '同じボタンをもう一度押すと、記録の確認・やめる。' : '「気になる」であとで読む、「読んだ」で読んだ記録になります。'),

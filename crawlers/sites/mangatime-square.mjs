@@ -3,4 +3,4 @@
 // GigaViewer のサイトなので、公式のRSSだけを読む（共通部品：gigaviewer.mjs）。
 import { makeGigaViewer } from './gigaviewer.mjs';
 const g = makeGigaViewer({ site_id: 'mangatime-square', name: 'まんがタイムSquare', url: 'https://mangatime-square.com/', host: 'mangatime-square.com', publisher: '' });
-export const { site, idFromUrl, listSerials, readTitle } = g;
+export const { site, idFromUrl, listSerials, listOneshots, readTitle } = g;

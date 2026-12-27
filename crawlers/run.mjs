@@ -53,6 +53,9 @@ let checked = 0, failed = 0;
 try {
   const serials = await mod.listSerials(b, state.titles);
   const oneshots = mod.listOneshots ? await mod.listOneshots(b) : new Map();
+  // 連載の一覧と中身がほとんど同じなら、読切だけの一覧ではないとみなして使わない
+  const both = [...oneshots.keys()].filter(id => serials.has(id)).length;
+  if (both > serials.size * 0.5) { console.log('読切の一覧が連載の一覧と同じ内容なので使いません'); oneshots.clear(); }
   if (serials.size < (site.minList ?? 10)) throw new Error(`連載一覧が ${serials.size} 件しか読めませんでした。画面の作りが変わった可能性があります`);
   console.log(`連載 ${serials.size}件・読切 ${oneshots.size}件を一覧で見つけました`);
 
@@ -65,8 +68,11 @@ try {
     if (info.thumb) t.thumb = info.thumb;
     if (info.rss && !t.rss) t.rss = info.rss; // 一度調べ直したRSSの場所は上書きしない
     if (info.author && !t.authors) t.authors = info.author.split(/[/／,、]/).map(s => s.trim()).filter(Boolean);
+    if (info.listOnly) t.list_only = true; else delete t.list_only;
     if (info.list_date !== undefined) { t.changed = t.list_date !== info.list_date; t.list_date = info.list_date; }
     state.titles[id] = t;
+    // 前からある読切は、一覧に出ている情報だけ使う（1つずつ開かない）。読切は一度読めば変わらないので、総点検でも読み直さない
+    if (info.listOnly || (kind === '読切' && t.checked_at && site.browser === false)) return;
     if (mode === 'full' || !old || !old.checked_at || t.changed || (site.thumbVersion && old.thumb_v !== site.thumbVersion) || (site.readsEveryDay && !info.list_date)) todo.push(id);
   };
   for (const [id, info] of serials) touch(id, info, oneshots.has(id) ? '読切' : '連載');

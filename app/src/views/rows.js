@@ -3,7 +3,7 @@ import { app, LABEL } from '../state.js';
 import { h, coverTile, swipeRow, toast, errorToast, isPointerFine } from '../ui.js';
 import { user, isHidden, setHidden, setStatus, restoreWork, saveSettings } from '../store.js';
 import { statusButtons } from '../flows.js';
-import { workLink, coverOf, colorOf } from './common.js';
+import { workLink, coverOf, colorOf, favStar } from './common.js';
 
 // スワイプで「気になる」（きっかけの入力は出さず、「元に戻す」を出す）
 async function swipeKeep(id) {
@@ -38,7 +38,7 @@ export function itemRow(w, { meta = [], extra = [], swipe = 'both' } = {}) {
     workLink(w.work_id, coverTile(w.title, { small: true, src: coverOf(w.work_id), color: colorOf(w.work_id) }), 'item-cover'),
     h('div', { class: 'item-main' },
       h('div', { class: 'item-head' },
-        workLink(w.work_id, h('span', { class: 'result-title' }, w.title), 'result-title-link')),
+        workLink(w.work_id, h('span', { class: 'result-title' }, w.title), 'result-title-link'), favStar(`work:${w.work_id}`, w.title)),
       meta.filter(Boolean).map(m => h('p', { class: 'note' }, m)),
       hidden ? h('p', { class: 'note strong' }, pc ? '興味なしにしています' : '興味なしにしています（右にスワイプで戻せます）') : null,
       h('div', { class: 'item-actions' },

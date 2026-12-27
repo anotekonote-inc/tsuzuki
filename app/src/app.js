@@ -113,6 +113,16 @@ function expandCompactWorks(master) {
   const c = master.works_c;
   if (!c) return;
   const site = new Map((master.sites || []).map(x => [x.site_id, x]));
+  const o = master.oneshots_c;
+  if (o) {
+    const k = Object.fromEntries(o.keys.map((x, i) => [x, i]));
+    for (const r of o.rows) master.oneshots.push({
+      oneshot_id: r[k.oneshot_id], title: r[k.title], author: r[k.author], site_id: r[k.site_id],
+      url: /^https?:/.test(r[k.url]) ? r[k.url] : (site.get(r[k.site_id])?.url || '') + r[k.url], published_at: r[k.published_at],
+      cover_color: r[k.cover_color] ? '#' + r[k.cover_color] : null, cover_color_bottom: r[k.cover_color_bottom] ? '#' + r[k.cover_color_bottom] : null,
+    });
+    delete master.oneshots_c;
+  }
   const at = Object.fromEntries(c.keys.map((k, i) => [k, i]));
   for (const r of c.rows) {
     const s = site.get(r[at.site_id]);
@@ -124,7 +134,7 @@ function expandCompactWorks(master) {
       publisher: s?.publisher || '', magazine: s?.name || '',
       cover_color: r[at.cover_color] ? '#' + r[at.cover_color] : null, cover_color_bottom: r[at.cover_color_bottom] ? '#' + r[at.cover_color_bottom] : null,
       read_at: [], site_id: r[at.site_id] || null, url: /^https?:/.test(url) ? url : (s?.url || '') + url,
-      schedule: r[at.schedule], finished: !!r[at.finished], provisional: !!r[at.provisional], from_crawl: true,
+      schedule: r[at.schedule], next: r[at.next] || '', finished: !!r[at.finished], provisional: !!r[at.provisional], from_crawl: true,
       ch: r[at.ch_n] ? { n: r[at.ch_n], last: r[at.ch_last], ...(r[at.ch_total] ? { total: r[at.ch_total] } : {}) } : undefined,
     });
   }

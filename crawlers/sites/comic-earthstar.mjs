@@ -3,4 +3,4 @@
 // GigaViewer のサイトなので、公式のRSSだけを読む（共通部品：gigaviewer.mjs）。
 import { makeGigaViewer } from './gigaviewer.mjs';
 const g = makeGigaViewer({ site_id: 'comic-earthstar', name: 'コミック アース・スター', url: 'https://comic-earthstar.com/', host: 'comic-earthstar.com', publisher: '' });
-export const { site, idFromUrl, listSerials, readTitle } = g;
+export const { site, idFromUrl, listSerials, listOneshots, readTitle } = g;

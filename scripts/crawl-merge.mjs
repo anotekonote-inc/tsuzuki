@@ -2,7 +2,7 @@
 // 決まり
 //   - 管理表が優先。管理表の作品と同じ作品（URLか作品名が一致）なら、管理表に話が1件もないときだけ巡回の話を足す。
 //   - 管理表にない連載は「Web連載」の作品として足す（確認済み扱い。公式サイトの表示をそのまま使うため）。
-//   - 2回目以降の巡回で初めて見つけた連載（30日以内）は「新連載」として新着に出す。
+//   - 1話目の公開日が30日以内の連載は「新連載」として新着に出す。
 //   - 読切は読切として出す。話のない項目（コインレンタルの案内など）は足さない。
 import { readdir, readFile } from 'node:fs/promises';
 
@@ -12,6 +12,39 @@ const SKIP_TITLE = /コインレンタル|グリーティングカード/;
 const SKIP_CHAPTER = /PR$|PR[＆&]|コミックPR|お知らせ|告知/;
 const norm = s => (s || '').normalize('NFKC').replace(/[\s　・、。！!？?「」『』（）()【】~〜\-－]/g, '').toLowerCase();
 const isoDate = d => d ? d.replace(/\//g, '-') : null;
+
+// 1話目とみなす話の名前（「第1話」「#01」「プロローグ」など）
+const FIRST = /^(第?\s*[0０]*[01０１一壱]\s*(話|回|幕|章|夜|$|[-‐（(\s:：])|[#＃♯][0０]*[01０１](\D|$)|プロローグ|序章|序|(chapter|episode|ep\.?|look|act|step|page|file|case|lesson|scene|vol\.?)[\s.\-]*[0０]*[01０１](\D|$)|(話|其の|その)[一壱1１])/i;
+const jstDay = d => new Date(d.getTime() + 9 * 3600e3).toISOString().slice(0, 10);
+const WD = ['日', '月', '火', '水', '木', '金', '土'];
+// 更新日の書かれていない作品は、最近の更新日の間隔から推定する（毎週・隔週・毎月。ばらばらなら空のまま）
+export function guessSchedule(dates, today) {
+  const ds = [...new Set(dates.filter(d => d && d <= today))].sort().slice(-7);
+  if (ds.length < 3 || (Date.parse(today) - Date.parse(ds.at(-1))) / 864e5 > 75) return '';
+  const gaps = ds.slice(1).map((d, i) => (Date.parse(d) - Date.parse(ds[i])) / 864e5).sort((a, b) => a - b);
+  const mid = gaps[Math.floor(gaps.length / 2)];
+  const wd = WD[new Date(ds.at(-1)).getUTCDay()];
+  const sameDay = ds.filter(d => WD[new Date(d).getUTCDay()] === wd).length >= ds.length * 0.6;
+  if (mid >= 6 && mid <= 8 && sameDay) return `毎週${wd}曜（推定）`;
+  if (mid >= 13 && mid <= 15 && sameDay) return `隔週${wd}曜（推定）`;
+  if (mid >= 26 && mid <= 36) return `毎月${Number(ds.at(-1).slice(8, 10))}日前後（推定）`;
+  return '';
+}
+// サイトに出ている次回更新日（[月, 日]）を 2026-12-28 の形に
+const nextIso = (n, today) => {
+  if (!Array.isArray(n)) return '';
+  const make = y => `${y}-${String(n[0]).padStart(2, '0')}-${String(n[1]).padStart(2, '0')}`;
+  const y = Number(today.slice(0, 4)), d = make(y);
+  return d >= today ? d : (Date.parse(today) - Date.parse(d)) / 864e5 > 180 ? make(y + 1) : '';
+};
+// 雑誌の発売日（管理表の単行本の作品用）。前後することがあるので目安
+const MAGAZINE = {
+  '週刊少年ジャンプ': '毎週月曜', '週刊少年マガジン': '毎週水曜', '週刊少年サンデー': '毎週水曜', '週刊少年チャンピオン': '毎週木曜', '週刊ヤングジャンプ': '毎週木曜', 'ビッグコミックスピリッツ': '毎週月曜',
+  'ジャンプSQ.': '毎月4日前後', 'ウルトラジャンプ': '毎月19日前後', '月刊flowers': '毎月28日前後', '月刊コミックフラッパー': '毎月5日前後', '月刊コミックアライブ': '毎月27日前後', '月刊少年エース': '毎月26日前後', '月刊少年シリウス': '毎月26日前後', 'Vジャンプ': '毎月21日前後', 'ヤングキングアワーズ': '毎月30日前後',
+};
+export function sheetSchedules(master) {
+  for (const w of master.works) if (!w.from_crawl && !w.schedule) w.schedule = MAGAZINE[w.magazine] || '';
+}
 
 export async function loadCrawls(dir = 'data/crawl') {
   let files = [];
@@ -30,6 +63,7 @@ export function borrowColors(master, crawls) {
 
 export function mergeCrawls(master, crawls, now = new Date()) {
   const notes = [];
+  const today = jstDay(now), cut = jstDay(new Date(now - NEW_DAYS * 864e5));
   const byTitle = new Map(master.works.map(w => [norm(w.title), w]));
   const chapterCount = new Map();
   for (const c of master.chapters) chapterCount.set(c.work_id, (chapterCount.get(c.work_id) || 0) + 1);
@@ -45,7 +79,7 @@ export function mergeCrawls(master, crawls, now = new Date()) {
     for (const [id, t] of Object.entries(crawl.titles)) {
       const chs = (t.chapters || []).filter(c => !SKIP_CHAPTER.test(c.label) && !SKIP_CHAPTER.test(c.subtitle || ''));
       // 話の一覧がない作品は載せない。ただしサイトマップから読んだサイト（generic）は、話がなくても作品として載せる
-      if ((!chs.length && !t.generic) || !t.title || SKIP_TITLE.test(t.title)) continue;
+      if ((!chs.length && !t.generic && t.kind !== '読切') || !t.title || SKIP_TITLE.test(t.title)) continue;
       // カドコミは作品数が非常に多いので、いまは連載中の作品だけ載せる（完結作品はデータが軽くなる仕組みができてから）
       if (site.site_id === 'kadocomi' && t.status !== 'ongoing') continue;
       // 成人向け（R18）と示された作品は載せない。カドコミの「adult」は大人向け（青年向けなど）で、成人向けではないので載せる
@@ -56,7 +90,7 @@ export function mergeCrawls(master, crawls, now = new Date()) {
       const wid = `${site.site_id === 'manga-one' ? 'mo' : site.site_id}-${id}`;
       const author = (t.authors || []).join('、');
       if (t.kind === '読切' && chs.length <= 2) {
-        master.oneshots.push({ oneshot_id: wid, title: t.title, site_id: site.site_id, url: t.url, author, published_at: isoDate(chs[0].date), award_name: null, award_rank: null, cover: null });
+        master.oneshots.push({ oneshot_id: wid, title: t.title, site_id: site.site_id, url: t.url, author, published_at: isoDate(chs[0]?.date) || '', award_name: null, award_rank: null, cover: null, cover_color: t.colors?.[0] || null, cover_color_bottom: t.colors?.[1] || null });
         shots++;
         continue;
       }
@@ -69,7 +103,12 @@ export function mergeCrawls(master, crawls, now = new Date()) {
       }));
       const nums = chs.filter(c => c.badge !== '先読').map(c => Number((c.label.match(/第(\d+)話/) || [])[1])).filter(n => n > 0);
       const latest = nums.length ? Math.max(...nums) : null;
+      const dates = chs.filter(c => c.badge !== '先読').map(c => isoDate(c.date)).filter(Boolean).sort();
+      const schedule = (t.schedule === '不定期' ? '' : t.schedule) || guessSchedule(dates, today) || t.schedule || '';
+      const next = nextIso(t.next_update, today);
       if (sheet) {
+        if (!sheet.schedule && schedule) sheet.schedule = schedule;
+        if (!sheet.next && next) sheet.next = next;
         // 読める場所や形式は管理表が決める。話を足すのは、管理表でWeb連載の作品に話が1件もないときだけ
         if (sheet.format === 'Web連載' && !chapterCount.get(sheet.work_id)) { master.chapters.push(...toChapters()); merged++; }
         if (sheet.latest_chapter == null && latest) sheet.latest_chapter = latest;
@@ -82,14 +121,21 @@ export function mergeCrawls(master, crawls, now = new Date()) {
         work_id: wid, title: t.title, title_kana: '', format: 'Web連載', volumes_complete: false, latest_chapter: latest,
         authors: (t.authors || []).map(name => ({ name, role: '' })), publisher: site.publisher || '', magazine: site.name,
         cover_color: t.colors?.[0] || null, cover_color_bottom: t.colors?.[1] || null, read_at: [], site_id: site.site_id, url: t.url,
-        schedule: t.schedule || '', finished: !!t.unlisted, provisional: false, from_crawl: true,
+        schedule, next, finished: !!t.unlisted || t.schedule === '完結' || t.status === 'finished', provisional: false, from_crawl: true,
         site_total: t.total && t.total > chs.length ? t.total : null,
       });
       master.chapters.push(...toChapters());
       added++;
-      const days = (now - new Date(t.first_seen_at)) / 86400e3;
-      if (!t.baseline && days <= NEW_DAYS) {
-        master.candidates.push({ candidate_id: wid, title: t.title, site_id: site.site_id, url: t.url, author, first_seen_at: t.first_seen_at.slice(0, 10), cover: null });
+      // 新連載：1話目の公開日が30日以内のもの。見つけた日ではなく公開日で見分ける（前からある作品が一覧に出直しても新連載にしないため）
+      // 話の日付が分からないサイトだけは、2回目以降の巡回で初めて見つけた日を使う
+      const seen = jstDay(new Date(t.first_seen_at));
+      const isFirst = chs.length > 0 && FIRST.test(chs[0].label.trim());
+      const first = (isFirst ? isoDate(chs[0].date) : dates[0]) || '';
+      const newDate = isFirst && !first ? '' : first ? (first >= cut && (isFirst || !t.baseline) ? first : '') : (!t.baseline && seen >= cut ? seen : '');
+      // 話数だけが大きい作品（1話と最新の数話だけ公開し直したもの）は、前からある連載の再掲載なので除く
+      const relisted = latest && latest > chs.length + 10;
+      if (newDate && !relisted) {
+        master.candidates.push({ candidate_id: wid, title: t.title, site_id: site.site_id, url: t.url, author, first_seen_at: newDate, cover: null });
         cands++;
       }
     }
@@ -170,7 +216,7 @@ export function mergeMemo(master, memo, crawls) {
 
 // 巡回で足した作品を、短い配列の形にまとめる（同じ項目名を何千回も書かないため。アプリ側で元の形に戻す）
 // 並び：[作品ID, 作品名, 作家（タブ区切り）, サイトID, URL（サイトのURLからの続き）, 上の色, 下の色, 最新話, 話数, 最新話の日付, サイト上の全話数, 更新曜日, 完結/一覧から消えた, 仮]
-export const COMPACT_KEYS = ['work_id', 'title', 'authors', 'site_id', 'url', 'cover_color', 'cover_color_bottom', 'latest_chapter', 'ch_n', 'ch_last', 'ch_total', 'schedule', 'finished', 'provisional'];
+export const COMPACT_KEYS = ['work_id', 'title', 'authors', 'site_id', 'url', 'cover_color', 'cover_color_bottom', 'latest_chapter', 'ch_n', 'ch_last', 'ch_total', 'schedule', 'finished', 'provisional', 'next'];
 export function compactWorks(master) {
   const site = new Map(master.sites.map(x => [x.site_id, x]));
   const keep = [], rows = [];
@@ -180,9 +226,19 @@ export function compactWorks(master) {
     const url = w.url && base && w.url.startsWith(base) ? w.url.slice(base.length) : (w.url || '');
     rows.push([w.work_id, w.title, (w.authors || []).map(a => a.name).join('\t'), w.site_id || '', url,
       (w.cover_color || '').replace('#', ''), (w.cover_color_bottom || '').replace('#', ''), w.latest_chapter ?? 0,
-      w.ch?.n ?? 0, w.ch?.last || '', w.ch?.total ?? 0, w.schedule || '', w.finished ? 1 : 0, w.provisional ? 1 : 0]);
+      w.ch?.n ?? 0, w.ch?.last || '', w.ch?.total ?? 0, w.schedule || '', w.finished ? 1 : 0, w.provisional ? 1 : 0, w.next || '']);
   }
   master.works = keep;
   master.works_c = { keys: COMPACT_KEYS, rows };
+  // 読切も同じ考え方で短くする（賞や表紙のある読切はそのまま）
+  const shotKeys = ['oneshot_id', 'title', 'author', 'site_id', 'url', 'published_at', 'cover_color', 'cover_color_bottom'];
+  const shotRows = [], shotKeep = [];
+  for (const o of master.oneshots) {
+    if (o.award_name || o.cover || o.provisional) { shotKeep.push(o); continue; }
+    const base = site.get(o.site_id)?.url || '';
+    shotRows.push([o.oneshot_id, o.title, o.author || '', o.site_id, o.url && base && o.url.startsWith(base) ? o.url.slice(base.length) : (o.url || ''), o.published_at || '', (o.cover_color || '').replace('#', ''), (o.cover_color_bottom || '').replace('#', '')]);
+  }
+  master.oneshots = shotKeep;
+  master.oneshots_c = { keys: shotKeys, rows: shotRows };
   return rows.length;
 }

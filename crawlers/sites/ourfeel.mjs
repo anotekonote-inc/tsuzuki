@@ -3,4 +3,4 @@
 // GigaViewer のサイトなので、公式のRSSだけを読む（共通部品：gigaviewer.mjs）。
 import { makeGigaViewer } from './gigaviewer.mjs';
 const g = makeGigaViewer({ site_id: 'ourfeel', name: 'OUR FEEL', url: 'https://ourfeel.jp/', host: 'ourfeel.jp', publisher: '' });
-export const { site, idFromUrl, listSerials, readTitle } = g;
+export const { site, idFromUrl, listSerials, listOneshots, readTitle } = g;

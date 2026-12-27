@@ -5,9 +5,10 @@
 import { app } from '../state.js';
 import { h, sectionHead, coverTile, toast, errorToast, onLongPress, isPointerFine } from '../ui.js';
 import { user, isHidden, setHidden, saveSettings } from '../store.js';
-import { hero, authorLinks, workLink, colorOf } from './common.js';
+import { hero, authorLinks, workLink, colorOf, coverOf, favStar, publisherOf } from './common.js';
 import { itemRow, readLink } from './rows.js';
 import { statusButtons } from '../flows.js';
+import { nextDate } from '../lib/schedule.js';
 
 // 日本時間の今日（2026-12-25 の形）。開いたときの時刻で決まる
 const TODAY = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
@@ -48,7 +49,7 @@ function card(e) {
   const pc = isPointerFine();
   if (!pc) onLongPress(cover, () => hide(e.id));
   const li = h('li', { class: 'news-card' + (user.works.has(e.id) ? ' is-recorded' : '') },
-    cover,
+    cover, favStar(`work:${e.id}`, w.title),
     h('p', { class: 'news-meta' }, h('span', { class: 'news-kind' }, e.kind), siteName(e.site)),
     workLink(e.id, h('span', { class: 'news-title' }, w.title), 'news-title-link'),
     e.award ? h('p', { class: 'tag-award news-award' }, `受賞：${e.award}`) : null,
@@ -87,16 +88,66 @@ function followedSection(all) {
 function siteChips(all) {
   const ids = [...new Set(all.map(x => x.site))];
   if (ids.length < 2) return null;
-  return h('div', { class: 'chips' }, ids.map(id => h('button', {
+  return h('div', { class: 'chips chips-scroll' }, ids.map(id => h('button', {
     class: 'chip chip-toggle' + (view.site.has(id) ? ' is-on' : ''), 'aria-pressed': String(view.site.has(id)),
     onclick: () => { view.site.has(id) ? view.site.delete(id) : view.site.add(id); app.render(); },
   }, siteName(id))));
 }
 
+// ---- 私の本棚：「読んだ」に入れた連載中の作品を、次の連載日の順に並べる ----
+// ・更新があったかは確かめない。休載も考えない（決まった連載日だけを出す）
+// ・連載が終わるまでずっと並び、完結が分かったら消える。完結が分からない作品は「外す」で消せる（探すや読んだの記録はそのまま）
+const isMine = (w) => !w.is_oneshot && !w.finished && !(w.format === '単行本' && w.volumes_complete);
+const offShelf = () => user.settings.shelf_off || [];
+async function takeOff(w) {
+  const before = offShelf();
+  try {
+    await saveSettings({ shelf_off: [...before, w.work_id] }); app.render();
+    toast(`「${w.title}」を私の本棚から外しました`, 'info', { label: '元に戻す', onclick: async () => { await saveSettings({ shelf_off: before }); app.render(); } });
+  } catch (e) { errorToast(e); }
+}
+function myWorks() {
+  const off = new Set(offShelf());
+  return [...user.works.values()].filter(u => u.status === 'CHECK' && !off.has(u.work_id)).map(u => app.ix.works.get(u.work_id)).filter(w => w && isMine(w))
+    .map(w => ({ w, next: nextDate(w, TODAY) }));
+}
+function myCard({ w, next }) {
+  const url = w.url || (w.read_at || []).find(r => r.url)?.url;
+  const place = (w.site_id && app.ix.sites.get(w.site_id)?.name) || w.magazine || publisherOf(w.work_id);
+  return h('li', { class: 'news-card' },
+    workLink(w.work_id, coverTile(w.title, { src: coverOf(w.work_id), color: colorOf(w.work_id) }), 'news-cover'),
+    favStar(`work:${w.work_id}`, w.title),
+    h('p', { class: 'news-meta' }, place || ''),
+    workLink(w.work_id, h('span', { class: 'news-title' }, w.title), 'news-title-link'),
+    next ? h('p', { class: 'news-when' }, `${(w.next && w.next === next.date) ? '次回更新日' : (w.schedule || '').replace(/（推定）$/, '')}${next.guess ? '（目安）' : ''}`) : null,
+    h('div', { class: 'news-actions my-actions' }, url ? h('a', { class: 'btn btn-s btn-link', href: url, target: '_blank', rel: 'noopener' }, '読む ↗') : null,
+      h('button', { class: 'btn btn-s btn-hide', 'aria-label': `${w.title}を私の本棚から外す`, onclick: () => takeOff(w) }, '外す')));
+}
+function myShelf() {
+  const list = myWorks();
+  if (!list.length) return [h('div', { class: 'empty box' },
+    h('p', { class: 'body' }, 'まだ並ぶ作品がありません。'),
+    h('p', { class: 'note' }, '連載中の作品を「読んだ」に入れると、次の連載日の順にここへ並びます。'))];
+  const byDate = new Map();
+  for (const x of list.filter(x => x.next).sort((a, b) => a.next.date.localeCompare(b.next.date))) {
+    if (!byDate.has(x.next.date)) byDate.set(x.next.date, []);
+    byDate.get(x.next.date).push(x);
+  }
+  const unknown = list.filter(x => !x.next);
+  const wdOf = (iso) => new Date(`${iso}T12:00:00+09:00`).getUTCDay();
+  return [
+    h('p', { class: 'note' }, '次の連載日の順です。休載や合併号は反映していません。連載が終わった作品は「外す」で消せます。'),
+    ...[...byDate].map(([iso, items]) => h('section', { class: 'news-day stack-s' },
+      sectionHead(WEEK_EN[wdOf(iso)], `${md(iso)}（${WEEK_JA[wdOf(iso)]}）${iso === TODAY ? '今日' : ''}`),
+      h('ul', { class: 'news-shelf' }, items.map(myCard)))),
+    unknown.length ? h('section', { class: 'news-day stack-s' }, sectionHead('OTHER', '連載日が分からない作品'), h('ul', { class: 'news-shelf' }, unknown.map(myCard))) : null,
+  ].filter(Boolean);
+}
+
 // 「新着」タブ
 export function renderNews(root, seg) {
   if (keptSeq !== app.viewSeq) { keptNow.clear(); keptSeq = app.viewSeq; }
-  if (seg === 'oneshot' || seg === 'new' || seg === 'all') view.seg = seg;
+  if (seg === 'oneshot' || seg === 'new' || seg === 'all' || seg === 'mine') view.seg = seg;
   const all = entries();
   let list = all;
   if (view.seg === 'new') list = list.filter(e => e.kind === '新連載');
@@ -104,6 +155,7 @@ export function renderNews(root, seg) {
   if (view.site.size) list = list.filter(e => view.site.has(e.site));
   const count = (k) => all.filter(e => !k || e.kind === k).length;
   const segBtn = (v, label) => h('button', { class: 'seg-btn' + (view.seg === v ? ' is-on' : ''), 'aria-pressed': String(view.seg === v), onclick: () => { view.seg = v; app.render(); } }, label);
+  const mine = view.seg === 'mine';
 
   // 曜日ごとの段：今日がいちばん上、そこから1日ずつさかのぼる
   const days = [];
@@ -119,13 +171,13 @@ export function renderNews(root, seg) {
   }
 
   root.append(...[
-    hero('この1週間の新着', '自動で見つかった新連載と読切です。「気になる」「読んだ」にした作品と、興味なしにした作品は、ここから消えます。'),
-    followedSection(all),
+    mine ? hero('私の本棚', '読んでいる連載が、次の連載日の順に並びます。')
+      : hero('この1週間の新着', '自動で見つかった新連載と読切です。「気になる」「読んだ」にした作品と、興味なしにした作品は、ここから消えます。'),
+    mine ? null : followedSection(all),
     h('section', { class: 'section stack' },
-      h('div', { class: 'seg', role: 'group', 'aria-label': '表示の切り替え' },
-        segBtn('all', `すべて（${count()}）`), segBtn('new', `新連載（${count('新連載')}）`), segBtn('oneshot', `読切（${count('読切')}）`)),
-      siteChips(all), longPressHint(),
-      ...days)].filter(Boolean));
+      h('div', { class: 'seg seg-4', role: 'group', 'aria-label': '表示の切り替え' },
+        segBtn('all', 'すべて'), segBtn('new', '新連載'), segBtn('oneshot', '読切'), segBtn('mine', '私の本棚')),
+      ...(mine ? myShelf() : [h('p', { class: 'note' }, `新連載 ${count('新連載')}件・読切 ${count('読切')}件`), siteChips(all), longPressHint(), ...days]))].filter(Boolean));
 }
 
 // 作家ページで使う1行（縦の一覧。スワイプで「気になる」）

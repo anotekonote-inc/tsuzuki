@@ -1,0 +1,8885 @@
+{
+ "site": {
+  "site_id": "to-ti",
+  "name": "トーチweb",
+  "url": "https://to-ti.in/",
+  "host": "to-ti.in",
+  "publisher": "リイド社",
+  "browser": false
+ },
+ "first_run_at": "2026-12-27T17:11:22+09:00",
+ "titles": {
+  "107": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "107号室通信",
+   "url": "https://to-ti.in/product/107",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "カシワイ",
+    "リトルサンダー",
+    "小宮りさ麻吏奈"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 7,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/topimage2_26.jpg",
+   "chapters": [
+    {
+     "cid": "shoushitu",
+     "label": "消失の朝",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kouen",
+     "label": "公園",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "niwa",
+     "label": "庭",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "107gou",
+     "label": "107号室通信",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tenshougi",
+     "label": "天象儀の夜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kaiyu",
+     "label": "回遊",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "denwa",
+     "label": "電話番",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "encounto-ti": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "トーチとの遭遇",
+   "url": "https://to-ti.in/product/encounto-ti",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "thumb": "https://to-ti.in/wp-content/uploads/2026/06/banner_encounto-ti02.gif",
+   "list_date": "2026/12/31",
+   "authors": [
+    "トーチ編集部",
+    "松虫あられ",
+    "カシワイ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 9,
+   "chapters": [
+    {
+     "cid": "encounto-ti02_01",
+     "label": "編集部・吉元『テーマによせて＆作品紹介』",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "encounto-ti02_02",
+     "label": "ドリヤス工場『評判すぎる文学作品をだいたい10ページくらいの漫画で読む。』 久米正雄『父の死』",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "encounto-ti02_03",
+     "label": "エルド吉水『龍子 RYUKO』第１章「父娘」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "encounto-ti02_04",
+     "label": "エルド吉水『龍子 RYUKO』 第２章「砂の雨」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "encounto-ti02_05",
+     "label": "ばったん『ある晩夏』",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "encounto-ti02_06",
+     "label": "山本美希『かしこくて勇気ある子ども』 第１話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "encounto-ti02_07",
+     "label": "山本美希『かしこくて勇気ある子ども』 第２話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "encounto-ti02_08",
+     "label": "大橋裕之『太郎は水になりたかった』 第17話「心」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "encounto-ti02_09",
+     "label": "今井新『ああ資本主義の悪の華はいつまで咲き誇るのか。』 第３話",
+     "subtitle": "",
+     "date": "2026/12/31",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "colors": [
+    "#B4847B",
+    "#CB4C44"
+   ],
+   "colors_from": "https://to-ti.in/wp-content/uploads/2026/06/banner_encounto-ti02.gif",
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "shishitobotan": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "獅子と牡丹",
+   "url": "https://to-ti.in/product/shishitobotan",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "thumb": "https://to-ti.in/wp-content/uploads/2023/10/shishitobotan_banner04-01.jpg",
+   "list_date": "2026/12/26",
+   "authors": [
+    "高浜 寛"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 12,
+   "chapters": [
+    {
+     "cid": "shishitobotan01",
+     "label": "第1話",
+     "subtitle": "夢（ゆめ）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "shishitobotan02",
+     "label": "第2話",
+     "subtitle": "現（うつつ）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "shishitobotan03",
+     "label": "第3話",
+     "subtitle": "首（くび）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "shishitobotan16",
+     "label": "第16話",
+     "subtitle": "山（やま）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "shishitobotan17",
+     "label": "第17話",
+     "subtitle": "戯之壱（ぎのいち）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "shishitobotan18",
+     "label": "第18話",
+     "subtitle": "戯之弍（ぎのに）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "shishitobotan19",
+     "label": "第19話",
+     "subtitle": "東（ひがし）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "shishitobotan20",
+     "label": "第20話",
+     "subtitle": "興（きょう）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "shishitobotan21",
+     "label": "第21話",
+     "subtitle": "転（てん）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "shishitobotan22",
+     "label": "第22話",
+     "subtitle": "眠（みん）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "shishitobotan23",
+     "label": "第23話",
+     "subtitle": "報（しらせ）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "shishitobotan24",
+     "label": "第24話",
+     "subtitle": "記（き）",
+     "date": "2026/12/26",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "colors": [
+    "#4B2D33",
+    "#EECB51"
+   ],
+   "colors_from": "https://to-ti.in/wp-content/uploads/2023/10/shishitobotan_banner04-01.jpg",
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "maquina": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "マキナにおまかせ",
+   "url": "https://to-ti.in/product/maquina",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "thumb": "https://to-ti.in/wp-content/uploads/2024/07/03c82b280fe3a85e321e28c2cd9fc3f4.jpg",
+   "list_date": "2026/12/24",
+   "authors": [
+    "ベン・グッドマン",
+    "カシワイ",
+    "鶴谷香央理"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 7,
+   "chapters": [
+    {
+     "cid": "okmaquina",
+     "label": "第1話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "okmaquina02",
+     "label": "第2話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "okmaquina03",
+     "label": "第3話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "okmaquina10",
+     "label": "第10話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "okmaquina11",
+     "label": "第11話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "okmaquina12",
+     "label": "第12話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "okmaquina13",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2026/12/24",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "colors": [
+    "#2B2B2B",
+    "#010101"
+   ],
+   "colors_from": "https://to-ti.in/wp-content/uploads/2024/07/03c82b280fe3a85e321e28c2cd9fc3f4.jpg",
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "arisama": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ありさま",
+   "url": "https://to-ti.in/product/arisama",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "thumb": "https://to-ti.in/wp-content/uploads/2026/08/11c7be9970cbed8e4489ceadb2dba924.webp",
+   "list_date": "2026/12/24",
+   "authors": [
+    "カウ・リバー",
+    "岩澤美翠",
+    "白石海空"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 3,
+   "chapters": [
+    {
+     "cid": "arisama1",
+     "label": "第1話",
+     "subtitle": "私情",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "arisama-2",
+     "label": "第2話",
+     "subtitle": "力技",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "arisama3",
+     "label": "第3話",
+     "subtitle": "主体",
+     "date": "2026/12/24",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "hanima": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "はにま通信",
+   "url": "https://to-ti.in/product/hanima",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "thumb": "https://to-ti.in/wp-content/uploads/2023/12/a53b009d4b0f02397ab97c17e08ea9e9.jpg",
+   "list_date": "2026/12/22",
+   "authors": [
+    "大山海"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 7,
+   "chapters": [
+    {
+     "cid": "hanima01",
+     "label": "第1話",
+     "subtitle": "鯉",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hanima02",
+     "label": "第2話",
+     "subtitle": "埴輪の馬",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hanima03",
+     "label": "第3話",
+     "subtitle": "雨の中の墳丘",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hanima12",
+     "label": "第12話",
+     "subtitle": "新入部員",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hanima13",
+     "label": "第13話",
+     "subtitle": "大和三山",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hanima17",
+     "label": "第17話",
+     "subtitle": "花",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hanima18",
+     "label": "第18話",
+     "subtitle": "橘",
+     "date": "2026/12/22",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "kakisuthese": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "旅の恥はカキステーゼ",
+   "url": "https://to-ti.in/product/kakisuthese",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "thumb": "https://to-ti.in/wp-content/uploads/2026/05/95be076d1b7c1b1b588a10e868c0abd0.webp",
+   "list_date": "2026/12/21",
+   "authors": [
+    "松冨まこと",
+    "綿本おふとん",
+    "高浜 寛"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 4,
+   "chapters": [
+    {
+     "cid": "tabihaji1",
+     "label": "1捨テーゼ「伊香保」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tabihaji2",
+     "label": "2捨テーゼ「秩父・長瀞」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tabihaji3",
+     "label": "3捨テーゼ「銚子」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tabihaji4",
+     "label": "4捨テーゼ「日光」",
+     "subtitle": "",
+     "date": "2026/12/21",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "hikarinokuni": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ひかりのくにの子どもたち",
+   "url": "https://to-ti.in/product/hikarinokuni",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "thumb": "https://to-ti.in/wp-content/uploads/2025/01/hikarinokuni_banner4-01.jpg",
+   "list_date": "2026/12/19",
+   "authors": [
+    "綿本おふとん",
+    "川勝徳重",
+    "平方イコルスン"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 11,
+   "chapters": [
+    {
+     "cid": "hikarinokuni01",
+     "label": "第1話",
+     "subtitle": "陰謀論者しかいない国",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hikarinokuni02",
+     "label": "第2話",
+     "subtitle": "屋根裏をのぼるシニフィエ",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hikarinokuni08",
+     "label": "第8話",
+     "subtitle": "僕ら氷河期のフォークロア",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hikarinokuni09",
+     "label": "第9話",
+     "subtitle": "イズムの鏡像",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hikarinokuni15",
+     "label": "第15話",
+     "subtitle": "パノプティコン白熱教室",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hikarinokuni16",
+     "label": "第16話",
+     "subtitle": "子供の発想は哲学足りえるか？",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hikarinokuni17",
+     "label": "第17話",
+     "subtitle": "すくすく育つパラダイムたち",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hikarinokuni18",
+     "label": "第18話",
+     "subtitle": "2026年の2.26",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hikarinokuni19",
+     "label": "第19話",
+     "subtitle": "革命前夜のエポケー",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hikarinokuni20",
+     "label": "第20話",
+     "subtitle": "センセイの自由論",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hikarinokuni21",
+     "label": "第21話",
+     "subtitle": "厚生労働行政のアウフヘーベン",
+     "date": "2026/12/19",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "ryukoinwahkong": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "龍子 RYUKO 華港編",
+   "url": "https://to-ti.in/product/ryukoinwahkong",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "thumb": "https://to-ti.in/wp-content/uploads/2026/04/2185046dd844e8de2b0ddb2a5b1ddc75.webp",
+   "list_date": "2026/12/14",
+   "authors": [
+    "エルド吉水",
+    "牧 鉄兵",
+    "窓ハルカ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 8,
+   "chapters": [
+    {
+     "cid": "ryuko_w1",
+     "label": "第一章「華港」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ryuko_w2",
+     "label": "第二章「監視」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ryuko_w9",
+     "label": "第九章「梓辰」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ryuko_w10",
+     "label": "第十章「螻蟻潰堤」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ryuko_w11",
+     "label": "第十一章「凌遅」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ryuko_w12",
+     "label": "第十二章「愛郷」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ryuko_w13",
+     "label": "第十三章「窮鼠噛猫」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ryuko_w14",
+     "label": "第十四章「諸刃剣」",
+     "subtitle": "",
+     "date": "2026/12/14",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "kotobanokemono": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "言葉の獣",
+   "url": "https://to-ti.in/product/kotobanokemono",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "thumb": "https://to-ti.in/wp-content/uploads/2021/06/kotoba-kemono_banner_main_ver2.webp",
+   "list_date": "2026/12/11",
+   "authors": [
+    "鯨庭"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 6,
+   "chapters": [
+    {
+     "cid": "kotobanokemono01",
+     "label": "第1話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kotobanokemono02",
+     "label": "第2話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kotobanokemono06",
+     "label": "第6話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kotobanokemono11",
+     "label": "第11話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kotobanokemono16",
+     "label": "第16話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kotobanokemono21",
+     "label": "第21話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "oblivion": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "暗黒巡礼オブリビオン",
+   "url": "https://to-ti.in/product/oblivion",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "thumb": "https://to-ti.in/wp-content/uploads/2026/12/ec84991938ba43c0ac005e6ee4143483.png",
+   "list_date": "2026/12/10",
+   "authors": [
+    "斎藤潤一郎",
+    "松本次郎　原作／永井義男",
+    "双葉すずき"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "chapters": [
+    {
+     "cid": "oblivion01",
+     "label": "#01「暗黒巡礼オブリビオン」",
+     "subtitle": "",
+     "date": "2026/12/10",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "ro-go": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "老後を考える",
+   "url": "https://to-ti.in/product/ro-go",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "トーチ編集部",
+    "もてスリム",
+    "安東嵩史"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 215,
+   "thumb": "https://to-ti.in/wp-content/themes/to-ti_v20/common/img/og-image-rougo.png",
+   "chapters": [
+    {
+     "cid": "私の果樹園／三木清",
+     "label": "私の果樹園",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kinsyunokokoro",
+     "label": "禁酒の心",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "atarashikionnanomichi",
+     "label": "新らしき女の道",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "nemuru",
+     "label": "眠る／柴田葵",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "rougodiva",
+     "label": "老後・GODIVA・アクエリアス／サカモト",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue01",
+     "label": "土の上 １",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue02",
+     "label": "土の上 ２",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue03",
+     "label": "土の上 ３",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue04",
+     "label": "土の上 ４",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue05",
+     "label": "土の上 ５",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue06",
+     "label": "土の上 ６",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue07",
+     "label": "土の上 ７",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue08",
+     "label": "土の上 ８",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue09",
+     "label": "土の上 ９",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue10",
+     "label": "土の上 １０",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue11",
+     "label": "土の上 １１",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue12",
+     "label": "土の上 １２",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue13",
+     "label": "土の上 １３",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue14",
+     "label": "土の上 １４",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue15",
+     "label": "土の上 １５",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue16",
+     "label": "土の上 １６",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue17",
+     "label": "土の上 １７",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue18",
+     "label": "土の上 １８",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue19",
+     "label": "土の上 １９",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue20",
+     "label": "土の上 ２０",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue21",
+     "label": "土の上 ２１",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue22",
+     "label": "土の上 ２２",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue23",
+     "label": "土の上 ２３",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue24",
+     "label": "土の上 ２４",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue25",
+     "label": "土の上 ２５",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue26",
+     "label": "土の上 ２６",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue27",
+     "label": "土の上 ２７",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue28",
+     "label": "土の上 ２８",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue29",
+     "label": "土の上 ２９",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue30",
+     "label": "土の上 ３０",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue31",
+     "label": "土の上 ３１",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue32",
+     "label": "土の上 ３２",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue33",
+     "label": "土の上 ３３",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue34",
+     "label": "土の上 ３４",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue35",
+     "label": "土の上 ３５",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue36",
+     "label": "土の上 ３６",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue37",
+     "label": "土の上 ３７",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue38",
+     "label": "土の上 ３８",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue39",
+     "label": "土の上 ３９",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue40",
+     "label": "土の上 ４０",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue41",
+     "label": "土の上 ４１",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue42",
+     "label": "土の上 ４２",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue43",
+     "label": "土の上 ４３",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue44",
+     "label": "土の上 ４４",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue45",
+     "label": "土の上 ４５",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue46",
+     "label": "土の上 ４６",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue47",
+     "label": "土の上 ４７",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue48",
+     "label": "土の上 ４８",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue49",
+     "label": "土の上 ４９",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tuti_no_ue50",
+     "label": "土の上 ５０",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "iketaraikimasu1",
+     "label": "行けたら行きます １",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "iketaraikimasu2",
+     "label": "行けたら行きます ２",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "iketaraikimasu3",
+     "label": "行けたら行きます ３",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "iketaraikimasu4",
+     "label": "行けたら行きます ４",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "iketaraikimasu5",
+     "label": "行けたら行きます ５",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "iketaraikimasu6",
+     "label": "行けたら行きます ６",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "iketaraikimasu7",
+     "label": "行けたら行きます ７",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "iketaraikimasu8",
+     "label": "行けたら行きます ８",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "iketaraikimasu9",
+     "label": "行けたら行きます ９",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "iketaraikimasu10",
+     "label": "行けたら行きます １０",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "iketaraikimasu11",
+     "label": "行けたら行きます １１",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "iketaraikimasu12",
+     "label": "行けたら行きます １２",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "iketaraikimasu13",
+     "label": "行けたら行きます １３",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "iketaraikimasu14",
+     "label": "行けたら行きます １４",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "iketaraikimasu15",
+     "label": "行けたら行きます １５",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "iketaraikimasu16",
+     "label": "行けたら行きます １６",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "iketaraikimasu17",
+     "label": "行けたら行きます １７",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "iketaraikimasu18",
+     "label": "行けたら行きます １８",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "iketaraikimasu19",
+     "label": "行けたら行きます １９",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "iketaraikimasu20",
+     "label": "行けたら行きます ２０",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "iketaraikimasu21",
+     "label": "行けたら行きます 最終回",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou1",
+     "label": "老いを追う １ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou2",
+     "label": "老いを追う ２ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou3",
+     "label": "老いを追う ３ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou4",
+     "label": "老いを追う ４ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou5",
+     "label": "老いを追う ５ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou6",
+     "label": "老いを追う ６ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou7",
+     "label": "老いを追う ７ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou8",
+     "label": "老いを追う ８ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou9",
+     "label": "老いを追う ９ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou10",
+     "label": "老いを追う １０ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou11",
+     "label": "老いを追う １１ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou12",
+     "label": "老いを追う １２ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou13",
+     "label": "老いを追う １３ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou14",
+     "label": "老いを追う １４ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou15",
+     "label": "老いを追う １５ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou16",
+     "label": "老いを追う １６ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou17",
+     "label": "老いを追う １７ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou18",
+     "label": "老いを追う １８ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou19",
+     "label": "老いを追う １９ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou20",
+     "label": "老いを追う ２０ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou21",
+     "label": "老いを追う ２１ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou22",
+     "label": "老いを追う ２２ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou23",
+     "label": "老いを追う ２３ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou24",
+     "label": "老いを追う ２４ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou25",
+     "label": "老いを追う ２５ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou26",
+     "label": "老いを追う ２６ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou27",
+     "label": "老いを追う ２７ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou28",
+     "label": "老いを追う ２８ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou29",
+     "label": "老いを追う ２９ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou30",
+     "label": "老いを追う ３０ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou31",
+     "label": "老いを追う ３１ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou32",
+     "label": "老いを追う ３２ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou33",
+     "label": "老いを追う ３３ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou34",
+     "label": "老いを追う ３４ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou35",
+     "label": "老いを追う ３５ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou36",
+     "label": "老いを追う ３６ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou37",
+     "label": "老いを追う ３７ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou38",
+     "label": "老いを追う ３８ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou39",
+     "label": "老いを追う ３９ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou40",
+     "label": "老いを追う ４０ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou41",
+     "label": "老いを追う ４１ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou42",
+     "label": "老いを追う ４２ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou43",
+     "label": "老いを追う ４３ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou44",
+     "label": "老いを追う ４４ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou45",
+     "label": "老いを追う ４５ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou46",
+     "label": "老いを追う ４６ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou47",
+     "label": "老いを追う ４７ 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oi_ou_final",
+     "label": "老いを追う 最終回 〜年寄りの歴史〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab1",
+     "label": "国境線上の蟹 １",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab2",
+     "label": "国境線上の蟹 ２",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab3",
+     "label": "国境線上の蟹 ３",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab4",
+     "label": "国境線上の蟹 ４",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab5",
+     "label": "国境線上の蟹 ５",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab6",
+     "label": "国境線上の蟹 ６",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab7",
+     "label": "国境線上の蟹 ７",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab8",
+     "label": "国境線上の蟹 ８",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab9",
+     "label": "国境線上の蟹 ９",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab10",
+     "label": "国境線上の蟹 １０",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab11",
+     "label": "国境線上の蟹 １１",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab12",
+     "label": "国境線上の蟹 １２",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab13",
+     "label": "国境線上の蟹 １３",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab14",
+     "label": "国境線上の蟹 １４",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab15",
+     "label": "国境線上の蟹 １５",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab16",
+     "label": "国境線上の蟹 １６",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab17",
+     "label": "国境線上の蟹 １７",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab18",
+     "label": "国境線上の蟹 １８",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab19",
+     "label": "国境線上の蟹 １９",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab20",
+     "label": "国境線上の蟹２０",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab21",
+     "label": "国境線上の蟹２１",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab22",
+     "label": "国境線上の蟹 ２２",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab23",
+     "label": "国境線上の蟹 ２３",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab24",
+     "label": "国境線上の蟹 ２４",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab25",
+     "label": "国境線上の蟹 ２５",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab26",
+     "label": "国境線上の蟹 ２６",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab27",
+     "label": "国境線上の蟹 ２７",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab28",
+     "label": "国境線上の蟹 ２８",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab29",
+     "label": "国境線上の蟹 ２９",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab30",
+     "label": "国境線上の蟹 ３０",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab31",
+     "label": "国境線上の蟹 ３１",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab32",
+     "label": "国境線上の蟹 ３２",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab33",
+     "label": "国境線上の蟹 ３３",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "crab34",
+     "label": "国境線上の蟹 ３４",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful1",
+     "label": "ホームフル・ドリフティング １",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful2",
+     "label": "ホームフル・ドリフティング ２",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful3",
+     "label": "ホームフル・ドリフティング ３",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful4",
+     "label": "ホームフル・ドリフティング ４",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful5",
+     "label": "ホームフル・ドリフティング ５",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful6",
+     "label": "ホームフル・ドリフティング ６",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful7",
+     "label": "ホームフル・ドリフティング ７",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful8",
+     "label": "ホームフル・ドリフティング ８",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful9",
+     "label": "ホームフル・ドリフティング ９",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful10",
+     "label": "ホームフル・ドリフティング １０",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful11",
+     "label": "ホームフル・ドリフティング １１",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful12",
+     "label": "ホームフル・ドリフティング １２",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful13",
+     "label": "ホームフル・ドリフティング １３",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful14",
+     "label": "ホームフル・ドリフティング １４",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful15",
+     "label": "ホームフル・ドリフティング １５",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful16",
+     "label": "ホームフル・ドリフティング １６",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful17",
+     "label": "ホームフル・ドリフティング １７",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful18",
+     "label": "ホームフル・ドリフティング １８",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful19",
+     "label": "ホームフル・ドリフティング １９",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful20",
+     "label": "ホームフル・ドリフティング ２０",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful21",
+     "label": "ホームフル・ドリフティング ２１",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful22",
+     "label": "ホームフル・ドリフティング ２２",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful23",
+     "label": "ホームフル・ドリフティング ２３",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful24",
+     "label": "ホームフル・ドリフティング ２４",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful25",
+     "label": "ホームフル・ドリフティング ２５",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful26",
+     "label": "ホームフル・ドリフティング ２６",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful27",
+     "label": "ホームフル・ドリフティング ２７",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful28",
+     "label": "ホームフル・ドリフティング ２８",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful29",
+     "label": "ホームフル・ドリフティング ２９",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful30",
+     "label": "ホームフル・ドリフティング ３０",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful31",
+     "label": "ホームフル・ドリフティング ３１",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful32",
+     "label": "ホームフル・ドリフティング ３２",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful33",
+     "label": "ホームフル・ドリフティング ３３",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful34",
+     "label": "ホームフル・ドリフティング ３４",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful35",
+     "label": "ホームフル・ドリフティング ３５",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful36",
+     "label": "ホームフル・ドリフティング ３６",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "homeful37",
+     "label": "ホームフル・ドリフティング ３７",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ikirusukima01",
+     "label": "生きる隙間 １",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ikirusukima02",
+     "label": "生きる隙間 ２",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ikirusukima03",
+     "label": "生きる隙間 ３",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ikirusukima04",
+     "label": "生きる隙間 ４",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ikirusukima05",
+     "label": "生きる隙間 ５",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ikirusukima06",
+     "label": "生きる隙間 ６",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ikirusukima07",
+     "label": "生きる隙間 ７",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ikirusukima08",
+     "label": "生きる隙間 ８",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ikirusukima09",
+     "label": "生きる隙間 ９（最終回）",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "himano1",
+     "label": "ひまの演出論 １",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "himano2",
+     "label": "ひまの演出論 ２",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "himano3",
+     "label": "ひまの演出論 ３",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "himano4",
+     "label": "ひまの演出論 ４",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "himano5",
+     "label": "ひまの演出論 ５",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "himano6",
+     "label": "ひまの演出論 ６",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "himano7",
+     "label": "ひまの演出論 ７",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "himano8",
+     "label": "ひまの演出論 ８",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "himano9",
+     "label": "ひまの演出論９",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "himano10",
+     "label": "ひまの演出論１０",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "himano11",
+     "label": "ひまの演出論１１",
+     "subtitle": "",
+     "date": "2026/06/23",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "bungaku10": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "評判すぎる文学作品をだいたい10ページくらいの漫画で読む。",
+   "url": "https://to-ti.in/product/bungaku10",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "ドリヤス工場",
+    "ZON",
+    "青色ひよこ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 4,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/03/2f9e4187d4c82037d4d3cec9c7824282.webp",
+   "chapters": [
+    {
+     "cid": "bungaku01",
+     "label": "第1回 太宰治『人間失格』",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "bungaku29",
+     "label": "第29回 芥川龍之介『地獄変』",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "bungaku50",
+     "label": "第50回 夏目漱石『吾輩は猫である』",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "bungaku70",
+     "label": "第70回 痴人の愛",
+     "subtitle": "",
+     "date": "2023/09/06",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "michiyuki": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "蝶のみちゆき／SADGiRL",
+   "url": "https://to-ti.in/product/michiyuki",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "高浜 寛"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 5,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/03/cho_banner-01.jpg",
+   "chapters": [
+    {
+     "cid": "sadgirl01",
+     "label": "SAD GiRL #01",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sad-girl-02",
+     "label": "SAD GiRL #02",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "michiyuki01",
+     "label": "蝶のみちゆき #01",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "michiyuki02",
+     "label": "蝶のみちゆき #02",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "michiyuki03",
+     "label": "蝶のみちゆき #03",
+     "subtitle": "",
+     "date": "2017/04/17",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "gakyoden": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "バロン吉元 画俠伝",
+   "url": "https://to-ti.in/product/gakyoden",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "バロン吉元",
+    "山田参助",
+    "トーチ編集部"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 9,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/03/bc38915e2978cc0db304b2d9dd8cc000.jpg",
+   "chapters": [
+    {
+     "cid": "特集に寄せて山田参助",
+     "label": "特集に寄せて/山田参助",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gakyoden_yamadasansuke",
+     "label": "『バロン吉元 画俠伝』編者・山田参助より",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "『賭博師たち』",
+     "label": "『賭博師たち』",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "『副将』",
+     "label": "『副将』",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ギャンブル村",
+     "label": "ギャンブル村",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gakyo_theme",
+     "label": "画俠伝テーマソング",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "パチンコ先生",
+     "label": "パチンコ先生",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "鈴木敏夫さんより",
+     "label": "鈴木敏夫さんより",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "パンツァー",
+     "label": "パンツァー",
+     "subtitle": "",
+     "date": "2017/07/07",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "special": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "スペシャル",
+   "url": "https://to-ti.in/product/special",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "平方イコルスン",
+    "澤江ポンプ",
+    "トーチ編集部"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 5,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/03/0004ff21230b06673cb147815220ccbe.jpg",
+   "chapters": [
+    {
+     "cid": "第1話（2014-08-01）",
+     "label": "第1話",
+     "subtitle": "（2014.08.01）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第2話（2014-08-27）",
+     "label": "第2話",
+     "subtitle": "（2014.08.27）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第3話（2014-09-10）",
+     "label": "第3話",
+     "subtitle": "（2014.09.10）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第4話-6",
+     "label": "第4話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第5話-5",
+     "label": "第5話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "heitaro": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "平太郎に怖いものはない",
+   "url": "https://to-ti.in/product/heitaro",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "スケラッコ",
+    "高浜 寛",
+    "千葉ミドリ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 12,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/03/topimage2_55.gif",
+   "chapters": [
+    {
+     "cid": "day01",
+     "label": "7月1日",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "day02",
+     "label": "7月2日",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "day03",
+     "label": "7月3日",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "day04",
+     "label": "7月4日",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "day05",
+     "label": "7月5日",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "day06",
+     "label": "7月6日",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "day07",
+     "label": "7月7日",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "day08",
+     "label": "7月8日",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "day09",
+     "label": "7月9日",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "day10",
+     "label": "7月10日",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "day11",
+     "label": "7月11日",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "heitaro_interview",
+     "label": "東雅夫さん特別インタビュー",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "sazan": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "サザンと彗星の少女",
+   "url": "https://to-ti.in/product/sazan",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "赤瀬由里子",
+    "リトルサンダー",
+    "相澤いくえ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 13,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/03/94eea854310ba43e89fa7265c26d50dc.jpg",
+   "chapters": [
+    {
+     "cid": "sazan001",
+     "label": "第１話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sazan002",
+     "label": "第２話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sazan003",
+     "label": "第3話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sazan004",
+     "label": "第4話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sazan005",
+     "label": "第5話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sazan006",
+     "label": "第６話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sazan007",
+     "label": "第7話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sazan008",
+     "label": "第８話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sazan009",
+     "label": "第9話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sazan010",
+     "label": "第10話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sazan011",
+     "label": "第11話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sazan012",
+     "label": "第12話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sazan013",
+     "label": "第13話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "bonnokuni": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "盆の国",
+   "url": "https://to-ti.in/product/bonnokuni",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "スケラッコ",
+    "田所コウ",
+    "見富拓哉"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 6,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/03/topimage2_30.gif",
+   "chapters": [
+    {
+     "cid": "bon01",
+     "label": "第1話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "bon02",
+     "label": "第2話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "bon03",
+     "label": "第3話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "bon04_1",
+     "label": "第4話",
+     "subtitle": "（前編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "bon04_2",
+     "label": "第4話",
+     "subtitle": "（後編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "bon_kikou",
+     "label": "畑中章宏さん特別寄稿",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "short-wonder-short": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "SHORT / WONDER / SHORT /",
+   "url": "https://to-ti.in/product/short-wonder-short",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "佐々木 充彦",
+    "えさしか",
+    "堀北カモメ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 4,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/topimage2_2.jpg",
+   "chapters": [
+    {
+     "cid": "万有引力の法則-2",
+     "label": "万有引力の法則",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "物語は見つからない-2",
+     "label": "物語は見つからない",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "夢花火-2",
+     "label": "夢花火",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "最後のわたし-2",
+     "label": "最後のわたし",
+     "subtitle": "",
+     "date": "2017/04/17",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "prolegomena": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "漫画として表れるであろうあらゆる恋のためのプロレゴメナ",
+   "url": "https://to-ti.in/product/prolegomena",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "窓ハルカ",
+    "高浜 寛",
+    "ネルノダイスキ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 3,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/4c8b614306a51a16ba04e0bb84e16449.jpg",
+   "chapters": [
+    {
+     "cid": "prole01",
+     "label": "第1話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第2話",
+     "label": "第2話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第3話-7",
+     "label": "第3話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "musuore": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "横山さんちの理不尽むすこ",
+   "url": "https://to-ti.in/product/musuore",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "横山 了一",
+    "斎藤潤一郎",
+    "黄島点心"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 7,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/09/f5dcb2129e46eb1adac3dff0139346ac.jpg",
+   "chapters": [
+    {
+     "cid": "第1話（2015-05-22）",
+     "label": "第1話",
+     "subtitle": "（2015.05.22）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "musu02",
+     "label": "第2話",
+     "subtitle": "(2017.07.10)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "musu03",
+     "label": "第3話",
+     "subtitle": "(2017.07.11)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "musu04",
+     "label": "第4話",
+     "subtitle": "(2017.07.12)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "musu31",
+     "label": "第31話",
+     "subtitle": "(2017.08.22)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "musu32",
+     "label": "第32話",
+     "subtitle": "(2017.08.23)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "musu33",
+     "label": "第33話",
+     "subtitle": "(2017.08.24)",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "yarikata": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "彼女のやりかた",
+   "url": "https://to-ti.in/product/yarikata",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "田所コウ",
+    "U-temo",
+    "瑞山可子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 5,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/5eb130a88f26cfc24a5ddb3ebf285490-1.jpg",
+   "chapters": [
+    {
+     "cid": "yarikata_case01",
+     "label": "第1話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "yarikata_case02",
+     "label": "第2話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "yarikata_case03",
+     "label": "第3話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "yarikata_case04",
+     "label": "第4話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "yarikata_case05",
+     "label": "第5話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "maoff_top": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "大魔王のOFF",
+   "url": "https://to-ti.in/product/maoff_top",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "水野まどか",
+    "小町谷涼花",
+    "つゆきゆるこ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 6,
+   "thumb": "https://to-ti.in/wp-content/uploads/2018/03/1b5c5f8be3dbb50fc4e5d844cf676506.jpg",
+   "chapters": [
+    {
+     "cid": "maohu01",
+     "label": "第1話",
+     "subtitle": "（2016.10.14）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "maohu02",
+     "label": "第2話",
+     "subtitle": "（2016.10.20）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "maohu03",
+     "label": "第3話",
+     "subtitle": "(2016.10.27)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "maohu08",
+     "label": "第8話",
+     "subtitle": "（2017.04.10）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "maohu16",
+     "label": "【番外編】魔界×勇者合コン回",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "maohu_arasuji2",
+     "label": "第2巻収録話あらすじ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "nyx": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ニュクスの角灯",
+   "url": "https://to-ti.in/product/nyx",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "高浜 寛",
+    "田所コウ",
+    "瑞山可子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 6,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/nyx2-02.jpg",
+   "chapters": [
+    {
+     "cid": "nyx01",
+     "label": "#01 アリスと白ウサギ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "nyx02",
+     "label": "#02 ウサギ穴に落ちて",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "nyx03",
+     "label": "#03 1878年のシンデレラ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "nyx_takahama03",
+     "label": "高浜寛が語る「熊本地震 前編」（２０１６年５月２日公開記事）",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "nyx_takahama04",
+     "label": "高浜寛が語る「熊本地震 後編」（２０１６年５月２０日公開記事）",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "nyx_guide",
+     "label": "祝・手塚治虫文化賞大賞受賞！「ニュクスの角灯」作品ガイド",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "yurizukikun": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "百合好きくんと百合好き好きくん",
+   "url": "https://to-ti.in/product/yurizukikun",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "U-temo",
+    "バロン吉元",
+    "座二郎"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 6,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/topimage2_38.jpg",
+   "chapters": [
+    {
+     "cid": "その１",
+     "label": "その１",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "その２",
+     "label": "その２",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "その３",
+     "label": "その３",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "その４",
+     "label": "その４",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "その５",
+     "label": "その５",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "その６",
+     "label": "その６",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "ishitsuyo": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "アマゾネス・キス",
+   "url": "https://to-ti.in/product/ishitsuyo",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "意志強ナツ子",
+    "道草晴子",
+    "INA"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/c30c9050e47e96dac5ddc3241238daef.jpg",
+   "chapters": [
+    {
+     "cid": "ishitsuyo_amazones01",
+     "label": "Lesson.01",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "amazones02",
+     "label": "Lesson.02",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "fw": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "FANTASTIC WORLD",
+   "url": "https://to-ti.in/product/fw",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "ひらのりょう",
+    "菜緒都",
+    "トーチ編集部"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 7,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/f81ad892857cd2938ae7ab0f3d90d7f4.jpg",
+   "chapters": [
+    {
+     "cid": "fw1",
+     "label": "第1話",
+     "subtitle": "（2014.08.01）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "fw2",
+     "label": "第2話",
+     "subtitle": "（2014.09.01）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "fw3",
+     "label": "第3話",
+     "subtitle": "（2014.10.03）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "fw23",
+     "label": "第23話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "fw24",
+     "label": "第24話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "fw25",
+     "label": "第25話",
+     "subtitle": "前編",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "fw25-b",
+     "label": "第25話",
+     "subtitle": "後編",
+     "date": "2024/08/01",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "hikobungaku": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "飛行文学",
+   "url": "https://to-ti.in/product/hikobungaku",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "しゃんおずん"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 7,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/hiko_banner2308_main2.webp",
+   "chapters": [
+    {
+     "cid": "hikobungaku01",
+     "label": "その1",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hikobungaku03",
+     "label": "その3",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hikobungaku10",
+     "label": "その10",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hikobungaku12",
+     "label": "その12",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hikobungaku13",
+     "label": "その13",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hikobungaku21",
+     "label": "その21",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hikobungaku26",
+     "label": "その26（最終回）",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "taro": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "太郎は水になりたかった",
+   "url": "https://to-ti.in/product/taro",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "大橋裕之",
+    "小町谷涼花",
+    "窓ハルカ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 15,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/topimage2_6.jpg",
+   "chapters": [
+    {
+     "cid": "taro01",
+     "label": "第1話",
+     "subtitle": "（2014.08.01）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "taro02",
+     "label": "第2話",
+     "subtitle": "（2014.08.19）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "taro03",
+     "label": "第3話",
+     "subtitle": "（2014.09.02）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "taro04",
+     "label": "第4話",
+     "subtitle": "（2016.09.09）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "taro05",
+     "label": "第5話",
+     "subtitle": "（2016.09.10）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "taro06",
+     "label": "第6話",
+     "subtitle": "（2016.09.11）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "taro17",
+     "label": "第17話",
+     "subtitle": "（2016.09.22）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "出版記念特別企画！",
+     "label": "出版記念特別企画！",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第33話（2016-07-28）",
+     "label": "第33話",
+     "subtitle": "（2016.07.28）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第34話（2016-08-29）",
+     "label": "第34話",
+     "subtitle": "（2016.08.29）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第35話（2016-10-11）",
+     "label": "第35話",
+     "subtitle": "（2016.10.11）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第36話（2017-01-13）",
+     "label": "第36話",
+     "subtitle": "（2017.01.13）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "太郎は水になりたかった37話",
+     "label": "第37話",
+     "subtitle": "（2017.06.30）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "taro38",
+     "label": "第38話",
+     "subtitle": "（2017.09.25）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "taro45",
+     "label": "第45話",
+     "subtitle": "（2020.09.09）",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "ichigeki": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "いちげき",
+   "url": "https://to-ti.in/product/ichigeki",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "松本次郎　原作／永井義男",
+    "松虫あられ、嶋田詔太",
+    "大橋裕之"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 3,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/MicrosoftTeams-image-4.png",
+   "chapters": [
+    {
+     "cid": "ichigeki01",
+     "label": "第1話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ichigeki02",
+     "label": "第2話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ichigeki03",
+     "label": "第3話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "whats-golden": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "What’s Golden",
+   "url": "https://to-ti.in/product/whats-golden",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "永美太郎",
+    "山中美容室",
+    "衿沢世衣子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/topimage2_49.png",
+   "chapters": [
+    {
+     "cid": "wg01",
+     "label": "前編",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "wg02",
+     "label": "後編",
+     "subtitle": "",
+     "date": "2017/04/17",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "kawakatsu_tokushige": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "電話・睡眠・音楽　-川勝徳重二十代劇画作品集-",
+   "url": "https://to-ti.in/product/kawakatsu_tokushige",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "川勝徳重",
+    "えさしか",
+    "スケラッコ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 3,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/bc269ca767cb9038448d64d249452c7d.jpg",
+   "chapters": [
+    {
+     "cid": "kawakatsu01",
+     "label": "電話・睡眠・音楽",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "denwa_suimin_shit_chofu_k",
+     "label": "電話・睡眠・死都・調布（特別対談・前編）",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "denwa_suimin_shit_chofu_k2",
+     "label": "電話・睡眠・死都・調布（特別対談・後編）",
+     "subtitle": "",
+     "date": "2018/10/29",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "g_samurai": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "Ｇのサムライ",
+   "url": "https://to-ti.in/product/g_samurai",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "田中 圭一",
+    "衿沢世衣子",
+    "ちほちほ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 9,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/topimage2_13.jpg",
+   "chapters": [
+    {
+     "cid": "第1話（2014-11-17）",
+     "label": "1.猿の章",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "2-熊の章",
+     "label": "2.熊の章",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "3-エイの章",
+     "label": "3.エイの章",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "4",
+     "label": "第4話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "5",
+     "label": "第5話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "6",
+     "label": "第6話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "7",
+     "label": "第7話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "8",
+     "label": "第8話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第26話",
+     "label": "第26話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "tokiwa": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "トキワブルーに憧れて",
+   "url": "https://to-ti.in/product/tokiwa",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "牧 鉄兵",
+    "小宮りさ麻吏奈",
+    "堀北カモメ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 11,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/topimage2_23.gif",
+   "chapters": [
+    {
+     "cid": "第1話（2015-05-22）-2",
+     "label": "第1話",
+     "subtitle": "（2015.05.22）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第2話（2015-06-05）",
+     "label": "第2話",
+     "subtitle": "（2015.06.05）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第3話（2015-07-07）",
+     "label": "第3話",
+     "subtitle": "（2015.07.07）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第4話（2015-08-17）",
+     "label": "第4話",
+     "subtitle": "（2015.08.17）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第5話（2015-09-09）",
+     "label": "第5話",
+     "subtitle": "（2015.09.09）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第6話（2015-10-14）",
+     "label": "第6話",
+     "subtitle": "（2015.10.14）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第7話（2015-12-16）",
+     "label": "第7話",
+     "subtitle": "（2015.12.16）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第8話（2016-05-06）",
+     "label": "第8話",
+     "subtitle": "（2016.05.06）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第9話（2016-05-20）",
+     "label": "第9話",
+     "subtitle": "（2016.05.20）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第10話（2016-06-03）",
+     "label": "第10話",
+     "subtitle": "（2016.06.03）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第11話（2016-06-17）",
+     "label": "第11話",
+     "subtitle": "（2016.06.17）",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "strange_top": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ストレンジ",
+   "url": "https://to-ti.in/product/strange_top",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "つゆきゆるこ",
+    "ベン・グッドマン",
+    "INA"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/12/strange_banner1712.jpg",
+   "chapters": [
+    {
+     "cid": "strange",
+     "label": "STRANGE",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "strange_arasuji",
+     "label": "収録話あらすじ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "masamunesama": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "政宗さまと景綱くん",
+   "url": "https://to-ti.in/product/masamunesama",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "重野 なおき",
+    "三島芳治",
+    "ベン・グッドマン"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 6,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/9081199c63234a39154142eaf33282a5-e1509019666262.jpg",
+   "chapters": [
+    {
+     "cid": "masa01",
+     "label": "第一話 陰気な若殿と鬼傅役",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "masa02",
+     "label": "第二話 独眼竜誕生",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "masa03",
+     "label": "第三話 育ての母と産みの母",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "masa04",
+     "label": "第四話 敵は親族にあり",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "masa05",
+     "label": "第五話 戦国最恐兄妹",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "masa06",
+     "label": "第六話 梵天丸元服",
+     "subtitle": "",
+     "date": "2017/08/29",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "%e7%aa%93%e3%83%8f%e3%83%ab%e3%82%ab%e7%9f%ad%e7%b7%a8%e3%83%9e%e3%83%b3%e3%82%ac%e9%9b%86%e6%88%90": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "窓ハルカ短編マンガ集成",
+   "url": "https://to-ti.in/product/%e7%aa%93%e3%83%8f%e3%83%ab%e3%82%ab%e7%9f%ad%e7%b7%a8%e3%83%9e%e3%83%b3%e3%82%ac%e9%9b%86%e6%88%90",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "窓ハルカ",
+    "大山海",
+    "エルド吉水"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/topimage2_3.jpg",
+   "chapters": [
+    {
+     "cid": "豆腐星人-七之助１",
+     "label": "豆腐星人 七之助１",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "豆腐星人-七之助２",
+     "label": "豆腐星人 七之助２",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "kumoman": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "くも漫。",
+   "url": "https://to-ti.in/product/kumoman",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "中川学",
+    "谷口 菜津子",
+    "高浜 寛"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 4,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/09/465442b1d02d18a3acc10cbf1020cb61.jpg",
+   "chapters": [
+    {
+     "cid": "kumoman01",
+     "label": "第1話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kumoman02",
+     "label": "第2話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "●映画化情報●",
+     "label": "映画化情報",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "映画撮影現場レポート",
+     "label": "映画撮影現場レポート",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "zokukin": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "俗の金字塔",
+   "url": "https://to-ti.in/product/zokukin",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "窓ハルカ",
+    "小川しらす",
+    "小町谷涼花"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 4,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/topimage2_20.jpg",
+   "chapters": [
+    {
+     "cid": "第1話（2015-01-26）",
+     "label": "第1話",
+     "subtitle": "（2015.01.26）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第2話（2015-01-26）",
+     "label": "第2話",
+     "subtitle": "（2015.01.26）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第3話（2015-05-02）",
+     "label": "第3話",
+     "subtitle": "（2015.05.02）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第4話（2015-01-26）",
+     "label": "第4話",
+     "subtitle": "（2015.01.26）",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "michikusa": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "みちくさ日記",
+   "url": "https://to-ti.in/product/michikusa",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "道草晴子",
+    "山本美希",
+    "しゃんおずん"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 12,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/4cf541fb0408b42ff6f98632b61365fb.jpg",
+   "chapters": [
+    {
+     "cid": "michikusa01",
+     "label": "第1話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "michikusa02",
+     "label": "第2話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "michikusa03",
+     "label": "第3話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "michikusa04",
+     "label": "第4話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "michikusa05",
+     "label": "第5話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "michikusa06",
+     "label": "第6話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "michikusa07",
+     "label": "第7話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "michikusa08",
+     "label": "第8話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "michikusa105",
+     "label": "完本刊行までの道のり",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "michikusa106",
+     "label": "完本刊行に寄せて（道草晴子より）",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "michikusa_yell",
+     "label": "「完本みちくさ日記」応援メッセージ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "michikusa108",
+     "label": "『生きのびるための事務』のこと",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "yama_taniguchi": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "人生山あり谷口",
+   "url": "https://to-ti.in/product/yama_taniguchi",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "谷口 菜津子",
+    "ちほちほ",
+    "かつしかけいた"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 4,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/IMG_7953.jpg",
+   "chapters": [
+    {
+     "cid": "第1話（2014-08-01）-4",
+     "label": "第1話",
+     "subtitle": "（2014.08.01）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第2話（2014-08-25）",
+     "label": "第2話",
+     "subtitle": "（2014.08.25）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第3話（2014-09-08）",
+     "label": "第3話",
+     "subtitle": "（2014.09.08）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第13話（2015-03-17）",
+     "label": "第13話",
+     "subtitle": "（2015.03.17）",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "madoharutaisho": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "窓ハルカ漫画大賞",
+   "url": "https://to-ti.in/product/madoharutaisho",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "窓ハルカ",
+    "山田参助",
+    "スケラッコ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 9,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/topimage2_32.jpg",
+   "chapters": [
+    {
+     "cid": "madoharuouboyoko",
+     "label": "応募要項",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "優秀賞「虎石くん〜」",
+     "label": "優秀賞「虎石くん〜」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "優秀賞「きみの音量」",
+     "label": "優秀賞「きみの音量」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "優秀賞「昔は今」",
+     "label": "優秀賞「昔は今」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "優秀賞「お兄ちゃん〜」",
+     "label": "優秀賞「お兄ちゃん〜」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "優秀賞「ツギハギ家族」",
+     "label": "優秀賞「ツギハギ家族」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "優秀賞「じいちゃん〜」",
+     "label": "優秀賞「じいちゃん〜」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "大賞「穴犬」",
+     "label": "大賞「穴犬」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "madoharumangasho3",
+     "label": "Tシャツ＆コメント紹介",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "namonaki_fantasy": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "名も無き一夜のファンタジー",
+   "url": "https://to-ti.in/product/namonaki_fantasy",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "窓ハルカ",
+    "谷口 菜津子",
+    "山中美容室"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 7,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/topimage2_22.jpg",
+   "chapters": [
+    {
+     "cid": "namonaki01",
+     "label": "第1話",
+     "subtitle": "（2015.03.23）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "namonaki02",
+     "label": "第2話",
+     "subtitle": "（2015.03.27）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "namonaki03",
+     "label": "第3話",
+     "subtitle": "（2015.04.03）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "namonaki04",
+     "label": "第4話",
+     "subtitle": "（2015.04.23）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "namonaki05",
+     "label": "第5話",
+     "subtitle": "（2015.05.28）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "namonaki06",
+     "label": "第6話",
+     "subtitle": "（2015.07.14）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "namonaki07",
+     "label": "第7話",
+     "subtitle": "（2015.07.27）",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "onekosama": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "お猫さまにふまれたい！",
+   "url": "https://to-ti.in/product/onekosama",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "松本 藍",
+    "鯨庭",
+    "エルド吉水"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 5,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/topimage2_18.gif",
+   "chapters": [
+    {
+     "cid": "第1話（2014-12-18）",
+     "label": "第1話",
+     "subtitle": "（2014.12.18）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第2話（2015-01-01）",
+     "label": "第2話",
+     "subtitle": "（2015.01.01）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第3話（2015-01-21）",
+     "label": "第3話",
+     "subtitle": "（2015.01.21）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第4話（2015-03-11）",
+     "label": "第4話",
+     "subtitle": "（2015.03.11）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第5話（2015-03-31）",
+     "label": "第5話",
+     "subtitle": "（2015.03.31）",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "mamagoto": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ままごとは、ほんのむし。",
+   "url": "https://to-ti.in/product/mamagoto",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "たからもも。",
+    "永美太郎",
+    "トーチ編集部"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 4,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/topimage2_10.jpg",
+   "chapters": [
+    {
+     "cid": "第1話（2014-08-06）",
+     "label": "第1話",
+     "subtitle": "（2014.08.06）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第2話（2014-08-22）",
+     "label": "第2話",
+     "subtitle": "（2014.08.22）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第3話（2014-09-17）",
+     "label": "第3話",
+     "subtitle": "（2014.09.17）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第7話（2014-10-29）",
+     "label": "第7話",
+     "subtitle": "（2014.10.29）",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "%e3%81%8b%e3%81%95%e3%81%b6%e3%81%9f%e9%83%a8": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "かさぶた部",
+   "url": "https://to-ti.in/product/%e3%81%8b%e3%81%95%e3%81%b6%e3%81%9f%e9%83%a8",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "辺 音夢",
+    "朴ノ木二郎",
+    "菜緒都"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/topimage2_34.jpg",
+   "chapters": [
+    {
+     "cid": "かさぶた部",
+     "label": "かさぶた部",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "mishimayoshiharu": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "三島芳治作品集",
+   "url": "https://to-ti.in/product/mishimayoshiharu",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "三島芳治",
+    "カシワイ",
+    "イルリヒト"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/topimage2_27.jpg",
+   "chapters": [
+    {
+     "cid": "僕たちは毎日いじめ〜",
+     "label": "僕たちは毎日いじめ〜",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "goldwrap": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "goldwrap",
+   "url": "https://to-ti.in/product/goldwrap",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "瑞山可子",
+    "あぶらめちかた",
+    "牧 鉄兵"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/04/topimage2_15.jpg",
+   "chapters": [
+    {
+     "cid": "第1話（2014-11-21）",
+     "label": "第1話",
+     "subtitle": "（2014.11.21）",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "kashiwai": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "光と窓",
+   "url": "https://to-ti.in/product/kashiwai",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "カシワイ",
+    "まどめクレテック",
+    "どつみつこ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 4,
+   "thumb": "https://to-ti.in/wp-content/uploads/2018/06/cfff4f77d0f5268855cfaf178b36adb0.jpg",
+   "chapters": [
+    {
+     "cid": "kasi04",
+     "label": "金の輪",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kasi05",
+     "label": "ひとつの火",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "chisaiyasashimigite",
+     "label": "小さいやさしい右手〔前編〕",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "chisaiyasashimigite2",
+     "label": "小さいやさしい右手〔後編〕",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "shit_gangsta": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "死都調布 南米紀行",
+   "url": "https://to-ti.in/product/shit_gangsta",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "斎藤潤一郎",
+    "道草晴子",
+    "大山海"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 4,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/07/scgangstabanner.png",
+   "chapters": [
+    {
+     "cid": "shit_gangsta01",
+     "label": "CHAPTER.01 暗黒街の顔役",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "shit_gangsta02",
+     "label": "CHAPTER.02 BLUE MOON",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "shit_gangsta03",
+     "label": "CHAPTER.03 HAVANA DOGGZ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "shit10",
+     "label": "CHAPTER.10 DO THE WRONG THING 2",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "e-d-p": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "エコール・ド・プラトーン",
+   "url": "https://to-ti.in/product/e-d-p",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "永美太郎"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 4,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/07/edp_banner2004_main.jpg",
+   "chapters": [
+    {
+     "cid": "e-d-p-0",
+     "label": "第一章 プロローグ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "e-d-p-1",
+     "label": "第１回 松太郎ゆく",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "e-d-p-2",
+     "label": "第２回 三光町の一家",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "e-d-p-00",
+     "label": "第二章 プロローグ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "bigdog": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "大きい犬",
+   "url": "https://to-ti.in/product/bigdog",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "スケラッコ",
+    "佐々木 充彦",
+    "岩澤美翠"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/12/bigdogbanner3-1.jpg",
+   "chapters": [
+    {
+     "cid": "bigdog",
+     "label": "大きい犬",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "bangaihen",
+     "label": "番外編＆プレゼント",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "hateshinonai": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "少年アヤ『果てしのない世界め』特別寄稿企画",
+   "url": "https://to-ti.in/product/hateshinonai",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "少年アヤ",
+    "小町谷涼花",
+    "トーチ編集部"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/08/ayabanner2.jpg",
+   "chapters": [
+    {
+     "cid": "ayakiko",
+     "label": "特別寄稿企画",
+     "subtitle": "",
+     "date": "2017/08/10",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "fraise_et_chocolat": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "苺とチョコレート",
+   "url": "https://to-ti.in/product/fraise_et_chocolat",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "オレリア・オリタ",
+    "バロン吉元、山田参助",
+    "岩澤美翠"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 4,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/12/9f156bbbe5c0f5e28e559c0d114e4b49.jpg",
+   "chapters": [
+    {
+     "cid": "fec01",
+     "label": "第１話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "fec02",
+     "label": "第２話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "fec03",
+     "label": "第３話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "fec13",
+     "label": "オレリアさんから日本の皆さんへ",
+     "subtitle": "",
+     "date": "2019/02/28",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "panda": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "パンダ探偵社",
+   "url": "https://to-ti.in/product/panda",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "澤江ポンプ",
+    "ばったん",
+    "トーチ編集部"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 3,
+   "thumb": "https://to-ti.in/wp-content/uploads/2018/01/9efc9d87767d070a0fcb0635ee3aafa0.jpg",
+   "chapters": [
+    {
+     "cid": "panda01",
+     "label": "第1話",
+     "subtitle": "渡ナオコ（2018.01.10）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "panda02",
+     "label": "第2話",
+     "subtitle": "太巻努（2018.03.07）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "panda03",
+     "label": "第3話",
+     "subtitle": "（2018.05.18）",
+     "date": "2018/05/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "shibatahikari": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "シバタヒカリ作品集",
+   "url": "https://to-ti.in/product/shibatahikari",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "シバタヒカリ",
+    "中川学",
+    "シン キシカワ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "thumb": "https://to-ti.in/wp-content/uploads/2018/02/big.jpg",
+   "chapters": [
+    {
+     "cid": "shibata_yokoku",
+     "label": "予告",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "shibata01",
+     "label": "#01 クソな女をやめたい(2018.2.14)",
+     "subtitle": "",
+     "date": "2018/02/14",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "yomakura": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ニッポン夜枕ばなし",
+   "url": "https://to-ti.in/product/yomakura",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "山田参助",
+    "バロン吉元, 山田参助",
+    "松虫あられ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 5,
+   "thumb": "https://to-ti.in/wp-content/uploads/2018/03/yomakura1-01-1.jpg",
+   "chapters": [
+    {
+     "cid": "yomakura001",
+     "label": "ゴボウでなぜ悪い",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "yomakura02",
+     "label": "その人は虚無僧",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "yomakura03",
+     "label": "幽霊なすび",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "yomakura04",
+     "label": "女ぎつね退治",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "yomakura05",
+     "label": "梅雨ダモン…湿っちゃう",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "mariakodama": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "児玉まりあ文学集成",
+   "url": "https://to-ti.in/product/mariakodama",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "三島芳治"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 11,
+   "thumb": "https://to-ti.in/wp-content/uploads/2018/04/6acdee6247864108e05de757389583db.webp",
+   "chapters": [
+    {
+     "cid": "kodama01",
+     "label": "1.比喩の練習",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kodama02",
+     "label": "2.しりとりのきずな",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kodama03",
+     "label": "3.女子の褒め方",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kodama04",
+     "label": "4.疑問形の歴史",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kodama05",
+     "label": "5.盲目の文学",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kodama28",
+     "label": "28.シャドー イン トランスレーション",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kodama29",
+     "label": "29.心フィールド",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kodama30",
+     "label": "30.中断の文学",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kodama31",
+     "label": "31.小説の書き方",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kodama32",
+     "label": "32.妹の消滅・1",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kodama33",
+     "label": "33.妹の消滅・2",
+     "subtitle": "",
+     "date": "2026/08/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "oishii": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "小倉アンのおいしい生活。",
+   "url": "https://to-ti.in/product/oishii",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "渡邉ポポ",
+    "バスティアン・ヴィヴェス",
+    "田所コウ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "thumb": "https://to-ti.in/wp-content/uploads/2018/06/ann1_banner.jpg",
+   "chapters": [
+    {
+     "cid": "oishii01",
+     "label": "#01 圧倒的サイダー",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "oishii02",
+     "label": "#02 炙りバーベハム",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "nevermind_come_together": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "NMCT",
+   "url": "https://to-ti.in/product/nevermind_come_together",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "しゃんおずん"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 6,
+   "thumb": "https://to-ti.in/wp-content/uploads/2018/09/NMCTbanner2020.jpg",
+   "chapters": [
+    {
+     "cid": "nmct_01",
+     "label": "Chapter.1",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "nmct_02",
+     "label": "Chapter.2",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "nmct_03",
+     "label": "Chapter.3",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "nmct_04",
+     "label": "Chapter.4",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "nmct05",
+     "label": "Chapter.5",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "nmct06",
+     "label": "Chapter.6",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "a_gentle_story_only_for_me": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "僕だけに優しい物語",
+   "url": "https://to-ti.in/product/a_gentle_story_only_for_me",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "田所コウ",
+    "藤見よいこ",
+    "たからもも。"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 3,
+   "thumb": "https://to-ti.in/wp-content/uploads/2018/09/bokudakebanner.jpg",
+   "chapters": [
+    {
+     "cid": "rentalvideo",
+     "label": "真夏の夜のレンタルビデオ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mimikaki",
+     "label": "耳かきの決死圏",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "peyoung_tabetai",
+     "label": "ペヤング食べたい斉藤さん",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "sora_ni": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "宙に参る",
+   "url": "https://to-ti.in/product/sora_ni",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "肋骨凹介"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 15,
+   "thumb": "https://to-ti.in/wp-content/uploads/2018/09/5cc0e5608025e260f7ec60e885d99c55-scaled.webp",
+   "chapters": [
+    {
+     "cid": "sora_01",
+     "label": "1.BONE IN SPACE",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sora_02",
+     "label": "2.アン アブソリュート ロジック",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sora_03",
+     "label": "3.永世中立棋星",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sora_08",
+     "label": "8.BORN IN SPACE",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sora_09",
+     "label": "9.宙の血統",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "recommendissuiogawa",
+     "label": "推薦文 小川一水",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "recommendnorihirourai",
+     "label": "推薦文 浦井のりひろ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "recommendnatsuyasemikawa",
+     "label": "推薦文 蝉川夏哉",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "recommendshinichihara",
+     "label": "推薦文 市原真",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "recommendsanzokusaka",
+     "label": "推薦文 日下三蔵",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "recommendmasakazuishiguro",
+     "label": "推薦文 石黒正数",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sora_46",
+     "label": "46.宇宙に一つ その1",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sora_47",
+     "label": "47.宇宙に一つ その2",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sora_ad_6",
+     "label": "第6巻&特装版情報",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sora_48",
+     "label": "48.血の産まれる所",
+     "subtitle": "",
+     "date": "2026/12/07",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "gotonara": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "奈良へ",
+   "url": "https://to-ti.in/product/gotonara",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "大山海",
+    "トーチ編集部",
+    "松冨まこと"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 7,
+   "thumb": "https://to-ti.in/wp-content/uploads/2018/11/d0cdb5f7dc31c2c919f53e8bee71a478-2.jpg",
+   "chapters": [
+    {
+     "cid": "gotonara01",
+     "label": "第1話",
+     "subtitle": "西大寺",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gotonara02",
+     "label": "第2話",
+     "subtitle": "東大寺",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gotonara03",
+     "label": "第3話",
+     "subtitle": "法隆寺",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gotonara04",
+     "label": "第4話",
+     "subtitle": "唐招提寺",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gotonara05",
+     "label": "第5話",
+     "subtitle": "飛鳥寺",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gotonara101",
+     "label": "川勝徳重「ナラヘナラトロジー」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gotonara102",
+     "label": "原宿さん（オモコロ編集長）推薦コメント",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "biy": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あばよ 〜ベイビーイッツユー〜",
+   "url": "https://to-ti.in/product/biy",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "不吉霊二",
+    "しゃんおずん",
+    "山田参助"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 4,
+   "thumb": "https://to-ti.in/wp-content/uploads/2018/11/c37eb5a16e0ac6d7e22f9399627525c9.jpg",
+   "chapters": [
+    {
+     "cid": "abayo01",
+     "label": "第1話",
+     "subtitle": "夢でバッタリ",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "abayo02",
+     "label": "第2話",
+     "subtitle": "コブダイですけど何か!?（にょにょにょ）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "abayo03",
+     "label": "第3話",
+     "subtitle": "「baby it's you」前編",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "fukitsu_christmas",
+     "label": "【特別編】さよならの贈りもの",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "yukigafutteuresii": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "雪が降って嬉しい",
+   "url": "https://to-ti.in/product/yukigafutteuresii",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "見富拓哉",
+    "意志強ナツ子",
+    "堀北カモメ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "thumb": "https://to-ti.in/wp-content/uploads/2018/12/1440_2.jpg",
+   "chapters": [
+    {
+     "cid": "yukigafutteuresii_000",
+     "label": "1と3/5月",
+     "subtitle": "",
+     "date": "2019/01/07",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "kujiraba": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "千の夏と夢",
+   "url": "https://to-ti.in/product/kujiraba",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "鯨庭"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "thumb": "https://to-ti.in/wp-content/uploads/2019/01/sennobanner.webp",
+   "chapters": [
+    {
+     "cid": "bakanaoni",
+     "label": "ばかな鬼",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sennonatsu_campaign",
+     "label": "プレゼント企画応募要項",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "lamant": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "愛人 ラマン",
+   "url": "https://to-ti.in/product/lamant",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "高浜 寛",
+    "日向山葵",
+    "永美太郎"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "thumb": "https://to-ti.in/wp-content/uploads/2019/02/597ced6437256571df8dfd8cd7378674.png",
+   "chapters": [
+    {
+     "cid": "lamant01",
+     "label": "Nombre01",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "lamant02",
+     "label": "Nombre02",
+     "subtitle": "",
+     "date": "2019/12/08",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "surround": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "サラウンド",
+   "url": "https://to-ti.in/product/surround",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "紺 津名子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 14,
+   "thumb": "https://to-ti.in/wp-content/uploads/2019/02/banner_surrounud5.webp",
+   "chapters": [
+    {
+     "cid": "surround01",
+     "label": "第1話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "surround02",
+     "label": "第2話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "surround03",
+     "label": "第3話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "surround04",
+     "label": "第4話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "surround05",
+     "label": "第5話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "surround06",
+     "label": "第6話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "surround18",
+     "label": "第18話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "surround19",
+     "label": "第19話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "surround20",
+     "label": "第20話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "surround29",
+     "label": "第29話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "surround30",
+     "label": "第30話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "surround31",
+     "label": "第31話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "surround41",
+     "label": "第41話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "surround49",
+     "label": "第49話",
+     "subtitle": "",
+     "date": "2026/04/30",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "award": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "第1回トーチ漫画賞",
+   "url": "https://to-ti.in/product/award",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "トーチ編集部",
+    "佐々木 充彦",
+    "窓ハルカ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "thumb": "https://to-ti.in/wp-content/uploads/2019/10/ce6ce7f74a424452a96cf1b1bbc62208.jpg",
+   "chapters": [
+    {
+     "cid": "oubo",
+     "label": "応募要項(2019.6.6)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kekka",
+     "label": "結果発表(2019.10.11)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "jukyoden": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "柔俠伝",
+   "url": "https://to-ti.in/product/jukyoden",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "バロン吉元",
+    "バロン吉元, 山田参助",
+    "町田 洋"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "thumb": "https://to-ti.in/wp-content/uploads/2017/03/f190a0b1f6f3a23bd5209ca6b0aaff43.jpg",
+   "chapters": [
+    {
+     "cid": "jukyoden02",
+     "label": "スタジオジブリ・鈴木敏夫より",
+     "subtitle": "",
+     "date": "2019/02/15",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "takahashikun": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "自転車屋さんの高橋くん",
+   "url": "https://to-ti.in/product/takahashikun",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "松虫あられ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 13,
+   "thumb": "https://to-ti.in/wp-content/uploads/2019/04/chari_10kan_banner_main1.jpg",
+   "chapters": [
+    {
+     "cid": "takahashi01",
+     "label": "第1話",
+     "subtitle": "(2019.4.3)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "marumaru6_14wa",
+     "label": "自転車屋さんの高橋くん 14話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "takahashi02",
+     "label": "第2話",
+     "subtitle": "(2019.4.3)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "takahashi33",
+     "label": "第33話",
+     "subtitle": "(2022.7.6)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "takahashi_drama1",
+     "label": "実写ドラマ化決定！（2022.08.10）",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "making_takahashi_drama",
+     "label": "ドラマ『自転車屋さんの高橋くん』メイキング（「テレ東ファン支局」より）",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "takahashi150_ranking",
+     "label": "読者が選ぶチャリ橋くん名シーンランキング",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "takahashi39",
+     "label": "第39話",
+     "subtitle": "(2023.4.5)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "takahashi45",
+     "label": "第45話",
+     "subtitle": "(2024.3.6)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "takahashi51",
+     "label": "第51話",
+     "subtitle": "（2025.1.8）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "takahashi-news251003",
+     "label": "更新についてのおしらせ（2025.10.3）",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "takahashi57",
+     "label": "第57話",
+     "subtitle": "（2025.12.3）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "takahashi_omake20",
+     "label": "おまけ漫画（2026.12.2）",
+     "subtitle": "",
+     "date": "2026/12/02",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "nerunodaisuki": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "にわか雨のてがみ",
+   "url": "https://to-ti.in/product/nerunodaisuki",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "ネルノダイスキ",
+    "INA",
+    "エルド吉水"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "thumb": "https://to-ti.in/wp-content/uploads/2019/04/4e177b1b5a742708010dc0fb102a8c73.png",
+   "chapters": [
+    {
+     "cid": "neruno01",
+     "label": "にわか雨のてがみ",
+     "subtitle": "",
+     "date": "2019/04/16",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "mesomeso": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "神様は沼の中",
+   "url": "https://to-ti.in/product/mesomeso",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "めそめそ",
+    "やうやうと",
+    "ベン・グッドマン"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "thumb": "https://to-ti.in/wp-content/uploads/2019/04/mesomeso_banner_main.jpg",
+   "chapters": [
+    {
+     "cid": "meso01",
+     "label": "神様は沼の中",
+     "subtitle": "",
+     "date": "2019/04/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "enshisan_watashi": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "円紫さんと私シリーズ",
+   "url": "https://to-ti.in/product/enshisan_watashi",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "タナカミホ",
+    "山本美希",
+    "斎藤潤一郎"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "thumb": "https://to-ti.in/wp-content/uploads/2019/05/5c605babea13a998089c579ee0031921.png",
+   "chapters": [
+    {
+     "cid": "oribe_no_rei",
+     "label": "織部の霊",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "unesoeur": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "年上のひと",
+   "url": "https://to-ti.in/product/unesoeur",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "バスティアン・ヴィヴェス（Bastien Vivès）",
+    "青色ひよこ",
+    "大山海"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 4,
+   "thumb": "https://to-ti.in/wp-content/uploads/2019/06/cc4e7c843563cb4edd22425901a6162b.png",
+   "chapters": [
+    {
+     "cid": "unesoeur01",
+     "label": "第1話",
+     "subtitle": "(2019.6.6)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "unesoeur02",
+     "label": "第2話",
+     "subtitle": "(2019.6.6)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "unesoeur03",
+     "label": "第3話",
+     "subtitle": "(2019.6.6)",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "falcon_lake",
+     "label": "映画『ファルコン・レイク』告知ページ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "akubi": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "火と煙とアクビ",
+   "url": "https://to-ti.in/product/akubi",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "朴ノ木二郎",
+    "牧 鉄兵",
+    "山本美希"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "thumb": "https://to-ti.in/wp-content/uploads/2019/06/honoki_banner_to-ti1.jpg",
+   "chapters": [
+    {
+     "cid": "akubi01",
+     "label": "第１話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "第２話",
+     "label": "第２話",
+     "subtitle": "",
+     "date": "2019/06/21",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "kashikokute_yukiaru_kodomo": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "かしこくて勇気ある子ども",
+   "url": "https://to-ti.in/product/kashikokute_yukiaru_kodomo",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "山本美希",
+    "高浜 寛",
+    "スケラッコ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 3,
+   "thumb": "https://to-ti.in/wp-content/uploads/2019/08/kashiko_YM_banner2021.png",
+   "chapters": [
+    {
+     "cid": "kyk01",
+     "label": "第1話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kyk02",
+     "label": "第2話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "webgengaten",
+     "label": "web原画展",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "battan": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "姉の友人",
+   "url": "https://to-ti.in/product/battan",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "ばったん",
+    "佐々木 充彦",
+    "川勝徳重"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 3,
+   "thumb": "https://to-ti.in/wp-content/uploads/2020/06/8089e50294910c6cb163e5cb54ad137b-1.jpg",
+   "chapters": [
+    {
+     "cid": "battan01",
+     "label": "1.姉の友人(2019.7.11)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "battan02",
+     "label": "2.私の友人(2019.9.5)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "battan-ad2",
+     "label": "重版記念キャンペーン(2020.6.26)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "shinzo": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "神様",
+   "url": "https://to-ti.in/product/shinzo",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "奥田亜紀子",
+    "INA",
+    "三島芳治"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "thumb": "https://to-ti.in/wp-content/uploads/2019/07/f2b729e89078b0fea4acb41085155430.jpg",
+   "chapters": [
+    {
+     "cid": "kamisama",
+     "label": "神様",
+     "subtitle": "",
+     "date": "2019/12/11",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "maker_chan": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "絶対発明メイカちゃん",
+   "url": "https://to-ti.in/product/maker_chan",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "てらおか現象",
+    "エルド吉水",
+    "トーチ編集部"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 5,
+   "thumb": "https://to-ti.in/wp-content/uploads/2019/08/meika_banner_main.webp",
+   "chapters": [
+    {
+     "cid": "maker01",
+     "label": "1.夏のトラウマ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "maker02",
+     "label": "2.冬の罪悪感(前編)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "maker03",
+     "label": "3.冬の罪悪感(後編)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "maker04",
+     "label": "4.春の別れ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "maker05",
+     "label": "5.秋の試行錯誤",
+     "subtitle": "",
+     "date": "2021/11/19",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "horikitakamome": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "シシファック",
+   "url": "https://to-ti.in/product/horikitakamome",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "堀北カモメ",
+    "タナカミホ",
+    "ドリヤス工場"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "thumb": "https://to-ti.in/wp-content/uploads/2019/11/shishifuck_bannerA1.jpg",
+   "chapters": [
+    {
+     "cid": "shish-f",
+     "label": "シシファック",
+     "subtitle": "",
+     "date": "2019/11/29",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "gyunyuhaitatsu_diary": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "牛乳配達DIARY",
+   "url": "https://to-ti.in/product/gyunyuhaitatsu_diary",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "INA"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 4,
+   "thumb": "https://to-ti.in/wp-content/uploads/2019/12/milk_banner_main2.webp",
+   "chapters": [
+    {
+     "cid": "gyunyuhaitatsu_diary0",
+     "label": "非売品小冊子",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gyunyuhaitatsu_diary1",
+     "label": "配達と営業の記憶",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gyunyuhaitatsu_diary2",
+     "label": "sadな時間とgoodな瞬間",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gyunyuhaitatsu_diary3",
+     "label": "同僚たちとの仕事",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "nightmarebusters": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ナイトメアバスターズ",
+   "url": "https://to-ti.in/product/nightmarebusters",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "赤瀬由里子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 3,
+   "thumb": "https://to-ti.in/wp-content/uploads/2020/01/0683c203e08e88f56fdfc083fbae364b.webp",
+   "chapters": [
+    {
+     "cid": "nightmarebusters01",
+     "label": "第1話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "nightmarebusters02",
+     "label": "第2話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "nightmarebusters03",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2025/09/17",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "shit_misteryusa": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "死都調布 ミステリーアメリカ",
+   "url": "https://to-ti.in/product/shit_misteryusa",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "斎藤潤一郎",
+    "山本美希",
+    "町田 洋"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "thumb": "https://to-ti.in/wp-content/uploads/2020/04/cd0afe837d354347f1439f2287850f73.jpg",
+   "chapters": [
+    {
+     "cid": "shit_mysteryusa01",
+     "label": "CHAPTER.01 DEADLY WEAPONS",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "shit_mysteryusa02",
+     "label": "CHAPTER.02 INTO THE STORM",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "kuishimbon_special": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "しょうゆさしの食いしん本スペシャル",
+   "url": "https://to-ti.in/product/kuishimbon_special",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "スケラッコ",
+    "道草晴子",
+    "ばったん"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 9,
+   "thumb": "https://to-ti.in/wp-content/uploads/2020/04/shoyubanner-2.jpg",
+   "chapters": [
+    {
+     "cid": "chi_to",
+     "label": "それとなクッキング",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tarako",
+     "label": "フェイバリ飯",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "lamb",
+     "label": "なんとなクッキング",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "hamberg",
+     "label": "なんとなクッキング",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "veranda_yasai",
+     "label": "ベランダ野菜大作戦",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "yudofu",
+     "label": "なんとなクッキング",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tenpura",
+     "label": "なんとなクッキング",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "sava",
+     "label": "なんとなクッキング",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "somen",
+     "label": "なんとなクッキング",
+     "subtitle": "",
+     "date": "2020/05/15",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "award2": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "第2回トーチ漫画賞",
+   "url": "https://to-ti.in/product/award2",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "トーチ編集部",
+    "やうやうと",
+    "藤見よいこ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 4,
+   "thumb": "https://to-ti.in/wp-content/uploads/2020/04/8f355bf75edf15ea8f81df14b386e56e.jpg",
+   "chapters": [
+    {
+     "cid": "to-ti_award2",
+     "label": "応募要項(2020.4.20)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "1jikekka",
+     "label": "一次選考結果発表(2020.8.31)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "2nd_to-ti_manga_award_kekka",
+     "label": "最終選考結果発表(2020.10.31)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "2nd_to-ti_manga_award_senkokai",
+     "label": "最終選考会・講評(2020.12.1)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "tsutsukatsu": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "つつがない生活",
+   "url": "https://to-ti.in/product/tsutsukatsu",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "INA"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 6,
+   "thumb": "https://to-ti.in/wp-content/uploads/2020/04/tsutsuganai_banner_main_2202.png",
+   "chapters": [
+    {
+     "cid": "tsutsukatsu1",
+     "label": "#1 買出し",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tsutsukatsu6",
+     "label": "#6 共に生きる",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tsutsukatsu13",
+     "label": "#13 深夜徘徊",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tsutsukatsu15",
+     "label": "#15 空気枕",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tsutsukatsu16",
+     "label": "#16 デパートの屋上",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "tsutsukatsu17",
+     "label": "#17 ポンヌフ・弁当・凱旋門",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "ogishima": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "扇島歳時記",
+   "url": "https://to-ti.in/product/ogishima",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "高浜 寛",
+    "平方イコルスン",
+    "スケラッコ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 4,
+   "thumb": "https://to-ti.in/wp-content/uploads/2020/05/d84bba36e5955d8cb43b0e129adb4257-1.jpg",
+   "chapters": [
+    {
+     "cid": "ogishima01",
+     "label": "第1話",
+     "subtitle": "丙寅 霜月",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ogishima02",
+     "label": "第2話",
+     "subtitle": "丙寅 師走",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ogishima03",
+     "label": "第3話",
+     "subtitle": "睦月",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ogishima04",
+     "label": "第4話",
+     "subtitle": "丁卯 如月",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "mameshika": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "まめで四角でやわらかで",
+   "url": "https://to-ti.in/product/mameshika",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "ウルバノヴィチ香苗"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 10,
+   "thumb": "https://to-ti.in/wp-content/uploads/2020/05/554502bc4309c7d66de70d08f4fac17d.webp",
+   "chapters": [
+    {
+     "cid": "mameshika01",
+     "label": "其の一「飛脚」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mameshika02",
+     "label": "其の二「夕立」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mameshika03",
+     "label": "其の三「ところてん」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mameshika04",
+     "label": "其の四「お月見」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mameshika16",
+     "label": "其の十六「手習い」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mameshika17",
+     "label": "其の十七「髪結」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mameshika18",
+     "label": "其の十八「まじない」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mameshika19",
+     "label": "其の十九「湯屋」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mameshika20",
+     "label": "其の二十「観音祭」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mameshika_drama",
+     "label": "実写ドラマ配信中！",
+     "subtitle": "",
+     "date": "2026/01/05",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "mantra-arya": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "生活保護特区を出よ。",
+   "url": "https://to-ti.in/product/mantra-arya",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "まどめクレテック"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 12,
+   "thumb": "https://to-ti.in/wp-content/uploads/2020/06/0e65bc9c7326f84a9ce43d85290f4c73.webp",
+   "chapters": [
+    {
+     "cid": "mantra-arya01",
+     "label": "第1話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mantra-arya02",
+     "label": "第2話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mantra-arya03",
+     "label": "第3話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mantra-arya04",
+     "label": "第4話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mantraarya101",
+     "label": "ハリジャンぴらの作品解説",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mantraarya202",
+     "label": "和田永×まどめクレテック対談",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mantra-arya24",
+     "label": "第24話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mantra-arya25",
+     "label": "第25話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mantra-arya26",
+     "label": "第26話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mantra-arya27",
+     "label": "第27話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mantra-arya28",
+     "label": "第28話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "mantra-arya29",
+     "label": "第29話",
+     "subtitle": "",
+     "date": "2026/10/23",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "darling": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "千年ダーリン",
+   "url": "https://to-ti.in/product/darling",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "岩澤美翠"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 13,
+   "thumb": "https://to-ti.in/wp-content/uploads/2020/06/darling-fin_banner_main1.jpg",
+   "chapters": [
+    {
+     "cid": "darling01",
+     "label": "第１話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "darling02",
+     "label": "第2話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "darling07",
+     "label": "第7話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "darling13",
+     "label": "第13話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "darling20",
+     "label": "第20話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "darling26",
+     "label": "第26話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "darling33",
+     "label": "第33話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "darling34",
+     "label": "第34話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "darling35",
+     "label": "第35話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "darling36",
+     "label": "第36話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "darling37",
+     "label": "第37話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "darling38",
+     "label": "第38話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "darling39",
+     "label": "最終話",
+     "subtitle": "",
+     "date": "2026/10/24",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "semba_center_comic": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "船場センタービルの漫画",
+   "url": "https://to-ti.in/product/semba_center_comic",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "町田 洋",
+    "松虫あられ、嶋田詔太",
+    "エルド吉水"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "thumb": "https://to-ti.in/wp-content/uploads/2023/05/semba_banner_main2.webp",
+   "chapters": [
+    {
+     "cid": "semba_center_comic",
+     "label": "船場センタービルの漫画",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "kawakatsu_tokushige02": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "アントロポセンの犬泥棒",
+   "url": "https://to-ti.in/product/kawakatsu_tokushige02",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "川勝徳重",
+    "やうやうと",
+    "カウ・リバー"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "thumb": "https://to-ti.in/wp-content/uploads/2020/07/db7b22f851d45a6b9b10f2b7d7893ff7.jpg",
+   "chapters": [
+    {
+     "cid": "kawakatsu09",
+     "label": "野豚物語",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "magiciana": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "魔術師A",
+   "url": "https://to-ti.in/product/magiciana",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "意志強ナツ子",
+    "田中 圭一",
+    "赤瀬由里子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "thumb": "https://to-ti.in/wp-content/uploads/2020/08/89db2efd8f46c4b56f76bc034830e0ce.jpg",
+   "chapters": [
+    {
+     "cid": "megrim",
+     "label": "女神",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kebab",
+     "label": "KEBAB",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "shit-chofu": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "死都調布",
+   "url": "https://to-ti.in/product/shit-chofu",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "斎藤潤一郎",
+    "スケラッコ",
+    "小宮りさ麻吏奈"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "thumb": "https://to-ti.in/wp-content/uploads/2020/08/71ca55bd1718165ae0fec099a610aae6.jpg",
+   "chapters": [
+    {
+     "cid": "shit001",
+     "label": "CHAPTER.1 指",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "shit002",
+     "label": "CHAPTER.2 多摩川射撃練習会",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "gemono": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ゲモノが通す",
+   "url": "https://to-ti.in/product/gemono",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "堀北カモメ",
+    "シン キシカワ",
+    "千葉ミドリ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 14,
+   "thumb": "https://to-ti.in/wp-content/uploads/2020/10/d45a107d9ba8bb4207e62a3eba55f8b0.jpg",
+   "chapters": [
+    {
+     "cid": "gemono01",
+     "label": "第１話",
+     "subtitle": "（株）カワサキリペア",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gemono02",
+     "label": "第2話",
+     "subtitle": "お久しぶりっス金子さん",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gemono05",
+     "label": "第５話",
+     "subtitle": "After '98",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gemono06",
+     "label": "第６話",
+     "subtitle": "ずっとあなたを愛してる",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gemono11",
+     "label": "第11話",
+     "subtitle": "カワサキパニック Max Heart",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gemono12",
+     "label": "第12話",
+     "subtitle": "ヒーローの証明（前編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gemono18",
+     "label": "第18話",
+     "subtitle": "INTO THE CAGE",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gemono19",
+     "label": "第19話",
+     "subtitle": "急転直下（前編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gemono20",
+     "label": "第20話",
+     "subtitle": "急転直下（後編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gemono21",
+     "label": "第21話",
+     "subtitle": "いんこと文鳥（前編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gemono22",
+     "label": "第22話",
+     "subtitle": "いんこと文鳥（後編）",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gemono23",
+     "label": "第23話",
+     "subtitle": "End of Sorrow",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gemono24",
+     "label": "第24話",
+     "subtitle": "HOPE IN THE CAGE",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "gemono25",
+     "label": "第25話",
+     "subtitle": "（最終回）「THE SOUL IS PASSED ON」",
+     "date": "2024/12/31",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "babybottlebeer": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "哺乳瓶ビールの夏",
+   "url": "https://to-ti.in/product/babybottlebeer",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "ベン・グッドマン",
+    "トーチ編集部",
+    "谷口 菜津子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "thumb": "https://to-ti.in/wp-content/uploads/2020/10/bbb_banner02-01.jpg",
+   "chapters": [
+    {
+     "cid": "bbb_01wa",
+     "label": "第一話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "bbb_02wa",
+     "label": "第二話",
+     "subtitle": "",
+     "date": "2024/07/19",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "yorimichi": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "よりみち日記",
+   "url": "https://to-ti.in/product/yorimichi",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "道草晴子",
+    "窓ハルカ",
+    "ばったん"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 7,
+   "thumb": "https://to-ti.in/wp-content/uploads/2020/10/7583d7f26072706a48e65a6e55537f22.jpg",
+   "chapters": [
+    {
+     "cid": "yorimichi00",
+     "label": "道草晴子よりトーチ読者のみなさまへ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "yorimichi01",
+     "label": "第1回",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "yorimichi02",
+     "label": "第2回",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "yorimichi03",
+     "label": "第3回",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "yorimichi04",
+     "label": "第4回",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "yorimichi05",
+     "label": "第5回",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "yorimichi06",
+     "label": "第6回",
+     "subtitle": "",
+     "date": "2020/12/01",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "wakameandwaveandinfinity": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "わかめとなみとむげんのものがたり",
+   "url": "https://to-ti.in/product/wakameandwaveandinfinity",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "リトルサンダー",
+    "高浜 寛",
+    "不吉霊二"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 7,
+   "thumb": "https://to-ti.in/wp-content/uploads/2020/10/little-thunder_banner_main-1.webp",
+   "chapters": [
+    {
+     "cid": "wakame",
+     "label": "作品内容紹介(2020.10.30)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "wakame_leeflet",
+     "label": "刊行に寄せて（2020.12.21）",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "wakame_jobun",
+     "label": "序文（2020.12.21）",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "wakame01",
+     "label": "序章(2020.12.21)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "wakame02",
+     "label": "第二章(2020.12.22)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "wakame03",
+     "label": "第三章(2020.12.25)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "wakame04",
+     "label": "第四章(2020.12.28)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "9gatsu": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "9月の友人",
+   "url": "https://to-ti.in/product/9gatsu",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "小町谷涼花",
+    "バロン吉元",
+    "高浜 寛"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "thumb": "https://to-ti.in/wp-content/uploads/2020/12/september_banner_main.jpg",
+   "chapters": [
+    {
+     "cid": "9gatsu",
+     "label": "９月の友人",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "mabataki": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "まばたき -ばったん短編集-",
+   "url": "https://to-ti.in/product/mabataki",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "ばったん",
+    "トーチ編集部",
+    "田口ヒロト"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "thumb": "https://to-ti.in/wp-content/uploads/2020/12/mabataki_big.jpg",
+   "chapters": [
+    {
+     "cid": "anterose",
+     "label": "アンテロースの休日(2020.12.25)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "saraba",
+     "label": "さらば人間(2021.2.19)",
+     "subtitle": "",
+     "date": "2021/02/19",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "miyakomachi": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "みやこまちクロニクル",
+   "url": "https://to-ti.in/product/miyakomachi",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "ちほちほ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 16,
+   "thumb": "https://to-ti.in/wp-content/uploads/2021/02/b8532817c58dfdc79f65f44b57ebe4b2.webp",
+   "chapters": [
+    {
+     "cid": "miyakomachi01",
+     "label": "第1回 2009.10.12",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "miyakomachi02",
+     "label": "第2回 2010.4.20",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "miyakomachi03",
+     "label": "第3回 2010.8.14",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "miyakomachi04",
+     "label": "第4回 2011.3.11",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "miyakomachi15",
+     "label": "第15回 2019.6.4",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "miyakomachi16",
+     "label": "第16回 2019.11.24",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "miyakomachi17",
+     "label": "第17回 2020.12.26",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "miyakomachi27",
+     "label": "第27回 2022.5.17",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "miyakomachi28",
+     "label": "第28回 2022.7.7",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "miyakomachi29",
+     "label": "第29回 2022.12.31",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "miyakomachi37",
+     "label": "第37回 2023.9.21",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "miyakomachi38",
+     "label": "第38回 2023.11.6",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "miyakomachi40",
+     "label": "第40回 2025.5.31",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "miyakomachi45",
+     "label": "第45回 2026.4.10",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "miyakomachi100",
+     "label": "既刊情報／保坂和志解説",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "miyakomachi104",
+     "label": "新刊「まちと記憶と猫編」情報",
+     "subtitle": "",
+     "date": "2026/07/29",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "shinsedai2020": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "京都精華大学新世代マンガコース優秀作品",
+   "url": "https://to-ti.in/product/shinsedai2020",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "トーチ編集部",
+    "高浜 寛",
+    "辺 音夢"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "thumb": "https://to-ti.in/wp-content/uploads/2021/04/kyotoseika2020_banner_main_A.jpg",
+   "chapters": [
+    {
+     "cid": "zayunomei",
+     "label": "座右の銘は？／どろしぃ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "kikainoshiro",
+     "label": "機械の城／劉チホ",
+     "subtitle": "",
+     "date": "2021/04/02",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "erisawa": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "2年1組うちのクラスの女子がヤバい",
+   "url": "https://to-ti.in/product/erisawa",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "衿沢世衣子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 5,
+   "thumb": "https://to-ti.in/wp-content/uploads/2025/10/3fa3b9dc20fb886065db6c5bd5c83605.webp",
+   "chapters": [
+    {
+     "cid": "erisawa01",
+     "label": "01:2年1組の1日目",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "erisawa04",
+     "label": "04:電夏とツノ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "erisawa09",
+     "label": "09:生徒会長のひみつ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "erisawa10",
+     "label": "10:小窓の無用力日誌",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "erisawa11",
+     "label": "11:佐々木のリボン",
+     "subtitle": "",
+     "date": "2025/10/28",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "award3": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "第3回トーチ漫画賞",
+   "url": "https://to-ti.in/product/award3",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "トーチ編集部",
+    "トーチ編集部, もてスリム, 安東嵩史, 宮崎信恵, 小嶋まり, 植本一子, 畑中章宏, 山本ジャスティン伊等",
+    "窓ハルカ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 3,
+   "thumb": "https://to-ti.in/wp-content/uploads/2021/12/to-ti-award_banner_main_final.webp",
+   "chapters": [
+    {
+     "cid": "award3_2",
+     "label": "応募要項(2021.7.21)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "award3_3",
+     "label": "一次選考結果発表(2021.10.12)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "award3_final",
+     "label": "最終審査結果発表(2021/12/27)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "yoshiroazusa": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "梓義朗作品集　浮・遊・感・覚",
+   "url": "https://to-ti.in/product/yoshiroazusa",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "梓義朗"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "thumb": "https://to-ti.in/wp-content/uploads/2023/12/f2e72ab017291df42b82d31a18d4f9aa.webp",
+   "chapters": [
+    {
+     "cid": "azusa01",
+     "label": "赤裸々きららララバイ(2021.6.23)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "azusa03",
+     "label": "LUNATIC予感飛行(2021.8.27)",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "oshiro": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "うみべのストーブ　大白小蟹短編集",
+   "url": "https://to-ti.in/product/oshiro",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "大白小蟹",
+    "えさしか",
+    "山田参助"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "thumb": "https://to-ti.in/wp-content/uploads/2022/09/umibe_book_banner_konoman_01.webp",
+   "chapters": [
+    {
+     "cid": "umibe_stove",
+     "label": "うみべのストーブ",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "yukiwoidaku",
+     "label": "雪を抱く",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "dokkoi": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "新やる気まんまん オット！どっこい",
+   "url": "https://to-ti.in/product/dokkoi",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "山田参助",
+    "バロン吉元, 山田参助",
+    "高浜 寛"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 10,
+   "thumb": "https://to-ti.in/wp-content/uploads/2021/07/ottodokkoi-01.jpg",
+   "chapters": [
+    {
+     "cid": "dokkoi01_05",
+     "label": "第１〜５話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "dokkoi06",
+     "label": "第6話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "dokkoi07",
+     "label": "第7話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "dokkoi08",
+     "label": "第8話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "dokkoi09",
+     "label": "第9話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "dokkoi10",
+     "label": "第10話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "dokkoi07-2",
+     "label": "第11話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "dokkoi12",
+     "label": "第12話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "dokkoi13",
+     "label": "第13話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "dokkoi14",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2021/08/05",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "covid-33": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "COVID-33",
+   "url": "https://to-ti.in/product/covid-33",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "山本美希",
+    "新里堅進、藤井誠二、安東嵩史",
+    "トーチ編集部"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 2,
+   "thumb": "https://to-ti.in/wp-content/uploads/2021/09/covid33banner.webp",
+   "chapters": [
+    {
+     "cid": "covid-33",
+     "label": "COVID-33",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "lumbar_zadankai",
+     "label": "ランバーロール座談会",
+     "subtitle": "",
+     "date": "2021/09/27",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "dotsumitsuko": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "墓じまい",
+   "url": "https://to-ti.in/product/dotsumitsuko",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "どつみつこ",
+    "窓ハルカ",
+    "田所コウ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "thumb": "https://to-ti.in/wp-content/uploads/2021/09/hakajimai_banner_main.webp",
+   "chapters": [
+    {
+     "cid": "hakajimai",
+     "label": "墓じまい",
+     "subtitle": "",
+     "date": "2021/09/30",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "ezukuro": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "令和元年のえずくろしい",
+   "url": "https://to-ti.in/product/ezukuro",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "大山海",
+    "斎藤潤一郎",
+    "横山 了一"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 5,
+   "thumb": "https://to-ti.in/wp-content/uploads/2021/11/ezukuro.webp",
+   "chapters": [
+    {
+     "cid": "ezukuro01",
+     "label": "第1話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ezukuro02",
+     "label": "第2話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ezukuro03",
+     "label": "第3話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ezukuro04",
+     "label": "第4話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "ezukuro05",
+     "label": "第5話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "musashino": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "武蔵野",
+   "url": "https://to-ti.in/product/musashino",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "斎藤潤一郎",
+    "窓ハルカ",
+    "山田参助"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 3,
+   "thumb": "https://to-ti.in/wp-content/uploads/2021/11/musashino_banner02-01-1.jpg",
+   "chapters": [
+    {
+     "cid": "musashino01",
+     "label": "第1話",
+     "subtitle": "高麗",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "musashino02",
+     "label": "第2話",
+     "subtitle": "秋津⇄新秋津",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "musashino09",
+     "label": "第9話",
+     "subtitle": "夏",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "kazuman": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "だめな数学",
+   "url": "https://to-ti.in/product/kazuman",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "中川学",
+    "ばったん",
+    "バスティアン・ヴィヴェス"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "thumb": "https://to-ti.in/wp-content/uploads/2021/11/kazuman_banner3sss.jpg",
+   "chapters": [
+    {
+     "cid": "kazuman01",
+     "label": "1時間目「正負の数」",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "higanbana": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "彼岸花",
+   "url": "https://to-ti.in/product/higanbana",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "青色ひよこ",
+    "トーチ編集部",
+    "最後の手段"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 5,
+   "thumb": "https://to-ti.in/wp-content/uploads/2022/01/higanbana_banner2s.jpg",
+   "chapters": [
+    {
+     "cid": "higanbana00",
+     "label": "0曲目",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "higanbana01",
+     "label": "1曲目",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "higanbana02",
+     "label": "2曲目",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "higanbana03",
+     "label": "3曲目",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "higanbana04",
+     "label": "4曲目",
+     "subtitle": "",
+     "date": "2025/12/12",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "kanitabe": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "蟹を食べる",
+   "url": "https://to-ti.in/product/kanitabe",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "野口明宏",
+    "高浜 寛",
+    "シバタヒカリ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "thumb": "https://to-ti.in/wp-content/uploads/2022/01/kanitabe_banner_main.jpg",
+   "chapters": [
+    {
+     "cid": "kanitabe",
+     "label": "蟹を食べる",
+     "subtitle": "",
+     "date": "2022/01/08",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "battan2": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ある晩夏",
+   "url": "https://to-ti.in/product/battan2",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "ばったん",
+    "道草晴子",
+    "鶴谷香央理"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "thumb": "https://to-ti.in/wp-content/uploads/2022/01/banka01.jpg",
+   "chapters": [
+    {
+     "cid": "banka",
+     "label": "ある晩夏(2022.1.12)",
+     "subtitle": "",
+     "date": "2022/01/12",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "kimusume": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "鬼娘恋愛禁止令",
+   "url": "https://to-ti.in/product/kimusume",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "松虫あられ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 1,
+   "thumb": "https://to-ti.in/wp-content/uploads/2022/02/b7f80ef45a53b4923a23cd717c7508b6.png",
+   "chapters": [
+    {
+     "cid": "kimu01",
+     "label": "第1話",
+     "subtitle": "(2022.3.25)",
+     "date": null,
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "maoni": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "マオニ",
+   "url": "https://to-ti.in/product/maoni",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "list_date": "",
+   "authors": [
+    "意志強ナツ子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": 4,
+   "thumb": "https://to-ti.in/wp-content/uploads/2022/03/maoni_banner4-01.jpg",
+   "chapters": [
+    {
+     "cid": "maoni01",
+     "label": "第1話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "maoni02",
+     "label": "第2話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "maoni07",
+     "label": "第7話",
+     "subtitle": "",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "maoni08",
+     "label": "第8話",
+     "subtitle": "",
+     "date": "2026/11/27",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:31:05+09:00"
+  },
+  "amika_potato": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/amika_potato",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "famires": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/famires",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "hanbun_kyodai": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/hanbun_kyodai",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "ina_short": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/ina_short",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "dlt": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/dlt",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "award4": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/award4",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "gokuracho": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/gokuracho",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "kirakira_tsushin": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/kirakira_tsushin",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "musashino-lh": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/musashino-lh",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "yauyauto": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/yauyauto",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "kanazawa": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/kanazawa",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "frontlines": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/frontlines",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "chisou": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/chisou",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "kodomotatsu": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/kodomotatsu",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "award5": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/award5",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "midori-no-yokan": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/midori-no-yokan",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "ryuko": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/ryuko",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "mikushiraishi": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/mikushiraishi",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "monochrome": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/monochrome",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "semba_center_comic_en": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/semba_center_comic_en",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "rose": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/rose",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "kay-no-sabaku": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/kay-no-sabaku",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "to-tsu": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/to-tsu",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "taniguchi_short": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/taniguchi_short",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "natsukofujii": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/natsukofujii",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "zajirogh_short": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/zajirogh_short",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "kylooe": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/kylooe",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "yasegaman": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/yasegaman",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "carrot": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/carrot",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "go-u": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/go-u",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "nekukiha_short": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/nekukiha_short",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "matsuiriku": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/matsuiriku",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "tamanewoldcity": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/tamanewoldcity",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "kai": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/kai",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "keiichitatsumura": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/keiichitatsumura",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "award6": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/award6",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "favorites": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/favorites",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "futabasuzuki": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/futabasuzuki",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "bem": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/bem",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "taro_taro": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/taro_taro",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "mmbbp": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/mmbbp",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "tochunohanashi": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/tochunohanashi",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "henkaipan": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/henkaipan",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "esashika_shorts": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/esashika_shorts",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "soulsearchin": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/soulsearchin",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "nihaotokyo": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/nihaotokyo",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "monologuer": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/monologuer",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "showajukyoden": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/showajukyoden",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "yauyauto2": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/yauyauto2",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "badgirl": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/badgirl",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "enchanchi": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/enchanchi",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "ahshiho": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/ahshiho",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "weareconnected": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/weareconnected",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "easttokyo": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/easttokyo",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "leteitenite": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/leteitenite",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "store_information": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/store_information",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "https-to-ti-in-product-badgirl02": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/https-to-ti-in-product-badgirl02",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "anchoring_dutchman": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/anchoring_dutchman",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "charihashi-marumaru": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/charihashi-marumaru",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "midorichan": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/midorichan",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "toumei": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/toumei",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "erina": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/erina",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  },
+  "beutiful_liars": {
+   "first_seen_at": "2026-12-27T17:11:22+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://to-ti.in/product/beutiful_liars",
+   "last_listed_at": "2026-12-27T17:31:05+09:00",
+   "changed": false,
+   "list_date": ""
+  }
+ },
+ "colors_run": {
+  "ok": 0,
+  "bad": 0,
+  "left": 116
+ },
+ "last_run": {
+  "at": "2026-12-27T17:31:05+09:00",
+  "mode": "light",
+  "listed": 182,
+  "checked": 119,
+  "failed": 0,
+  "left": 63
+ }
+}

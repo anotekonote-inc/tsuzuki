@@ -128,10 +128,12 @@ export function coverOf(workId) {
   return app.ix.works.get(workId)?.cover || null;
 }
 
-// 管理表の「書影の色」（なければ null）
+// 書影の色。まだ色が分からない作品は、作品ごとに決まった仮の色にする（暗い画面で真っ黒に見えないように。表紙と背表紙で同じ色になる）
+const FALLBACK = ['#EA5415', '#009968', '#065192', '#EEE9D2', '#FFDF00', '#CCFFCC'];
+const hashOf = (s) => { let n = 0; for (const ch of s) n = (n * 31 + ch.charCodeAt(0)) >>> 0; return n; };
 export const colorOf = (workId) => {
   const w = app.ix.works.get(workId);
-  if (!w?.cover_color) return null;
+  if (!w?.cover_color) return FALLBACK[hashOf(String(workId)) % FALLBACK.length];
   return w.cover_color_bottom ? { top: w.cover_color, bottom: w.cover_color_bottom } : w.cover_color;
 };
 
@@ -145,52 +147,40 @@ export function publisherOf(workId) {
 
 // ---- 背表紙（2026-12-24）----
 // 背表紙は全作品をアプリで描く（書体と形をそろえるため）。2色目は下4分の1の帯にする
-const spineColor = new Map(); // 作品ID → [r, g, b]
-const PALETTE = [[234, 84, 21], [0, 153, 104], [6, 81, 146], [238, 233, 210], [255, 223, 0], [120, 120, 120], [204, 255, 204]];
-const hashOf = (s) => { let n = 0; for (const ch of s) n = (n * 31 + ch.charCodeAt(0)) >>> 0; return n; };
-function sampleColor(workId, src, el) {
-  if (!src || spineColor.has(workId)) return;
-  const img = new Image();
-  img.onload = () => {
-    try {
-      const c = document.createElement('canvas'); c.width = 12; c.height = 16;
-      const g = c.getContext('2d'); g.drawImage(img, 0, 0, 12, 16);
-      const d = g.getImageData(0, 0, 12, 16).data; let r = 0, gg = 0, b = 0, n = 0;
-      for (let i = 0; i < d.length; i += 4) { r += d[i]; gg += d[i + 1]; b += d[i + 2]; n++; }
-      spineColor.set(workId, [r / n, gg / n, b / n].map(Math.round));
-      if (el.isConnected) paintSpine(el, spineColor.get(workId));
-    } catch { /* 色が取れないときは仮の色のまま */ }
-  };
-  img.src = src;
-}
-function paintSpine(el, [r, g, b]) {
-  const light = (0.299 * r + 0.587 * g + 0.114 * b) > 150;
-  el.style.background = `rgb(${r}, ${g}, ${b})`;
-  el.style.color = light ? '#000' : '#fff';
-}
 // 作品の背表紙。巻のISBNは最新巻のものを使う
+// 作家名は切れないように、2列に分けて、列の長さに合わせて文字を小さくする（ここだけ標準の文字サイズの例外）
+const AUTHOR_H = 42, AUTHOR_MAX = 11;
+function spineAuthor(w) {
+  const names = (Array.isArray(w?.authors) ? w.authors.map(a => a.name) : [w?.author]).filter(Boolean).slice(0, 2);
+  let lines = names;
+  if (names.length === 1 && [...names[0]].length > 4) {
+    // 1人で長い名前は2列に。区切り（空白・中黒）があればそこで、なければ真ん中で分ける
+    const c = [...names[0]];
+    const mid = Math.ceil(c.length / 2);
+    const cuts = c.map((x, i) => (/[\s　・＝=]/.test(x) ? i : -1)).filter(i => i > 0 && i < c.length - 1).sort((a, b) => Math.abs(a - mid) - Math.abs(b - mid));
+    const at = cuts.length && Math.max(cuts[0], c.length - cuts[0]) <= mid + 2 ? cuts[0] : mid;
+    lines = [c.slice(0, at).join(''), c.slice(at).join('').replace(/^[\s　]+/, '')];
+  }
+  // 半角の英数字は縦に寝かせて並ぶので、およそ0.6文字分として数える
+  const len = (t) => [...t].reduce((n, x) => n + (/[\x20-\x7e]/.test(x) ? 0.62 : 1.02), 0);
+  const size = Math.min(AUTHOR_MAX, Math.floor(AUTHOR_H / Math.max(1, ...lines.map(len)) * 10) / 10);
+  return h('span', { class: 'spine-author', style: `font-size:${size}px` }, lines.map(t => h('span', {}, t)));
+}
+
 export function spineOf(workId) {
   const w = app.ix.works.get(workId);
-  const n = hashOf(workId);
-  const drawn = h('div', { class: 'spine-drawn', style: `width:${34 + (n % 4) * 4}px` },
-    h('span', { class: 'spine-title' }, (w?.title || '').replace(/^【テスト】/, '')),
-    h('span', { class: 'spine-author' }, (Array.isArray(w?.authors) ? w.authors[0]?.name : w?.author) || ''));
-  // 色は、管理表の「書影の色」→表紙から取った色→仮の色、の順に使う
   const color = colorOf(workId);
   const set = coverPaint(color);
-  if (set) {
-    const bottom = typeof color === 'string' ? null : color.bottom;
-    const band = coverPaint(bottom);
-    drawn.style.background = band
-      ? `linear-gradient(to bottom, ${color.top} 0 75%, ${bottom} 75% 100%)`
-      : set.background;
-    if (band) drawn.classList.add('is-two');
-    drawn.querySelector('.spine-title').style.color = set.topInk;
-    drawn.querySelector('.spine-author').style.color = band ? band.topInk : set.topInk;
-  } else {
-    paintSpine(drawn, spineColor.get(workId) || PALETTE[n % PALETTE.length]);
-    sampleColor(workId, coverOf(workId), drawn);
-  }
+  const band = typeof color === 'string' ? null : coverPaint(color.bottom);
+  // 長い題名は、文字を小さくして背表紙を少し太くする（2列に収まるのは18文字くらいまで）
+  const title = (w?.title || '').replace(/^【テスト】/, '');
+  const n = [...title].length;
+  const [size, min] = n > 33 ? [10, 46] : n > 18 ? [11, 40] : [13, 34];
+  const drawn = h('div', { class: 'spine-drawn' + (band ? ' is-two' : ''), style: `width:${Math.max(min, 34 + (hashOf(String(workId)) % 4) * 4)}px` },
+    h('span', { class: 'spine-title', style: `font-size:${size}px` }, title), spineAuthor(w));
+  drawn.style.background = band ? `linear-gradient(to bottom, ${color.top} 0 75%, ${color.bottom} 75% 100%)` : set.background;
+  drawn.querySelector('.spine-title').style.color = set.topInk;
+  drawn.querySelector('.spine-author').style.color = band ? band.topInk : set.topInk;
   return h('div', { class: 'spine' + (isFavorite(`work:${workId}`) ? ' is-fav' : '') }, drawn);
 }
 

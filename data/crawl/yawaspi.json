@@ -1,0 +1,2978 @@
+{
+ "site": {
+  "site_id": "yawaspi",
+  "name": "やわらかスピリッツ",
+  "url": "https://yawaspi.com/",
+  "host": "yawaspi.com",
+  "publisher": "小学館",
+  "browser": false
+ },
+ "first_run_at": "2026-12-27T17:09:28+09:00",
+ "titles": {
+  "nikumamushi": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "闇金ウシジマくん外伝　肉蝮伝説",
+   "url": "https://yawaspi.com/nikumamushi/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "真鍋昌平",
+    "ネーム",
+    "永福一成",
+    "嶋田ひろあき"
+   ],
+   "schedule": "",
+   "next_update": [
+    1,
+    11
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/nikumamushi/ogp12.png",
+   "chapters": [
+    {
+     "cid": "126_001",
+     "label": "第126話",
+     "subtitle": "",
+     "date": "2023/01/23",
+     "badge": null
+    },
+    {
+     "cid": "sp013_001",
+     "label": "第17巻発売記念PR",
+     "subtitle": "",
+     "date": "2023/06/26",
+     "badge": null
+    },
+    {
+     "cid": "sp014_001",
+     "label": "第18巻発売記念PR",
+     "subtitle": "",
+     "date": "2023/09/18",
+     "badge": null
+    },
+    {
+     "cid": "sp015_001",
+     "label": "第19巻発売記念PR",
+     "subtitle": "",
+     "date": "2023/12/25",
+     "badge": null
+    },
+    {
+     "cid": "sp016_001",
+     "label": "第20巻発売記念PR",
+     "subtitle": "",
+     "date": "2024/04/30",
+     "badge": null
+    },
+    {
+     "cid": "sp017_001",
+     "label": "第21巻発売記念PR",
+     "subtitle": "",
+     "date": "2024/07/22",
+     "badge": null
+    },
+    {
+     "cid": "sp018_001",
+     "label": "第22巻発売記念PR",
+     "subtitle": "",
+     "date": "2024/11/28",
+     "badge": null
+    },
+    {
+     "cid": "sp019_001",
+     "label": "第23巻発売記念PR",
+     "subtitle": "",
+     "date": "2025/03/28",
+     "badge": null
+    },
+    {
+     "cid": "sp020_001",
+     "label": "第24巻発売記念PR",
+     "subtitle": "",
+     "date": "2025/08/29",
+     "badge": null
+    },
+    {
+     "cid": "sp021_001",
+     "label": "第25巻発売記念PR",
+     "subtitle": "",
+     "date": "2026/02/23",
+     "badge": null
+    },
+    {
+     "cid": "sp022_001",
+     "label": "第26巻発売記念PR",
+     "subtitle": "",
+     "date": "2026/07/30",
+     "badge": null
+    },
+    {
+     "cid": "sp023_001",
+     "label": "第27巻発売記念PR",
+     "subtitle": "",
+     "date": "2026/11/30",
+     "badge": null
+    },
+    {
+     "cid": "192_001",
+     "label": "第192話",
+     "subtitle": "",
+     "date": "2026/12/14",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "colors": [
+    "#237425",
+    "#04FD13"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/nikumamushi/ogp12.png",
+   "checked_at": "2026-12-27T17:25:27+09:00"
+  },
+  "violence_action": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "バイオレンスアクション",
+   "url": "https://yawaspi.com/violence_action/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "浅井蓮次",
+    "沢田 新"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/violence_action/facebook-image.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2016/04/25",
+     "badge": null
+    },
+    {
+     "cid": "002_001",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2016/05/23",
+     "badge": null
+    },
+    {
+     "cid": "058_001",
+     "label": "第16話(xii)",
+     "subtitle": "",
+     "date": "2022/07/08",
+     "badge": null
+    },
+    {
+     "cid": "sp002_001",
+     "label": "単行本PRマンガ",
+     "subtitle": "",
+     "date": "2022/08/05",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "colors": [
+    "#FFF651",
+    "#747426"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/violence_action/facebook-image.png",
+   "checked_at": "2026-12-27T17:25:27+09:00"
+  },
+  "isekaishikkaku": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "異世界失格",
+   "url": "https://yawaspi.com/isekaishikkaku/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "野田 宏",
+    "若松卓宏"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/isekaishikkaku/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話前篇",
+     "subtitle": "",
+     "date": "2019/10/02",
+     "badge": null
+    },
+    {
+     "cid": "001_002",
+     "label": "第1話後篇",
+     "subtitle": "",
+     "date": "2019/10/02",
+     "badge": null
+    },
+    {
+     "cid": "002_001",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2019/11/13",
+     "badge": null
+    },
+    {
+     "cid": "003_001",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2019/11/27",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "クリスマスカード",
+     "subtitle": "",
+     "date": "2019/12/25",
+     "badge": null
+    },
+    {
+     "cid": "sp003_001",
+     "label": "単行本①～③集 宣伝マンガ",
+     "subtitle": "",
+     "date": "2020/10/14",
+     "badge": null
+    },
+    {
+     "cid": "sp004_001",
+     "label": "単行本④集 宣伝マンガ",
+     "subtitle": "",
+     "date": "2021/02/10",
+     "badge": null
+    },
+    {
+     "cid": "sp005_001",
+     "label": "単行本⑤集 宣伝マンガ",
+     "subtitle": "",
+     "date": "2021/06/30",
+     "badge": null
+    },
+    {
+     "cid": "sp006_001",
+     "label": "単行本⑥集 宣伝マンガ",
+     "subtitle": "",
+     "date": "2021/12/22",
+     "badge": null
+    },
+    {
+     "cid": "sp007_001",
+     "label": "単行本⑦集 宣伝マンガ",
+     "subtitle": "",
+     "date": "2022/07/06",
+     "badge": null
+    },
+    {
+     "cid": "sp008_001",
+     "label": "TVアニメ化記念イラスト",
+     "subtitle": "",
+     "date": "2022/07/12",
+     "badge": null
+    },
+    {
+     "cid": "sp009_001",
+     "label": "単行本⑧集 宣伝マンガ",
+     "subtitle": "",
+     "date": "2022/11/09",
+     "badge": null
+    },
+    {
+     "cid": "sp010_001",
+     "label": "単行本⑨集 宣伝マンガ",
+     "subtitle": "",
+     "date": "2023/06/12",
+     "badge": null
+    },
+    {
+     "cid": "sp011_001",
+     "label": "単行本⑩集 宣伝マンガ",
+     "subtitle": "",
+     "date": "2024/01/31",
+     "badge": null
+    },
+    {
+     "cid": "sp012_001",
+     "label": "TVアニメ、第1弾PV公開中!",
+     "subtitle": "",
+     "date": "2024/04/24",
+     "badge": null
+    },
+    {
+     "cid": "sp013_001",
+     "label": "追加キャラクター＆豪華キャスト紹介!!!",
+     "subtitle": "",
+     "date": "2024/05/01",
+     "badge": null
+    },
+    {
+     "cid": "sp014_001",
+     "label": "放送情報＆主題歌アーティスト紹介！",
+     "subtitle": "",
+     "date": "2024/06/12",
+     "badge": null
+    },
+    {
+     "cid": "sp015_001",
+     "label": "アニメ放送直前!!!追加情報大公開!!!",
+     "subtitle": "",
+     "date": "2024/06/26",
+     "badge": null
+    },
+    {
+     "cid": "sp016_001",
+     "label": "単行本⑪集 宣伝マンガ",
+     "subtitle": "",
+     "date": "2024/06/28",
+     "badge": null
+    },
+    {
+     "cid": "sp017_001",
+     "label": "単行本⑫集 宣伝マンガ",
+     "subtitle": "",
+     "date": "2024/09/11",
+     "badge": null
+    },
+    {
+     "cid": "sp018_001",
+     "label": "単行本⑬集 宣伝マンガ",
+     "subtitle": "",
+     "date": "2025/04/09",
+     "badge": null
+    },
+    {
+     "cid": "sp019_001",
+     "label": "次回より最終章開幕！",
+     "subtitle": "",
+     "date": "2025/06/25",
+     "badge": null
+    },
+    {
+     "cid": "sp020_001",
+     "label": "単行本⑭集 宣伝マンガ",
+     "subtitle": "",
+     "date": "2026/01/08",
+     "badge": null
+    },
+    {
+     "cid": "sp021_001",
+     "label": "単行本⑮集 宣伝マンガ",
+     "subtitle": "",
+     "date": "2026/07/08",
+     "badge": null
+    },
+    {
+     "cid": "090_001",
+     "label": "第90話",
+     "subtitle": "",
+     "date": "2026/11/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "colors": [
+    "#23264C",
+    "#AA9D84"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/isekaishikkaku/ogp.png",
+   "checked_at": "2026-12-27T17:25:27+09:00"
+  },
+  "kamikakushi": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "怪異と乙女と神隠し",
+   "url": "https://yawaspi.com/kamikakushi/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "ぬじま"
+   ],
+   "schedule": "",
+   "next_update": [
+    1,
+    15
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/kamikakushi/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第一怪・第二怪",
+     "subtitle": "",
+     "date": "2019/10/18",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "良いお年をカード",
+     "subtitle": "",
+     "date": "2019/12/27",
+     "badge": null
+    },
+    {
+     "cid": "sp002_001",
+     "label": "単行本1巻PR",
+     "subtitle": "",
+     "date": "2020/04/03",
+     "badge": null
+    },
+    {
+     "cid": "sp003_001",
+     "label": "乙からのお願い",
+     "subtitle": "",
+     "date": "2020/06/19",
+     "badge": null
+    },
+    {
+     "cid": "sp004_001",
+     "label": "菫子からの要請",
+     "subtitle": "",
+     "date": "2020/07/02",
+     "badge": null
+    },
+    {
+     "cid": "sp005_001",
+     "label": "単行本2巻PR",
+     "subtitle": "",
+     "date": "2020/09/25",
+     "badge": null
+    },
+    {
+     "cid": "sp006_001",
+     "label": "単行本3巻PR",
+     "subtitle": "",
+     "date": "2021/05/07",
+     "badge": null
+    },
+    {
+     "cid": "sp007_001",
+     "label": "単行本4巻PRその1",
+     "subtitle": "",
+     "date": "2021/11/12",
+     "badge": null
+    },
+    {
+     "cid": "sp008_001",
+     "label": "単行本4巻PRその2",
+     "subtitle": "",
+     "date": "2021/12/03",
+     "badge": null
+    },
+    {
+     "cid": "sp009_001",
+     "label": "重大発表",
+     "subtitle": "",
+     "date": "2023/01/12",
+     "badge": null
+    },
+    {
+     "cid": "sp010_001",
+     "label": "特報",
+     "subtitle": "",
+     "date": "2023/07/12",
+     "badge": null
+    },
+    {
+     "cid": "sp011_001",
+     "label": "第1弾PV公開!",
+     "subtitle": "",
+     "date": "2023/11/01",
+     "badge": null
+    },
+    {
+     "cid": "sp012_001",
+     "label": "お正月カード",
+     "subtitle": "",
+     "date": "2024/01/01",
+     "badge": null
+    },
+    {
+     "cid": "sp013_001",
+     "label": "TVアニメ4月10日放送開始!!!",
+     "subtitle": "",
+     "date": "2024/02/29",
+     "badge": null
+    },
+    {
+     "cid": "sp018_001",
+     "label": "最新コミックスPR\r\n\t\t\t\t\t\t2025/4/10最新コミックスPR&公式グッズ情報\r\n\t\t\t\t\t\t2024/6/7最新コミックスPR&公式グッズ情報\r\n\t\t\t\t\t\t2024/3/29最新コミックスPR&アニメ追加情報",
+     "subtitle": "",
+     "date": "2026/09/10",
+     "badge": null
+    },
+    {
+     "cid": "114_001",
+     "label": "第百十四怪",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#9D9B1B",
+    "#E4E20B"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/kamikakushi/ogp.png"
+  },
+  "ijimetantei": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "いじめ探偵",
+   "url": "https://yawaspi.com/ijimetantei/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "原案・シナリオ協力：阿部泰尚",
+    "榎屋克優"
+   ],
+   "schedule": "",
+   "next_update": [
+    1,
+    21
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/ijimetantei/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2021/03/15",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "第3集発売記念PR",
+     "subtitle": "",
+     "date": "2024/08/08",
+     "badge": null
+    },
+    {
+     "cid": "sp002_001",
+     "label": "第4集発売記念PR",
+     "subtitle": "",
+     "date": "2024/12/11",
+     "badge": null
+    },
+    {
+     "cid": "sp003_001",
+     "label": "第5集発売記念PR",
+     "subtitle": "",
+     "date": "2025/04/10",
+     "badge": null
+    },
+    {
+     "cid": "sp004_001",
+     "label": "第6集発売記念PR",
+     "subtitle": "",
+     "date": "2025/08/07",
+     "badge": null
+    },
+    {
+     "cid": "sp005_001",
+     "label": "第7集発売記念PR",
+     "subtitle": "",
+     "date": "2025/12/12",
+     "badge": null
+    },
+    {
+     "cid": "sp006_001",
+     "label": "第8集発売記念PR",
+     "subtitle": "",
+     "date": "2026/04/09",
+     "badge": null
+    },
+    {
+     "cid": "sp007_001",
+     "label": "第9集発売記念PR",
+     "subtitle": "",
+     "date": "2026/08/10",
+     "badge": null
+    },
+    {
+     "cid": "059_001",
+     "label": "第59話",
+     "subtitle": "",
+     "date": "2026/12/10",
+     "badge": null
+    },
+    {
+     "cid": "sp008_001",
+     "label": "第10集発売記念PR",
+     "subtitle": "",
+     "date": "2026/12/10",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#FAFA7A"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/ijimetantei/ogp.png"
+  },
+  "osaka": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "大阪マダム、後宮妃になる！",
+   "url": "https://yawaspi.com/osaka/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "田井ノエル",
+    "カズアキ",
+    "馬場彩玖"
+   ],
+   "schedule": "",
+   "next_update": [
+    1,
+    8
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/osaka/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1球",
+     "subtitle": "",
+     "date": "2021/08/27",
+     "badge": null
+    },
+    {
+     "cid": "002_001",
+     "label": "第2球",
+     "subtitle": "",
+     "date": "2021/09/10",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "特別編 第1集PR",
+     "subtitle": "",
+     "date": "2022/03/04",
+     "badge": null
+    },
+    {
+     "cid": "sp002_001",
+     "label": "特別編 第2集PR",
+     "subtitle": "",
+     "date": "2022/05/06",
+     "badge": null
+    },
+    {
+     "cid": "sp003_001",
+     "label": "特別編集版",
+     "subtitle": "",
+     "date": "2022/07/16",
+     "badge": null
+    },
+    {
+     "cid": "sp004_001",
+     "label": "特別編 第3集PR",
+     "subtitle": "",
+     "date": "2022/08/12",
+     "badge": null
+    },
+    {
+     "cid": "sp005_001",
+     "label": "特別編 第4集PR",
+     "subtitle": "",
+     "date": "2022/01/06",
+     "badge": null
+    },
+    {
+     "cid": "sp006_001",
+     "label": "特別編 第5集PR",
+     "subtitle": "",
+     "date": "2023/04/07",
+     "badge": null
+    },
+    {
+     "cid": "sp007_001",
+     "label": "特別編 第6集PR",
+     "subtitle": "",
+     "date": "2023/08/04",
+     "badge": null
+    },
+    {
+     "cid": "sp008_001",
+     "label": "特別編 第7集PR",
+     "subtitle": "",
+     "date": "2023/12/08",
+     "badge": null
+    },
+    {
+     "cid": "sp009_001",
+     "label": "特別編 新春SP",
+     "subtitle": "",
+     "date": "2024/01/05",
+     "badge": null
+    },
+    {
+     "cid": "sp010_001",
+     "label": "特別編 第8集PR",
+     "subtitle": "",
+     "date": "2024/04/11",
+     "badge": null
+    },
+    {
+     "cid": "sp011_001",
+     "label": "特別編 第9集PR",
+     "subtitle": "",
+     "date": "2024/08/02",
+     "badge": null
+    },
+    {
+     "cid": "sp012_001",
+     "label": "特別編 第10集PR",
+     "subtitle": "",
+     "date": "2024/12/06",
+     "badge": null
+    },
+    {
+     "cid": "sp013_001",
+     "label": "特別編 第11集PR",
+     "subtitle": "",
+     "date": "2025/05/02",
+     "badge": null
+    },
+    {
+     "cid": "sp014_001",
+     "label": "特別編 第12集PR",
+     "subtitle": "",
+     "date": "2025/08/08",
+     "badge": null
+    },
+    {
+     "cid": "sp015_001",
+     "label": "特別編 第13集PR",
+     "subtitle": "",
+     "date": "2026/01/09",
+     "badge": null
+    },
+    {
+     "cid": "sp016_001",
+     "label": "特別編 第14集PR",
+     "subtitle": "",
+     "date": "2026/06/05",
+     "badge": null
+    },
+    {
+     "cid": "sp017_001",
+     "label": "特別編 第15集PR",
+     "subtitle": "",
+     "date": "2026/09/04",
+     "badge": null
+    },
+    {
+     "cid": "113_001",
+     "label": "第113球",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#F3736D",
+    "#DD7C4B"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/osaka/ogp.png"
+  },
+  "shinigaminohatsukoi": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "死神の初恋 〜没落華族の令嬢は愛を知らない死神に嫁ぐ〜",
+   "url": "https://yawaspi.com/shinigaminohatsukoi/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "朝比奈希夜",
+    "千世トケイ",
+    "榊 空也"
+   ],
+   "schedule": "",
+   "next_update": [
+    12,
+    29
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/shinigaminohatsukoi/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2021/08/31",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "1巻コミックスPR",
+     "subtitle": "",
+     "date": "2022/03/01",
+     "badge": null
+    },
+    {
+     "cid": "sp002_001",
+     "label": "2巻コミックスPR",
+     "subtitle": "",
+     "date": "2022/05/10",
+     "badge": null
+    },
+    {
+     "cid": "sp004_001",
+     "label": "3巻コミックスPR",
+     "subtitle": "",
+     "date": "2022/08/09",
+     "badge": null
+    },
+    {
+     "cid": "sp005_001",
+     "label": "4巻コミックスPR",
+     "subtitle": "",
+     "date": "2022/12/06",
+     "badge": null
+    },
+    {
+     "cid": "sp006_001",
+     "label": "おまけ漫画",
+     "subtitle": "",
+     "date": "2022/12/06",
+     "badge": null
+    },
+    {
+     "cid": "sp007_001",
+     "label": "5巻コミックスPR",
+     "subtitle": "",
+     "date": "2023/05/09",
+     "badge": null
+    },
+    {
+     "cid": "sp008_001",
+     "label": "6巻コミックスPR",
+     "subtitle": "",
+     "date": "2023/09/26",
+     "badge": null
+    },
+    {
+     "cid": "sp009_001",
+     "label": "おまけ漫画",
+     "subtitle": "",
+     "date": "2023/12/12",
+     "badge": null
+    },
+    {
+     "cid": "sp011_001",
+     "label": "読者の皆様へ\r\n\t\t\t\t\t\t2024/1/97巻コミックスPR",
+     "subtitle": "",
+     "date": "2024/03/12",
+     "badge": null
+    },
+    {
+     "cid": "sp012_001",
+     "label": "おまけ漫画",
+     "subtitle": "",
+     "date": "2024/12/03",
+     "badge": null
+    },
+    {
+     "cid": "sp013_001",
+     "label": "8巻コミックスPR",
+     "subtitle": "",
+     "date": "2025/02/12",
+     "badge": null
+    },
+    {
+     "cid": "sp014_001",
+     "label": "9巻コミックスPR",
+     "subtitle": "",
+     "date": "2025/09/10",
+     "badge": null
+    },
+    {
+     "cid": "sp015_001",
+     "label": "おまけ漫画",
+     "subtitle": "",
+     "date": "2026/05/26",
+     "badge": null
+    },
+    {
+     "cid": "sp016_001",
+     "label": "10巻コミックスPR",
+     "subtitle": "",
+     "date": "2026/06/10",
+     "badge": null
+    },
+    {
+     "cid": "sp017_001",
+     "label": "おまけ漫画",
+     "subtitle": "",
+     "date": "2026/08/25",
+     "badge": null
+    },
+    {
+     "cid": "072_001",
+     "label": "第72話",
+     "subtitle": "",
+     "date": "2026/11/24",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#2B2C3C",
+    "#945C74"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/shinigaminohatsukoi/ogp.png"
+  },
+  "saikyouyogensha": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "世界を救った英雄を育てた最強預言者は、冒険者になっても世界中の弟子から慕われてます",
+   "url": "https://yawaspi.com/saikyouyogensha/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "あまうい白一　キャラクター原案：天野 英　漫画：安住たかひろ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/saikyouyogensha/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2022/08/25",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "単行本第1巻PR",
+     "subtitle": "",
+     "date": "2023/01/05",
+     "badge": null
+    },
+    {
+     "cid": "sp003_001",
+     "label": "読者の皆様へ\r\n\r\n\t\t\t\t\t\t2023/8/9単行本第2巻PR",
+     "subtitle": "",
+     "date": "2023/11/09",
+     "badge": null
+    },
+    {
+     "cid": "sp004_001",
+     "label": "単行本第3巻PR",
+     "subtitle": "",
+     "date": "2024/12/26",
+     "badge": null
+    },
+    {
+     "cid": "021_001",
+     "label": "第21話",
+     "subtitle": "",
+     "date": "2026/02/19",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#84E3F4",
+    "#304BAB"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/saikyouyogensha/ogp.png"
+  },
+  "chakiden": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "後宮茶妃伝 寵姫は愛より茶が欲しい",
+   "url": "https://yawaspi.com/chakiden/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "唐澤和希",
+    "井山くらげ"
+   ],
+   "schedule": "",
+   "next_update": [
+    1,
+    15
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/chakiden/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2022/11/29",
+     "badge": null
+    },
+    {
+     "cid": "002_001",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2022/12/20",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "第2巻発売記念PR",
+     "subtitle": "",
+     "date": "2023/09/26",
+     "badge": null
+    },
+    {
+     "cid": "sp002_001",
+     "label": "第3巻発売記念PR",
+     "subtitle": "",
+     "date": "2024/03/19",
+     "badge": null
+    },
+    {
+     "cid": "sp003_001",
+     "label": "第4巻発売記念PR",
+     "subtitle": "",
+     "date": "2024/07/02",
+     "badge": null
+    },
+    {
+     "cid": "sp004_001",
+     "label": "第5巻発売記念PR",
+     "subtitle": "",
+     "date": "2024/12/09",
+     "badge": null
+    },
+    {
+     "cid": "sp005_001",
+     "label": "第6巻発売記念PR",
+     "subtitle": "",
+     "date": "2025/04/09",
+     "badge": null
+    },
+    {
+     "cid": "sp006_001",
+     "label": "第7巻発売記念PR",
+     "subtitle": "",
+     "date": "2025/09/09",
+     "badge": null
+    },
+    {
+     "cid": "sp007_001",
+     "label": "第8巻発売記念PR",
+     "subtitle": "",
+     "date": "2026/01/08",
+     "badge": null
+    },
+    {
+     "cid": "sp008_001",
+     "label": "第9巻発売記念PR",
+     "subtitle": "",
+     "date": "2026/06/05",
+     "badge": null
+    },
+    {
+     "cid": "sp009_001",
+     "label": "第10巻発売記念PR",
+     "subtitle": "",
+     "date": "2026/11/06",
+     "badge": null
+    },
+    {
+     "cid": "061_001",
+     "label": "第61話",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#D3250D",
+    "#DB8E81"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/chakiden/ogp.png"
+  },
+  "hinokamisama": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "火の神さまの掃除人ですが、いつの間にか花嫁として溺愛されています",
+   "url": "https://yawaspi.com/hinokamisama/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "2026/12/24",
+   "authors": [
+    "浅木伊都　漫画：山田こもも　キャラクター原案：SNC"
+   ],
+   "schedule": "",
+   "next_update": [
+    1,
+    28
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/hinokamisama/ogp2.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2023/06/22",
+     "badge": null
+    },
+    {
+     "cid": "002_001",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2023/07/13",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "緊急告知！コミックス第1巻発売決定！",
+     "subtitle": "",
+     "date": "2023/09/30",
+     "badge": null
+    },
+    {
+     "cid": "sp002_001",
+     "label": "単行本第3集PR",
+     "subtitle": "",
+     "date": "2024/04/11",
+     "badge": null
+    },
+    {
+     "cid": "sp003_001",
+     "label": "単行本第3集PR",
+     "subtitle": "",
+     "date": "2024/05/30",
+     "badge": null
+    },
+    {
+     "cid": "sp004_001",
+     "label": "第3集発売直前PR",
+     "subtitle": "",
+     "date": "2024/06/06",
+     "badge": null
+    },
+    {
+     "cid": "sp005_001",
+     "label": "読者の皆様へ",
+     "subtitle": "",
+     "date": "2024/07/25",
+     "badge": null
+    },
+    {
+     "cid": "sp006_001",
+     "label": "単行本第4集PR",
+     "subtitle": "",
+     "date": "2024/10/03",
+     "badge": null
+    },
+    {
+     "cid": "sp007_001",
+     "label": "単行本第5集PR",
+     "subtitle": "",
+     "date": "2025/03/06",
+     "badge": null
+    },
+    {
+     "cid": "sp008_001",
+     "label": "単行本第6集PR",
+     "subtitle": "",
+     "date": "2025/07/03",
+     "badge": null
+    },
+    {
+     "cid": "sp009_001",
+     "label": "新章予告",
+     "subtitle": "",
+     "date": "2025/10/23",
+     "badge": null
+    },
+    {
+     "cid": "sp010_001",
+     "label": "単行本第7集PR",
+     "subtitle": "",
+     "date": "2025/11/06",
+     "badge": null
+    },
+    {
+     "cid": "sp012_001",
+     "label": "単行本第8集PR",
+     "subtitle": "",
+     "date": "2026/06/04",
+     "badge": null
+    },
+    {
+     "cid": "sp013_001",
+     "label": "単行本第9集PR",
+     "subtitle": "",
+     "date": "2026/09/03",
+     "badge": null
+    },
+    {
+     "cid": "sp014_001",
+     "label": "若造の初恋",
+     "subtitle": "",
+     "date": "2026/10/08",
+     "badge": null
+    },
+    {
+     "cid": "066_001",
+     "label": "第66話",
+     "subtitle": "",
+     "date": "2026/12/24",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#C43461",
+    "#E3BF72"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/hinokamisama/ogp2.png"
+  },
+  "alcoholandogre-girls": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "酒と鬼は二合まで",
+   "url": "https://yawaspi.com/alcoholandogre-girls/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "羽柴実里　作画：zinbei"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/alcoholandogre-girls/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2023/08/30",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "第6集発売記念PR",
+     "subtitle": "",
+     "date": "2024/04/11",
+     "badge": null
+    },
+    {
+     "cid": "sp002_001",
+     "label": "第7集発売記念PR",
+     "subtitle": "",
+     "date": "2024/11/12",
+     "badge": null
+    },
+    {
+     "cid": "sp003_001",
+     "label": "第8集発売記念PR",
+     "subtitle": "",
+     "date": "2025/08/08",
+     "badge": null
+    },
+    {
+     "cid": "055_001",
+     "label": "第55話",
+     "subtitle": "",
+     "date": "2026/09/23",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#8E514D",
+    "#C9A78B"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/alcoholandogre-girls/ogp.png"
+  },
+  "gakeppuchi_harem": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あと6日で滅びる崖っぷち国家のハーレムに召喚されてしまった",
+   "url": "https://yawaspi.com/gakeppuchi_harem/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "2026/12/21",
+   "authors": [
+    "kt60",
+    "赤城慧"
+   ],
+   "schedule": "",
+   "next_update": [
+    1,
+    25
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/gakeppuchi_harem/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/01/20",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "1巻発売記念PR",
+     "subtitle": "",
+     "date": "2025/06/12",
+     "badge": null
+    },
+    {
+     "cid": "sp002_001",
+     "label": "2巻発売記念PR",
+     "subtitle": "",
+     "date": "2025/10/09",
+     "badge": null
+    },
+    {
+     "cid": "sp003_001",
+     "label": "3巻発売記念PR",
+     "subtitle": "",
+     "date": "2026/03/11",
+     "badge": null
+    },
+    {
+     "cid": "sp004_001",
+     "label": "4巻発売記念PR",
+     "subtitle": "",
+     "date": "2026/09/10",
+     "badge": null
+    },
+    {
+     "cid": "033_001",
+     "label": "第33話",
+     "subtitle": "",
+     "date": "2026/12/21",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#FE5D96",
+    "#FEA47E"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/gakeppuchi_harem/ogp.png"
+  },
+  "idolselectiongame": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "偶像選抜ゲーム ～これから推しが他界します～",
+   "url": "https://yawaspi.com/idolselectiongame/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "落合祐輔",
+    "武村勇治"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/idolselectiongame/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/03/14",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "第1巻発売記念PR",
+     "subtitle": "",
+     "date": "2025/08/29",
+     "badge": null
+    },
+    {
+     "cid": "sp002_001",
+     "label": "第2巻発売記念PR",
+     "subtitle": "",
+     "date": "2026/04/24",
+     "badge": null
+    },
+    {
+     "cid": "012_001",
+     "label": "最終話 前編",
+     "subtitle": "",
+     "date": "2026/06/26",
+     "badge": null
+    },
+    {
+     "cid": "012_002",
+     "label": "最終話 後編",
+     "subtitle": "",
+     "date": "2026/07/10",
+     "badge": null
+    },
+    {
+     "cid": "sp003_001",
+     "label": "第3巻発売記念PR",
+     "subtitle": "",
+     "date": "2026/08/27",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#FE7493",
+    "#FEB263"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/idolselectiongame/ogp.png"
+  },
+  "ayakashiyashiki": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あやかし屋敷のまやかし夫婦　～契約夫婦は鎌倉で妖怪の集う家を守る～",
+   "url": "https://yawaspi.com/ayakashiyashiki/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "住本 優　漫画",
+    "おおきぼん太　原作イラストレーター",
+    "ajimita"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/ayakashiyashiki/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/03/25",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "第1巻発売記念PR",
+     "subtitle": "",
+     "date": "2025/07/08",
+     "badge": null
+    },
+    {
+     "cid": "sp002_001",
+     "label": "第2巻発売記念PR",
+     "subtitle": "",
+     "date": "2025/12/10",
+     "badge": null
+    },
+    {
+     "cid": "sp003_001",
+     "label": "第3巻発売記念PR",
+     "subtitle": "",
+     "date": "2026/06/09",
+     "badge": null
+    },
+    {
+     "cid": "028_001",
+     "label": "最終話",
+     "subtitle": "",
+     "date": "2026/07/21",
+     "badge": null
+    },
+    {
+     "cid": "sp004_001",
+     "label": "第4巻発売記念PR",
+     "subtitle": "",
+     "date": "2026/10/08",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#EBECEB",
+    "#EB7B97"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/ayakashiyashiki/ogp.png"
+  },
+  "hajisef": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "はじめてのセフレ",
+   "url": "https://yawaspi.com/hajisef/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "ゆりかわ"
+   ],
+   "schedule": "",
+   "next_update": [
+    12,
+    30
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/hajisef/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/04/09",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "第1巻発売記念PR",
+     "subtitle": "",
+     "date": "2025/09/10",
+     "badge": null
+    },
+    {
+     "cid": "sp002_001",
+     "label": "第2巻発売記念PR",
+     "subtitle": "",
+     "date": "2026/02/10",
+     "badge": null
+    },
+    {
+     "cid": "sp003_001",
+     "label": "第3巻発売記念PR",
+     "subtitle": "",
+     "date": "2026/08/10",
+     "badge": null
+    },
+    {
+     "cid": "028_001",
+     "label": "第28話",
+     "subtitle": "",
+     "date": "2026/12/02",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#E6A474",
+    "#F5F2E4"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/hajisef/ogp.png"
+  },
+  "gokuakujotei": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "極悪女帝の後宮",
+   "url": "https://yawaspi.com/gokuakujotei/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "宮野美嘉",
+    "天城望",
+    "篁ふみ"
+   ],
+   "schedule": "",
+   "next_update": [
+    12,
+    31
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/gokuakujotei/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/04/10",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "第1巻PR",
+     "subtitle": "",
+     "date": "2025/07/03",
+     "badge": null
+    },
+    {
+     "cid": "sp002_001",
+     "label": "休載イラスト",
+     "subtitle": "",
+     "date": "2025/09/11",
+     "badge": null
+    },
+    {
+     "cid": "sp003_001",
+     "label": "第2巻PR",
+     "subtitle": "",
+     "date": "2026/02/09",
+     "badge": null
+    },
+    {
+     "cid": "019_001",
+     "label": "第19話",
+     "subtitle": "",
+     "date": "2026/09/10",
+     "badge": null
+    },
+    {
+     "cid": "sp004_001",
+     "label": "第3巻PR",
+     "subtitle": "",
+     "date": "2026/11/09",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#333243",
+    "#F12D06"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/gokuakujotei/ogp.png"
+  },
+  "shirotengu": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "白天狗の贄嫁　～毒持ちの令嬢はかりそめの妻となる～",
+   "url": "https://yawaspi.com/shirotengu/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "朝比奈希夜",
+    "田中 文",
+    "原作イラストレーター",
+    "桜花舞"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/shirotengu/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/05/22",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "第1巻発売記念PR",
+     "subtitle": "",
+     "date": "2025/09/09",
+     "badge": null
+    },
+    {
+     "cid": "011_001",
+     "label": "最終話",
+     "subtitle": "",
+     "date": "2026/06/11",
+     "badge": null
+    },
+    {
+     "cid": "sp002_001",
+     "label": "第2巻発売記念PR",
+     "subtitle": "",
+     "date": "2026/08/07",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#395B9A",
+    "#E46672"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/shirotengu/ogp.png"
+  },
+  "kagekoshu": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "後宮の影公主～呪術師は謎を読む～",
+   "url": "https://yawaspi.com/kagekoshu/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "三沢ケイ",
+    "栗美あい",
+    "武田 ほたる"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/kagekoshu/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/08/29",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "第1巻PR",
+     "subtitle": "",
+     "date": "2026/02/09",
+     "badge": null
+    },
+    {
+     "cid": "sp002_001",
+     "label": "第2巻PR",
+     "subtitle": "",
+     "date": "2026/06/09",
+     "badge": null
+    },
+    {
+     "cid": "019_001",
+     "label": "最終話",
+     "subtitle": "",
+     "date": "2026/09/25",
+     "badge": null
+    },
+    {
+     "cid": "sp003_001",
+     "label": "第3巻PR",
+     "subtitle": "",
+     "date": "2026/12/10",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#FDC2CB",
+    "#93A29E"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/kagekoshu/ogp.png"
+  },
+  "nazotoki": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "なぞとき遺跡発掘部",
+   "url": "https://yawaspi.com/nazotoki/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "日向夏",
+    "柴田五十鈴",
+    "vient"
+   ],
+   "schedule": "",
+   "next_update": [
+    1,
+    22
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/nazotoki/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/08/29",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "第8.5話",
+     "subtitle": "",
+     "date": "2026/01/23",
+     "badge": null
+    },
+    {
+     "cid": "sp002_001",
+     "label": "第1巻PR",
+     "subtitle": "",
+     "date": "2026/06/18",
+     "badge": null
+    },
+    {
+     "cid": "sp003_001",
+     "label": "第2巻PR",
+     "subtitle": "",
+     "date": "2026/10/07",
+     "badge": null
+    },
+    {
+     "cid": "021_001",
+     "label": "第21話",
+     "subtitle": "",
+     "date": "2026/12/11",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#FCDA00",
+    "#736400"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/nazotoki/ogp.png"
+  },
+  "sutegoromuhai": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "傾国の美姫はステータス変更で素手喧嘩無敗になりました",
+   "url": "https://yawaspi.com/sutegoromuhai/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "園内かな",
+    "小呉みお",
+    "れの子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/sutegoromuhai/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/09/23",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "第1巻告知PR",
+     "subtitle": "",
+     "date": "2026/03/09",
+     "badge": null
+    },
+    {
+     "cid": "sp002_001",
+     "label": "第2巻告知PR",
+     "subtitle": "",
+     "date": "2026/06/10",
+     "badge": null
+    },
+    {
+     "cid": "018_001",
+     "label": "最終話",
+     "subtitle": "",
+     "date": "2026/10/27",
+     "badge": null
+    },
+    {
+     "cid": "sp003_001",
+     "label": "第3巻告知PR",
+     "subtitle": "",
+     "date": "2026/12/09",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#FC5254",
+    "#FDACAD"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/sutegoromuhai/ogp.png"
+  },
+  "dosukebe": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ドスケベ催眠術師の子",
+   "url": "https://yawaspi.com/dosukebe/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "桂嶋エイダ",
+    "浜弓場双",
+    "広乃あずま"
+   ],
+   "schedule": "",
+   "next_update": [
+    12,
+    30
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/dosukebe/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/09/24",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "第1巻告知PR",
+     "subtitle": "",
+     "date": "2026/03/11",
+     "badge": null
+    },
+    {
+     "cid": "sp002_001",
+     "label": "第2巻告知PR",
+     "subtitle": "",
+     "date": "2026/10/08",
+     "badge": null
+    },
+    {
+     "cid": "017_001",
+     "label": "第17話",
+     "subtitle": "",
+     "date": "2026/12/02",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#FF6252",
+    "#FE8494"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/dosukebe/ogp.png"
+  },
+  "yakutohi": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "皇弟殿下の薬湯妃～初恋の人との駆け落ち先は後宮でした～",
+   "url": "https://yawaspi.com/yakutohi/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "唐澤和希",
+    "望月桜",
+    "白谷ゆう"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/yakutohi/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/11/28",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "第1集発売記念PR",
+     "subtitle": "",
+     "date": "2026/04/03",
+     "badge": null
+    },
+    {
+     "cid": "sp002_001",
+     "label": "第2集発売記念PR",
+     "subtitle": "",
+     "date": "2026/07/03",
+     "badge": null
+    },
+    {
+     "cid": "sp003_001",
+     "label": "第3集発売記念PR",
+     "subtitle": "",
+     "date": "2026/11/05",
+     "badge": null
+    },
+    {
+     "cid": "021_001",
+     "label": "最終話",
+     "subtitle": "",
+     "date": "2026/11/20",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#C2826B",
+    "#FFE18D"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/yakutohi/ogp.png"
+  },
+  "tsuihoreijo": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "追放令嬢からの手紙～かつて愛していた皆さまへ　私のことなどお忘れですか？～",
+   "url": "https://yawaspi.com/tsuihoreijo/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "マチバリ",
+    "田中ててて",
+    "中條由良"
+   ],
+   "schedule": "",
+   "next_update": [
+    1,
+    28
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/tsuihoreijo/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2025/12/25",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "第1巻発売記念PR",
+     "subtitle": "",
+     "date": "2026/06/04",
+     "badge": null
+    },
+    {
+     "cid": "012_001",
+     "label": "第12話",
+     "subtitle": "",
+     "date": "2026/11/26",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#6B84FD",
+    "#0C1D63"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/tsuihoreijo/ogp.png"
+  },
+  "shirohebi": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "白蛇の華燭～生贄の乙女は孤独な蛇神に嫁ぐ～",
+   "url": "https://yawaspi.com/shirohebi/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "桜川ヒロ",
+    "かんち",
+    "セカイメグル"
+   ],
+   "schedule": "",
+   "next_update": [
+    1,
+    8
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/shirohebi/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/01/16",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "第1巻発売記念PR",
+     "subtitle": "",
+     "date": "2026/06/05",
+     "badge": null
+    },
+    {
+     "cid": "sp002_001",
+     "label": "第2巻発売記念PR",
+     "subtitle": "",
+     "date": "2026/11/05",
+     "badge": null
+    },
+    {
+     "cid": "014_001",
+     "label": "第14話",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#A28BA5",
+    "#4A329F"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/shirohebi/ogp.png"
+  },
+  "itsuwari": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "偽りの錬金術妃は後宮の闇を解く",
+   "url": "https://yawaspi.com/itsuwari/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "三沢ケイ",
+    "大橋薫"
+   ],
+   "schedule": "",
+   "next_update": [
+    1,
+    8
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/itsuwari/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/03/31",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "第1巻発売記念PR",
+     "subtitle": "",
+     "date": "2026/08/04",
+     "badge": null
+    },
+    {
+     "cid": "015_001",
+     "label": "第15話",
+     "subtitle": "",
+     "date": "2026/11/24",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#F9130D",
+    "#FD4353"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/itsuwari/ogp.png"
+  },
+  "minikuikotori": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "みにくい小鳥の婚約",
+   "url": "https://yawaspi.com/minikuikotori/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "2026/12/25",
+   "authors": [
+    "水守糸子",
+    "茶九楽ゆっけ",
+    "マトリ"
+   ],
+   "schedule": "",
+   "next_update": [
+    1,
+    8
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/minikuikotori/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/05/01",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "第1集発売記念PR",
+     "subtitle": "",
+     "date": "2026/11/06",
+     "badge": null
+    },
+    {
+     "cid": "013_001",
+     "label": "第13話",
+     "subtitle": "",
+     "date": "2026/12/25",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#D3857A",
+    "#F24D65"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/minikuikotori/ogp.png"
+  },
+  "majotokuroneko": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "魔女と黒猫 家庭教師をしたら高慢な姫様に懐かれました",
+   "url": "https://yawaspi.com/majotokuroneko/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "宮野美嘉",
+    "生倉大福",
+    "毛玉呂"
+   ],
+   "schedule": "",
+   "next_update": [
+    1,
+    21
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/majotokuroneko/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/06/18",
+     "badge": null
+    },
+    {
+     "cid": "sp001_001",
+     "label": "コミックス1巻PR",
+     "subtitle": "",
+     "date": "2026/12/03",
+     "badge": null
+    },
+    {
+     "cid": "006_001",
+     "label": "第6話",
+     "subtitle": "",
+     "date": "2026/12/17",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#73943D",
+    "#BD7E89"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/majotokuroneko/ogp.png"
+  },
+  "kuroshiro": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "後宮碁妃の黒白なお仕事～元弟子の皇帝に執着されて、しのぐのが大変です～",
+   "url": "https://yawaspi.com/kuroshiro/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "唐澤和希",
+    "兄崎ゆな",
+    "凪かすみ",
+    "囲碁監修　大沢希"
+   ],
+   "schedule": "",
+   "next_update": [
+    1,
+    15
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/kuroshiro/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/09/18",
+     "badge": null
+    },
+    {
+     "cid": "002_001",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/10/09",
+     "badge": null
+    },
+    {
+     "cid": "003_001",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/10/23",
+     "badge": null
+    },
+    {
+     "cid": "007_001",
+     "label": "第7話",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#E4CC85",
+    "#3B3933"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/kuroshiro/ogp.png"
+  },
+  "yamadachizuko": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "元少女探偵、山田千津子 最後の事件から数十年後",
+   "url": "https://yawaspi.com/yamadachizuko/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "2026/12/23",
+   "authors": [
+    "小原愼司"
+   ],
+   "schedule": "",
+   "next_update": [
+    1,
+    13
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/yamadachizuko/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/09/30",
+     "badge": null
+    },
+    {
+     "cid": "005_001",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/12/23",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#FFFFFF",
+    "#9E817B"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/yamadachizuko/ogp.png"
+  },
+  "meshiterror": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "異世界に来たのでモンスター相手に飯テロかまします",
+   "url": "https://yawaspi.com/meshiterror/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "和泉杏花　作画：フェイ"
+   ],
+   "schedule": "",
+   "next_update": [
+    1,
+    6
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/meshiterror/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/11/18",
+     "badge": null
+    },
+    {
+     "cid": "002_001",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/12/02",
+     "badge": null
+    },
+    {
+     "cid": "003_001",
+     "label": "第3話",
+     "subtitle": "",
+     "date": "2026/12/16",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#F3E4CC",
+    "#FEAB94"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/meshiterror/ogp.png"
+  },
+  "shujihi": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "後宮の主治妃 身代わりなので寵愛は不要です",
+   "url": "https://yawaspi.com/shujihi/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "",
+   "authors": [
+    "青月花",
+    "藤井みつる",
+    "松本テマリ"
+   ],
+   "schedule": "",
+   "next_update": [
+    1,
+    7
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/shujihi/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/11/19",
+     "badge": null
+    },
+    {
+     "cid": "002_001",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/12/10",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#FCDBE4",
+    "#B245AD"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/shujihi/ogp.png"
+  },
+  "mogura": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "後宮のモグラ 寵愛はこりごりにつき、ご遠慮いたします",
+   "url": "https://yawaspi.com/mogura/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "2026/12/24",
+   "authors": [
+    "一ノ瀬千景",
+    "清成",
+    "夏目レモン"
+   ],
+   "schedule": "",
+   "next_update": [
+    1,
+    14
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/mogura/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/12/10",
+     "badge": null
+    },
+    {
+     "cid": "002_001",
+     "label": "第2話",
+     "subtitle": "",
+     "date": "2026/12/24",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#DBCCDC",
+    "#414362"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/mogura/ogp.png"
+  },
+  "akuyakukisaki": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "悪役妃の後宮夜食伝 ～嫌われ妃ですが何故か皇帝が毎晩料理を食べにきます～",
+   "url": "https://yawaspi.com/akuyakukisaki/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "2026/12/23",
+   "authors": [
+    "唐澤和希",
+    "小糸さよ",
+    "カズアキ"
+   ],
+   "schedule": "",
+   "next_update": [
+    1,
+    13
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/akuyakukisaki/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/12/23",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#FE6D8A",
+    "#D3424D"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/akuyakukisaki/ogp.png"
+  },
+  "nigetaireijo": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "逃げたい令嬢と溺愛王子達",
+   "url": "https://yawaspi.com/nigetaireijo/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "list_date": "2026/12/24",
+   "authors": [
+    "マチバリ",
+    "中村ユキチ"
+   ],
+   "schedule": "",
+   "next_update": [
+    1,
+    14
+   ],
+   "total": null,
+   "thumb": "https://yawaspi.com/commons/img/pages/nigetaireijo/ogp.png",
+   "chapters": [
+    {
+     "cid": "001_001",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2026/12/24",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#FE6691",
+    "#8263BC"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/nigetaireijo/ogp.png"
+  },
+  "yarinaoshi": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "勇者のやり直し ～二度目の世界は君とふたりで～",
+   "url": "https://yawaspi.com/yarinaoshi/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "thumb": "https://yawaspi.com/commons/img/pages/yarinaoshi/ogp.png",
+   "authors": [
+    "小原愼司\n作画　はるたけめぐみ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors_error": "HTTP 404"
+  },
+  "tohiko": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "僕ら地獄の逃避行",
+   "url": "https://yawaspi.com/tohiko/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "thumb": "https://yawaspi.com/commons/img/pages/tohiko/ogp.png",
+   "authors": [
+    "文野 紋"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#42143A",
+    "#B32E9D"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/tohiko/ogp.png"
+  },
+  "anoko": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "あの子が15になるまでは",
+   "url": "https://yawaspi.com/anoko/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "thumb": "https://yawaspi.com/commons/img/pages/anoko/ogp.png",
+   "authors": [
+    "大江しんいちろう"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#E3E333",
+    "#2C99D4"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/anoko/ogp.png"
+  },
+  "brotherbuddy": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ブラザー・バディ",
+   "url": "https://yawaspi.com/brotherbuddy/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "thumb": "https://yawaspi.com/commons/img/pages/brotherbuddy/ogp.png",
+   "authors": [
+    "キリエ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#BBBBBB",
+    "#020202"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/brotherbuddy/ogp.png"
+  },
+  "moshimotokyo": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "もしも東京",
+   "url": "https://yawaspi.com/moshimotokyo/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "thumb": "https://yawaspi.com/commons/img/pages/moshimotokyo/ogp.png",
+   "authors": [
+    "浅野いにお"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#FCFCFC",
+    "#6C6C6C"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/moshimotokyo/ogp.png"
+  },
+  "chuosen": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "中央線3番線ホーム",
+   "url": "https://yawaspi.com/chuosen/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "thumb": "https://yawaspi.com/commons/img/pages/chuosen/ogp.png",
+   "authors": [
+    "ジョージ朝倉"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#FDFDFD",
+    "#010101"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/chuosen/ogp.png"
+  },
+  "nylontwill": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "NYLON TWILL",
+   "url": "https://yawaspi.com/nylontwill/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "thumb": "https://yawaspi.com/commons/img/pages/nylontwill/ogp.png",
+   "authors": [
+    "鈴木夏菜"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#C24651",
+    "#FC543C"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/nylontwill/ogp.png"
+  },
+  "somato": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "走馬灯制作承ります",
+   "url": "https://yawaspi.com/somato/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "thumb": "https://yawaspi.com/commons/img/pages/somato/ogp.png",
+   "authors": [
+    "大石日々"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#D4D4D4",
+    "#8C8C8C"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/somato/ogp.png"
+  },
+  "plasma": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "８畳とプラズマ",
+   "url": "https://yawaspi.com/plasma/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "thumb": "https://yawaspi.com/commons/img/pages/plasma/ogp.png",
+   "authors": [
+    "大石日々"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#BBBBBB"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/plasma/ogp.png"
+  },
+  "pina": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "PINA!",
+   "url": "https://yawaspi.com/pina/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "thumb": "https://yawaspi.com/commons/img/pages/pina/ogp.png",
+   "authors": [
+    "赤井千歳"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#A3A3A3"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/pina/ogp.png"
+  },
+  "loveletter": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "Mへのラブレター",
+   "url": "https://yawaspi.com/loveletter/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "thumb": "https://yawaspi.com/commons/img/pages/loveletter/ogp.png",
+   "authors": [
+    "文野 紋"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#BCBCBC",
+    "#747474"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/loveletter/ogp.png"
+  },
+  "oni": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "鬼",
+   "url": "https://yawaspi.com/oni/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "thumb": "https://yawaspi.com/commons/img/pages/oni/ogp.png",
+   "authors": [
+    "浄土るる"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#FFFFFF",
+    "#838383"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/oni/ogp.png"
+  },
+  "honoonokishi": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "炎の騎士と最愛の魔女",
+   "url": "https://yawaspi.com/honoonokishi/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "thumb": "https://yawaspi.com/commons/img/pages/honoonokishi/ogp.png",
+   "authors": [
+    "武藤ネグロ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#A3A3A3"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/honoonokishi/ogp.png"
+  },
+  "chijyo": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "痴女の夜",
+   "url": "https://yawaspi.com/chijyo/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "thumb": "https://yawaspi.com/commons/img/pages/chijyo/facebook-image.png",
+   "authors": [
+    "矢寺圭太"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#E4423C",
+    "#8D231B"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/chijyo/facebook-image.png"
+  },
+  "nifu": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ニフ",
+   "url": "https://yawaspi.com/nifu/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "thumb": "https://yawaspi.com/commons/img/pages/nifu/facebook-image.png",
+   "authors": [
+    "小林有吾"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#FFFFFF",
+    "#D3D4D4"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/nifu/facebook-image.png"
+  },
+  "more_special": {
+   "first_seen_at": "2026-12-27T17:09:28+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "特別サービス",
+   "url": "https://yawaspi.com/more_special/index.html",
+   "last_listed_at": "2026-12-27T17:25:27+09:00",
+   "thumb": "https://yawaspi.com/commons/img/pages/more_special/twitter-image.png",
+   "authors": [
+    "位置原光Ｚ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-27T17:25:27+09:00",
+   "colors": [
+    "#FEFEC4",
+    "#9C7200"
+   ],
+   "colors_from": "https://yawaspi.com/commons/img/pages/more_special/twitter-image.png"
+  }
+ },
+ "colors_run": {
+  "ok": 46,
+  "bad": 1,
+  "left": 1
+ },
+ "last_run": {
+  "at": "2026-12-27T17:25:27+09:00",
+  "mode": "light",
+  "listed": 50,
+  "checked": 50,
+  "failed": 0,
+  "left": 0
+ }
+}

@@ -3,4 +3,4 @@
 // GigaViewer のサイトなので、公式のRSSだけを読む（共通部品：gigaviewer.mjs）。
 import { makeGigaViewer } from './gigaviewer.mjs';
 const g = makeGigaViewer({ site_id: 'magcomi', name: 'マグコミ', url: 'https://magcomi.com/', host: 'magcomi.com', publisher: 'マッグガーデン' });
-export const { site, idFromUrl, listSerials, readTitle } = g;
+export const { site, idFromUrl, listSerials, listOneshots, readTitle } = g;
