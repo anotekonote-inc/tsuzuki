@@ -74,7 +74,9 @@ export function renderSearch(root) {
     const found = searchWorks(query);
     // 検索語がないときの一覧では、興味なしにした作品を隠す（検索すれば出る）
     const hiddenCount = query.trim() ? 0 : found.filter(w => isHidden(w.work_id)).length;
-    const list = query.trim() || showHidden ? found : found.filter(w => !isHidden(w.work_id));
+    let list = query.trim() || showHidden ? found : found.filter(w => !isHidden(w.work_id));
+    // おすすめが全部「興味なし」などで隠れて空になるときは、すべての連載・単行本を並べる
+    if (!list.length && !query.trim()) list = app.ix.worksSorted.filter(w => !isHidden(w.work_id));
     results.replaceChildren();
     if (list.length) {
       results.append(h('div', { class: 'list-head' }, h('p', { class: 'note' }, query.trim() ? `${list.length}件見つかりました` : `作品名や作家名を入れると、約${allCount()}作品から探せます`),
