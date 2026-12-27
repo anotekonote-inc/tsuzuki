@@ -2,15 +2,24 @@
  "works": {
   "ranma-half": {
    "isbn": "9784091265012",
-   "colors": null
+   "colors": [
+    "#EC0D0C",
+    "#146A24"
+   ]
   },
   "aoashi": {
    "isbn": "9784091868923",
-   "colors": null
+   "colors": [
+    "#FBC515",
+    "#FAB483"
+   ]
   },
   "hotaru-yomeiri": {
    "isbn": "9784098521470",
-   "colors": null
+   "colors": [
+    "#DCA4AE",
+    "#F3E594"
+   ]
   },
   "mahou-kishi-rayearth": {
    "isbn": "9784063195309",
@@ -30,7 +39,10 @@
   },
   "marronnier-kishi": {
    "isbn": "9784091394279",
-   "colors": null
+   "colors": [
+    "#D4C493",
+    "#EC9B65"
+   ]
   },
   "chojun-chojo-senpai": {
    "isbn": "9784088841083",
@@ -82,7 +94,10 @@
   },
   "hotel-inhumans": {
    "isbn": "9784098506613",
-   "colors": null
+   "colors": [
+    "#354BA3",
+    "#2D029B"
+   ]
   },
   "kori-no-jouheki": {
    "isbn": "9784088835440",
@@ -98,7 +113,10 @@
   },
   "fx-kurumi": {
    "isbn": "9784046806680",
-   "colors": null
+   "colors": [
+    "#F5C233",
+    "#C3DB6C"
+   ]
   },
   "keroro-gunso": {
    "isbn": "9784047133075",
@@ -110,7 +128,10 @@
   },
   "kikansha-mahou": {
    "isbn": "9784046806611",
-   "colors": null
+   "colors": [
+    "#02BDA3",
+    "#936B64"
+   ]
   },
   "steel-ball-run": {
    "isbn": "9784088736013",
@@ -122,7 +143,10 @@
   },
   "girlpan-lovelove": {
    "isbn": "9784840153409",
-   "colors": null
+   "colors": [
+    "#1C141B",
+    "#BB6C3C"
+   ]
   },
   "mahou-kishi-rayearth-2": {
    "isbn": "9784063196108",

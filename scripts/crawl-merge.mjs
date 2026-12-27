@@ -19,6 +19,15 @@ export async function loadCrawls(dir = 'data/crawl') {
   return Promise.all(files.map(async f => JSON.parse(await readFile(`${dir}/${f}`, 'utf8'))));
 }
 
+export function borrowColors(master, crawls) {
+  const byTitle = new Map();
+  for (const c of crawls) for (const t of Object.values(c.titles)) if (t.colors && t.title && !byTitle.has(norm(t.title))) byTitle.set(norm(t.title), t.colors);
+  for (const w of master.works) {
+    const colors = !w.cover_color && byTitle.get(norm(w.title));
+    if (colors) [w.cover_color, w.cover_color_bottom] = [colors[0], w.cover_color_bottom || colors[1]];
+  }
+}
+
 export function mergeCrawls(master, crawls, now = new Date()) {
   const notes = [];
   const byTitle = new Map(master.works.map(w => [norm(w.title), w]));
