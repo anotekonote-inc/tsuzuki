@@ -214,8 +214,11 @@ export function mergeMemo(master, memo, crawls) {
   return rows;
 }
 
-// 管理表の「手入力」タブの作品を足す。列：作品名・作者・サイト名・URL・連載曜日（「完結」「読切」もここ）
-//   同じURLか、同じ作品名＋同じ作者の作品がすでにあるときは、新しく作らず、連載曜日だけを使う
+// 「手入力」タブで選べる色の名前（カラーコードを直接書いてもよい）
+const COLOR_NAMES = { 赤: '#C8322B', オレンジ: '#EA5415', 黄: '#FFDF00', 黄緑: '#9CC93B', 緑: '#009968', 水色: '#6EC3E6', 青: '#2A6FC4', 紺: '#1F2F5C', 紫: '#7A4FA3', ピンク: '#F08CB0', 茶: '#7B4A2B', ベージュ: '#EEE9D2', 白: '#F7F6F1', グレー: '#8C8C8C', 黒: '#222222' };
+
+// 管理表の「手入力」タブの作品を足す。列：作品名・作者・サイト名・URL・連載曜日（「完結」「読切」もここ）・メインの色・差し色・読みがな
+//   同じURLか、同じ作品名＋同じ作者の作品がすでにあるときは、新しく作らず、連載曜日・色・読みがなだけを使う
 export function mergeHand(master, table) {
   const plain = s => (s || '').normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{S}]+/gu, '');
   const keyOf = u => { try { const x = new URL(u); return (x.hostname.replace(/^www\./, '') + x.pathname + (x.search || '')).replace(/\/$/, ''); } catch { return ''; } };
@@ -229,27 +232,35 @@ export function mergeHand(master, table) {
   const notes = [], seen = new Set();
   let added = 0, joined = 0;
   for (const [i, r] of table.entries()) {
-    const [title, authorsText, siteName, url, day] = r.map(x => (x || '').trim());
+    const [title, authorsText, siteName, url, day, c1, c2, kana] = Array.from({ length: 8 }, (_, k) => (r[k] || '').trim());
     if (!title && !url) continue;
     if (!title) { notes.push(`${i + 3}行目：作品名がないので飛ばしました`); continue; }
     if (url && !/^https?:\/\/\S+$/.test(url)) { notes.push(`${i + 3}行目「${title}」：URLの形が正しくないので、URLなしで登録しました`); }
     const link = /^https?:\/\/\S+$/.test(url || '') ? url : '';
     const names = split(authorsText);
+    const color = (v) => {
+      if (!v) return null;
+      const s = v.normalize('NFKC');
+      if (COLOR_NAMES[v]) return COLOR_NAMES[v];
+      if (/^#?[0-9a-f]{6}$/i.test(s)) return '#' + s.replace('#', '').toUpperCase();
+      notes.push(`${i + 3}行目「${title}」：色「${v}」が読み取れないので、使いませんでした`); return null;
+    };
+    const top = color(c1), bottom = color(c2);
     const schedule = ['完結', '読切'].includes(day) ? '' : (day || '');
     const have = (link && byUrl.get(keyOf(link))) || (byTitle.get(plain(title)) || []).find(w => !names.length || !(w.authors || []).length || w.authors.some(a => names.some(n => plain(n) === plain(a.name))));
-    if (have && day !== '読切') { if (schedule) { have.schedule = schedule; have.next = ''; } if (day === '完結') have.finished = true; joined++; continue; }
+    if (have && day !== '読切') { if (schedule) { have.schedule = schedule; have.next = ''; } if (day === '完結') have.finished = true; if (top) { have.cover_color = top; have.cover_color_bottom = bottom; } if (kana) have.title_kana = kana; joined++; continue; }
     // IDはURL（なければ作品名）から決める。あとで作品名や作者を直しても、利用者の記録が切れない
     const id = `hand-${hash(link ? keyOf(link) : plain(title))}`;
     if (seen.has(id)) { notes.push(`${i + 3}行目「${title}」：同じ作品が上の行にあるので飛ばしました`); continue; }
     seen.add(id);
     let site = siteName && master.sites.find(s => plain(s.name) === plain(siteName));
     if (!site && siteName) { site = { site_id: `hand-${hash(plain(siteName))}`, name: siteName, url: link ? new URL(link).origin + '/' : '' }; master.sites.push(site); }
-    if (day === '読切') master.oneshots.push({ oneshot_id: id, title, author: names.join('、'), site_id: site?.site_id || '', url: link, published_at: '', award_name: null, award_rank: null, cover: null });
-    else master.works.push({ work_id: id, title, title_kana: '', format: 'Web連載', volumes_complete: false, latest_chapter: null, authors: names.map(name => ({ name, role: '' })), publisher: site?.publisher || '',
-      magazine: siteName, cover_color: null, cover_color_bottom: null, read_at: [], site_id: site?.site_id || '', url: link, schedule, finished: day === '完結', provisional: false, from_memo: true });
+    if (day === '読切') master.oneshots.push({ oneshot_id: id, title, author: names.join('、'), site_id: site?.site_id || '', url: link, published_at: '', award_name: null, award_rank: null, cover: null, cover_color: top, cover_color_bottom: bottom });
+    else master.works.push({ work_id: id, title, title_kana: kana, format: 'Web連載', volumes_complete: false, latest_chapter: null, authors: names.map(name => ({ name, role: '' })), publisher: site?.publisher || '',
+      magazine: siteName, cover_color: top, cover_color_bottom: bottom, read_at: [], site_id: site?.site_id || '', url: link, schedule, finished: day === '完結', provisional: false, from_memo: true });
     added++;
   }
-  if (added || joined || notes.length) notes.unshift(`${added}件を足し、${joined}件はすでにある作品だったので連載曜日だけを使いました`);
+  if (added || joined || notes.length) notes.unshift(`${added}件を足し、${joined}件はすでにある作品だったので書いた曜日・色・読みがなだけを使いました`);
   return notes;
 }
 
