@@ -66,7 +66,7 @@ export function renderSearch(root) {
         hiddenToggle(hiddenCount, showHidden, () => { showHidden = !showHidden; update(); })),
         ...[showHidden ? swipeHint('restore') : swipeHint('both')].filter(Boolean),
         h('ul', { class: 'item-list' }, list.slice(0, shown).map(resultRow)),
-        list.length > shown ? h('button', { class: 'btn btn-more', onclick: () => { shown += PAGE * 2; update(); } }, `もっと見る（残り${list.length - shown}件）`) : null);
+        list.length > shown ? h('button', { class: 'btn btn-more', onclick: () => { shown += PAGE * 2; update(); } }, `もっと見る（残り${list.length - shown}件）`) : '');
     } else {
       const q = query.trim();
       results.append(h('div', { class: 'empty box' },
