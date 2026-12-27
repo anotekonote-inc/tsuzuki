@@ -291,11 +291,11 @@ async function doSync({ pull = true } = {}) {
 // ・運営者かどうかは、運営者だけが読める場所（owner/me）を読めるかで見分ける（メールアドレスをプログラムに書かないため）
 let picksAt = 0, picksSig = '';
 async function isOwner(uid) {
-  const key = `tsuzuki-owner-${uid}`, today = new Date().toISOString().slice(0, 10);
-  const v = ls.get(key);
-  if (v === 'yes' || v === `no ${today}`) return v === 'yes';
+  const key = `tsuzuki-owner-${uid}`;
+  if (ls.get(key) === 'yes') return true;
+  if (ss.get(key) === 'no') return false; // 運営者でない人は、開き直すまで確かめ直さない
   try { await fb.fs.getDoc(fb.fs.doc(fb.db, 'owner', 'me')); ls.set(key, 'yes'); return true; }
-  catch (e) { if (e.code === 'permission-denied') ls.set(key, `no ${today}`); return false; }
+  catch (e) { if (e.code === 'permission-denied') ss.set(key, 'no'); return false; }
 }
 async function shareFavorites() {
   const { fs, db } = fb;
