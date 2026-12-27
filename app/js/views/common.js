@@ -144,11 +144,9 @@ export function publisherOf(workId) {
 }
 
 // ---- 背表紙（2026-12-24）----
-// ISBNがあれば OpenCover（opencover.jp、プレビュー版）の背表紙画像を使う。
-// 無いとき・読み込めないときは、表紙から取った色と縦書きの題名で、背表紙をこちらで描く。
-const OPENCOVER = (isbn) => `https://opencover.jp/api/v1/image/cover/spine/${isbn}.webp`;
+// 背表紙は全作品をアプリで描く（書体と形をそろえるため）。2色目は下4分の1の帯にする
 const spineColor = new Map(); // 作品ID → [r, g, b]
-const PALETTE = [[234, 84, 21], [0, 153, 104], [6, 81, 146], [238, 233, 210], [255, 223, 0], [40, 40, 40], [204, 255, 204]];
+const PALETTE = [[234, 84, 21], [0, 153, 104], [6, 81, 146], [238, 233, 210], [255, 223, 0], [120, 120, 120], [204, 255, 204]];
 const hashOf = (s) => { let n = 0; for (const ch of s) n = (n * 31 + ch.charCodeAt(0)) >>> 0; return n; };
 function sampleColor(workId, src, el) {
   if (!src || spineColor.has(workId)) return;
@@ -173,37 +171,35 @@ function paintSpine(el, [r, g, b]) {
 // 作品の背表紙。巻のISBNは最新巻のものを使う
 export function spineOf(workId) {
   const w = app.ix.works.get(workId);
-  const vols = app.ix.volumesByWork.get(workId) || [];
-  const isbn = [...vols].reverse().find(v => v.isbn)?.isbn || w?.isbn || null;
   const n = hashOf(workId);
   const drawn = h('div', { class: 'spine-drawn', style: `width:${34 + (n % 4) * 4}px` },
     h('span', { class: 'spine-title' }, (w?.title || '').replace(/^【テスト】/, '')),
     h('span', { class: 'spine-author' }, (Array.isArray(w?.authors) ? w.authors[0]?.name : w?.author) || ''));
   // 色は、管理表の「書影の色」→表紙から取った色→仮の色、の順に使う
-  const set = coverPaint(colorOf(workId));
+  const color = colorOf(workId);
+  const set = coverPaint(color);
   if (set) {
-    // 管理表の色：上3分の2に題名、下3分の1に作家名。文字の色はそれぞれの面に合わせる
-    drawn.style.background = set.background;
-    if (set.topInk !== set.bottomInk || colorOf(workId)?.bottom) drawn.classList.add('is-two');
+    const bottom = typeof color === 'string' ? null : color.bottom;
+    const band = coverPaint(bottom);
+    drawn.style.background = band
+      ? `linear-gradient(to bottom, ${color.top} 0 75%, ${bottom} 75% 100%)`
+      : set.background;
+    if (band) drawn.classList.add('is-two');
     drawn.querySelector('.spine-title').style.color = set.topInk;
-    drawn.querySelector('.spine-author').style.color = set.bottomInk;
+    drawn.querySelector('.spine-author').style.color = band ? band.topInk : set.topInk;
   } else {
     paintSpine(drawn, spineColor.get(workId) || PALETTE[n % PALETTE.length]);
     sampleColor(workId, coverOf(workId), drawn);
   }
-  const box = h('div', { class: 'spine' + (isFavorite(`work:${workId}`) ? ' is-fav' : '') });
-  // 管理表で色を決めた作品は、その色で描いた背表紙を使う
-  if (isbn && !set) {
-    const img = h('img', { class: 'spine-img', src: OPENCOVER(isbn), alt: '', loading: 'lazy', decoding: 'async' });
-    img.addEventListener('error', () => img.replaceWith(drawn));
-    box.append(img);
-  } else box.append(drawn);
-  return box;
+  return h('div', { class: 'spine' + (isFavorite(`work:${workId}`) ? ' is-fav' : '') }, drawn);
 }
+
+// 並べ方の設定。まだ選んでいない人は背表紙
+export const shelfView = () => user.settings.shelf_view || 'spine';
 
 // 表紙で並べる／背表紙で並べる（設定に保存）
 export function shelfViewSwitch() {
-  const v = user.settings.shelf_view || 'cover';
+  const v = shelfView();
   const b = (key, label, ic) => h('button', { class: 'seg-btn seg-icon' + (v === key ? ' is-on' : ''), 'aria-pressed': String(v === key), 'aria-label': label, title: label,
     onclick: async () => { try { await saveSettings({ shelf_view: key }); app.render(); } catch (e) { errorToast(e); } } }, ic);
   return h('div', { class: 'seg seg-mini', role: 'group', 'aria-label': '並べ方' }, b('cover', '表紙で並べる', '表紙'), b('spine', '背表紙で並べる', '背表紙'));

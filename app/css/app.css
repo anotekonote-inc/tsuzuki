@@ -547,14 +547,12 @@ body.is-collect-dragging { user-select: none; -webkit-user-select: none; }
 .seg-mini { flex: none; }
 .seg-mini .seg-btn { min-height: 36px; padding: 0 var(--m); font-size: 13px; white-space: nowrap; }
 .spine-shelf { list-style: none; margin: 0; padding: var(--l) 0 0; display: flex; align-items: flex-end; gap: 3px; overflow-x: auto; border-bottom: 6px solid var(--box); overscroll-behavior-x: contain; }
-.spine-shelf li { flex: none; }
+.spine-shelf li { flex: none; display: flex; flex-direction: column; align-items: center; }
 .spine-link { display: block; text-decoration: none; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; }
 .spine { position: relative; height: 200px; display: flex; align-items: flex-end; }
-.spine-img { display: block; height: 200px; width: auto; border-radius: 2px; }
 .spine-drawn { height: 200px; border-radius: 2px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: var(--m) 0 var(--s); overflow: hidden; }
 .spine-title { writing-mode: vertical-rl; text-orientation: mixed; font-weight: 700; font-size: 13px; line-height: 1.1; letter-spacing: 0.08em; max-height: 150px; overflow: hidden; }
-.spine-author { writing-mode: vertical-rl; font-size: 11px; line-height: 1; max-height: 40px; overflow: hidden; opacity: 0.85; }
-.spine.is-fav::before { content: '★'; position: absolute; top: -16px; left: 50%; transform: translateX(-50%); font-size: 11px; color: #EA5415; }
+.spine-author { writing-mode: vertical-rl; font-size: 11px; line-height: 1; max-height: 44px; white-space: nowrap; overflow: hidden; opacity: 0.85; }
 
 /* ===== 2026-12-24 その5：まとめはShelf風のカード（この節だけデザインルールの例外：大きな角丸・うっすら影・傾き） ===== */
 .sum-cards { list-style: none; margin: 0; padding: var(--s) 2px var(--l); display: grid; grid-auto-flow: column; grid-auto-columns: 80%; gap: var(--m); overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; }
@@ -622,7 +620,7 @@ body.is-collect-dragging { user-select: none; -webkit-user-select: none; }
 .chapter-row .btn-upto { visibility: hidden; }
 .chapter-row:hover .btn-upto, .chapter-row .btn-upto:focus-visible { visibility: visible; }
 /* 上下2色の背表紙：題名は上の面（3分の2）に収める */
-.spine-drawn.is-two .spine-title { max-height: 118px; }
+.spine-drawn.is-two .spine-title { max-height: 130px; }
 
 /* 一覧の続きを出すボタン（探す） */
 .btn-more { display: block; width: 100%; margin-top: 12px; }
@@ -631,3 +629,6 @@ body.is-collect-dragging { user-select: none; -webkit-user-select: none; }
 .steps { margin: 0; padding: var(--l) var(--l) var(--l) calc(var(--l) + 1.4em); display: flex; flex-direction: column; gap: var(--s); font-size: 15px; line-height: 1.6; }
 .steps li::marker { font-family: var(--en); font-weight: 700; color: var(--point-text); }
 .stack > .steps:not(:first-child) { margin-top: var(--m); }
+
+/* 背表紙の下の ☆ */
+.spine-shelf li > .fav, .spine-shelf li > .fav-pair .fav { min-width: 34px; }

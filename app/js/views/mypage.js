@@ -6,7 +6,7 @@ import { h, icon, coverTile, sectionHead, openSheet, confirmSheet, toast, errorT
 import {
   user, saveSettings, collections, collectionOf, toggleInCollection, setCollectionItems, addCollection, renameCollection, deleteCollection,
 } from '../store.js';
-import { workLink, coverOf, colorOf, favStar, spineOf, shelfViewSwitch } from './common.js';
+import { workLink, coverOf, colorOf, favStar, spineOf, shelfViewSwitch, shelfView } from './common.js';
 import { renderList } from './list.js';
 
 const view = { col: 'fav', sorting: false };
@@ -155,12 +155,12 @@ function collectionSection() {
 
   let body;
   if (view.sorting && works.length) body = sortGrid(c, works);
-  else if (works.length && user.settings.shelf_view === 'spine') {
+  else if (works.length && shelfView() === 'spine') {
     body = h('ul', { class: 'spine-shelf' }, works.map(w => {
       const link = workLink(w.work_id, spineOf(w.work_id), 'spine-link');
       link.setAttribute('aria-label', w.title);
       onLongPress(link, () => { view.sorting = true; app.render(); });
-      return h('li', {}, link);
+      return h('li', {}, link, favStar(`work:${w.work_id}`, w.title));
     }));
   } else if (works.length) {
     body = h('ul', { class: 'shelf' }, works.map(w => {

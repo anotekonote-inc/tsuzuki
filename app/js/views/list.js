@@ -3,7 +3,7 @@ import { app, go } from '../state.js';
 import { h, coverTile, errorToast, icon, markSwiped } from '../ui.js';
 import { user, saveSettings } from '../store.js';
 import { acquisitionText } from '../flows.js';
-import { hero, readStatusText, hasAnime, workLink, newSince, favStar, coverOf, colorOf, publisherOf, spineOf, openCollectionPicker } from './common.js';
+import { hero, readStatusText, hasAnime, workLink, newSince, favStar, coverOf, colorOf, publisherOf, spineOf, openCollectionPicker, shelfView } from './common.js';
 import { onLongPress, isPointerFine } from '../ui.js';
 
 // 絞り込みの状態（タブごと。保存はしない）
@@ -92,10 +92,10 @@ export function renderList(root, status, { embedded = false, paged = false, star
     const link = workLink(w.work_id, spineOf(w.work_id), 'spine-link');
     link.setAttribute('aria-label', m.title);
     onLongPress(link, () => openCollectionPicker(`work:${w.work_id}`, m.title));
-    return h('li', {}, link);
+    return h('li', {}, link, favStar(`work:${w.work_id}`, m.title));
   };
-  const spineMode = star && user.settings.shelf_view === 'spine';
-  const grid = spineMode ? h('div', { class: 'stack-s' }, h('ul', { class: 'spine-shelf' }, matched.map(spineItem)), h('p', { class: 'note' }, (isPointerFine() ? '背表紙を押すと作品が開きます。★の印はお気に入り。' : '背表紙を押すと作品、長押しでコレクションに入れられます。★の印はお気に入り。')))
+  const spineMode = star && shelfView() === 'spine';
+  const grid = spineMode ? h('div', { class: 'stack-s' }, h('ul', { class: 'spine-shelf' }, matched.map(spineItem)), h('p', { class: 'note' }, (isPointerFine() ? '背表紙を押すと作品が開きます。下の☆でお気に入りにできます。' : '背表紙を押すと作品、長押しでコレクションに入れられます。下の☆でお気に入りにできます。')))
     : paged ? pager(matched, tile, status) : h('ul', { class: 'tile-grid' }, matched.map(tile));
 
   let body;
