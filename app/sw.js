@@ -54,7 +54,8 @@ async function networkFirst(req, cacheName, ignoreSearch) {
   // 話の一覧は ?v=（更新日）だけ違う控えが増えないよう、? より前で1つにまとめる
   const key = ignoreSearch ? req.url.split('?')[0] : req;
   try {
-    const res = await fetch(req);
+    // ブラウザが手元に残した古いファイルを使わないよう、毎回サーバーに確かめる（変わっていなければ通信量はわずか）
+    const res = await fetch(req.url, { cache: 'no-cache', credentials: 'same-origin' });
     if (res.ok) {
       cache.put(key, res.clone()).then(() => (ignoreSearch ? trim(cache) : null)).catch(() => {});
     }
