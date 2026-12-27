@@ -10,7 +10,7 @@ import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 import { join } from 'node:path';
 import { parseCSV } from './csv.mjs';
 import { SPEC, checkAll } from './rules.mjs';
-import { loadCrawls, mergeCrawls, splitCrawledChapters, mergeMemo, compactWorks, borrowColors, sheetSchedules } from './crawl-merge.mjs';
+import { loadCrawls, mergeCrawls, splitCrawledChapters, mergeMemo, mergeHand, compactWorks, borrowColors, sheetSchedules } from './crawl-merge.mjs';
 import { toCSV } from './csv.mjs';
 
 const config = JSON.parse(await readFile(new URL('../sheet.config.json', import.meta.url), 'utf8'));
@@ -133,13 +133,14 @@ try {
   for (const w of master.works) if (!w.cover_color && sc[w.work_id]?.colors) [w.cover_color, w.cover_color_bottom] = [sc[w.work_id].colors[0], w.cover_color_bottom || sc[w.work_id].colors[1]];
 } catch { /* まだなければ何もしない */ }
 // 「色の上書き」タブ（巡回で足した作品の色を手で直す場所）。読めなければ何もしない
-async function colorOverrides() {
+// 「色の上書き」「手入力」のような、なくても動くタブを読む（読めないときは空のまま進む）
+async function optionalTab(gid) {
   if (fromDir) return [];
   try {
-    const res = await fetch(`${config.published_base}?gid=15&single=true&output=csv`);
+    const res = await fetch(`${config.published_base}?gid=${gid}&single=true&output=csv`);
     const text = await res.text();
     if (!res.ok || text.trimStart().startsWith('<')) return [];
-    return parseCSV(text).slice(2).filter(r => r[0]);
+    return parseCSV(text).slice(2);
   } catch { return []; }
 }
 const crawls = (await loadCrawls()).filter(c => c.site && c.titles);
@@ -148,8 +149,9 @@ const crawlNotes = mergeCrawls(master, crawls, now);
 borrowColors(master, crawls);
 sheetSchedules(master); // 管理表の作品の連載日（雑誌の発売日）
 const hexOk = v => /^#[0-9A-Fa-f]{6}$/.test((v || '').trim());
-const overrides = await colorOverrides();
+const overrides = (await optionalTab(15)).filter(r => r[0]);
 for (const [wid, , top, bottom] of overrides) {
+  if (!wid) continue;
   const w = master.works.find(x => x.work_id === wid.trim());
   if (!w) { crawlNotes.push(`色の上書き：作品ID「${wid}」が見つかりません`); continue; }
   if (hexOk(top)) w.cover_color = top.trim().toUpperCase();
@@ -162,6 +164,8 @@ await writeFile(join(OUT, 'check-report.txt'), crawlNotes.map(l => '巡回\t' + 
 let memo = null;
 try { memo = JSON.parse(await readFile('data/crawl/memo.json', 'utf8')); } catch {}
 const memoRows = mergeMemo(master, memo, crawls);
+// 「手入力」タブ（作品名・作者・サイト名・URL・連載曜日）
+mergeHand(master, await optionalTab(16)).forEach(l => console.log('手入力：' + l));
 await writeFile(join(OUT, 'memo-status.csv'), toCSV(memoRows));
 console.log(`URLメモ：${memoRows.length - 1}行の結果を書きました`);
 // 巡回で足した話は作品ごとのファイルへ（dist/chapters/<作品ID>.json）
