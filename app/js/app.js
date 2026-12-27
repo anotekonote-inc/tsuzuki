@@ -31,6 +31,7 @@ import { renderList } from './views/list.js';
 import { renderDetail } from './views/detail.js';
 import { renderSettings } from './views/settings.js';
 import { renderNews } from './views/news.js';
+import { initInstall } from './lib/install.js';
 import { renderMypage } from './views/mypage.js';
 import { renderAuthor } from './views/author.js';
 import { user, saveSettings } from './store.js';
@@ -159,5 +160,6 @@ async function boot() {
   initSync();
 }
 
-// 試作では Service Worker を登録しない
+// ホーム画面への追加の合図を受け取り、裏方（Service Worker）を登録する
+initInstall();
 boot();

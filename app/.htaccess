@@ -4,8 +4,11 @@
 </IfModule>
 # データは毎朝変わり、プログラムも直すたびに変わるので、古いものを使い回さない
 # （no-cache＝毎回「変わっていないか」をサーバーに確かめる。変わっていなければ通信はごく少ない）
-<FilesMatch "\.(json|js|css|html|csv)$">
+<FilesMatch "\.(json|js|css|html|csv|webmanifest)$">
   <IfModule mod_headers.c>
     Header set Cache-Control "no-cache"
   </IfModule>
 </FilesMatch>
+
+# ホーム画面に追加するための設定ファイルの種類
+AddType application/manifest+json .webmanifest

@@ -626,3 +626,8 @@ body.is-collect-dragging { user-select: none; -webkit-user-select: none; }
 
 /* 一覧の続きを出すボタン（探す） */
 .btn-more { display: block; width: 100%; margin-top: 12px; }
+
+/* 手順（ホーム画面に追加など）：番号つきの短い手順 */
+.steps { margin: 0; padding: var(--l) var(--l) var(--l) calc(var(--l) + 1.4em); display: flex; flex-direction: column; gap: var(--s); font-size: 15px; line-height: 1.6; }
+.steps li::marker { font-family: var(--en); font-weight: 700; color: var(--point-text); }
+.stack > .steps:not(:first-child) { margin-top: var(--m); }

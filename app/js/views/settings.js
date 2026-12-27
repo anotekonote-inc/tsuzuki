@@ -7,8 +7,52 @@ import { hero } from './common.js';
 import { acquisitionText } from '../flows.js';
 import { isMemoryMode } from '../db.js';
 import { syncState, signIn, signOut, runSync, inAppBrowser, externalUrl } from '../sync.js';
+import { installState, promptInstall, onInstallChange } from '../lib/install.js';
 
 export const APP_VERSION = '1.0.0';
+
+// ---- ホーム画面に追加（アプリとして入れる） ----
+function installSection() {
+  const body = h('div', { class: 'stack' });
+  const draw = () => {
+    const st = installState();
+    const inApp = inAppBrowser();
+    const rows = [];
+    if (st === 'installed') {
+      rows.push(h('div', { class: 'box box-point' }, h('p', { class: 'body strong' }, 'アプリとして開いています')));
+      rows.push(h('p', { class: 'note' }, '電波がないときも、前回読み込んだ作品データで開けます。'));
+    } else if (inApp) {
+      rows.push(h('div', { class: 'box box-warn stack-s' },
+        h('p', { class: 'body strong' }, `${inApp === 'LINE' ? 'LINE' : 'アプリ'}の中の画面からは追加できません`),
+        h('p', { class: 'body' }, 'SafariやChromeで開き直してから、ホーム画面に追加してください。'),
+        h('a', { class: 'btn', href: externalUrl(), target: '_blank', rel: 'noopener' }, 'ブラウザで開く')));
+    } else {
+      rows.push(h('p', { class: 'body' }, 'ホーム画面に追加すると、アプリのようにアイコンから開けます。ストアからのダウンロードや料金は要りません。'));
+      if (st === 'prompt') {
+        rows.push(h('button', { class: 'btn btn-final', onclick: async () => {
+          if (await promptInstall()) toast('ホーム画面に追加しました');
+        } }, 'ホーム画面に追加'));
+      } else if (st === 'ios') {
+        rows.push(h('ol', { class: 'box steps' },
+          h('li', {}, 'Safariで開く（ほかのブラウザでも、共有ボタンがあれば同じ手順でできます）'),
+          h('li', {}, '画面下（iPadは右上）の共有ボタン（四角から上向きの矢印）を押す'),
+          h('li', {}, '「ホーム画面に追加」を選び、右上の「追加」を押す')));
+        rows.push(h('div', { class: 'box box-warn stack-s' },
+          h('p', { class: 'body strong' }, 'iPhone・iPadでは、記録が引き継がれません'),
+          h('p', { class: 'body' }, 'ホーム画面から開いたツヅキは、Safariとは別の保存場所を使います。いまの記録を移したいときは、先に上の「Googleでログイン」をしてから追加し、追加したアプリでもログインしてください。')));
+      } else {
+        rows.push(h('ol', { class: 'box steps' },
+          h('li', {}, 'ブラウザのメニュー（︙ や …）を開く'),
+          h('li', {}, '「ホーム画面に追加」「アプリをインストール」などを選ぶ')));
+        rows.push(h('p', { class: 'note' }, 'ボタンが出ないブラウザでは、メニューから追加します。項目が見つからないときは、Chrome・Edge・Safariで開いてください。'));
+      }
+    }
+    body.replaceChildren(...rows);
+  };
+  draw();
+  const off = onInstallChange(() => { if (!body.isConnected) { off(); return; } draw(); });
+  return h('section', { class: 'section stack' }, sectionHead('INSTALL', 'ホーム画面に追加'), body);
+}
 
 // ---- アカウント（Googleログインと同期） ----
 function accountSection() {
@@ -106,7 +150,7 @@ export function renderSettings(root) {
 
   root.append(
     hero('設定', '記録の保存場所や、入手方法の候補を管理します。'),
-    ...(mockBox ? [mockBox] : []), accountSection(), updateBox,
+    ...(mockBox ? [mockBox] : []), installSection(), accountSection(), updateBox,
     h('section', { class: 'section stack' }, sectionHead('SERVICES', '使っている電子書籍・漫画アプリ'),
       h('p', { class: 'note' }, '使っているサービスにだけチェックを付けると、入手方法を選ぶときにそれだけが出ます。すでに記録した作品のサービス名は、チェックを外しても表示されます。'),
       (() => { const d = user.settings.default_acq; return h('div', { class: 'box stack-s' },
