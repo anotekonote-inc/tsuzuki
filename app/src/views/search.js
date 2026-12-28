@@ -1,6 +1,7 @@
 // S-01 探す：作品名・読み・作家名で探して「気になる」「読んだ」に記録。今期のアニメから探す。登録待ちメモ
 import { app } from '../state.js';
-import { h, coverTile, sectionHead, toast, errorToast } from '../ui.js';
+import { h, icon, coverTile, sectionHead, toast, errorToast } from '../ui.js';
+import { tagsOf, allTags } from '../tags.js';
 import { user, addNote, deleteNote, collectionOf } from '../store.js';
 import { normalizeForSearch } from '../lib/normalize.js';
 import { classicsReady, classicsAllReady, loadClassics, loadClassicsMore, ensureVolumes, isClassicId } from '../classics.js';
@@ -11,6 +12,7 @@ import { isHidden } from '../store.js';
 import { hero, statusLabel, workLink, readStatusText, authorLinks, coverOf, publisherOf } from './common.js';
 
 let query = '';
+let lastArg = null;
 let showHidden = false;
 let tab = 'title'; // 'title'：作品名で探す／'anime'：今期のアニメから探す
 
@@ -51,6 +53,44 @@ export function searchWorks(q) {
   return all.filter(w => textOf(w).includes(n)).map((w, i) => [rank(w), i, w]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
 }
 
+// ---- 絞り込み（種類・成分・年代・出版社）。別の種類の条件は「すべて満たす」、成分は「選んだものを全部ふくむ」 ----
+const filter = { open: false, kind: '', tags: new Set(), decade: 0, pub: '' };
+const KINDS = [['serial', '連載中'], ['book', '単行本'], ['oneshot', '読切']];
+const DECADES = [[1970, '〜70年代'], [1980, '80年代'], [1990, '90年代'], [2000, '00年代'], [2010, '10年代'], [2020, '20年代']];
+const PUBS = ['集英社', '講談社', '小学館', 'KADOKAWA', '秋田書店', '白泉社', 'スクウェア・エニックス', '双葉社', '芳文社', '竹書房', '一迅社', '新潮社'];
+const filterCount = () => (filter.kind ? 1 : 0) + filter.tags.size + (filter.decade ? 1 : 0) + (filter.pub ? 1 : 0);
+const needsBooks = () => filterCount() > 0 && filter.kind !== 'serial' && filter.kind !== 'oneshot'; // 絞り込み中は、昔の単行本もふくめて探す（連載中・読切だけを見るとき以外）
+function passes(w) {
+  if (filter.kind === 'serial' && (w.is_classic || w.is_oneshot || w.finished || w.format !== 'Web連載')) return false;
+  if (filter.kind === 'book' && !(w.is_classic || w.format === '単行本')) return false;
+  if (filter.kind === 'oneshot' && !w.is_oneshot) return false;
+  if (filter.decade) {
+    if (!w.year) return false;
+    const d = Math.max(1970, Math.floor(w.year / 10) * 10);
+    if (d !== filter.decade) return false;
+  }
+  if (filter.pub && !publisherOf(w.work_id).includes(filter.pub === 'KADOKAWA' ? 'KADOKAWA' : filter.pub) && !(filter.pub === 'KADOKAWA' && /角川/.test(publisherOf(w.work_id)))) return false;
+  if (filter.tags.size) { const t = tagsOf(w.work_id); for (const x of filter.tags) if (!t.includes(x)) return false; }
+  return true;
+}
+function filterPanel(update) {
+  const n = filterCount();
+  const set = (fn) => () => { fn(); shown = query.trim() ? PAGE : FEED; update(); };
+  const chip = (label, on, fn) => h('button', { class: 'chip chip-toggle' + (on ? ' is-on' : ''), 'aria-pressed': String(on), onclick: set(fn) }, label);
+  const group = (label, chips) => h('div', { class: 'stack-s' }, h('p', { class: 'label' }, label), h('div', { class: 'chips' }, chips));
+  const now = [KINDS.find(k => k[0] === filter.kind)?.[1], ...filter.tags, DECADES.find(d => d[0] === filter.decade)?.[1], filter.pub].filter(Boolean).join('・');
+  const head = h('button', { class: 'disclosure', 'aria-expanded': String(filter.open), onclick: () => { filter.open = !filter.open; update(); } },
+    h('span', {}, `くわしく設定：絞り込み（いまは${n ? now : 'すべて表示'}）`), icon('chevron', 18));
+  if (!filter.open) return h('div', { class: 'disclosure-wrap search-filter' }, head);
+  return h('div', { class: 'disclosure-wrap search-filter' }, head, h('div', { class: 'filter-body stack' },
+    group('種類', KINDS.map(([v, l]) => chip(l, filter.kind === v, () => { filter.kind = filter.kind === v ? '' : v; }))),
+    group('成分', allTags().map(t => chip(t, filter.tags.has(t), () => { filter.tags.has(t) ? filter.tags.delete(t) : filter.tags.add(t); }))),
+    group('年代（単行本が出はじめた年）', DECADES.map(([v, l]) => chip(l, filter.decade === v, () => { filter.decade = filter.decade === v ? 0 : v; }))),
+    group('出版社', PUBS.map(p => chip(p, filter.pub === p, () => { filter.pub = filter.pub === p ? '' : p; }))),
+    n ? h('button', { class: 'btn btn-s', onclick: set(() => { filter.kind = ''; filter.tags.clear(); filter.decade = 0; filter.pub = ''; }) }, '絞り込みを解除') : null,
+    h('p', { class: 'note' }, '成分は、選んだものを全部ふくむ作品だけが出ます。成分は作品名から自動で付けたものが多く、付いていない作品もあります。')));
+}
+
 // 一度に描く件数。作品が何千件あっても、画面には少しずつ出す（多数掲載のサービスと同じ考え方）
 const PAGE = 40;
 const FEED = 20; // 何も打っていないときは、まだ記録していない作品をいつも20件
@@ -78,27 +118,35 @@ export function notesList() {
 // 検索できる作品の数（100件単位の目安。昔の作品は検索を始めてから読むので、数だけ先に受け取っている）
 const allCount = () => (Math.floor((app.ix.worksSorted.length + app.ix.oneshots.length + (app.master.classic_count || 0)) / 100) * 100).toLocaleString('ja-JP');
 
-export function renderSearch(root) {
+export function renderSearch(root, arg) {
+  // 「#search-tag-ファンタジー」で開いたら、その成分で絞り込む（作品詳細の成分から来る）
+  if (arg && arg.startsWith('tag-') && lastArg !== arg) { filter.kind = ''; filter.decade = 0; filter.pub = ''; filter.tags = new Set([arg.slice(4)]); filter.open = true; query = ''; tab = 'title'; }
+  lastArg = arg || null;
   const input = h('input', { type: 'search', class: 'input input-search', placeholder: '作品名・読み・作家名で探す', value: query, 'aria-label': '作品名で検索', enterkeyhint: 'search' });
   const results = h('div', {});
+  const filters = h('div', {});
   if (seenSeq !== app.viewSeq) { seenNow.clear(); seenSeq = app.viewSeq; if (!query.trim()) shown = FEED; }
   refreshPicks(() => { if (input.isConnected && !query.trim()) update(); });
   const update = () => {
     if (query !== input.value) shown = input.value.trim() ? PAGE : FEED;
     query = input.value;
     // 検索を始めたら（または並べる作品に昔の作品があれば）、昔の作品のデータを読み、届いたら並べ直す
-    if (!classicsAllReady() && (query.trim() || getPicks().some(isClassicId))) {
+    if (!classicsAllReady() && (query.trim() || needsBooks() || getPicks().some(isClassicId))) {
       const again = () => { if (input.isConnected) update(); };
       if (!classicsReady()) loadClassics().then(again).catch(errorToast);
       loadClassicsMore().then(again).catch(() => {}); // 1〜2巻の作品は、あとから届く
     }
-    const found = searchWorks(query);
+    filters.replaceChildren(filterPanel(update));
+    const narrowed = filterCount() > 0;
+    // 絞り込み中は、読切や昔の単行本もふくめた全部から探す（単行本の条件のときは、そのデータも読む）
+    const base = !query.trim() && narrowed ? [...defaultWorks(), ...app.ix.oneshots.map(o => app.ix.works.get(o.oneshot_id)), ...(app.ix.classics || []), ...(app.ix.classicsMore || [])] : searchWorks(query);
+    const found = narrowed ? base.filter(passes) : base;
     // 検索語がないときの一覧では、興味なしにした作品を隠す（検索すれば出る）
-    const hiddenCount = query.trim() ? 0 : found.filter(w => isHidden(w.work_id)).length;
-    const feed = !query.trim() && !showHidden;
+    const hiddenCount = query.trim() || narrowed ? 0 : found.filter(w => isHidden(w.work_id)).length;
+    const feed = !query.trim() && !showHidden && !narrowed; // 絞り込み中は、記録した作品も出す
     const favs = new Set(collectionOf('fav')?.items || []);
     const done = (w) => user.works.has(w.work_id) || favs.has(`work:${w.work_id}`);
-    let list = query.trim() ? found
+    let list = query.trim() || narrowed ? found
       : showHidden ? found.filter(w => isHidden(w.work_id)) // 興味なしにした作品だけを見る
         : found.filter(w => !isHidden(w.work_id) && (!done(w) || seenNow.has(w.work_id)));
     // いま記録したものは残したまま、記録していない作品がいつも20件（「もっと見る」でさらに20件ずつ）並ぶようにする
@@ -109,17 +157,18 @@ export function renderSearch(root) {
     }
     results.replaceChildren();
     if (list.length) {
-      results.append(h('div', { class: 'list-head' }, h('p', { class: 'note' }, query.trim() ? `${list.length}件見つかりました` : `作品名や作家名を入れると、約${allCount()}作品から探せます`),
+      results.append(h('div', { class: 'list-head' }, h('p', { class: 'note' }, query.trim() || narrowed ? `${list.length.toLocaleString('ja-JP')}件見つかりました` : `作品名や作家名を入れると、約${allCount()}作品から探せます`),
         hiddenToggle(hiddenCount, showHidden, () => { showHidden = !showHidden; update(); })),
         ...[showHidden ? swipeHint('restore') : swipeHint('both')].filter(Boolean),
         h('ul', { class: 'item-list' }, list.slice(0, end).map(resultRow)),
-        query.trim() && !classicsAllReady() ? h('p', { class: 'note' }, '昔の作品をさらに探しています…') : '',
+        (query.trim() || needsBooks()) && !classicsAllReady() ? h('p', { class: 'note' }, '昔の作品をさらに探しています…') : '',
         list.length > end ? h('button', { class: 'btn btn-more', onclick: () => { shown += feed ? FEED : PAGE * 2; update(); } }, feed ? 'もっと見る' : `もっと見る（残り${list.length - end}件）`) : '');
-    } else if (!classicsAllReady() && query.trim()) {
+    } else if (!classicsAllReady() && (query.trim() || needsBooks())) {
       results.append(h('p', { class: 'note' }, '探しています…'));
     } else {
       const q = query.trim();
-      results.append(h('div', { class: 'empty box' },
+      if (!q) results.append(h('div', { class: 'empty box' }, h('p', { class: 'body' }, 'この絞り込みに合う作品は、まだありません。'), h('p', { class: 'note' }, '条件を減らすと見つかるかもしれません。')));
+      else results.append(h('div', { class: 'empty box' },
         h('p', { class: 'body' }, `「${q}」はまだ登録されていません。`),
         h('p', { class: 'note' }, '登録待ちメモに残しておくと、あとでデータを追加するときの目印になります。'),
         h('button', { class: 'btn', onclick: async () => {
@@ -137,7 +186,7 @@ export function renderSearch(root) {
     hero('漫画を探して記録する', '読んだ漫画も、人に勧められた漫画も、ここで探して「気になる」「読んだ」に入れておけます。'),
     h('div', { class: 'section stack' },
       h('div', { class: 'seg', role: 'group', 'aria-label': '探し方' }, tabBtn('title', '作品名・作家名で'), tabBtn('anime', '今期のアニメから')),
-      tab === 'title' ? h('div', {}, input, results) : animeList()),
+      tab === 'title' ? h('div', { class: 'stack-s' }, input, filters, results) : animeList()),
     h('section', { class: 'section' }, sectionHead('MEMO', '見つからなかった作品のメモ'), notesList()),
   );
   if (query && tab === 'title') setTimeout(() => { input.focus(); input.setSelectionRange(query.length, query.length); }, 0);

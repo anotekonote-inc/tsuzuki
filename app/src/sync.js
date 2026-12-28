@@ -7,6 +7,7 @@
 import { SYNC_STORES, STORES, getAll, getOutbox, write, onWrite, clearLocal } from './db.js';
 import { user, loadUserData, collectionOf } from './store.js';
 import { orderPicks, setPicks, orderWants, monthOf } from './picks.js';
+import { sharedTags, setSharedTags, toShared } from './tags.js';
 import { app } from './state.js';
 
 const SDK = 'https://www.gstatic.com/firebasejs/13.5.1';
@@ -321,8 +322,24 @@ async function shareFavorites() {
   const month = monthOf();
   const before = (await fs.getDoc(fs.doc(db, 'public', 'picks'))).data() || {};
   const wantsList = before.month === month ? before.wants || [] : orderWants(wanted, month);
-  await fs.setDoc(fs.doc(db, 'public', 'picks'), { works: list, wants: wantsList, month, at: fs.serverTimestamp() });
+  await fs.setDoc(fs.doc(db, 'public', 'picks'), { works: list, wants: wantsList, month, at: fs.serverTimestamp() }, { merge: true }); // merge：成分（tags）を消さない
   setPicks(list, wantsList); picksSig = sig; picksAt = Date.now();
+}
+
+// ---- 成分（タグ）：運営者だけが保存できる ----
+// いまログインしているのが運営者か（一度確かめた結果を使う。画面の出し分け用で、書けるかどうかはクラウドのルールが決める）
+export const ownerNow = () => !!syncState.user && ls.get(`tsuzuki-owner-${syncState.user.uid}`) === 'yes';
+// 作品1つ分の成分を保存する。ほかの端末で付けた分を消さないように、クラウドの最新を読んでから、その作品の分だけ書き換える
+export async function saveWorkTags(workId, tags) {
+  if (!ownerNow()) throw new Error('成分を保存できるのは運営者だけです');
+  const { fs, db } = fb;
+  const ref = fs.doc(db, 'public', 'picks');
+  let map = {};
+  try { map = JSON.parse((await fs.getDoc(ref)).data()?.tags || '{}'); } catch { map = { ...sharedTags() }; }
+  const mine = toShared(workId, tags);
+  if (mine.length) map[workId] = mine; else delete map[workId];
+  await fs.setDoc(ref, { tags: JSON.stringify(map) }, { merge: true });
+  setSharedTags(map);
 }
 
 // 送り残しの数（ログアウト前の確認用）

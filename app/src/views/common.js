@@ -1,5 +1,7 @@
 // 複数の画面で使う集計と表示部品。
 import { app, go, LABEL } from '../state.js';
+import { ownerNow } from '../sync.js';
+import { openTagSheet } from './tags.js';
 import { h, icon, toast, errorToast, toastOnce, bindLongPress, openSheet, fxMark, fxRecent, isPointerFine, coverPaint } from '../ui.js';
 import { user, saveSettings, isFavorite, toggleFavorite, collections, collectionOf, toggleInCollection, addCollection, setCollections } from '../store.js';
 
@@ -69,6 +71,8 @@ export function favStar(key, label = '') {
     try {
       const now = await toggleFavorite(key);
       if (now) fxMark(`fav:${key}`);
+      // 運営者は、☆を付けたらそのまま成分も付けられる
+      if (now && key.startsWith('work:') && ownerNow()) openTagSheet(key.slice(5));
       if (now) toastOnce('fav-on', isPointerFine() ? 'お気に入りにしました。☆の横の「▾」で、コレクションにも分けられます' : 'お気に入りにしました。☆を長押しすると、コレクションにも分けられます');
       else if (before.some(c => c.id !== 'fav' && c.items.includes(key))) {
         toast('お気に入りから外しました（コレクションからも外れました）', 'info', { label: '元に戻す', onclick: async () => { await setCollections(before); app.render(); } });

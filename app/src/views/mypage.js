@@ -6,6 +6,7 @@ import { h, icon, coverTile, sectionHead, openSheet, confirmSheet, toast, errorT
 import {
   user, saveSettings, collections, collectionOf, toggleInCollection, setCollectionItems, addCollection, renameCollection, deleteCollection,
 } from '../store.js';
+import { stackLine, shareShelf } from './fun.js';
 import { workLink, coverOf, colorOf, favStar, spineOf, shelfViewSwitch, shelfView } from './common.js';
 import { renderList } from './list.js';
 
@@ -79,7 +80,8 @@ function summarySection() {
       h('ul', { class: 'sum-card-list' },
         h('li', {}, h('span', {}, '連載作品'), h('span', {}, n(series.length), ' 作品')),
         h('li', {}, h('span', {}, '読切'), h('span', {}, n(shots.length), ' 作品')),
-        h('li', {}, h('span', {}, '単行本'), h('span', {}, n(vols.length), ' 冊')))),
+        h('li', {}, h('span', {}, '単行本'), h('span', {}, n(vols.length), ' 冊'))),
+      stackLine()),
     h('li', { class: 'sum-card sum-card-beige' },
       h('p', { class: 'sum-card-kicker' }, 'おすすめしてくれた人'),
       top.length ? h('ol', { class: 'sum-card-rank' }, top.map(([name, c], i) => h('li', {}, h('span', { class: 'num rank-no' }, String(i + 1)), h('span', { class: 'rank-name' }, name), h('span', {}, n(c), ' 作品'))))
@@ -175,9 +177,10 @@ function collectionSection() {
     sectionHead('FAVORITE', 'お気に入り・コレクション'),
     h('div', { class: 'chips' }, cols.map(chip), h('button', { class: 'chip chip-add', onclick: openNewCollection }, '＋ 新しく作る')),
     body,
-    view.sorting || (c.id === 'fav' && !(pc && works.length > 1)) ? null : h('div', { class: 'choice-row' },
+    view.sorting || !works.length ? null : h('div', { class: 'choice-row' },
       // パソコンでは、長押しの代わりに「並べ替え」ボタン
       pc && works.length > 1 ? h('button', { class: 'btn btn-s', onclick: () => { view.sorting = true; app.render(); } }, '並べ替え') : null,
+      works.length ? h('button', { class: 'btn btn-s', onclick: () => shareShelf(works, c.name) }, '画像にする') : null,
       c.id === 'fav' ? null : h('button', { class: 'btn btn-s', onclick: () => openRename(c) }, '名前を変える'),
       c.id === 'fav' ? null : h('button', { class: 'btn btn-s btn-danger-outline', onclick: async () => {
         const ok = await confirmSheet({ title: 'コレクションを消す', message: `「${c.name}」を消します。入っていた作品は、お気に入りには残ります。`, okLabel: '消す', danger: true });
@@ -190,5 +193,7 @@ function collectionSection() {
 export function renderMypage(root) {
   const read = h('section', { class: 'section stack' }, h('div', { class: 'section-head-row' }, sectionHead('READ', '読んだ'), shelfViewSwitch()));
   renderList(read, 'CHECK', { embedded: true, paged: true, star: true });
+  const readList = readWorks().sort((a, b) => (b.check_at || '').localeCompare(a.check_at || '')).map(u => app.ix.works.get(u.work_id));
+  if (readList.length) read.append(h('div', { class: 'choice-row' }, h('button', { class: 'btn btn-s', onclick: () => shareShelf(readList, '読んだ漫画') }, '画像にする')));
   root.append(heroBlock(), summarySection(), collectionSection(), read);
 }

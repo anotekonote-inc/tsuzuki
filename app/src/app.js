@@ -37,6 +37,7 @@ import { renderAuthor } from './views/author.js';
 import { user, saveSettings } from './store.js';
 import { useToastSeen } from './ui.js';
 import { initSync } from './sync.js';
+import { refreshPicks } from './picks.js';
 useToastSeen({
   has: (k) => (user.settings.toasts_seen || []).includes(k),
   add: (k) => { saveSettings({ toasts_seen: [...(user.settings.toasts_seen || []), k] }).catch(() => {}); },
@@ -85,7 +86,7 @@ function render() {
     else if (route.name === 'news') { lastTab = 'news'; renderNews(main, route.arg); }
     else if (route.name === 'mypage' || route.name === 'check') { lastTab = 'mypage'; renderMypage(main); }
     else if (route.name === 'author' && route.arg) renderAuthor(main, route.arg);
-    else if (route.name === 'search') { lastTab = 'search'; renderSearch(main); }
+    else if (route.name === 'search') { lastTab = 'search'; renderSearch(main, route.arg); }
     else { lastTab = 'mypage'; renderMypage(main); }
   } catch (e) {
     console.error(e);
@@ -163,6 +164,7 @@ async function boot() {
   const kana = (w) => w.title_kana || w.title;
   app.ix.worksSorted.sort((a, b) => coll.compare(kana(a), kana(b)));
   setMoved(master.moved);
+  refreshPicks(() => app.render()); // 「探す」の並びと、成分（タグ）
   try { await loadUserData(); }
   catch (e) { fatal(`記録を読み込めませんでした：${e.message}`); return; }
   // ブラウザに「記録を自動で消さない」よう依頼する（認められるかはブラウザ次第）

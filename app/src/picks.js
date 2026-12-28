@@ -3,6 +3,7 @@
 // ・運営者の端末が、自分のお気に入りを「ほかの利用者のお気に入り数」の多い順に並べて、クラウドの public/picks に置く（sync.js）
 // ・ここでは、その並びを読むだけ。ログインしていない人も読める。人数や利用者のことは入っていない
 const URL_PICKS = 'https://firestore.googleapis.com/v1/projects/tsuzuki-manga/databases/(default)/documents/public/picks?key=AIzaSyACdMd_ulGyvqWyCycPu9Q6GZY-K3t7Eq8';
+import { setSharedTags } from './tags.js';
 const KEY = 'tsuzuki-picks';
 let picks = (() => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch { return []; } })();
 const KEY_WANTS = 'tsuzuki-wants';
@@ -25,7 +26,10 @@ export async function refreshPicks(onChange) {
     if (!res.ok) return; // まだ置かれていない
     const d = await res.json();
     const ids = (f) => (f?.arrayValue?.values || []).map(v => v.stringValue).filter(Boolean);
-    if (setPicks(ids(d.fields?.works), ids(d.fields?.wants))) onChange();
+    let tags = {};
+    try { tags = JSON.parse(d.fields?.tags?.stringValue || '{}'); } catch { /* 壊れていたら、成分なしとして動かす */ }
+    const a = setPicks(ids(d.fields?.works), ids(d.fields?.wants)), b = setSharedTags(tags);
+    if (a || b) onChange();
   } catch { asked = false; /* 通信できないときは、前回の並びを使う */ }
 }
 

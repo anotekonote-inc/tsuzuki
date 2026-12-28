@@ -655,3 +655,12 @@ body.is-collect-dragging { user-select: none; -webkit-user-select: none; }
 .my-sheet-actions { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: var(--m); }
 /* 白に近い背表紙が、白い背景にとけないように */
 .spine-drawn { outline: 1px solid rgba(0, 0, 0, 0.12); outline-offset: -1px; }
+/* 探すの絞り込み・成分・積み上げた高さ・本棚の画像 */
+.search-filter { margin-top: var(--s); }
+.chip-tag { display: inline-flex; align-items: center; text-decoration: none; }
+.tag-row { margin-top: var(--m); }
+.sum-stack { margin: var(--m) 0 0; font-size: 13px; line-height: 1.6; display: flex; flex-direction: column; }
+.sum-stack-main { font-weight: 700; font-size: 15px; }
+.sum-stack-main .num { font-family: var(--en); font-size: 19px; }
+.sum-stack-note { font-size: 11px; opacity: 0.7; }
+.shelf-shot { display: block; width: 100%; height: auto; border-radius: var(--r); background: var(--box); }

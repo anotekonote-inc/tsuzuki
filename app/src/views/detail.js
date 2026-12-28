@@ -1,4 +1,5 @@
 // S-04 作品詳細：状態、きっかけ、入手方法、アニメから原作を読む、巻一覧／話一覧
+import { tagRow } from './tags.js';
 import { isClassicId, classicsReady, loadClassics, ensureVolumes } from '../classics.js';
 import { app, LABEL } from '../state.js';
 import { h, coverTile, sectionHead, toast, errorToast, confirmSheet, openSheet, bindLongPress, helpToggle, icon, isPointerFine } from '../ui.js';
@@ -304,7 +305,7 @@ export function renderDetail(root, workId) {
   const info = h('div', { class: 'section stack-s' },
     cand ? h('p', { class: 'note' }, `新着候補：${(cand.first_seen_at || '').slice(0, 10).replaceAll('-', '/')}に見つけた新連載（作者：${cand.author}）。まだ巻・話・アニメの情報はありません。`) : null,
     fresh.vols || fresh.chs ? h('div', { class: 'box box-point' }, h('p', { class: 'body strong' }, `${[fresh.vols ? `まだ読んでいない新刊が${fresh.vols}冊` : '', fresh.chs ? `前回見たあとに最新話が${fresh.chs}話` : ''].filter(Boolean).join('・')}あります`)) : null,
-    readPlaces(work));
+    readPlaces(work), tagRow(workId));
   root.append(backButton(),
     h('div', { class: 'detail-hero' }, coverTile(work.title, { src: coverOf(workId), color: colorOf(workId) }), hero(work.title, work.format === 'Web連載' ? 'Web連載（巻なし）' : work.is_classic ? ['単行本', work.publisher, work.year ? `${work.year}年〜` : ''].filter(Boolean).join('・') : '単行本'), favStar(`work:${workId}`, work.title)),
     ...(authorLinks(work.authors || work.author) ? [h('p', { class: 'section-s body' }, authorLinks(work.authors || work.author))] : []),

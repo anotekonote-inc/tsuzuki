@@ -205,6 +205,14 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
   for (const r of classic.rows) { const k = plain(r[1]); if (!taken.has(k)) taken.set(k, new Set()); for (const a of r[3].split('、')) taken.get(k).add(plain(a)); }
   // 読みがなが作品名と同じ（かなの違いだけ）なら省く。検索は、ひらがな・カタカナを同じに扱う
   const sound = s => plain(s).replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60));
+  // 蔵書検索のほうが巻数の多い作品は、巻数をそちらに合わせる（上の2つのデータは2022年ごろまでのため）
+  const libRows = await readRows('data/mangapark.json');
+  const libVols = new Map();
+  for (const r of libRows) for (const a of r[3].split('、')) libVols.set(`${plain(r[1])}/${plain(a)}`, r[6]);
+  const newer = (title, authors, n) => Math.max(n, ...authors.split('、').map(a => libVols.get(`${plain(title)}/${plain(a)}`) || 0));
+  let grown = 0;
+  for (const r of classic.rows) { const n = newer(r[1], r[3], r[6]); if (n > r[6]) { r[6] = n; grown++; } }
+  await writeFile(join(OUT, 'classic.json'), JSON.stringify(classic));
   const rows = [];
   let fromLibrary = 0;
   for (const [file, lib] of [['data/classic-more.json', false], ['data/mangapark.json', true]]) {
@@ -214,14 +222,16 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
       const k = plain(title), t = taken.get(k), names = authors.split('、').map(plain);
       if (t && (names.some(a => t.has(a)) || (lib && !authors))) continue;
       if (lib) { if (!taken.has(k)) taken.set(k, new Set()); names.forEach(a => taken.get(k).add(a)); fromLibrary++; }
-      rows.push([id, title, sound(kana) === sound(title) ? '' : kana, authors, publisher, volumes, year]);
+      const n = lib ? volumes : newer(title, authors, volumes);
+      if (n > volumes) grown++;
+      rows.push([id, title, sound(kana) === sound(title) ? '' : kana, authors, publisher, n, year]);
     }
   }
   const coll2 = new Intl.Collator('ja');
   rows.sort((a, b) => coll2.compare(a[2] || a[1], b[2] || b[1]));
   await writeFile(join(OUT, 'classic-more.json'), JSON.stringify({ keys: ['id', 'title', 'kana', 'authors', 'publisher', 'volumes', 'year'], rows }));
   master.classic_count = classic.rows.length + rows.length;
-  console.log(`昔の作品（1〜2巻・まんがぱーくの蔵書）${rows.length}件を classic-more.json に分けました（うち蔵書から ${fromLibrary}件）`);
+  console.log(`昔の作品（1〜2巻・まんがぱーくの蔵書）${rows.length}件を classic-more.json に分けました（うち蔵書から ${fromLibrary}件。巻数を蔵書に合わせた作品 ${grown}件）`);
 }
 const compacted = compactWorks(master);
 console.log(`巡回で足した作品 ${compacted}件を短い形にまとめました`);
