@@ -35,6 +35,9 @@ for title, vols, author, pub in rows:
     m = re.match(r'^(.*?)\s*[(（]([^()（）]*)[)）]\s*$', title)
     name, label = (m[1], m[2]) if m and m[1] else (title, '')
     name = re.sub(r'\s*[(（]\s*[0-9０-９]+\s*[)）]\s*$', '', name).strip()
+    # 「(レーベル名)作品名」と、頭に付いている形もある
+    m2 = re.match(r'^[(（]([^()（）]*)[)）]\s*(.+)$', name)
+    if m2: label, name = (label + ' ' + m2[1]).strip(), m2[2].strip()
     n = int(re.search(r'全(\d+)巻', vols)[1])
     who = [a for a in (x.strip() for x in re.split(r'[、,，/／]|\s{2,}', author)) if a and not re.search(r'編集部|製作委員会|プロジェクト', a)][:3]
     if not name: skipped['作品名なし'] += 1; continue
