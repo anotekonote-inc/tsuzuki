@@ -647,3 +647,11 @@ body.is-collect-dragging { user-select: none; -webkit-user-select: none; }
 .my-actions .btn { width: auto; flex: 1 1 0; min-width: 0; padding: 0 var(--s); white-space: nowrap; justify-content: center; text-align: center; }
 .chips-scroll { flex-wrap: nowrap; overflow-x: auto; padding-bottom: var(--s); overscroll-behavior-x: contain; }
 .chips-scroll .chip { flex: none; }
+
+/* 新着の「私の本棚」：背表紙と、押したときの小窓 */
+.my-shelf-head { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--m); }
+.my-shelf-head .seg { flex: none; }
+.spine-btn { appearance: none; border: 0; background: none; padding: 0; margin: 0; font: inherit; color: inherit; cursor: pointer; }
+.my-sheet-actions { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: var(--m); }
+/* 白に近い背表紙が、白い背景にとけないように */
+.spine-drawn { outline: 1px solid rgba(0, 0, 0, 0.12); outline-offset: -1px; }

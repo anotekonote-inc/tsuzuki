@@ -3,9 +3,9 @@
 // ・書影を長押しすると「興味なし」（取り消しは下に出る「元に戻す」、または探すで検索して逆スワイプ）
 // ・興味なしにしたものを新着でもう一度表示する切り替えはない（1週間で自然に消えるため）
 import { app } from '../state.js';
-import { h, sectionHead, coverTile, toast, errorToast, onLongPress, isPointerFine } from '../ui.js';
+import { h, sectionHead, coverTile, toast, errorToast, onLongPress, isPointerFine, openSheet } from '../ui.js';
 import { user, isHidden, setHidden, saveSettings } from '../store.js';
-import { hero, authorLinks, workLink, colorOf, coverOf, favStar, publisherOf } from './common.js';
+import { hero, authorLinks, workLink, colorOf, coverOf, favStar, publisherOf, spineOf, shelfView, shelfViewSwitch } from './common.js';
 import { itemRow, readLink } from './rows.js';
 import { statusButtons } from '../flows.js';
 import { nextDate } from '../lib/schedule.js';
@@ -111,15 +111,36 @@ function myWorks() {
   return [...user.works.values()].filter(u => u.status === 'CHECK' && !off.has(u.work_id)).map(u => app.ix.works.get(u.work_id)).filter(w => w && isMine(w))
     .map(w => ({ w, next: nextDate(w, TODAY) }));
 }
+const urlOf = (w) => w.url || (w.read_at || []).find(r => r.url)?.url;
+const placeOf = (w) => (w.site_id && app.ix.sites.get(w.site_id)?.name) || w.magazine || publisherOf(w.work_id);
+const whenText = (w, next) => next ? `${(w.next && w.next === next.date) ? '次回更新日' : (w.schedule || '').replace(/（推定）$/, '')}${next.guess ? '（目安）' : ''}` : '';
+
+// 背表紙：押すと下から小窓が出て、読む・くわしく・外す を選べる
+function openMySheet({ w, next }) {
+  const url = urlOf(w);
+  const close = openSheet(w.title, h('div', { class: 'stack' },
+    h('p', { class: 'note' }, [placeOf(w), next ? `次は ${md(next.date)}（${WEEK_JA[new Date(`${next.date}T12:00:00+09:00`).getUTCDay()]}）` : '連載日が分からない作品', whenText(w, next)].filter(Boolean).join('・')),
+    h('div', { class: 'my-sheet-actions' },
+      url ? h('a', { class: 'btn btn-link', href: url, target: '_blank', rel: 'noopener', onclick: () => close() }, '読む ↗') : null,
+      h('a', { class: 'btn btn-link', href: `#work-${encodeURIComponent(w.work_id)}`, onclick: () => close() }, 'くわしく'),
+      h('button', { class: 'btn btn-hide', onclick: () => { close(); takeOff(w); } }, '外す'))));
+}
+function mySpine(x) {
+  return h('li', {}, h('button', { class: 'spine-link spine-btn', 'aria-label': `${x.w.title}を開く`, 'aria-haspopup': 'dialog', onclick: () => openMySheet(x) }, spineOf(x.w.work_id)),
+    favStar(`work:${x.w.work_id}`, x.w.title));
+}
+const myRow = (items) => shelfView() === 'spine'
+  ? h('ul', { class: 'spine-shelf' }, items.map(mySpine))
+  : h('ul', { class: 'news-shelf' }, items.map(myCard));
 function myCard({ w, next }) {
-  const url = w.url || (w.read_at || []).find(r => r.url)?.url;
-  const place = (w.site_id && app.ix.sites.get(w.site_id)?.name) || w.magazine || publisherOf(w.work_id);
+  const url = urlOf(w);
+  const place = placeOf(w);
   return h('li', { class: 'news-card' },
     workLink(w.work_id, coverTile(w.title, { src: coverOf(w.work_id), color: colorOf(w.work_id) }), 'news-cover'),
     favStar(`work:${w.work_id}`, w.title),
     h('p', { class: 'news-meta' }, place || ''),
     workLink(w.work_id, h('span', { class: 'news-title' }, w.title), 'news-title-link'),
-    next ? h('p', { class: 'news-when' }, `${(w.next && w.next === next.date) ? '次回更新日' : (w.schedule || '').replace(/（推定）$/, '')}${next.guess ? '（目安）' : ''}`) : null,
+    next ? h('p', { class: 'news-when' }, whenText(w, next)) : null,
     h('div', { class: 'news-actions my-actions' }, url ? h('a', { class: 'btn btn-s btn-link', href: url, target: '_blank', rel: 'noopener' }, '読む ↗') : null,
       h('button', { class: 'btn btn-s btn-hide', 'aria-label': `${w.title}を私の本棚から外す`, onclick: () => takeOff(w) }, '外す')));
 }
@@ -136,11 +157,12 @@ function myShelf() {
   const unknown = list.filter(x => !x.next);
   const wdOf = (iso) => new Date(`${iso}T12:00:00+09:00`).getUTCDay();
   return [
-    h('p', { class: 'note' }, '次の連載日の順です。休載や合併号は反映していません。連載が終わった作品は「外す」で消せます。'),
+    h('div', { class: 'my-shelf-head' },
+      h('p', { class: 'note' }, `次の連載日の順です。休載や合併号は反映していません。${shelfView() === 'spine' ? '背表紙を押すと、読む・外すを選べます。' : '連載が終わった作品は「外す」で消せます。'}`), shelfViewSwitch()),
     ...[...byDate].map(([iso, items]) => h('section', { class: 'news-day stack-s' },
       sectionHead(WEEK_EN[wdOf(iso)], `${md(iso)}（${WEEK_JA[wdOf(iso)]}）${iso === TODAY ? '今日' : ''}`),
-      h('ul', { class: 'news-shelf' }, items.map(myCard)))),
-    unknown.length ? h('section', { class: 'news-day stack-s' }, sectionHead('OTHER', '連載日が分からない作品'), h('ul', { class: 'news-shelf' }, unknown.map(myCard))) : null,
+      myRow(items))),
+    unknown.length ? h('section', { class: 'news-day stack-s' }, sectionHead('OTHER', '連載日が分からない作品'), myRow(unknown)) : null,
   ].filter(Boolean);
 }
 
