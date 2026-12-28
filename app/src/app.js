@@ -38,6 +38,7 @@ import { user, saveSettings } from './store.js';
 import { useToastSeen } from './ui.js';
 import { initSync } from './sync.js';
 import { refreshPicks } from './picks.js';
+import { maybeGreetDoctor } from './views/tags.js';
 useToastSeen({
   has: (k) => (user.settings.toasts_seen || []).includes(k),
   add: (k) => { saveSettings({ toasts_seen: [...(user.settings.toasts_seen || []), k] }).catch(() => {}); },
@@ -95,6 +96,7 @@ function render() {
   renderTabs(['work', 'author'].includes(route.name) ? lastTab : route.name === 'check' ? 'mypage' : route.name);
   // 同じ画面の再描画ではスクロール位置を保つ。画面が変わったら先頭へ
   window.scrollTo(0, sameView ? scrollY : 0);
+  maybeGreetDoctor(); // 500作品を読んだ人へのあいさつ（1回だけ）
   // 別の画面に入ったときだけ、カードや書影を順にふわっと出し、数字を数え上げる（描き直しのたびには動かさない）
   if (!sameView) {
     main.classList.remove('is-entering'); void main.offsetWidth; main.classList.add('is-entering');
@@ -136,6 +138,7 @@ function expandCompactWorks(master) {
       cover_color: r[at.cover_color] ? '#' + r[at.cover_color] : null, cover_color_bottom: r[at.cover_color_bottom] ? '#' + r[at.cover_color_bottom] : null,
       // ほかのサイトでも読める作品は「読める場所」に並べる
       read_at: (r[at.also] || '').split('\t').filter(Boolean).map(x => { const [id, u] = x.split(' '); return { label: site.get(id)?.name || id, url: u }; }),
+      tags: r[at.tags] ? r[at.tags].split(' ') : undefined, // 掲載サイトの一覧に出ているジャンル
       site_id: r[at.site_id] || null, url: /^https?:/.test(url) ? url : (s?.url || '') + url,
       schedule: r[at.schedule], next: r[at.next] || '', finished: !!r[at.finished], provisional: !!r[at.provisional], from_crawl: true,
       ch: r[at.ch_n] ? { n: r[at.ch_n], last: r[at.ch_last], ...(r[at.ch_total] ? { total: r[at.ch_total] } : {}) } : undefined,

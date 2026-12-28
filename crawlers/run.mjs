@@ -67,6 +67,7 @@ try {
     Object.assign(t, { kind: t.from_memo && t.kind === '読切' ? '読切' : kind, title: (info.title === '（読み取り待ち）' && t.title) || info.title || t.title || '', url: info.url, last_listed_at: now });
     if (info.schedule) t.list_schedule = info.schedule;
     if (info.thumb) t.thumb = info.thumb;
+    if (info.tags?.length) t.tags = info.tags; // 一覧に出ているジャンル
     if (info.rss && !t.rss) t.rss = info.rss; // 一度調べ直したRSSの場所は上書きしない
     if (info.author && !t.authors) t.authors = info.author.split(/[/／,、]/).map(s => s.trim()).filter(Boolean);
     if (kind === '連載' && (info.listOnly || site.readOnce)) t.generic = true; // 話の一覧がなくても、連載として載せる

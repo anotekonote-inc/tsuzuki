@@ -664,3 +664,4 @@ body.is-collect-dragging { user-select: none; -webkit-user-select: none; }
 .sum-stack-main .num { font-family: var(--en); font-size: 19px; }
 .sum-stack-note { font-size: 11px; opacity: 0.7; }
 .shelf-shot { display: block; width: 100%; height: auto; border-radius: var(--r); background: var(--box); }
+.chip.is-locked { opacity: 0.55; cursor: default; }

@@ -55,13 +55,15 @@ export function searchWorks(q) {
 
 // ---- 絞り込み（種類・成分・年代・出版社）。別の種類の条件は「すべて満たす」、成分は「選んだものを全部ふくむ」 ----
 const filter = { open: false, kind: '', tags: new Set(), decade: 0, pub: '' };
-const KINDS = [['serial', '連載中'], ['book', '単行本'], ['oneshot', '読切']];
+const KINDS = [['serial', '連載中'], ['finished', '完結'], ['book', '単行本'], ['oneshot', '読切']];
 const DECADES = [[1970, '〜70年代'], [1980, '80年代'], [1990, '90年代'], [2000, '00年代'], [2010, '10年代'], [2020, '20年代']];
 const PUBS = ['集英社', '講談社', '小学館', 'KADOKAWA', '秋田書店', '白泉社', 'スクウェア・エニックス', '双葉社', '芳文社', '竹書房', '一迅社', '新潮社'];
 const filterCount = () => (filter.kind ? 1 : 0) + filter.tags.size + (filter.decade ? 1 : 0) + (filter.pub ? 1 : 0);
-const needsBooks = () => filterCount() > 0 && filter.kind !== 'serial' && filter.kind !== 'oneshot'; // 絞り込み中は、昔の単行本もふくめて探す（連載中・読切だけを見るとき以外）
+const needsBooks = () => filterCount() > 0 && !['serial', 'oneshot', 'finished'].includes(filter.kind); // 絞り込み中は、昔の単行本もふくめて探す（連載中・読切だけを見るとき以外）
 function passes(w) {
   if (filter.kind === 'serial' && (w.is_classic || w.is_oneshot || w.finished || w.format !== 'Web連載')) return false;
+  // 完結：巡回や管理表で、完結が分かっている作品だけ（昔の単行本は、完結かどうかのデータがないので出ない）
+  if (filter.kind === 'finished' && !(w.finished || (w.format === '単行本' && w.volumes_complete && !w.is_classic))) return false;
   if (filter.kind === 'book' && !(w.is_classic || w.format === '単行本')) return false;
   if (filter.kind === 'oneshot' && !w.is_oneshot) return false;
   if (filter.decade) {

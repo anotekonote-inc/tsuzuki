@@ -39,6 +39,10 @@ export function toDate(s, now = new Date()) {
   return `${jst.getUTCFullYear() - (md > today ? 1 : 0)}/${md}`;
 }
 
+// サイトのジャンル名を、アプリの成分の言葉にそろえる（読者層やレーベルの名前など、当てはまらないものは捨てる）
+const GENRES = { ファンタジー: 'ファンタジー', 異世界: '異世界', 転生: '異世界', バトル: 'バトル', アクション: 'バトル', 恋愛: '恋愛', ラブストーリー: '恋愛', ラブコメ: 'ラブコメ', ギャグ: 'ギャグ', コメディ: 'ギャグ', 日常: '日常', スポーツ: 'スポーツ', 学園: '学園', お仕事: 'お仕事', グルメ: 'グルメ', 料理: 'グルメ', ミステリー: 'ミステリー', サスペンス: 'サスペンス', ホラー: 'ホラー', SF: 'SF', 歴史: '歴史', 時代劇: '歴史', ヒューマンドラマ: 'ヒューマンドラマ', 動物: '動物', 音楽: '音楽', 百合: '百合', BL: 'BL', エッセイ: 'エッセイ', 悪役令嬢: '悪役令嬢' };
+export const genres = (names) => [...new Set((names || []).flatMap(n => decodeHtml(n).normalize('NFKC').split(/[・／/、]/)).map(n => GENRES[n.trim()]).filter(Boolean))];
+
 const absolute = (u, base) => { try { return new URL(decodeHtml(u), base).href; } catch { return ''; } };
 const thumbOf = html => {
   for (const tag of html.match(/<img\b[^>]*>|data-bg="[^"]+"/g) || []) {
@@ -59,7 +63,7 @@ export function cardsOf(html, link, base) {
     if (at.length && at.at(-1).id === id) continue; // 1つのカードに同じ作品へのリンクが2つあるとき
     at.push({ id, i: m.index });
   }
-  return at.map((x, k) => ({ id: x.id, html: body.slice(x.i, Math.min(at[k + 1]?.i ?? Infinity, x.i + 8000)), at: x.i, body }));
+  return at.map((x, k) => ({ id: x.id, raw: html, html: body.slice(x.i, Math.min(at[k + 1]?.i ?? Infinity, x.i + 8000)), at: x.i, body }));
 }
 
 export function makeListSite(cfg) {
@@ -67,7 +71,7 @@ export function makeListSite(cfg) {
   const std = {
     title: h => pick(h, /<h[2-4][^>]*>([\s\S]*?)<\/h[2-4]>/, /<\w+[^>]*class="[^"]*title[^"]*"[^>]*>([\s\S]*?)<\/\w+>/i, /<img[^>]+alt="([^"]+)"/),
     author: h => pick(h, /<\w+[^>]*class="[^"]*author[^"]*"[^>]*>([\s\S]*?)<\/\w+>/i),
-    date: () => '', schedule: () => '', kind: () => '', thumb: thumbOf,
+    date: () => '', schedule: () => '', kind: () => '', tags: () => [], thumb: thumbOf,
   };
   const f = { ...std, ...cfg.fields };
   const add = (out, base, card, extra = {}) => {
@@ -81,7 +85,7 @@ export function makeListSite(cfg) {
     const old1y = date && Date.now() - Date.parse(date.replaceAll('/', '-')) > 365 * 864e5;
     const thumb = f.thumb(h, card);
     out.set(card.id, { title, url: url(card.id), author: names(f.author(h, card)).join('、'), schedule: f.schedule(h, card), kind: f.kind(h, card) || (old1y ? '完結' : ''), date, days: extra.day ? [extra.day] : [],
-      thumb: thumb ? absolute(thumb, base) : undefined, listOnly: !cfg.read });
+      thumb: thumb ? absolute(thumb, base) : undefined, listOnly: !cfg.read, tags: genres(f.tags(h, card)) });
   };
 
   async function readTabs(b) {
@@ -126,7 +130,8 @@ export function makeListSite(cfg) {
     const m = new Map();
     for (const [id, x] of all) {
       if ((x.kind || '') !== kind) continue;
-      const { days, kind: _k, ...rest } = x;
+      const { days, kind: _k, tags, ...rest } = x;
+      if (tags.length) rest.tags = tags;
       // 曜日タブは「その曜日の棚」で、毎週更新とは限らないので（推定）を付ける。2つ以上の曜日に出ている作品（毎日更新など）は、曜日を決めない
       m.set(id, { ...rest, schedule: rest.schedule || (days.length === 1 ? `毎週${days[0]}曜（推定）` : '') });
     }

@@ -28,7 +28,9 @@ export async function refreshPicks(onChange) {
     const ids = (f) => (f?.arrayValue?.values || []).map(v => v.stringValue).filter(Boolean);
     let tags = {};
     try { tags = JSON.parse(d.fields?.tags?.stringValue || '{}'); } catch { /* 壊れていたら、成分なしとして動かす */ }
-    const a = setPicks(ids(d.fields?.works), ids(d.fields?.wants)), b = setSharedTags(tags);
+    let tags2 = {};
+    try { tags2 = JSON.parse(d.fields?.tags2?.stringValue || '{}'); } catch { /* 同じ */ }
+    const a = setPicks(ids(d.fields?.works), ids(d.fields?.wants)), b = setSharedTags(tags, tags2);
     if (a || b) onChange();
   } catch { asked = false; /* 通信できないときは、前回の並びを使う */ }
 }

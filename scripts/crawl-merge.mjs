@@ -122,6 +122,7 @@ export function mergeCrawls(master, crawls, now = new Date()) {
         work_id: wid, title: t.title, title_kana: '', format: 'Web連載', volumes_complete: false, latest_chapter: latest,
         authors: (t.authors || []).map(name => ({ name, role: '' })), publisher: site.publisher || '', magazine: site.name,
         cover_color: t.colors?.[0] || null, cover_color_bottom: t.colors?.[1] || null, read_at: [], site_id: site.site_id, url: t.url,
+        ...(t.tags?.length ? { tags: t.tags } : {}),
         schedule, next, finished: !!t.unlisted || !!t.ended || t.schedule === '完結' || t.status === 'finished', provisional: false, from_crawl: true,
         site_total: t.total && t.total > chs.length ? t.total : null,
       });
@@ -178,6 +179,7 @@ export function mergeSameWorks(master) {
       if (!main.schedule && w.schedule) main.schedule = w.schedule;
       if (!main.cover_color && w.cover_color) { main.cover_color = w.cover_color; main.cover_color_bottom = w.cover_color_bottom; }
       if (!main.title_kana && w.title_kana) main.title_kana = w.title_kana;
+      if (w.tags?.length) main.tags = [...new Set([...(main.tags || []), ...w.tags])];
       drop.set(w.work_id, main.work_id);
     }
   }
@@ -322,7 +324,7 @@ export function mergeHand(master, table, { fromList = false } = {}) {
 
 // 巡回で足した作品を、短い配列の形にまとめる（同じ項目名を何千回も書かないため。アプリ側で元の形に戻す）
 // 並び：[作品ID, 作品名, 作家（タブ区切り）, サイトID, URL（サイトのURLからの続き）, 上の色, 下の色, 最新話, 話数, 最新話の日付, サイト上の全話数, 更新曜日, 完結/一覧から消えた, 仮]
-export const COMPACT_KEYS = ['work_id', 'title', 'authors', 'site_id', 'url', 'cover_color', 'cover_color_bottom', 'latest_chapter', 'ch_n', 'ch_last', 'ch_total', 'schedule', 'finished', 'provisional', 'next', 'kana', 'also'];
+export const COMPACT_KEYS = ['work_id', 'title', 'authors', 'site_id', 'url', 'cover_color', 'cover_color_bottom', 'latest_chapter', 'ch_n', 'ch_last', 'ch_total', 'schedule', 'finished', 'provisional', 'next', 'kana', 'also', 'tags'];
 export function compactWorks(master) {
   const site = new Map(master.sites.map(x => [x.site_id, x]));
   const keep = [], rows = [];
@@ -334,7 +336,7 @@ export function compactWorks(master) {
       (w.cover_color || '').replace('#', ''), (w.cover_color_bottom || '').replace('#', ''), w.latest_chapter ?? 0,
       w.ch?.n ?? 0, w.ch?.last || '', w.ch?.total ?? 0, w.schedule || '', w.finished ? 1 : 0, w.provisional ? 1 : 0, w.next || '', w.title_kana || '',
       // ほかに読める場所：「サイトID URL」を空白区切りで（URLに空白は入らない）
-      (w.also || []).map(x => `${x[0]} ${x[1]}`).join('\t')]);
+      (w.also || []).map(x => `${x[0]} ${x[1]}`).join('\t'), (w.tags || []).join(' ')]);
   }
   master.works = keep;
   master.works_c = { keys: COMPACT_KEYS, rows };

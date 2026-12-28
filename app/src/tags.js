@@ -1,7 +1,11 @@
 // 作品の「成分」（タグ）。ファンタジー・スポーツ・恋愛…など、作品の要素を表す言葉。
-// ・自動の成分：作品名に入っている言葉から付ける（例：「異世界」→ 異世界・ファンタジー）。当てずっぽうなので、外れることがある
-// ・運営者が付けた成分：クラウドの public/picks の tags に、作品IDごとの一覧で置く（だれでも読める。書けるのは運営者だけ）
-//   一覧の中の「-ファンタジー」は「自動の成分『ファンタジー』を外す」の印
+// 成分は、次の順に重ねて決まる（あとのものが優先）
+//   1. 自動の成分：作品名に入っている言葉から（例：「異世界」→ 異世界・ファンタジー）。当てずっぽうなので、外れることがある
+//   2. サイトの成分：掲載サイトの一覧に出ているジャンル（巡回で読めるサイトだけ）
+//   3. 漫画博士（500作品以上読んだ利用者）の成分：運営者の端末がまとめて、クラウドの public/picks の tags2 に置く
+//   4. 自分の成分（漫画博士だけ）：送ったものが 3 に入るまでのあいだ、自分の画面にだけ先に出す
+//   5. 運営者の成分：public/picks の tags。運営者が付けた成分は、漫画博士には外せない
+// 一覧の中の「-ファンタジー」は「ファンタジーを外す」の印
 // 用語：画面では「成分」、プログラムでは tag
 import { app } from './state.js';
 
@@ -27,51 +31,76 @@ const RULES = [
   [/エッセイ|日記|やってみた|行ってみた|体験記/, ['エッセイ']],
 ];
 const autoCache = new WeakMap();
-function autoTags(w) {
+function baseTags(w) {
   let t = autoCache.get(w);
   if (!t) {
     const title = (w.title || '').normalize('NFKC');
-    t = [...new Set(RULES.flatMap(([re, tags]) => (re.test(title) ? tags : [])))];
+    t = [...new Set([...RULES.flatMap(([re, tags]) => (re.test(title) ? tags : [])), ...(w.tags || [])])];
     autoCache.set(w, t);
   }
   return t;
 }
+// 一覧に、足す・外す（-）を順に当てはめる
+const apply = (list, edits) => { let out = list; for (const e of edits || []) out = e.startsWith('-') ? out.filter(x => x !== e.slice(1)) : (out.includes(e) ? out : [...out, e]); return out; };
 
-const KEY = 'tsuzuki-tags';
-let shared = (() => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } })();
-let version = 0;                 // 運営者の成分が変わるたびに増える（絞り込みの控えを作り直す目印）
-const merged = new Map();        // 作品ID → 成分（自動＋運営者）。version が変わったら捨てる
+const read = (key) => { try { return JSON.parse(localStorage.getItem(key)) || {}; } catch { return {}; } };
+const keep = (key, map) => { try { localStorage.setItem(key, JSON.stringify(map)); } catch { /* 保存できなくても動かす */ } };
+let owner = read('tsuzuki-tags'), experts = read('tsuzuki-tags2'), mine = {};
+let version = 0;                 // 成分が変わるたびに増える（まとめた結果の控えを作り直す目印）
+const merged = new Map();
 let mergedAt = 0;
-export function setSharedTags(map) {
-  const text = JSON.stringify(map || {});
-  if (text === JSON.stringify(shared)) return false;
-  shared = map || {}; version++;
-  try { localStorage.setItem(KEY, text); } catch { /* 保存できなくても動かす */ }
+export function setSharedTags(ownerMap, expertMap = experts) {
+  if (JSON.stringify([ownerMap || {}, expertMap || {}]) === JSON.stringify([owner, experts])) return false;
+  owner = ownerMap || {}; experts = expertMap || {}; version++;
+  keep('tsuzuki-tags', owner); keep('tsuzuki-tags2', experts);
   return true;
 }
-export const sharedTags = () => shared;
+export const sharedTags = () => owner;
+// 漫画博士の、自分の成分（利用者ごとにこの端末へ控える）
+export function loadMyTags(uid) { mine = uid ? read(`tsuzuki-mytags-${uid}`) : {}; version++; }
+export function setMyTags(uid, map) { mine = map; version++; keep(`tsuzuki-mytags-${uid}`, map); }
+export const myTags = () => mine;
 
-// その作品の成分（自動のもの＋運営者が付けたもの。運営者が外した自動の成分は出さない）
+// その作品の成分
 export function tagsOf(workId) {
   if (mergedAt !== version) { merged.clear(); mergedAt = version; }
   let t = merged.get(workId);
   if (t) return t;
   const w = app.ix.works.get(workId);
-  const mine = shared[workId] || [];
-  const off = new Set(mine.filter(x => x.startsWith('-')).map(x => x.slice(1)));
-  t = [...new Set([...(w ? autoTags(w) : []).filter(x => !off.has(x)), ...mine.filter(x => !x.startsWith('-'))])];
+  t = apply(apply(apply(w ? baseTags(w) : [], experts[workId]), mine[workId]), owner[workId]);
   merged.set(workId, t);
   return t;
 }
-// 運営者が保存する形に直す（自動の成分との違いだけを残す）
-export function toShared(workId, tags) {
+// 運営者が付けた成分（漫画博士には外せない）
+export const ownerTagsOf = (workId) => (owner[workId] || []).filter(x => !x.startsWith('-'));
+// 保存する形に直す。運営者：選んだ成分を全部と、外した成分。漫画博士：いまの成分との違いだけ
+export function toShared(workId, tags, who = 'owner') {
   const w = app.ix.works.get(workId);
-  const auto = w ? autoTags(w) : [];
-  return [...tags.filter(t => !auto.includes(t)), ...auto.filter(t => !tags.includes(t)).map(t => `-${t}`)];
+  if (who === 'owner') {
+    const before = apply(w ? baseTags(w) : [], experts[workId]);
+    return [...tags, ...before.filter(t => !tags.includes(t)).map(t => `-${t}`)];
+  }
+  const before = apply(apply(w ? baseTags(w) : [], experts[workId]), owner[workId]);
+  const locked = ownerTagsOf(workId);
+  return [...tags.filter(t => !before.includes(t)), ...before.filter(t => !tags.includes(t) && !locked.includes(t)).map(t => `-${t}`)];
 }
-// 選べる成分の一覧：はじめからあるもの＋運営者が足したもの
+// 何人かの漫画博士の成分を、送られた順に重ねて1つにする（運営者の端末で使う）
+export function mergeExperts(maps) {
+  const out = {};
+  for (const map of maps) for (const [id, edits] of Object.entries(map || {})) {
+    if (!Array.isArray(edits)) continue;
+    let adds = (out[id] || []).filter(x => !x.startsWith('-')), offs = (out[id] || []).filter(x => x.startsWith('-'));
+    for (const e of edits.filter(x => typeof x === 'string' && x.length <= 17).slice(0, 30)) {
+      if (e.startsWith('-')) { adds = adds.filter(x => x !== e.slice(1)); if (!offs.includes(e)) offs.push(e); }
+      else { offs = offs.filter(x => x !== `-${e}`); if (!adds.includes(e)) adds.push(e); }
+    }
+    if (adds.length || offs.length) out[id] = [...offs, ...adds];
+  }
+  return out;
+}
+// 選べる成分の一覧：はじめからあるもの＋だれかが足したもの
 export function allTags() {
   const extra = new Set();
-  for (const list of Object.values(shared)) for (const t of list) if (!t.startsWith('-')) extra.add(t);
+  for (const map of [owner, experts, mine]) for (const list of Object.values(map)) for (const t of list) if (!t.startsWith('-')) extra.add(t);
   return [...new Set([...DEFAULT_TAGS, ...extra])];
 }

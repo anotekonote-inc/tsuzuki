@@ -7,7 +7,7 @@
 import { SYNC_STORES, STORES, getAll, getOutbox, write, onWrite, clearLocal } from './db.js';
 import { user, loadUserData, collectionOf } from './store.js';
 import { orderPicks, setPicks, orderWants, monthOf } from './picks.js';
-import { sharedTags, setSharedTags, toShared } from './tags.js';
+import { sharedTags, setSharedTags, toShared, mergeExperts, loadMyTags, setMyTags, myTags } from './tags.js';
 import { app } from './state.js';
 
 const SDK = 'https://www.gstatic.com/firebasejs/13.5.1';
@@ -95,6 +95,7 @@ async function signedIn(u) {
   if (prev && prev !== u.uid) { await clearLocal(); ls.del(marksKey(prev)); await loadUserData(); }
   syncState.user = { uid: u.uid, name: u.displayName || '', email: u.email || '', photo: u.photoURL || '' };
   ls.set(FLAG, u.uid);
+  loadMyTags(u.uid);
   await runSync();
 }
 
@@ -158,6 +159,7 @@ export async function signOut() {
   await fb.au.signOut(fb.auth);
   ls.del(FLAG); ls.del(marksKey(uid));
   syncState.user = null;
+  loadMyTags(null);
   await clearLocal();
   await loadUserData();
   setPhase('off');
@@ -322,7 +324,15 @@ async function shareFavorites() {
   const month = monthOf();
   const before = (await fs.getDoc(fs.doc(db, 'public', 'picks'))).data() || {};
   const wantsList = before.month === month ? before.wants || [] : orderWants(wanted, month);
-  await fs.setDoc(fs.doc(db, 'public', 'picks'), { works: list, wants: wantsList, month, at: fs.serverTimestamp() }, { merge: true }); // merge：成分（tags）を消さない
+  // 漫画博士（500作品以上読んだ利用者）が送った成分を、送られた順に重ねて1つにする
+  const votes = [];
+  (await fs.getDocs(fs.collection(db, 'tag_votes'))).forEach(d => {
+    const x = d.data();
+    if (d.id !== uid && (x.reads || 0) >= DOCTOR_READS) votes.push([x.at?.toMillis?.() || 0, x.tags]);
+  });
+  const tags2 = mergeExperts(votes.sort((a, b) => a[0] - b[0]).map(v => { try { return JSON.parse(v[1]); } catch { return {}; } }));
+  await fs.setDoc(fs.doc(db, 'public', 'picks'), { works: list, wants: wantsList, month, tags2: JSON.stringify(tags2), at: fs.serverTimestamp() }, { merge: true }); // merge：成分（tags）を消さない
+  setSharedTags(sharedTags(), tags2);
   setPicks(list, wantsList); picksSig = sig; picksAt = Date.now();
 }
 
@@ -340,6 +350,22 @@ export async function saveWorkTags(workId, tags) {
   if (mine.length) map[workId] = mine; else delete map[workId];
   await fs.setDoc(ref, { tags: JSON.stringify(map) }, { merge: true });
   setSharedTags(map);
+}
+
+// ---- 漫画博士：500作品以上読んだ利用者は、読んだ作品の成分を送れる ----
+// 送ったものは、運営者がアプリを開いたときにまとめられて、すべての利用者に見えるようになる（それまでは自分の画面だけ）
+export const DOCTOR_READS = 500;
+const readCount = () => { let n = 0; for (const w of user.works.values()) if (w.status === 'CHECK') n++; return n; };
+export const doctorNow = () => !!syncState.user && !ownerNow() && readCount() >= DOCTOR_READS;
+export async function saveMyTags(workId, tags) {
+  if (!doctorNow()) throw new Error('成分を送れるのは、500作品以上読んだ人だけです');
+  const { fs, db } = fb;
+  const uid = syncState.user.uid;
+  const map = { ...myTags() };
+  const edits = toShared(workId, tags, 'doctor');
+  if (edits.length) map[workId] = edits; else delete map[workId];
+  await fs.setDoc(fs.doc(db, 'tag_votes', uid), { tags: JSON.stringify(map), reads: readCount(), at: fs.serverTimestamp() });
+  setMyTags(uid, map);
 }
 
 // 送り残しの数（ログアウト前の確認用）

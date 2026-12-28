@@ -31,6 +31,17 @@ service cloud.firestore {
       allow read: if isOwner();
     }
 
+    // 漫画博士（500作品以上読んだ利用者）が送る成分：本人が書き、運営者だけが読める
+    match /tag_votes/{uid} {
+      allow create, update: if request.auth != null
+        && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['tags', 'reads', 'at'])
+        && request.resource.data.tags is string
+        && request.resource.data.tags.size() <= 200000
+        && request.resource.data.reads is int;
+      allow read: if isOwner();
+    }
+
     // 「探す」に並べる作品：だれでも読めて、運営者だけが書ける
     match /public/picks {
       allow read: if true;
