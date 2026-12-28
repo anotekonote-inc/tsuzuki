@@ -159,6 +159,18 @@ export function renderSettings(root) {
         d ? h('button', { class: 'btn btn-s', onclick: async () => { try { await saveSettings({ default_acq: null }); toast('いつもの入手方法をやめました'); app.render(); } catch (e) { errorToast(e); } } }, 'やめる（毎回選ぶ）')
           : h('p', { class: 'note' }, '「読んだ」にしたときに出る入手方法の選択で「次からもこれにする」を付けると設定できます。')); })(),
       h('ul', { class: 'plain-list check-list' }, appRows)),
+    h('section', { class: 'section stack' }, sectionHead('SHOW', '探せる作品'),
+      h('label', { class: 'check-row' },
+        h('input', { type: 'checkbox', checked: !!user.settings.show_adult, onchange: async (e) => {
+          const on = e.target.checked;
+          try {
+            // 表示するときだけ、年齢を確かめる
+            if (on && !(await confirmSheet({ title: '18歳以上ですか？', message: 'BL・TL・成人向けの作品（作品名・作者・巻数だけで、絵や中身は出ません）を、検索と絞り込みで見つけられるようにします。おすすめの並びには出ません。', okLabel: '18歳以上です。表示する' }))) { e.target.checked = false; return; }
+            await saveSettings({ show_adult: on }); toast(on ? 'BL・TL・成人向けの作品も探せるようにしました' : 'BL・TL・成人向けの作品を探せないようにしました'); app.render();
+          } catch (err) { errorToast(err); e.target.checked = !on; }
+        } }),
+        h('span', { class: 'body' }, 'BL・TL・成人向けの作品も、検索で見つけられるようにする')),
+      h('p', { class: 'note' }, `選ぶと、約${(Math.floor((app.master.adult_count || 0) / 100) * 100).toLocaleString('ja-JP')}作品が検索と絞り込みに出るようになります。おすすめの並びや新着には出ません。ログインしていれば、ほかの端末でも同じ設定になります。出版社や作品名で見分けているので、分け方が外れていることがあります。`)),
     h('section', { class: 'section stack' }, sectionHead('MEMO', '見つからなかった作品のメモ'),
       h('div', { class: 'inline-form' }, noteInput, addBtn), noteErr, notesList()),
     h('section', { class: 'section stack' }, sectionHead('STORAGE', '記録の保存について'),

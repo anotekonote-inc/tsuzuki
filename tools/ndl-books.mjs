@@ -3,7 +3,7 @@
 //
 // 出典：国立国会図書館サーチ API（https://ndlsearch.ndl.go.jp/help/api）。国立国会図書館の書誌データ（dpid=iss-ndl-opac）だけを使う
 // 読み方：分類が「漫画」（NDC 726.1）の本を、出た月ごと・出版社ごとに聞く（1回の問い合わせで500件までしか読めないため）。
-//         1回ごとに3秒あける。読み終えた月は data/ndl/ に保存して、次からは読まない（今月と先月だけは読み直す）
+//         1回ごとに6秒あける（混み合っていると言われたら90秒休む）。読み終えた月は data/ndl/ に保存して、次からは読まない（今月と先月だけは読み直す）
 // 使い方：node tools/ndl-books.mjs 2022-01 2026-12   （月の範囲。途中で止まっても、もう一度動かせば続きから）
 //         環境変数 NDL_BUDGET_MIN（何分で切り上げるか。既定 280）、NDL_PUBLISHERS（試すときに出版社をしぼる。カンマ区切り）
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
@@ -17,16 +17,18 @@ const plain = s => (s || '').normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p
 
 async function ask(query) {
   const url = `${API}?operation=searchRetrieve&maximumRecords=500&recordSchema=dcndl&query=${encodeURIComponent(query)}`;
-  for (let i = 0; i < 4; i++) {
+  for (let i = 0; i < 6; i++) {
     try {
       const res = await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(240000) });
+      if (res.status === 429) { await sleep(90000); throw new Error('混み合っています（429）'); } // 少し休んでから試し直す
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const xml = await res.text();
+      if (xml.includes('Record does not exist')) return { total: 0, records: [] }; // 0件のときは、件数ではなくこの知らせが返る
       const total = Number((xml.match(/<numberOfRecords>(\d+)/) || [])[1] ?? NaN);
       if (Number.isNaN(total)) throw new Error('件数が読めませんでした');
       return { total, records: xml.split('<recordData>').slice(1).map(x => decode(x.split('</recordData>')[0])) };
-    } catch (e) { if (i === 3) throw e; await sleep(20000 * (i + 1)); }
-    finally { await sleep(3000); }
+    } catch (e) { if (i === 5) throw e; await sleep(20000 * (i + 1)); }
+    finally { await sleep(6000); }
   }
 }
 

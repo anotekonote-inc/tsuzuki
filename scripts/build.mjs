@@ -227,7 +227,9 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
   // 足すのは、成人向けが中心の出版社と、成人向けらしい作品名を除いたものだけ（巻数を合わせるのには、全部を使う）
   const ADULT_PUB = /フランス書院|コアマガジン|茜新社|ワニマガジン|三和出版|一水社|松文館|ヒット出版|富士美出版|久保書店|エンジェル出版|ティーアイネット|キルタイム|ジーウォーク|メディアックス|文苑堂|ジーオーティー|クロエ出版|三交社|大洋図書|竹書房バンブー|ジュネット|オークラ出版|海王社|ブライト出版|リブレ|ふゅーじょんぷろだくと|プランタン出版|ハーパーコリンズ|メディアソフト|笠倉出版|心交社|秋水社|彗星社|シーモア|Jパブリッシング/;
   const ADULT_TITLE = /R-?18|18禁|セックス|SEX|エッチ|えっち|Hな|エロ|性癖|性欲|性奴|淫|絶頂|発情|媚薬|官能|ポルノ|孕|寝取|痴漢|痴女|風俗|おっぱい|巨乳|爆乳|乳首|童貞|レイプ|凌辱|陵辱|調教|人妻|ラブホ|快楽|愛撫|溺愛|執着|オメガ|抱かれ|イかせ|喘|蜜|艶|乱れ|ハーレム|うなじ|鳴いて/i;
-  const ndlRows = [...ndl.entries()].filter(([, w]) => !ADULT_PUB.test(w.publisher) && !ADULT_TITLE.test(w.title.normalize('NFKC'))).map(([k, w]) => ['N' + hash(k), w.title, w.kana, w.authors, w.publisher, '', w.max || w.books, w.max > w.books ? 0 : w.year]);
+  const isAdult = (w) => ADULT_PUB.test(w.publisher) || ADULT_TITLE.test(w.title.normalize('NFKC'));
+  const ndlAdult = [...ndl.entries()].filter(([, w]) => isAdult(w)).map(([k, w]) => ['N' + hash(k), w.title, w.kana, w.authors, w.publisher, '', w.max || w.books, w.max > w.books ? 0 : w.year]);
+  const ndlRows = [...ndl.entries()].filter(([, w]) => !isAdult(w)).map(([k, w]) => ['N' + hash(k), w.title, w.kana, w.authors, w.publisher, '', w.max || w.books, w.max > w.books ? 0 : w.year]);
   const newer = (title, authors, n) => Math.max(n, ...authors.split('、').map(a => libVols.get(`${plain(title)}/${plain(a)}`) || 0));
   // Wikidata のジャンル（成分）・始まった年・読みを、同じ作品（作品名が同じで、作者が分かるときは作者も1人は同じ）に付ける
   const wikiRows = await readRows('data/wikidata.json');
@@ -269,13 +271,63 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
     }
   }
   const coll2 = new Intl.Collator('ja');
+  // BL・TL・成人向け（data/classic-adult.json と、国会図書館の同じ分）：設定で「表示する」を選んだ人だけが読むファイルへ
+  const adult = [];
+  for (const r of [...await readRows('data/classic-adult.json'), ...ndlAdult]) {
+    const [id, title, kana, authors, publisher, , volumes, year] = r;
+    const k = plain(title), t = taken.get(k), names = authors ? authors.split('、').map(plain) : [];
+    if (t && (names.some(a => t.has(a)) || !names.length)) continue;
+    if (!taken.has(k)) taken.set(k, new Set());
+    names.forEach(a => taken.get(k).add(a));
+    adult.push([id, title, sound(kana) === sound(title) ? '' : kana, authors, publisher, volumes, year, '']);
+  }
   const keys = ['id', 'title', 'kana', 'authors', 'publisher', 'volumes', 'year', 'tags'];
+  adult.sort((a, b) => (a[2] || a[1]).localeCompare(b[2] || b[1], 'ja'));
+  await writeFile(join(OUT, 'classic-adult.json'), JSON.stringify({ keys, rows: adult }));
+  master.adult_count = adult.length;
+  console.log(`BL・TL・成人向け ${adult.length}件を classic-adult.json に分けました（設定で選んだ人だけが読む）`);
   for (const l of [rows, rest]) l.sort((a, b) => coll2.compare(a[2] || a[1], b[2] || b[1]));
   await writeFile(join(OUT, 'classic-more.json'), JSON.stringify({ keys, rows }));
   await writeFile(join(OUT, 'classic-rest.json'), JSON.stringify({ keys, rows: rest }));
   master.classic_count = classic.rows.length + rows.length + rest.length;
   console.log(`昔の作品（あとから読む分）${rows.length + rest.length}件を classic-more.json・classic-rest.json に分けました（1〜2巻・小さな出版社 ${added.madb}／国会図書館 ${added.ndl}／蔵書 ${added.lib}／Wikidata ${added.wiki}／雑誌掲載 ${added.mag}）`);
   console.log(`巻数を蔵書に合わせた作品 ${grown}件・Wikidataのジャンルを付けた作品 ${tagged}件`);
+}
+// ---- まだ入っていないものの一覧（dist/gaps.csv）。管理表の「まだ入っていないもの」タブが読む ----
+// 手で調べるための目印。データを作るたびに作り直すので、いつも今の状態になる
+{
+  const rows = [['種類', '名前', 'URL', 'いまの状態', '足りないもの', '手で調べるときの見方', '手入力']];
+  // 1. 読みとりを断っているサイト（管理表「手で入れるサイト」タブ。済のチェックもそのまま出す）
+  for (const [done, name, url, schedule, reason] of await optionalTab(14)) {
+    if (!name || /手入力は不要/.test(reason || '')) continue;
+    rows.push(['読みとりを断っているサイト', name, url || '', [reason, schedule && `更新 ${schedule}`].filter(Boolean).join('・'), '新連載・読切・完結（前にもらったリストの作品は登録済み）', 'サイトを見て、新しい作品を「手入力」タブに足す', done === 'TRUE' ? '済' : '']);
+  }
+  // 2. 巡回が止まっている・失敗しているサイト
+  const day = 864e5, nowMs = Date.now();
+  for (const c of crawls) {
+    const at = c.last_run?.at, old = at ? Math.floor((nowMs - Date.parse(at)) / day) : null;
+    if (c.last_run?.error || c.last_run?.failed > 0 || old === null || old >= 3) rows.push(['巡回が止まっている・失敗しているサイト', c.site?.name || '', c.site?.url || '', old === null ? '一度も読めていない' : `最後に読めたのは${old}日前${c.last_run?.failed ? `・失敗 ${c.last_run.failed}件` : ''}`, 'その間の新連載・更新', '数日たっても直らなければ、Claudeに「巡回が止まっている」と伝える', '']);
+  }
+  // 3. 国立国会図書館：月ごとに、読めなかった冊数（主な出版社以外）と、まだ読んでいない月
+  const months = new Map();
+  for (const f of (await readdir('data/ndl').catch(() => [])).filter(f => /^\d{4}-\d{2}\.json$/.test(f))) { const d = JSON.parse(await readFile(join('data/ndl', f), 'utf8')); months.set(d.month, d); }
+  const thisMonth = new Date(nowMs + 9 * 3600e3).toISOString().slice(0, 7);
+  for (let y = 2022; y <= Number(thisMonth.slice(0, 4)); y++) for (let m = 1; m <= 12; m++) {
+    const k = `${y}-${String(m).padStart(2, '0')}`;
+    if (k > thisMonth) continue;
+    const d = months.get(k), link = `https://ndlsearch.ndl.go.jp/search?cs=bib&ndc=726.1&from-year=${y}&from-month=${m}&to-year=${y}&to-month=${m}`;
+    if (!d) rows.push(['国会図書館（2022年〜の単行本）', `${y}年${m}月`, link, 'まだ読んでいない（自動で少しずつ読む）', 'この月に出た単行本の新しい作品・巻数', '待つ（毎月5日と、読み終わるまで自動で動く）', '']);
+    else if (d.total - d.read > 30) rows.push(['国会図書館（2022年〜の単行本）', `${y}年${m}月`, link, `${d.total}冊のうち ${d.read}冊を読んだ`, `残り ${d.total - d.read}冊（主な出版社50社以外の本）`, 'リンク先で出版社を見て、気になる作品を「手入力」タブに足す', '']);
+  }
+  // 4. 仕組みとして入らないもの（data/gaps-notes.csv に手で書いた一覧）
+  for (const r of parseCSV(await readFile('data/gaps-notes.csv', 'utf8').catch(() => '')).slice(1)) if (r[0]) rows.push([...r.slice(0, 6), '']);
+  // 5. 数で見る：作者が空の作品（サイトごと）
+  const noAuthor = new Map();
+  for (const w of master.works) if (!(w.authors || []).length && w.site_id) noAuthor.set(w.site_id, (noAuthor.get(w.site_id) || 0) + 1);
+  const siteName = new Map(master.sites.map(x => [x.site_id, x]));
+  for (const [id, n] of [...noAuthor].sort((a, b) => b[1] - a[1]).slice(0, 15)) rows.push(['作者が空の作品', siteName.get(id)?.name || id, siteName.get(id)?.url || '', `${n}作品`, '作者名', '「手入力」タブに作品名・作者を書くと補える', '']);
+  await writeFile(join(OUT, 'gaps.csv'), toCSV(rows));
+  console.log(`まだ入っていないものの一覧：${rows.length - 1}行を書きました`);
 }
 const compacted = compactWorks(master);
 console.log(`巡回で足した作品 ${compacted}件を短い形にまとめました`);

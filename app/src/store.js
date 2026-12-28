@@ -58,7 +58,7 @@ export async function loadUserData() {
   await moveRecords();
   // 昔の作品を記録・お気に入りにしている人だけ、そのデータも読む
   const ids = [...user.works.keys(), ...user.settings.collections.flatMap(c => c.items.map(k => k.replace(/^work:/, '')))].filter(isClassicId);
-  if (ids.length) { try { await loadClassics(ids.find(id => id.startsWith('m2-')) || ids[0]); ids.forEach(ensureVolumes); } catch (e) { console.warn(e.message); } }
+  if (ids.length) { try { await loadClassics(ids.find(id => id.startsWith('m2-')) || ids[0]); if (ids.some(id => id.startsWith('m3-'))) await loadClassics(ids.find(id => id.startsWith('m3-'))); ids.forEach(ensureVolumes); } catch (e) { console.warn(e.message); } }
   // はじめての設定は「いちばん古い」扱いにする（ログインしたとき、クラウドの設定を上書きしないため）
   if (!s) await write([{ store: 'settings', put: user.settings }], { local: true });
 }

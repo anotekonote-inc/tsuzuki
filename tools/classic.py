@@ -2,11 +2,13 @@
 
 出典：メディア芸術データベースデータセット（国立アートリサーチセンター）https://github.com/mediaarts-db/dataset
       「マンガ単行本シリーズ」（cm104）。自由に二次利用できる。編集・加工したことを記載する（README の 1.2）。
-使い方：python3 -I tools/classic.py <展開した json のフォルダ> data/classic.json data/classic-more.json
+使い方：python3 -I tools/classic.py <展開した json のフォルダ> data/classic.json data/classic-more.json data/classic-adult.json
 
 選び方
 ・3巻以上出た作品は classic.json、1〜2巻の作品は classic-more.json へ（文庫版・愛蔵版などは、同じ作品名・同じ作者なら1つにまとめる）
-・主なマンガの出版社だけ。成人向けの印がある作品、アニメのコマを使った本、学習まんが、ガイドブック、作者の分からない作品は除く
+・BL・TL・成人向け（成人向けの印がある作品、それが中心の出版社、それらしい作品名）は classic-adult.json へ。
+  アプリでは、設定で「表示する」を選んだ人だけが、検索で見つけられる
+・主なマンガの出版社だけ（classic.json）。成人向けの印がある作品、アニメのコマを使った本、学習まんが、ガイドブック、作者の分からない作品は除く
 """
 import collections, glob, json, re, sys, unicodedata
 
@@ -60,20 +62,24 @@ for x in rows:
 
 groups = collections.defaultdict(list)
 groups2 = collections.defaultdict(list)
+groups3 = collections.defaultdict(list)  # BL・TL・成人向け
+NOT_MANGA = re.compile(r'アニメ|フィルム|学習|ガイド|イラスト|画集|ゲーム攻略|攻略|歴史まんが|伝記|キャラクター')
 for x in rows:
     try: n = int(x.get('numberOfItems') or 0)
     except ValueError: n = 0
     title, brand, who = str(x.get('label') or '').strip(), text(x.get('brand')), people(x)
-    if not title or not who or n < 1 or x.get('contentRating') or BAD_BRAND.search(brand) or BAD_TITLE.search(title): continue
+    if not title or not who or n < 1 or NOT_MANGA.search(brand) or BAD_TITLE.search(title): continue
     pub = publisher(x) or (votes[brand].most_common(1)[0][0] if votes.get(brand) else '')
-    # 主な出版社でない作品は、成人向けが中心の出版社と、成人向けらしい作品名を除いて、あとから読むファイルへ
+    # 主な出版社でない作品は、あとから読むファイルへ。成人向けの印・成人向けが中心の出版社・成人向けらしい作品名は、設定で選んだ人だけが読むファイルへ
     wide = pub not in OK
-    if wide and (not pub or ADULT_PUB.search(pub) or ADULT_TITLE.search(title) or n < 1): continue
-    (groups2 if wide else groups)[norm(title)].append(dict(x=x, n=n, title=title, brand=brand, who=who, pub=pub, special=bool(SPECIAL.search(brand)),
+    adult = bool(x.get('contentRating')) or bool(BAD_BRAND.search(brand)) or (wide and bool(pub) and bool(ADULT_PUB.search(pub) or ADULT_TITLE.search(title)))
+    if wide and not pub and not adult: continue
+    (groups3 if adult else groups2 if wide else groups)[norm(title)].append(dict(x=x, n=n, title=title, brand=brand, who=who, pub=pub, special=bool(SPECIAL.search(brand)),
         first=year(x.get('datePublished')), last=year(x.get('datePublishedFinal'))))
 # 同じ作品名の中で、作者が1人でも同じ版を1つにまとめる（作者の並び順や、原作者の書き漏れがあるため）
 clusters = []
-for g in [*groups.values(), *[[dict(e, wide=True) for e in g] for k, g in groups2.items() if k not in groups]]:
+for g in [*groups.values(), *[[dict(e, wide=True) for e in g] for k, g in groups2.items() if k not in groups],
+          *[[dict(e, wide=True, adult=True) for e in g] for k, g in groups3.items() if k not in groups and k not in groups2]]:
     parts = []
     for e in g:
         names = {norm(w) for w in e['who']}
@@ -81,7 +87,7 @@ for g in [*groups.values(), *[[dict(e, wide=True) for e in g] for k, g in groups
         merged = (set().union(names, *(q[0] for q in same)), sum((q[1] for q in same), []) + [e])
         parts = [q for q in parts if q not in same] + [merged]
     clusters += [q[1] for q in parts]
-out, more = [], []
+out, more, adult_rows = [], [], []
 for g in clusters:
     small = max(e['n'] for e in g) < 3 or g[0].get('wide')
     # 雑誌のコミックスとして出た版を代表にする（なければ巻数の多い版）
@@ -89,7 +95,7 @@ for g in clusters:
     if main['n'] < 3 and not small: main = max(g, key=lambda e: e['n'])
     years = [e['first'] for e in g if e['first']]
     brand = re.split(r'\s*／\s*', main['brand'])[0]
-    (more if small else out).append([main['x']['identifier'], main['title'], kana(main['x'].get('name')) or next((k for k in (kana(e['x'].get('name')) for e in g) if k), ''),
+    (adult_rows if g[0].get('adult') else more if small else out).append([main['x']['identifier'], main['title'], kana(main['x'].get('name')) or next((k for k in (kana(e['x'].get('name')) for e in g) if k), ''),
                 '、'.join(main['who']), main['pub'], '' if len(brand) > 24 else brand, main['n'], min(years) if years else (main['last'] or 0)])
 SOURCE = 'メディア芸術データベースデータセット（国立アートリサーチセンター）を編集・加工'
 KEYS = ['id', 'title', 'kana', 'authors', 'publisher', 'label', 'volumes', 'year']
@@ -100,4 +106,5 @@ def save(path, rows):
         f.write(',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in rows) + '\n]}\n')
 save(sys.argv[2], out)
 if len(sys.argv) > 3: save(sys.argv[3], more)
-print(len(rows), '→', len(out), '＋', len(more))
+if len(sys.argv) > 4: save(sys.argv[4], adult_rows)
+print(len(rows), '→', len(out), '＋', len(more), '＋ BL・TL・成人向け', len(adult_rows))

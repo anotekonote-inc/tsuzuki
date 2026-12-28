@@ -6,10 +6,11 @@
 // 巻数が 0 の作品は、単行本の情報がない作品（雑誌に載った作品など）
 import { app } from './state.js';
 
-export const isClassicId = (id) => /^m2?-[CTQN]\w+$/.test(id || '');
+export const isClassicId = (id) => /^m[23]?-[CTQN]\w+$/.test(id || '');
+const isAdultId = (id) => /^m3-/.test(id || '');
 const isMoreId = (id) => /^m2-/.test(id || '');
 // id を渡すと、その作品が入っているファイルを読み終えたか。渡さなければ、先に読むほうを読み終えたか
-export const classicsReady = (id) => !!(isMoreId(id) ? app.ix?.classicsMore : app.ix?.classics);
+export const classicsReady = (id) => !!(isAdultId(id) ? app.ix?.classicsAdult : isMoreId(id) ? app.ix?.classicsMore : app.ix?.classics);
 export const classicsAllReady = () => !!(app.ix?.classics && app.ix?.classicsMore);
 
 function loader(files, prefix, slot) {
@@ -30,6 +31,7 @@ function loader(files, prefix, slot) {
         tags: k.tags !== undefined && r[k.tags] ? r[k.tags].split(' ') : undefined, // Wikidata のジャンル
         from_ndl: String(r[k.id]).startsWith('N'), // 国立国会図書館のデータから足した作品（2022年〜）
         from_wiki: String(r[k.id]).startsWith('Q'), // Wikidata から足した作品
+        is_adult: prefix === 'm3-', // BL・TL・成人向け（設定で選んだ人だけが読むファイルの作品）
         from_library: String(r[k.id]).startsWith('T'), // 立川まんがぱーくの蔵書検索から足した作品
       });
       }
@@ -44,7 +46,11 @@ function loader(files, prefix, slot) {
 const loadMain = loader(['data/classic.json'], 'm-', 'classics');
 const loadMore = loader(['data/classic-more.json', 'data/classic-rest.json'], 'm2-', 'classicsMore');
 // id を渡すと、その作品が入っているファイルまで読む。渡さなければ、先に読むほうだけ
-export const loadClassics = (id) => (isMoreId(id) ? loadMain().then(loadMore) : loadMain());
+// BL・TL・成人向け（data/classic-adult.json、作品IDは m3-…）。設定で「表示する」を選んだ人と、その中の作品を記録している人だけが読む
+const loadAdult = loader(['data/classic-adult.json'], 'm3-', 'classicsAdult');
+export const loadClassicsAdult = () => loadAdult();
+export const adultReady = () => !!app.ix?.classicsAdult;
+export const loadClassics = (id) => (isAdultId(id) ? loadMain().then(loadAdult) : isMoreId(id) ? loadMain().then(loadMore) : loadMain());
 export const loadClassicsMore = () => loadMain().then(loadMore);
 
 // 巻の一覧（1巻〜）は、その作品を画面に出すときに作る（全作品分を先に作ると重いため）

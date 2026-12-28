@@ -4,7 +4,7 @@ import { h, icon, coverTile, sectionHead, toast, errorToast } from '../ui.js';
 import { tagsOf, allTags } from '../tags.js';
 import { user, addNote, deleteNote, collectionOf } from '../store.js';
 import { normalizeForSearch } from '../lib/normalize.js';
-import { classicsReady, classicsAllReady, loadClassics, loadClassicsMore, ensureVolumes, isClassicId } from '../classics.js';
+import { classicsReady, classicsAllReady, loadClassics, loadClassicsMore, loadClassicsAdult, adultReady, ensureVolumes, isClassicId } from '../classics.js';
 import { getPicks, getWants, refreshPicks, monthOf, monthlyOrder } from '../picks.js';
 import { looksAdult } from '../lib/adult.js';
 import { itemRow, hiddenToggle, swipeHint } from './rows.js';
@@ -37,8 +37,8 @@ function randomWorks() {
   }
   return mixed.list;
 }
-const defaultWorks = () => [...new Set([...getPicks().map(id => app.ix.works.get(id)).filter(Boolean),
-  ...getWants().map(id => app.ix.works.get(id)).filter(w => w && !looksAdult(w.title)), ...randomWorks()])];
+const defaultWorks = () => [...new Set([...getPicks().map(id => app.ix.works.get(id)).filter(w => w && !w.is_adult),
+  ...getWants().map(id => app.ix.works.get(id)).filter(w => w && !w.is_adult && !looksAdult(w.title)), ...randomWorks()])];
 // 「気になる」「読んだ」「お気に入り」にした作品は、この一覧には出さない。
 // ただし、ここを開いているあいだに記録したものは、開き直すまで残す（新着と同じ。続けて出る入力や取り消しができるように）
 const seenNow = new Set();
@@ -48,7 +48,7 @@ export function searchWorks(q) {
   const n = normalizeForSearch(q);
   if (!n) return defaultWorks();
   // 検索したときは、連載・単行本・読切・昔の作品のすべてから探す。作品名が同じもの、作品名の始まりが同じもの、の順に先に出す
-  const all = [...app.ix.worksSorted, ...app.ix.oneshots.map(o => app.ix.works.get(o.oneshot_id)), ...(app.ix.classics || []), ...(app.ix.classicsMore || [])];
+  const all = [...app.ix.worksSorted, ...app.ix.oneshots.map(o => app.ix.works.get(o.oneshot_id)), ...(app.ix.classics || []), ...(app.ix.classicsMore || []), ...(showAdult() ? app.ix.classicsAdult || [] : [])];
   const rank = (w) => { const [t, k] = textOf(w).split('\u0001'); return t === n || k === n ? 0 : t.startsWith(n) || k.startsWith(n) ? 1 : t.includes(n) || k.includes(n) ? 2 : 3; };
   return all.filter(w => textOf(w).includes(n)).map((w, i) => [rank(w), i, w]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
 }
@@ -92,6 +92,9 @@ function filterPanel(update) {
     n ? h('button', { class: 'btn btn-s', onclick: set(() => { filter.kind = ''; filter.tags.clear(); filter.decade = 0; filter.pub = ''; }) }, '絞り込みを解除') : null,
     h('p', { class: 'note' }, '成分は、選んだものを全部ふくむ作品だけが出ます。成分は作品名から自動で付けたものが多く、付いていない作品もあります。')));
 }
+
+// BL・TL・成人向けの作品：設定で「表示する」を選んだ人だけ、検索と絞り込みで出す（おすすめの並びには出さない）
+const showAdult = () => !!user.settings.show_adult;
 
 // 一度に描く件数。作品が何千件あっても、画面には少しずつ出す（多数掲載のサービスと同じ考え方）
 const PAGE = 40;
@@ -138,10 +141,11 @@ export function renderSearch(root, arg) {
       if (!classicsReady()) loadClassics().then(again).catch(errorToast);
       loadClassicsMore().then(again).catch(() => {}); // 1〜2巻の作品は、あとから届く
     }
+    if (showAdult() && !adultReady() && (query.trim() || needsBooks())) loadClassicsAdult().then(() => { if (input.isConnected) update(); }).catch(() => {});
     filters.replaceChildren(filterPanel(update));
     const narrowed = filterCount() > 0;
     // 絞り込み中は、読切や昔の単行本もふくめた全部から探す（単行本の条件のときは、そのデータも読む）
-    const base = !query.trim() && narrowed ? [...defaultWorks(), ...app.ix.oneshots.map(o => app.ix.works.get(o.oneshot_id)), ...(app.ix.classics || []), ...(app.ix.classicsMore || [])] : searchWorks(query);
+    const base = !query.trim() && narrowed ? [...defaultWorks(), ...app.ix.oneshots.map(o => app.ix.works.get(o.oneshot_id)), ...(app.ix.classics || []), ...(app.ix.classicsMore || []), ...(showAdult() ? app.ix.classicsAdult || [] : [])] : searchWorks(query);
     const found = narrowed ? base.filter(passes) : base;
     // 検索語がないときの一覧では、興味なしにした作品を隠す（検索すれば出る）
     const hiddenCount = query.trim() || narrowed ? 0 : found.filter(w => isHidden(w.work_id)).length;
