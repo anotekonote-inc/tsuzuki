@@ -147,6 +147,47 @@ export function mergeCrawls(master, crawls, now = new Date()) {
 
 // 巡回で足した話を、作品ごとの別ファイルに分ける（master.json を軽くするため）。
 // master の作品には ch: { n: 話数, last: 最新話の日付 } だけを残す。アプリは作品詳細を開いたときに読み込む。
+// 同じ作品（作品名も作者も同じ）が、いくつかのサイトの巡回で別々に見つかったとき、1つにまとめる。
+// ・残すのは、話がいちばん多く取れている作品（同じなら先に見つけたほう）。ほかは「読める場所」（also）に足す
+// ・まとめられた側の作品IDで記録していた人のために、引っ越し先（master.moved）を残す
+// ・いまの新連載の候補になっている作品は、新着の表示がずれないように、まとめない
+export function mergeSameWorks(master) {
+  const plain = s => (s || '').normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{S}]+/gu, '');
+  const key = (w) => {
+    const names = (w.authors || []).map(a => plain(a.name)).filter(Boolean).sort();
+    return names.length ? `${plain(w.title)}\u0001${names.join('\u0001')}` : null;
+  };
+  const fresh = new Set((master.candidates || []).map(c => c.candidate_id));
+  const groups = new Map();
+  for (const w of master.works) {
+    if (!w.from_crawl || !w.site_id || !w.url || fresh.has(w.work_id)) continue;
+    const k = key(w);
+    if (!k) continue;
+    if (!groups.has(k)) groups.set(k, []);
+    groups.get(k).push(w);
+  }
+  const drop = new Map();
+  for (const g of groups.values()) {
+    if (g.length < 2) continue;
+    const main = g.reduce((a, b) => ((b.ch?.n || 0) > (a.ch?.n || 0) ? b : a));
+    for (const w of g) {
+      if (w === main) continue;
+      if (w.site_id !== main.site_id && !(main.also ||= []).some(x => x[0] === w.site_id)) main.also.push([w.site_id, w.url]);
+      if (!main.schedule && w.schedule) main.schedule = w.schedule;
+      if (!main.cover_color && w.cover_color) { main.cover_color = w.cover_color; main.cover_color_bottom = w.cover_color_bottom; }
+      if (!main.title_kana && w.title_kana) main.title_kana = w.title_kana;
+      drop.set(w.work_id, main.work_id);
+    }
+  }
+  if (!drop.size) return 0;
+  master.works = master.works.filter(w => !drop.has(w.work_id));
+  master.chapters = master.chapters.filter(c => !drop.has(c.work_id));
+  master.moved ||= {};
+  for (const [k, v] of Object.entries(master.moved)) if (drop.has(v)) master.moved[k] = drop.get(v);
+  for (const [from, to] of drop) master.moved[from] = to;
+  return drop.size;
+}
+
 export function splitCrawledChapters(master) {
   const files = new Map();
   const keep = [];
@@ -279,7 +320,7 @@ export function mergeHand(master, table, { fromList = false } = {}) {
 
 // 巡回で足した作品を、短い配列の形にまとめる（同じ項目名を何千回も書かないため。アプリ側で元の形に戻す）
 // 並び：[作品ID, 作品名, 作家（タブ区切り）, サイトID, URL（サイトのURLからの続き）, 上の色, 下の色, 最新話, 話数, 最新話の日付, サイト上の全話数, 更新曜日, 完結/一覧から消えた, 仮]
-export const COMPACT_KEYS = ['work_id', 'title', 'authors', 'site_id', 'url', 'cover_color', 'cover_color_bottom', 'latest_chapter', 'ch_n', 'ch_last', 'ch_total', 'schedule', 'finished', 'provisional', 'next', 'kana'];
+export const COMPACT_KEYS = ['work_id', 'title', 'authors', 'site_id', 'url', 'cover_color', 'cover_color_bottom', 'latest_chapter', 'ch_n', 'ch_last', 'ch_total', 'schedule', 'finished', 'provisional', 'next', 'kana', 'also'];
 export function compactWorks(master) {
   const site = new Map(master.sites.map(x => [x.site_id, x]));
   const keep = [], rows = [];
@@ -289,7 +330,9 @@ export function compactWorks(master) {
     const url = w.url && base && w.url.startsWith(base) ? w.url.slice(base.length) : (w.url || '');
     rows.push([w.work_id, w.title, (w.authors || []).map(a => a.name).join('\t'), w.site_id || '', url,
       (w.cover_color || '').replace('#', ''), (w.cover_color_bottom || '').replace('#', ''), w.latest_chapter ?? 0,
-      w.ch?.n ?? 0, w.ch?.last || '', w.ch?.total ?? 0, w.schedule || '', w.finished ? 1 : 0, w.provisional ? 1 : 0, w.next || '', w.title_kana || '']);
+      w.ch?.n ?? 0, w.ch?.last || '', w.ch?.total ?? 0, w.schedule || '', w.finished ? 1 : 0, w.provisional ? 1 : 0, w.next || '', w.title_kana || '',
+      // ほかに読める場所：「サイトID URL」を空白区切りで（URLに空白は入らない）
+      (w.also || []).map(x => `${x[0]} ${x[1]}`).join('\t')]);
   }
   master.works = keep;
   master.works_c = { keys: COMPACT_KEYS, rows };

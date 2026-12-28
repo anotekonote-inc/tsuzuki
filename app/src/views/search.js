@@ -3,7 +3,7 @@ import { app } from '../state.js';
 import { h, coverTile, sectionHead, toast, errorToast } from '../ui.js';
 import { user, addNote, deleteNote, collectionOf } from '../store.js';
 import { normalizeForSearch } from '../lib/normalize.js';
-import { classicsReady, loadClassics, ensureVolumes, isClassicId } from '../classics.js';
+import { classicsReady, classicsAllReady, loadClassics, loadClassicsMore, ensureVolumes, isClassicId } from '../classics.js';
 import { getPicks, getWants, refreshPicks, monthOf, monthlyOrder } from '../picks.js';
 import { looksAdult } from '../lib/adult.js';
 import { itemRow, hiddenToggle, swipeHint } from './rows.js';
@@ -46,7 +46,7 @@ export function searchWorks(q) {
   const n = normalizeForSearch(q);
   if (!n) return defaultWorks();
   // 検索したときは、連載・単行本・読切・昔の作品のすべてから探す。作品名が同じもの、作品名の始まりが同じもの、の順に先に出す
-  const all = [...app.ix.worksSorted, ...app.ix.oneshots.map(o => app.ix.works.get(o.oneshot_id)), ...(app.ix.classics || [])];
+  const all = [...app.ix.worksSorted, ...app.ix.oneshots.map(o => app.ix.works.get(o.oneshot_id)), ...(app.ix.classics || []), ...(app.ix.classicsMore || [])];
   const rank = (w) => { const [t, k] = textOf(w).split('\u0001'); return t === n || k === n ? 0 : t.startsWith(n) || k.startsWith(n) ? 1 : t.includes(n) || k.includes(n) ? 2 : 3; };
   return all.filter(w => textOf(w).includes(n)).map((w, i) => [rank(w), i, w]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
 }
@@ -87,7 +87,11 @@ export function renderSearch(root) {
     if (query !== input.value) shown = input.value.trim() ? PAGE : FEED;
     query = input.value;
     // 検索を始めたら（または並べる作品に昔の作品があれば）、昔の作品のデータを読み、届いたら並べ直す
-    if (!classicsReady() && (query.trim() || getPicks().some(isClassicId))) loadClassics().then(() => { if (input.isConnected) update(); }).catch(errorToast);
+    if (!classicsAllReady() && (query.trim() || getPicks().some(isClassicId))) {
+      const again = () => { if (input.isConnected) update(); };
+      if (!classicsReady()) loadClassics().then(again).catch(errorToast);
+      loadClassicsMore().then(again).catch(() => {}); // 1〜2巻の作品は、あとから届く
+    }
     const found = searchWorks(query);
     // 検索語がないときの一覧では、興味なしにした作品を隠す（検索すれば出る）
     const hiddenCount = query.trim() ? 0 : found.filter(w => isHidden(w.work_id)).length;
@@ -109,8 +113,9 @@ export function renderSearch(root) {
         hiddenToggle(hiddenCount, showHidden, () => { showHidden = !showHidden; update(); })),
         ...[showHidden ? swipeHint('restore') : swipeHint('both')].filter(Boolean),
         h('ul', { class: 'item-list' }, list.slice(0, end).map(resultRow)),
+        query.trim() && !classicsAllReady() ? h('p', { class: 'note' }, '昔の作品をさらに探しています…') : '',
         list.length > end ? h('button', { class: 'btn btn-more', onclick: () => { shown += feed ? FEED : PAGE * 2; update(); } }, feed ? 'もっと見る' : `もっと見る（残り${list.length - end}件）`) : '');
-    } else if (!classicsReady() && query.trim()) {
+    } else if (!classicsAllReady() && query.trim()) {
       results.append(h('p', { class: 'note' }, '探しています…'));
     } else {
       const q = query.trim();

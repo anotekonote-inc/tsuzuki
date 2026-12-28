@@ -62,6 +62,8 @@ jobs:
           fi
           scp -P 10022 -i ~/.ssh/xserver dist/classic.json "$DEST:$XSERVER_PATH/data/classic.json.new"
           $SSH "$DEST" "mv '$XSERVER_PATH/data/classic.json.new' '$XSERVER_PATH/data/classic.json'"
+          scp -P 10022 -i ~/.ssh/xserver dist/classic-more.json "$DEST:$XSERVER_PATH/data/classic-more.json.new"
+          $SSH "$DEST" "mv '$XSERVER_PATH/data/classic-more.json.new' '$XSERVER_PATH/data/classic-more.json'"
           $SSH "$DEST" "mv '$XSERVER_PATH/data/master.json.new' '$XSERVER_PATH/data/master.json'"
           # 「URLメモ」の結果（管理表が IMPORTDATA で読む）
           if [ -f dist/memo-status.csv ]; then

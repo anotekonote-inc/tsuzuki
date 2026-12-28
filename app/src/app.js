@@ -133,7 +133,9 @@ function expandCompactWorks(master) {
       authors: r[at.authors] ? r[at.authors].split('\t').map(name => ({ name, role: '' })) : [],
       publisher: s?.publisher || '', magazine: s?.name || '',
       cover_color: r[at.cover_color] ? '#' + r[at.cover_color] : null, cover_color_bottom: r[at.cover_color_bottom] ? '#' + r[at.cover_color_bottom] : null,
-      read_at: [], site_id: r[at.site_id] || null, url: /^https?:/.test(url) ? url : (s?.url || '') + url,
+      // ほかのサイトでも読める作品は「読める場所」に並べる
+      read_at: (r[at.also] || '').split('\t').filter(Boolean).map(x => { const [id, u] = x.split(' '); return { label: site.get(id)?.name || id, url: u }; }),
+      site_id: r[at.site_id] || null, url: /^https?:/.test(url) ? url : (s?.url || '') + url,
       schedule: r[at.schedule], next: r[at.next] || '', finished: !!r[at.finished], provisional: !!r[at.provisional], from_crawl: true,
       ch: r[at.ch_n] ? { n: r[at.ch_n], last: r[at.ch_last], ...(r[at.ch_total] ? { total: r[at.ch_total] } : {}) } : undefined,
     });

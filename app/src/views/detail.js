@@ -203,10 +203,12 @@ function originalRow(items, position) {
 }
 
 export function renderDetail(root, workId) {
+  // データの更新で作品のIDが変わった作品は、引っ越し先を開く
+  workId = app.master.moved?.[workId] || workId;
   // 昔の作品は、データを読んでから描き直す
-  if (isClassicId(workId) && !classicsReady()) {
+  if (isClassicId(workId) && !classicsReady(workId)) {
     root.append(backButton(), h('p', { class: 'note' }, '作品のデータを読み込んでいます…'));
-    loadClassics().then(() => app.render()).catch(errorToast);
+    loadClassics(workId).then(() => app.render()).catch(errorToast);
     return;
   }
   ensureVolumes(workId);
@@ -306,7 +308,7 @@ export function renderDetail(root, workId) {
   root.append(backButton(),
     h('div', { class: 'detail-hero' }, coverTile(work.title, { src: coverOf(workId), color: colorOf(workId) }), hero(work.title, work.format === 'Web連載' ? 'Web連載（巻なし）' : work.is_classic ? ['単行本', work.publisher, work.year ? `${work.year}年〜` : ''].filter(Boolean).join('・') : '単行本'), favStar(`work:${workId}`, work.title)),
     ...(authorLinks(work.authors || work.author) ? [h('p', { class: 'section-s body' }, authorLinks(work.authors || work.author))] : []),
-    ...(work.is_classic ? [h('p', { class: 'note section-s' }, '巻数は2022年ごろまでの情報です。その後に出た巻は入っていません。')] : []),
+    ...(work.is_classic ? [h('p', { class: 'note section-s' }, work.from_library ? '巻数は、立川まんがぱーくの蔵書検索（2026年12月）にあった数です。' : '巻数は2022年ごろまでの情報です。その後に出た巻は入っていません。')] : []),
     ...(info.childElementCount ? [info] : []),
     ...sections);
   // 開いたので「新刊あり」「更新あり」の印を消す（この画面の表示はそのまま）

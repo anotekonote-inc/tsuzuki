@@ -2,10 +2,10 @@
 
 出典：メディア芸術データベースデータセット（国立アートリサーチセンター）https://github.com/mediaarts-db/dataset
       「マンガ単行本シリーズ」（cm104）。自由に二次利用できる。編集・加工したことを記載する（README の 1.2）。
-使い方：python3 -I tools/classic.py <展開した json のフォルダ> data/classic.json
+使い方：python3 -I tools/classic.py <展開した json のフォルダ> data/classic.json data/classic-more.json
 
 選び方
-・3巻以上出た作品（文庫版・愛蔵版などは、同じ作品名・同じ作者なら1つにまとめる）
+・3巻以上出た作品は classic.json、1〜2巻の作品は classic-more.json へ（文庫版・愛蔵版などは、同じ作品名・同じ作者なら1つにまとめる）
 ・主なマンガの出版社だけ。成人向けの印がある作品、アニメのコマを使った本、学習まんが、ガイドブック、作者の分からない作品は除く
 """
 import collections, glob, json, re, sys, unicodedata
@@ -59,7 +59,7 @@ for x in rows:
     try: n = int(x.get('numberOfItems') or 0)
     except ValueError: n = 0
     title, brand, who = str(x.get('label') or '').strip(), text(x.get('brand')), people(x)
-    if not title or not who or n < 2 or x.get('contentRating') or BAD_BRAND.search(brand) or BAD_TITLE.search(title): continue
+    if not title or not who or n < 1 or x.get('contentRating') or BAD_BRAND.search(brand) or BAD_TITLE.search(title): continue
     pub = publisher(x) or (votes[brand].most_common(1)[0][0] if votes.get(brand) else '')
     if pub not in OK: continue
     groups[norm(title)].append(dict(x=x, n=n, title=title, brand=brand, who=who, pub=pub, special=bool(SPECIAL.search(brand)),
@@ -74,19 +74,23 @@ for g in groups.values():
         merged = (set().union(names, *(q[0] for q in same)), sum((q[1] for q in same), []) + [e])
         parts = [q for q in parts if q not in same] + [merged]
     clusters += [q[1] for q in parts]
-out = []
+out, more = [], []
 for g in clusters:
-    if max(e['n'] for e in g) < 3: continue
+    small = max(e['n'] for e in g) < 3
     # 雑誌のコミックスとして出た版を代表にする（なければ巻数の多い版）
     main = sorted(g, key=lambda e: (e['special'], -e['n']))[0]
-    if main['n'] < 3: main = max(g, key=lambda e: e['n'])
+    if main['n'] < 3 and not small: main = max(g, key=lambda e: e['n'])
     years = [e['first'] for e in g if e['first']]
     brand = re.split(r'\s*／\s*', main['brand'])[0]
-    out.append([main['x']['identifier'], main['title'], kana(main['x'].get('name')) or next((k for k in (kana(e['x'].get('name')) for e in g) if k), ''),
+    (more if small else out).append([main['x']['identifier'], main['title'], kana(main['x'].get('name')) or next((k for k in (kana(e['x'].get('name')) for e in g) if k), ''),
                 '、'.join(main['who']), main['pub'], '' if len(brand) > 24 else brand, main['n'], min(years) if years else (main['last'] or 0)])
-out.sort(key=lambda r: r[2] or r[1])
-doc = {'source': 'メディア芸術データベースデータセット（国立アートリサーチセンター）を編集・加工', 'keys': ['id', 'title', 'kana', 'authors', 'publisher', 'label', 'volumes', 'year'], 'rows': out}
-with open(sys.argv[2], 'w', encoding='utf8') as f:
-    f.write('{"source":' + json.dumps(doc['source'], ensure_ascii=False) + ',"keys":' + json.dumps(doc['keys']) + ',"rows":[\n')
-    f.write(',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in out) + '\n]}\n')
-print(len(rows), '→', len(out))
+SOURCE = 'メディア芸術データベースデータセット（国立アートリサーチセンター）を編集・加工'
+KEYS = ['id', 'title', 'kana', 'authors', 'publisher', 'label', 'volumes', 'year']
+def save(path, rows):
+    rows.sort(key=lambda r: r[2] or r[1])
+    with open(path, 'w', encoding='utf8') as f:
+        f.write('{"source":' + json.dumps(SOURCE, ensure_ascii=False) + ',"keys":' + json.dumps(KEYS) + ',"rows":[\n')
+        f.write(',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in rows) + '\n]}\n')
+save(sys.argv[2], out)
+if len(sys.argv) > 3: save(sys.argv[3], more)
+print(len(rows), '→', len(out), '＋', len(more))

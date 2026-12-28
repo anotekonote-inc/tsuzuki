@@ -10,7 +10,7 @@ import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 import { join } from 'node:path';
 import { parseCSV } from './csv.mjs';
 import { SPEC, checkAll } from './rules.mjs';
-import { loadCrawls, mergeCrawls, splitCrawledChapters, mergeMemo, mergeHand, compactWorks, borrowColors, sheetSchedules } from './crawl-merge.mjs';
+import { loadCrawls, mergeCrawls, splitCrawledChapters, mergeSameWorks, mergeMemo, mergeHand, compactWorks, borrowColors, sheetSchedules } from './crawl-merge.mjs';
 import { toCSV } from './csv.mjs';
 
 const config = JSON.parse(await readFile(new URL('../sheet.config.json', import.meta.url), 'utf8'));
@@ -173,6 +173,7 @@ const handList = await readFile('data/hand-list.csv', 'utf8').then(t => parseCSV
 mergeHand(master, handList, { fromList: true }).forEach(l => console.log('作品リスト：' + l));
 await writeFile(join(OUT, 'memo-status.csv'), toCSV(memoRows));
 console.log(`URLメモ：${memoRows.length - 1}行の結果を書きました`);
+{ const n = mergeSameWorks(master); if (n) console.log(`同じ作品（作品名も作者も同じ）${n}件を、1つにまとめました`); }
 // 巡回で足した話は作品ごとのファイルへ（dist/chapters/<作品ID>.json）
 const chapterFiles = splitCrawledChapters(master);
 await rm(join(OUT, 'chapters'), { recursive: true, force: true });
@@ -195,9 +196,33 @@ for (const w of master.works) {
   const r = !w.title_kana && kanaOf.get(plain(w.title));
   if (r && r[2] && plain(r[2]) !== plain(w.title) && (w.authors || []).some(a => r[3].split('、').map(plain).includes(plain(a.name)))) w.title_kana = r[2];
 }
-master.classic_count = classic.rows.length;
 await writeFile(join(OUT, 'classic.json'), JSON.stringify(classic));
 console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けました`);
+// 1〜2巻の作品（data/classic-more.json）と、立川まんがぱーくの蔵書にだけある作品（data/mangapark.json）は、あとから読むファイルへ。
+// 管理表・巡回・上の classic.json と、作品名も作者も同じものは除く。どちらのファイルも、消せば丸ごと外れる
+{
+  const readRows = (f) => readFile(f, 'utf8').then(t => JSON.parse(t).rows, () => []);
+  for (const r of classic.rows) { const k = plain(r[1]); if (!taken.has(k)) taken.set(k, new Set()); for (const a of r[3].split('、')) taken.get(k).add(plain(a)); }
+  // 読みがなが作品名と同じ（かなの違いだけ）なら省く。検索は、ひらがな・カタカナを同じに扱う
+  const sound = s => plain(s).replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60));
+  const rows = [];
+  let fromLibrary = 0;
+  for (const [file, lib] of [['data/classic-more.json', false], ['data/mangapark.json', true]]) {
+    for (const r of await readRows(file)) {
+      const [id, title, kana, authors, publisher, , volumes, year] = r;
+      if (excluded.has(title)) continue;
+      const k = plain(title), t = taken.get(k), names = authors.split('、').map(plain);
+      if (t && (names.some(a => t.has(a)) || (lib && !authors))) continue;
+      if (lib) { if (!taken.has(k)) taken.set(k, new Set()); names.forEach(a => taken.get(k).add(a)); fromLibrary++; }
+      rows.push([id, title, sound(kana) === sound(title) ? '' : kana, authors, publisher, volumes, year]);
+    }
+  }
+  const coll2 = new Intl.Collator('ja');
+  rows.sort((a, b) => coll2.compare(a[2] || a[1], b[2] || b[1]));
+  await writeFile(join(OUT, 'classic-more.json'), JSON.stringify({ keys: ['id', 'title', 'kana', 'authors', 'publisher', 'volumes', 'year'], rows }));
+  master.classic_count = classic.rows.length + rows.length;
+  console.log(`昔の作品（1〜2巻・まんがぱーくの蔵書）${rows.length}件を classic-more.json に分けました（うち蔵書から ${fromLibrary}件）`);
+}
 const compacted = compactWorks(master);
 console.log(`巡回で足した作品 ${compacted}件を短い形にまとめました`);
 await writeFile(join(OUT, 'master.json'), JSON.stringify(master) + '\n');
