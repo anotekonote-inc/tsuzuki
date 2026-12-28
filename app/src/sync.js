@@ -5,7 +5,7 @@
 // ・同じ記録が端末とクラウドの両方で変わっていたら、更新日時 _u が新しい方を残す
 // ・コレクション（お気に入りなど）は、両方の中身を合わせる
 import { SYNC_STORES, STORES, getAll, getOutbox, write, onWrite, clearLocal } from './db.js';
-import { loadUserData, collectionOf } from './store.js';
+import { user, loadUserData, collectionOf } from './store.js';
 import { orderPicks, setPicks, orderWants, monthOf } from './picks.js';
 import { app } from './state.js';
 
