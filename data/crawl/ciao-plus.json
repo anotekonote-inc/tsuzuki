@@ -16,7 +16,7 @@
    "kind": "連載",
    "title": "おねがいアイプリ フルカラーおさらい4コマ",
    "url": "https://ciao.shogakukan.co.jp/comics/title/00842",
-   "last_listed_at": "2026-12-28T10:28:45+09:00",
+   "last_listed_at": "2026-12-29T02:27:49+09:00",
    "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/842/banner_20260403141944ab9651f1e9b40ed9da64d2e50019f0db.jpg",
    "authors": [
     "タカラトミーアーツ",
@@ -37,7 +37,7 @@
    "kind": "連載",
    "title": "おかえりハニー",
    "url": "https://ciao.shogakukan.co.jp/comics/title/00225",
-   "last_listed_at": "2026-12-28T10:28:45+09:00",
+   "last_listed_at": "2026-12-29T02:27:49+09:00",
    "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/225/banner_202312071630526a0839f7be3827f5254087b0e5bee346.jpg",
    "authors": [
     "いわおかめめ"
@@ -56,7 +56,7 @@
    "kind": "連載",
    "title": "上杉くんは女の子をやめたい",
    "url": "https://ciao.shogakukan.co.jp/comics/title/00577",
-   "last_listed_at": "2026-12-28T10:28:45+09:00",
+   "last_listed_at": "2026-12-29T02:27:49+09:00",
    "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/577/banner_20241010111212f365f8af9d18764f3dc09d78b690f417.jpg",
    "generic": true,
    "list_only": true,
@@ -72,7 +72,7 @@
    "kind": "連載",
    "title": "メイドは恋する蜂谷くん",
    "url": "https://ciao.shogakukan.co.jp/comics/title/00247",
-   "last_listed_at": "2026-12-28T10:28:45+09:00",
+   "last_listed_at": "2026-12-29T02:27:49+09:00",
    "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/247/banner_20260220104232e47a5478c5c30a341c72e782832e9064.jpg",
    "generic": true,
    "list_only": true,
@@ -88,7 +88,7 @@
    "kind": "連載",
    "title": "１２歳。",
    "url": "https://ciao.shogakukan.co.jp/comics/title/00121",
-   "last_listed_at": "2026-12-28T10:28:45+09:00",
+   "last_listed_at": "2026-12-29T02:27:49+09:00",
    "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/121/banner_2023120716305227d1bae25716c2ef6060e178dc8b42d4.jpg",
    "generic": true,
    "list_only": true,
@@ -104,7 +104,7 @@
    "kind": "連載",
    "title": "シャイニング！",
    "url": "https://ciao.shogakukan.co.jp/comics/title/00279",
-   "last_listed_at": "2026-12-28T10:28:45+09:00",
+   "last_listed_at": "2026-12-29T02:27:49+09:00",
    "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/279/banner_20231207163052a1ca37eaa0844ebc71f7818f487fd08c.jpg",
    "generic": true,
    "list_only": true,
@@ -152,7 +152,7 @@
    "kind": "連載",
    "title": "ふしぎな猫のまち メルティア",
    "url": "https://ciao.shogakukan.co.jp/comics/title/00511",
-   "last_listed_at": "2026-12-28T10:28:45+09:00",
+   "last_listed_at": "2026-12-29T02:27:49+09:00",
    "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/511/banner_2026101611195222eb6a7af95cb33ae3f5754390a27763.jpg",
    "generic": true,
    "list_only": true,
@@ -184,7 +184,7 @@
    "kind": "連載",
    "title": "大人はわかってくれない。",
    "url": "https://ciao.shogakukan.co.jp/comics/title/00122",
-   "last_listed_at": "2026-12-28T10:28:45+09:00",
+   "last_listed_at": "2026-12-29T02:27:49+09:00",
    "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/122/banner_202312071630527790942c7d7ceaed0635a8ac3a27ec4d.jpg",
    "generic": true,
    "list_only": true,
@@ -216,7 +216,7 @@
    "kind": "連載",
    "title": "極上!! めちゃモテ委員長",
    "url": "https://ciao.shogakukan.co.jp/comics/title/00045",
-   "last_listed_at": "2026-12-28T10:28:45+09:00",
+   "last_listed_at": "2026-12-29T02:27:49+09:00",
    "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/45/banner_202312271200551dbcbbfbbdaad406e217e6fc46eea09c.jpg",
    "generic": true,
    "list_only": true,
@@ -225,17 +225,49 @@
     "#F5E4AD"
    ],
    "colors_from": "https://cdn.ciao.shogakukan.co.jp/static/titles/45/banner_202312271200551dbcbbfbbdaad406e217e6fc46eea09c.jpg"
+  },
+  "00893": {
+   "first_seen_at": "2026-12-29T02:27:49+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ぼっちくりすます！？",
+   "url": "https://ciao.shogakukan.co.jp/comics/title/00893",
+   "last_listed_at": "2026-12-29T02:27:49+09:00",
+   "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/893/banner_2026122422100881b11663f5dd585482bd338bba1c4fd2.jpg",
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#F5E3F5",
+    "#FBECF5"
+   ],
+   "colors_from": "https://cdn.ciao.shogakukan.co.jp/static/titles/893/banner_2026122422100881b11663f5dd585482bd338bba1c4fd2.jpg"
+  },
+  "00840": {
+   "first_seen_at": "2026-12-29T02:27:49+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ミルモでポン！にゅ～",
+   "url": "https://ciao.shogakukan.co.jp/comics/title/00840",
+   "last_listed_at": "2026-12-29T02:27:49+09:00",
+   "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/840/banner_202603051048157502a499812304e94a9c520149c17407.jpg",
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FEF99A",
+    "#B2E2FB"
+   ],
+   "colors_from": "https://cdn.ciao.shogakukan.co.jp/static/titles/840/banner_202603051048157502a499812304e94a9c520149c17407.jpg"
   }
  },
  "colors_run": {
-  "ok": 1,
+  "ok": 2,
   "bad": 0,
   "left": 0
  },
  "last_run": {
-  "at": "2026-12-28T10:28:45+09:00",
+  "at": "2026-12-29T02:27:49+09:00",
   "mode": "light",
-  "listed": 12,
+  "listed": 11,
   "checked": 0,
   "failed": 0,
   "left": 0

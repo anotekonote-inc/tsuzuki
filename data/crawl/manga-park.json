@@ -10,6 +10,25 @@
  },
  "first_run_at": "2026-12-28T00:13:21+09:00",
  "titles": {
+  "16": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "赤髪の白雪姫",
+   "url": "https://manga-park.com/title/16",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/g/l/2$7NSivAs.jpg?zkK7LMCr6KSeoWsEKv_cXh_zPEuUlAhE11fXxjpLD_M",
+   "authors": [
+    "あきづき空太"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#D5444C",
+    "#BDB2A4"
+   ],
+   "colors_from": "https://manga-park.com/static/t/g/l/2$7NSivAs.jpg"
+  },
   "52": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
    "baseline": true,
@@ -27,7 +46,27 @@
     "#FFFEE2",
     "#7ABBEC"
    ],
-   "colors_from": "https://manga-park.com/static/t/1g/l/2$ysGWwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/1g/l/2$ysGWwgw.jpg",
+   "unlisted": true
+  },
+  "53": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "14歳の恋",
+   "url": "https://manga-park.com/title/53",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1h/l/2$nviWwgw.jpg?_IMk9TZl-zz2TNN5wr9a_doES2dV_SQ2-Sou8TZXwRo",
+   "authors": [
+    "水谷フーカ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#C2EBFE",
+    "#95826C"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1h/l/2$nviWwgw.jpg"
   },
   "66": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -46,7 +85,27 @@
     "#D3BCCB",
     "#F593C4"
    ],
-   "colors_from": "https://manga-park.com/static/t/1u/l/2$yN6Wwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/1u/l/2$yN6Wwgw.jpg",
+   "unlisted": true
+  },
+  "77": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "軍師 黒田官兵衛伝",
+   "url": "https://manga-park.com/title/77",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/25/l/2$rviVwgw.jpg?e4645_QWxXAVYB7JWsTwpHzddwNXsJFlGmcLRRNKlpQ",
+   "authors": [
+    "重野なおき"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FEE8B7",
+    "#BD3432"
+   ],
+   "colors_from": "https://manga-park.com/static/t/25/l/2$rviVwgw.jpg"
   },
   "109": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -65,7 +124,8 @@
     "#FEFEFE",
     "#2B1B5C"
    ],
-   "colors_from": "https://manga-park.com/static/t/31/l/2$jtzQxgs.jpg"
+   "colors_from": "https://manga-park.com/static/t/31/l/2$jtzQxgs.jpg",
+   "unlisted": true
   },
   "131": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -84,7 +144,8 @@
     "#FEB6DC",
     "#EC339A"
    ],
-   "colors_from": "https://manga-park.com/static/t/3n/l/2$1q2Xwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/3n/l/2$1q2Xwgw.jpg",
+   "unlisted": true
   },
   "169": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -103,7 +164,65 @@
     "#3966BB",
     "#2BAC44"
    ],
-   "colors_from": "https://manga-park.com/static/t/4p/l/2$-piWwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/4p/l/2$-piWwgw.jpg",
+   "unlisted": true
+  },
+  "228": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "今夜は誰に抱かれたい？",
+   "url": "https://manga-park.com/title/228",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/6c/l/2$gJ6Wwgw.jpg?JCw50hrODqNDSbDsJvgnwnfJc_m1OBUabGsZ4ZOcjGY",
+   "authors": [
+    "新平かずえ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FEECEB",
+    "#FC55AA"
+   ],
+   "colors_from": "https://manga-park.com/static/t/6c/l/2$gJ6Wwgw.jpg"
+  },
+  "571": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "乙女ループ",
+   "url": "https://manga-park.com/title/571",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/fv/l/2$goGXwgw.jpg?4im9BNDVdc5dQroPBwS800K041gutyiJqBdvRLU817o",
+   "authors": [
+    "鬼龍駿河"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FF9C3D",
+    "#E40003"
+   ],
+   "colors_from": "https://manga-park.com/static/t/fv/l/2$goGXwgw.jpg"
+  },
+  "1036": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ワンダーハニー",
+   "url": "https://manga-park.com/title/1036",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/ss/l/2$iI2Wwgw.jpg?BDRenDUWulhwECSPWkHVrz-nrsWTbJLGwgg5NxhgeSk",
+   "authors": [
+    "絵夢羅"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FDF3DD",
+    "#FEAAB4"
+   ],
+   "colors_from": "https://manga-park.com/static/t/ss/l/2$iI2Wwgw.jpg"
   },
   "1613": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -125,7 +244,27 @@
     "#DB9201",
     "#FCB2B4"
    ],
-   "colors_from": "https://manga-park.com/static/t/18t/l/2$ytGVwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/18t/l/2$ytGVwgw.jpg",
+   "unlisted": true
+  },
+  "1682": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "結婚×レンアイ。",
+   "url": "https://manga-park.com/title/1682",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1aq/l/2$-NaWwgw.jpg?gXuTs1S6F3gzdZncUk4x7hPIKb-F6kZYon1sK7Ce2RM",
+   "authors": [
+    "萩尾彬"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FEFDFE",
+    "#F6CB44"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1aq/l/2$-NaWwgw.jpg"
   },
   "1817": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -144,7 +283,8 @@
     "#DBDCE4",
     "#DBB3B4"
    ],
-   "colors_from": "https://manga-park.com/static/t/1eh/l/2$-sSVwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/1eh/l/2$-sSVwgw.jpg",
+   "unlisted": true
   },
   "1898": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -163,7 +303,8 @@
     "#FFB3E4",
     "#FF7BCD"
    ],
-   "colors_from": "https://manga-park.com/static/t/1gq/l/2$orSXwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/1gq/l/2$orSXwgw.jpg",
+   "unlisted": true
   },
   "1934": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -182,7 +323,108 @@
     "#E23901",
     "#BBA494"
    ],
-   "colors_from": "https://manga-park.com/static/t/1hq/l/2$soWWwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/1hq/l/2$soWWwgw.jpg",
+   "unlisted": true
+  },
+  "2105": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "私達××しました",
+   "url": "https://manga-park.com/title/2105",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1mh/l/2$8uiWwgw.jpg?SJmL4fvLqKv-nAsUkjlYK7sFtODCLaVUYhakhPhv3SY",
+   "authors": [
+    "空あすか"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#DC6B8B",
+    "#EBB5C3"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1mh/l/2$8uiWwgw.jpg"
+  },
+  "2426": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "隣の席の神崎くんとセックスしてしまった",
+   "url": "https://manga-park.com/title/2426",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1ve/l/2$6J_awQs.jpg?KCueITavTa8OMgP8qiamgRUja0cKart4Akx1G9hhmD0",
+   "authors": [
+    "花宮初"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FDD3A3",
+    "#FC93CB"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1ve/l/2$6J_awQs.jpg"
+  },
+  "2429": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "Sランクモンスターの《ベヒーモス》だけど、猫と間違われてエルフ娘の騎士（ペット）として暮らしてます",
+   "url": "https://manga-park.com/title/2429",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1vh/l/2$gKGXwgw.jpg?JscNUr2qarCqUqc_KRM5Uc1cAV2WU8xeyvhBctM1LcA",
+   "authors": [
+    "漫画",
+    "東雲太郎",
+    "原作",
+    "銀翼のぞみ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#ECD6BA",
+    "#F5CA61"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1vh/l/2$gKGXwgw.jpg"
+  },
+  "2678": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ひとくちダンキラ!!!",
+   "url": "https://manga-park.com/title/2678",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/22e/l/2$ioeXwgw.jpg?nFbWFUAtH2kruPr5ltv2zo5l_ixQXugG1RZXaW3t1nY",
+   "authors": [
+    "株式会社コナミデジタルエンタテインメント",
+    "池ジュン子"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#F4CA5A",
+    "#C48B33"
+   ],
+   "colors_from": "https://manga-park.com/static/t/22e/l/2$ioeXwgw.jpg"
+  },
+  "6572": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "働きマン",
+   "url": "https://manga-park.com/title/6572",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/52k/l/2$jviWwgw.jpg?yS4S-V8GOlfU9OakUExkYMU0Rl0IhkhDVq-1cP-7nKA",
+   "authors": [
+    "安野モヨコ",
+    "コルク"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FE6C35",
+    "#8C330B"
+   ],
+   "colors_from": "https://manga-park.com/static/t/52k/l/2$jviWwgw.jpg"
   },
   "10367": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -201,7 +443,8 @@
     "#FED3CB",
     "#D3EDFD"
    ],
-   "colors_from": "https://manga-park.com/static/t/7zz/l/2$wMWVwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/7zz/l/2$wMWVwgw.jpg",
+   "unlisted": true
   },
   "11432": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -220,7 +463,8 @@
     "#FDECD3",
     "#FEB4EB"
    ],
-   "colors_from": "https://manga-park.com/static/t/8tk/l/2$hsOHmw0.jpg"
+   "colors_from": "https://manga-park.com/static/t/8tk/l/2$hsOHmw0.jpg",
+   "unlisted": true
   },
   "11957": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -241,7 +485,46 @@
     "#E4CBBB",
     "#FFA4B3"
    ],
-   "colors_from": "https://manga-park.com/static/t/985/l/2$iMiWwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/985/l/2$iMiWwgw.jpg",
+   "unlisted": true
+  },
+  "13862": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "週末レイヤーだってHな恋がしたいっ！",
+   "url": "https://manga-park.com/title/13862",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/ap2/l/2$gqeX4As.jpg?sROCtZ6pak9iVLA52nhJQN7J-UX4NNfpi-osPhy1h5A",
+   "authors": [
+    "黒白音子"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FCFDFE",
+    "#FD7BBD"
+   ],
+   "colors_from": "https://manga-park.com/static/t/ap2/l/2$gqeX4As.jpg"
+  },
+  "17857": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "情熱のアレ 夫婦編 ～夫婦はレスになってから！～",
+   "url": "https://manga-park.com/title/17857",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/ds1/l/2$tNOWwgw.jpg?rIy-isRza3qzeqYuQeBfwrvTJpKEfaIUhD5USKzzlC0",
+   "authors": [
+    "花津ハナヨ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#EBE2F5",
+    "#F3ECDB"
+   ],
+   "colors_from": "https://manga-park.com/static/t/ds1/l/2$tNOWwgw.jpg"
   },
   "20068": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -249,7 +532,7 @@
    "kind": "連載",
    "title": "花とゆめmini",
    "url": "https://manga-park.com/title/20068",
-   "last_listed_at": "2026-12-28T10:35:14+09:00",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
    "thumb": "https://manga-park.com/static/t/fhg/l/2$qIiXwgw.jpg?jCgMjyl4HuTgZ8bjoBbHKGQkZKQTQTxckKoKEhQZL6o",
    "authors": [
     "花とゆめ"
@@ -279,7 +562,8 @@
     "#F3ABCA",
     "#FF65B4"
    ],
-   "colors_from": "https://manga-park.com/static/t/fhs/l/2$1NuVwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/fhs/l/2$1NuVwgw.jpg",
+   "unlisted": true
   },
   "20086": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -298,7 +582,8 @@
     "#BC6E23",
     "#CD35C3"
    ],
-   "colors_from": "https://manga-park.com/static/t/fhy/l/2$ht2Wwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/fhy/l/2$ht2Wwgw.jpg",
+   "unlisted": true
   },
   "20224": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -317,7 +602,27 @@
     "#AC0101",
     "#FFFE00"
    ],
-   "colors_from": "https://manga-park.com/static/t/fls/l/2$tuiVwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/fls/l/2$tuiVwgw.jpg",
+   "unlisted": true
+  },
+  "21385": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "紅茶王子",
+   "url": "https://manga-park.com/title/21385",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/gi1/l/2$iOLj5Qs.jpg?K86peNEKS49A_dYdhxLN6bWZXClSDNJB6T8iWnpVAU4",
+   "authors": [
+    "山田南平"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FCF3EC",
+    "#643A24"
+   ],
+   "colors_from": "https://manga-park.com/static/t/gi1/l/2$iOLj5Qs.jpg"
   },
   "32765": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -336,7 +641,27 @@
     "#FDE3ED",
     "#FDA5D2"
    ],
-   "colors_from": "https://manga-park.com/static/t/pa5/l/2$5sqWwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/pa5/l/2$5sqWwgw.jpg",
+   "unlisted": true
+  },
+  "33946": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "理想の彼氏のはずなのに",
+   "url": "https://manga-park.com/title/33946",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/q6y/l/2$qN-Vwgw.jpg?ziotKZ_lCqXlnxXeKCZIrs4z8PjRw7AWmda9uPJBs-Y",
+   "authors": [
+    "ののい"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#FECAC3"
+   ],
+   "colors_from": "https://manga-park.com/static/t/q6y/l/2$qN-Vwgw.jpg"
   },
   "37267": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -344,7 +669,7 @@
    "kind": "連載",
    "title": "花とゆめ読切特集",
    "url": "https://manga-park.com/title/37267",
-   "last_listed_at": "2026-12-28T10:35:14+09:00",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
    "thumb": "https://manga-park.com/static/t/sr7/l/2$yoPy5ww.jpg?_UO2P-HOjGP350P93S5GpoqSps7Ja3NxvHoPuQI04KU",
    "authors": [
     "草凪みずほ",
@@ -359,6 +684,26 @@
     "#FF6394"
    ],
    "colors_from": "https://manga-park.com/static/t/sr7/l/2$yoPy5ww.jpg"
+  },
+  "38398": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "インゴシマ",
+   "url": "https://manga-park.com/title/38398",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/tmm/l/2$7PmWwgw.jpg?VtfpiWyhXJkOL-TL5VVNBtPZ4c0VsHrtATNfjqnZ8R4",
+   "authors": [
+    "田中克樹・天下雌子",
+    "マンガボックス"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#6B1B14",
+    "#C2533C"
+   ],
+   "colors_from": "https://manga-park.com/static/t/tmm/l/2$7PmWwgw.jpg"
   },
   "43120": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -377,7 +722,8 @@
     "#FEFEFD",
     "#345265"
    ],
-   "colors_from": "https://manga-park.com/static/t/x9s/l/2$9L6Vwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/x9s/l/2$9L6Vwgw.jpg",
+   "unlisted": true
   },
   "44983": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -396,7 +742,8 @@
     "#FEFEFE",
     "#D57384"
    ],
-   "colors_from": "https://manga-park.com/static/t/ypj/l/2$8uXpjQw.jpg"
+   "colors_from": "https://manga-park.com/static/t/ypj/l/2$8uXpjQw.jpg",
+   "unlisted": true
   },
   "46234": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -415,7 +762,84 @@
     "#AB92B5",
     "#FA7C9A"
    ],
-   "colors_from": "https://manga-park.com/static/t/zoa/l/2$_NKVwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/zoa/l/2$_NKVwgw.jpg",
+   "unlisted": true
+  },
+  "48691": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "小悪魔ワンコの甘やかし方",
+   "url": "https://manga-park.com/title/48691",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/11kj/l/2$loagnw0.jpg?jibKd2RdRKh0IzSA4LAJVTlQuHIM3dRt1-XFQbMlxQA",
+   "authors": [
+    "青山春兎"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#EC3B8B",
+    "#F4B4D3"
+   ],
+   "colors_from": "https://manga-park.com/static/t/11kj/l/2$loagnw0.jpg"
+  },
+  "52816": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "その記憶はありません",
+   "url": "https://manga-park.com/title/52816",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/14r4/l/2$krXGow0.jpg?kwsFVKQ8HdIu3GFffjRzh4-kpZzniKpINAY52wHxrb4",
+   "authors": [
+    "愛葉もーこ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FDDAE5",
+    "#6C3B8C"
+   ],
+   "colors_from": "https://manga-park.com/static/t/14r4/l/2$krXGow0.jpg"
+  },
+  "54400": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "見ないで、先生",
+   "url": "https://manga-park.com/title/54400",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/15z4/l/2$7ID9sQ0.jpg?MyHMyo2cwKxp5b71B6fzN3xV0qbTwJsWrznIUCgmZi0",
+   "authors": [
+    "狗飼ミギ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FDE5E2",
+    "#333232"
+   ],
+   "colors_from": "https://manga-park.com/static/t/15z4/l/2$7ID9sQ0.jpg"
+  },
+  "55195": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ホーリーランド",
+   "url": "https://manga-park.com/title/55195",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/16l7/l/2$noeWwgw.jpg?wcLfzEJJIcJsvzVkgoDQLxr0zNDn6nT9AkvCaEibdKQ",
+   "authors": [
+    "森恒二"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#6A8A9D",
+    "#E20213"
+   ],
+   "colors_from": "https://manga-park.com/static/t/16l7/l/2$noeWwgw.jpg"
   },
   "55354": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -434,7 +858,8 @@
     "#BDBCBB",
     "#A21C1C"
    ],
-   "colors_from": "https://manga-park.com/static/t/16pm/l/2$1OqWwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/16pm/l/2$1OqWwgw.jpg",
+   "unlisted": true
   },
   "55357": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -453,7 +878,8 @@
     "#F4CCA3",
     "#FC0101"
    ],
-   "colors_from": "https://manga-park.com/static/t/16pp/l/2$lOuWwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/16pp/l/2$lOuWwgw.jpg",
+   "unlisted": true
   },
   "55885": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -472,7 +898,8 @@
     "#FEF2FA",
     "#AD6BED"
    ],
-   "colors_from": "https://manga-park.com/static/t/174d/l/2$2rqXwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/174d/l/2$2rqXwgw.jpg",
+   "unlisted": true
   },
   "55891": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -492,7 +919,48 @@
     "#F28BB6",
     "#1C134B"
    ],
-   "colors_from": "https://manga-park.com/static/t/174j/l/2$toKXwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/174j/l/2$toKXwgw.jpg",
+   "unlisted": true
+  },
+  "56425": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ユリア１００式",
+   "url": "https://manga-park.com/title/56425",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/17jd/l/2$vKmXwgw.jpg?x5hzMyzBCq81_lPjk0GmBvAm-HVEC0lTbc4yLCB0lv8",
+   "authors": [
+    "原田重光",
+    "原作 萩尾ノブト",
+    "作画"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FEF58B",
+    "#FEACEC"
+   ],
+   "colors_from": "https://manga-park.com/static/t/17jd/l/2$vKmXwgw.jpg"
+  },
+  "58211": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "土かぶりのエレナ姫",
+   "url": "https://manga-park.com/title/58211",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/18wz/l/2$wJXu8gw.jpg?Xm57tuaVuGay9DFUJMN5Ad2WV5GG6tc3J141oQXmpkk",
+   "authors": [
+    "晴海ひつじ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#E9E5D5",
+    "#CCAB8B"
+   ],
+   "colors_from": "https://manga-park.com/static/t/18wz/l/2$wJXu8gw.jpg"
   },
   "61651": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -511,7 +979,8 @@
     "#EBAA8D",
     "#242B64"
    ],
-   "colors_from": "https://manga-park.com/static/t/1bkj/l/2$7o6Wwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/1bkj/l/2$7o6Wwgw.jpg",
+   "unlisted": true
   },
   "61654": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -530,7 +999,46 @@
     "#FEFEFE",
     "#E94C6C"
    ],
-   "colors_from": "https://manga-park.com/static/t/1bkm/l/2$lvKWwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/1bkm/l/2$lvKWwgw.jpg",
+   "unlisted": true
+  },
+  "63805": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "下足痕踏んじゃいました",
+   "url": "https://manga-park.com/title/63805",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1d8d/l/2$6rWWwgw.jpg?zF3BFRbbqzxK5pvaZxIoho9uTRlJwsUbbLU7zMenNk4",
+   "authors": [
+    "麻生みこと"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#E4E53B",
+    "#AAE1E6"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1d8d/l/2$6rWWwgw.jpg"
+  },
+  "64108": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "欲情されると困ります。",
+   "url": "https://manga-park.com/title/64108",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1dgs/l/2$vp2Xwgw.jpg?WXKS3_KsyAVlqnP7XzgjwwMQtc71SAceOvDM0539edM",
+   "authors": [
+    "ささだあすか"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#EBBBA4",
+    "#FE8BB2"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1dgs/l/2$vp2Xwgw.jpg"
   },
   "64150": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -549,7 +1057,27 @@
     "#EBCBAC",
     "#6B87BE"
    ],
-   "colors_from": "https://manga-park.com/static/t/1dhy/l/2$4PqVwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/1dhy/l/2$4PqVwgw.jpg",
+   "unlisted": true
+  },
+  "64463": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "セカンドバージン・シリーズ",
+   "url": "https://manga-park.com/title/64463",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1dqn/l/2$5N6Wwgw.jpg?JYHQie-70aEoADPEn5CO9sDQTV-m-EKd6X79UKs0RU8",
+   "authors": [
+    "松川祐里子"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FCDCCA",
+    "#F29BB4"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1dqn/l/2$5N6Wwgw.jpg"
   },
   "64826": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -568,7 +1096,27 @@
     "#FDFDFD",
     "#FEB4D4"
    ],
-   "colors_from": "https://manga-park.com/static/t/1e0q/l/2$luCWwgw.jpg"
+   "colors_from": "https://manga-park.com/static/t/1e0q/l/2$luCWwgw.jpg",
+   "unlisted": true
+  },
+  "66578": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "はずかしくってあまいこと",
+   "url": "https://manga-park.com/title/66578",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1fde/l/2$8IygoQ0.jpg?hQ1TJfWIcI19j60XR_nbCTrRTE6-KQreJa8Z8RPA3Ok",
+   "authors": [
+    "角野ユウ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FEEDDC",
+    "#595464"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1fde/l/2$8IygoQ0.jpg"
   },
   "67226": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -587,7 +1135,84 @@
     "#FEECFA",
     "#E4AC83"
    ],
-   "colors_from": "https://manga-park.com/static/t/1fve/l/2$ov7svww.jpg"
+   "colors_from": "https://manga-park.com/static/t/1fve/l/2$ov7svww.jpg",
+   "unlisted": true
+  },
+  "69082": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "災厄にして惑わず",
+   "url": "https://manga-park.com/title/69082",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1hay/l/2$mMjmxQw.jpg?kOZkysA9QkrycwjTse-Kxc7Bgb5hDplImn1dLyGXiyg",
+   "authors": [
+    "嶋二"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#8C5D55",
+    "#FACBAD"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1hay/l/2$mMjmxQw.jpg"
+  },
+  "70327": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "アパレルワーカーズ！",
+   "url": "https://manga-park.com/title/70327",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1i9j/l/2$iI-3xgw.jpg?cx-37QXLBDGlxotDWIG-Z9-YFAquc6-c-YuXp8kYDBs",
+   "authors": [
+    "樫野宇季"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FEFDFD",
+    "#FE847B"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1i9j/l/2$iI-3xgw.jpg"
+  },
+  "70825": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "イケメン騎士を拾ったんだがどうしたらいい？ ～恋するMOON DOGスピンオフ～",
+   "url": "https://manga-park.com/title/70825",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1ind/l/2$4ouoygw.jpg?FgT80wt8uMUtTq4gt0u7pBlvW0LOa0HywrYi-2S5CnU",
+   "authors": [
+    "山田南平"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#F2ECE5",
+    "#9D7B63"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1ind/l/2$4ouoygw.jpg"
+  },
+  "71318": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "貢ぎ物は冷血領主に運命を捧げる",
+   "url": "https://manga-park.com/title/71318",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1j12/l/2$vNDvyww.jpg?ror2OM1W0KeD8B_-rl21va3Y40nqpzNMb8n6q2STiNQ",
+   "authors": [
+    "石原ケイコ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#2C54AB",
+    "#74748C"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1j12/l/2$vNDvyww.jpg"
   },
   "71321": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -606,7 +1231,8 @@
     "#6D435B",
     "#FCD47E"
    ],
-   "colors_from": "https://manga-park.com/static/t/1j15/l/2$9s_7yww.jpg"
+   "colors_from": "https://manga-park.com/static/t/1j15/l/2$9s_7yww.jpg",
+   "unlisted": true
   },
   "71345": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -625,7 +1251,8 @@
     "#FBDDCB",
     "#93746B"
    ],
-   "colors_from": "https://manga-park.com/static/t/1j1t/l/2$0pTHyww.jpg"
+   "colors_from": "https://manga-park.com/static/t/1j1t/l/2$0pTHyww.jpg",
+   "unlisted": true
   },
   "73759": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -644,7 +1271,8 @@
     "#FBDAC4",
     "#FE3A7B"
    ],
-   "colors_from": "https://manga-park.com/static/t/1kwv/l/2$qKSejA0.jpg"
+   "colors_from": "https://manga-park.com/static/t/1kwv/l/2$qKSejA0.jpg",
+   "unlisted": true
   },
   "73765": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -663,7 +1291,27 @@
     "#DB6C5A",
     "#FE54EC"
    ],
-   "colors_from": "https://manga-park.com/static/t/1kx1/l/2$gozQ0ww.jpg"
+   "colors_from": "https://manga-park.com/static/t/1kx1/l/2$gozQ0ww.jpg",
+   "unlisted": true
+  },
+  "73822": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "年年百暗殺恋歌",
+   "url": "https://manga-park.com/title/73822",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1kym/l/2$tJ7O2ww.jpg?MqxV0cYHULgFBclFOw2LCeAR5EgJjMLyd0CKLWhyDEI",
+   "authors": [
+    "草川為"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#AC3B5B",
+    "#63744B"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1kym/l/2$tJ7O2ww.jpg"
   },
   "74041": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -682,7 +1330,46 @@
     "#FDA4D4",
     "#01027C"
    ],
-   "colors_from": "https://manga-park.com/static/t/1l4p/l/2$-ojH0gw.jpg"
+   "colors_from": "https://manga-park.com/static/t/1l4p/l/2$-ojH0gw.jpg",
+   "unlisted": true
+  },
+  "74047": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ふつつかものですが、溺愛してください。～政略結婚は恋の始まり!?～",
+   "url": "https://manga-park.com/title/74047",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1l4v/l/2$xsT60gw.jpg?6ShovQlq4DVpP8zNF_eiVq__UtrGR-5CwL6OpTj1pEI",
+   "authors": [
+    "幸姫ピチコ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FFEDF3",
+    "#FD6B82"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1l4v/l/2$xsT60gw.jpg"
+  },
+  "75223": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "29歳・地味局の突然なモテ期～年下後輩とオフィスで抜かず3発",
+   "url": "https://manga-park.com/title/75223",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1m1j/l/2$1sO41Qw.jpg?xgNgQ-ae8_odgUkfqCUZt0h3sqnbrJp7Pu5JB8otBHA",
+   "authors": [
+    "高山ねむ子"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FEFDFD",
+    "#736C92"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1m1j/l/2$1sO41Qw.jpg"
   },
   "75277": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -701,7 +1388,123 @@
     "#FBCC9C",
     "#FFABBC"
    ],
-   "colors_from": "https://manga-park.com/static/t/1m31/l/2$0p7u1Aw.jpg"
+   "colors_from": "https://manga-park.com/static/t/1m31/l/2$0p7u1Aw.jpg",
+   "unlisted": true
+  },
+  "75280": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ペンと手錠と事実婚",
+   "url": "https://manga-park.com/title/75280",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1m34/l/2$sr_u1Aw.jpg?-Er8oFSMXNris9Eok1b4W5_OhsOUk08cD-Xikwb2irE",
+   "authors": [
+    "椹木伸一",
+    "ガス山タンク"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#A379A4",
+    "#2D1A4B"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1m34/l/2$sr_u1Aw.jpg"
+  },
+  "75408": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "俺と上司のかくしごと",
+   "url": "https://manga-park.com/title/75408",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1m6o/l/2$6KXr1gw.jpg?_AbNS4D8_7WX8pZPRSUzbxagn6rse2yTrhO-h8I8im8",
+   "authors": [
+    "嘉島ちあき"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FFEAC9",
+    "#B67353"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1m6o/l/2$6KXr1gw.jpg"
+  },
+  "76908": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ハイスペすぎる次期社長がなぜか私(本の虫)にご執心!?",
+   "url": "https://manga-park.com/title/76908",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1ncc/l/2$lP6C3Aw.jpg?bgMf8P2vAL6wiz_NlDl9anLcOosRWGjFAaQV7xQTJN4",
+   "authors": [
+    "Ryoko"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#F15C96",
+    "#6B6999"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1ncc/l/2$lP6C3Aw.jpg"
+  },
+  "77058": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ナカまであいして",
+   "url": "https://manga-park.com/title/77058",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1ngi/l/2$upqs3Aw.jpg?ny6QyFiHdPCVPbSIlvucfhCM9UYYq4kBo6lpalfrV_E",
+   "authors": [
+    "百瀬あん"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#2C1B3B",
+    "#8599CB"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1ngi/l/2$upqs3Aw.jpg"
+  },
+  "78189": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "魔法使い様の愛し方",
+   "url": "https://manga-park.com/title/78189",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1obx/l/2$hvKJ3gw.jpg?rBflGeM6e1akaMbwbgNOVJWAOjwSVGHgwpCVoqY8pNg",
+   "authors": [
+    "暁"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FDFDFD",
+    "#FEA4E4"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1obx/l/2$hvKJ3gw.jpg"
+  },
+  "78645": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ハローハロー NEXT KINGDOM",
+   "url": "https://manga-park.com/title/78645",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1ool/l/2$kOS93ww.jpg?lDtcuzjZjgCz-IembxdEaWM9dyFuKXs1RBUqDWuSl6s",
+   "authors": [
+    "藤崎真緒"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#4A6DBB",
+    "#FFC2EB"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1ool/l/2$kOS93ww.jpg"
   },
   "79068": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -709,7 +1512,7 @@
    "kind": "連載",
    "title": "マンガPark読切特集",
    "url": "https://manga-park.com/title/79068",
-   "last_listed_at": "2026-12-28T10:35:14+09:00",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
    "thumb": "https://manga-park.com/static/t/1p0c/l/2$wITy5ww.jpg?ZlNHihKEDBU15qorT9Foh5MD6bWVOTCwU3BBd6pTwAA",
    "authors": [
     "もとちこゆ"
@@ -739,7 +1542,27 @@
     "#7CA3FE",
     "#7C4B3B"
    ],
-   "colors_from": "https://manga-park.com/static/t/1psf/l/2$gs--3ww.jpg"
+   "colors_from": "https://manga-park.com/static/t/1psf/l/2$gs--3ww.jpg",
+   "unlisted": true
+  },
+  "80085": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "あやかし、あまやかし",
+   "url": "https://manga-park.com/title/80085",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1psl/l/2$jNG-3ww.jpg?QfkQky1IhbDkPKaaap2jVpjibXx7VoE6t8EcUzUv5g8",
+   "authors": [
+    "黒兎ももか"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#E4A4A3",
+    "#F3727C"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1psl/l/2$jNG-3ww.jpg"
   },
   "80118": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -758,7 +1581,27 @@
     "#FDDDDB",
     "#AAAAB3"
    ],
-   "colors_from": "https://manga-park.com/static/t/1pti/l/2$1tLL3ww.jpg"
+   "colors_from": "https://manga-park.com/static/t/1pti/l/2$1tLL3ww.jpg",
+   "unlisted": true
+  },
+  "80490": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "君を映して離さない",
+   "url": "https://manga-park.com/title/80490",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1q3u/l/2$yJfu8gw.jpg?_giAPRoKMKBJBT90BteyuvEbikUGee0IvTfdE1AUlkk",
+   "authors": [
+    "月本弓"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FDFDFE",
+    "#3D395B"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1q3u/l/2$yJfu8gw.jpg"
   },
   "80664": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -777,7 +1620,8 @@
     "#727C5C",
     "#DDCCB9"
    ],
-   "colors_from": "https://manga-park.com/static/t/1q8o/l/2$iJyt5Aw.jpg"
+   "colors_from": "https://manga-park.com/static/t/1q8o/l/2$iJyt5Aw.jpg",
+   "unlisted": true
   },
   "81873": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -796,7 +1640,8 @@
     "#F1E2CF",
     "#C9827C"
    ],
-   "colors_from": "https://manga-park.com/static/t/1r69/l/2$7oejnQ0.jpg"
+   "colors_from": "https://manga-park.com/static/t/1r69/l/2$7oejnQ0.jpg",
+   "unlisted": true
   },
   "82632": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -815,7 +1660,8 @@
     "#CBAD92",
     "#FCECEB"
    ],
-   "colors_from": "https://manga-park.com/static/t/1rrc/l/2$0PHa6Aw.jpg"
+   "colors_from": "https://manga-park.com/static/t/1rrc/l/2$0PHa6Aw.jpg",
+   "unlisted": true
   },
   "82644": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -834,7 +1680,8 @@
     "#F4DCE2",
     "#9B7483"
    ],
-   "colors_from": "https://manga-park.com/static/t/1rro/l/2$oonP6Qw.jpg"
+   "colors_from": "https://manga-park.com/static/t/1rro/l/2$oonP6Qw.jpg",
+   "unlisted": true
   },
   "83064": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -842,7 +1689,7 @@
    "kind": "連載",
    "title": "LaLa読切特集",
    "url": "https://manga-park.com/title/83064",
-   "last_listed_at": "2026-12-28T10:35:14+09:00",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
    "thumb": "https://manga-park.com/static/t/1s3c/l/2$8K2jkA0.jpg?JL1kHl3ualR-3ILkigDcgp-MLJ_HdTUEOh5SBRWZXms",
    "authors": [
     "湊川ルネ",
@@ -856,6 +1703,44 @@
     "#D4939B"
    ],
    "colors_from": "https://manga-park.com/static/t/1s3c/l/2$8K2jkA0.jpg"
+  },
+  "83823": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "なかからとかして愛してあげる",
+   "url": "https://manga-park.com/title/83823",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1sof/l/2$tJKj6ww.jpg?Epe32fBT3bebIHh7ZFtkayC5b0FLAqGPoFLGjOHfUMA",
+   "authors": [
+    "野萩あき"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FEEDDD",
+    "#FD94C1"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1sof/l/2$tJKj6ww.jpg"
+  },
+  "83937": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "これきりなんて、誰が言った？",
+   "url": "https://manga-park.com/title/83937",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1srl/l/2$yK-s7Aw.jpg?m__mgUy28yHARHxKrI4pMTmcnJ7wkgsX6HTOdmXMQOk",
+   "authors": [
+    "石水真"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#8E4439",
+    "#FE5BBC"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1srl/l/2$yK-s7Aw.jpg"
   },
   "84015": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -874,7 +1759,8 @@
     "#9B6B63",
     "#D90D1C"
    ],
-   "colors_from": "https://manga-park.com/static/t/1str/l/2$5rX_7Aw.jpg"
+   "colors_from": "https://manga-park.com/static/t/1str/l/2$5rX_7Aw.jpg",
+   "unlisted": true
   },
   "84924": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -893,7 +1779,8 @@
     "#444353",
     "#8E838C"
    ],
-   "colors_from": "https://manga-park.com/static/t/1tj0/l/2$7Kic7ww.jpg"
+   "colors_from": "https://manga-park.com/static/t/1tj0/l/2$7Kic7ww.jpg",
+   "unlisted": true
   },
   "85965": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -912,7 +1799,8 @@
     "#D4EDBB",
     "#D385AA"
    ],
-   "colors_from": "https://manga-park.com/static/t/1ubx/l/2$5urh8ww.jpg"
+   "colors_from": "https://manga-park.com/static/t/1ubx/l/2$5urh8ww.jpg",
+   "unlisted": true
   },
   "86295": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -931,7 +1819,27 @@
     "#DCD3C5",
     "#C2A369"
    ],
-   "colors_from": "https://manga-park.com/static/t/1ul3/l/2$4vaahg0.jpg"
+   "colors_from": "https://manga-park.com/static/t/1ul3/l/2$4vaahg0.jpg",
+   "unlisted": true
+  },
+  "86715": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "彼が俺を好きすぎて困る",
+   "url": "https://manga-park.com/title/86715",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1uwr/l/2$hMTj8gw.jpg?mPwm96RvT66na5a7N2OlG1E7WxVS0xH3UZMnj63zc28",
+   "authors": [
+    "大和名瀬"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FEFDFD",
+    "#FE9BD5"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1uwr/l/2$hMTj8gw.jpg"
   },
   "87162": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -951,7 +1859,27 @@
     "#FCE2DD",
     "#F25474"
    ],
-   "colors_from": "https://manga-park.com/static/t/1v96/l/2$6vKq8ww.jpg"
+   "colors_from": "https://manga-park.com/static/t/1v96/l/2$6vKq8ww.jpg",
+   "unlisted": true
+  },
+  "87165": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "当て馬の相手役になっちゃった話",
+   "url": "https://manga-park.com/title/87165",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1v99/l/2$tsPI9gw.jpg?d36zzv4eCUjb1OhSPOqTiCqwm3Xhu72761fAB51IshU",
+   "authors": [
+    "おとと"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#D33E5E",
+    "#03E4E3"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1v99/l/2$tsPI9gw.jpg"
   },
   "88260": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -970,7 +1898,8 @@
     "#FEFEFE",
     "#C3B593"
    ],
-   "colors_from": "https://manga-park.com/static/t/1w3o/l/2$mrfP-Qw.jpg"
+   "colors_from": "https://manga-park.com/static/t/1w3o/l/2$mrfP-Qw.jpg",
+   "unlisted": true
   },
   "88545": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -989,7 +1918,8 @@
     "#7B2C2D",
     "#E53975"
    ],
-   "colors_from": "https://manga-park.com/static/t/1wbl/l/2$3NKt-gw.jpg"
+   "colors_from": "https://manga-park.com/static/t/1wbl/l/2$3NKt-gw.jpg",
+   "unlisted": true
   },
   "88596": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1008,7 +1938,8 @@
     "#BCAAA4",
     "#FEFEFE"
    ],
-   "colors_from": "https://manga-park.com/static/t/1wd0/l/2$zty4-ww.jpg"
+   "colors_from": "https://manga-park.com/static/t/1wd0/l/2$zty4-ww.jpg",
+   "unlisted": true
   },
   "90906": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1027,7 +1958,8 @@
     "#E3CBF9",
     "#0100BA"
    ],
-   "colors_from": "https://manga-park.com/static/t/1y56/l/2$xLWtng0.jpg"
+   "colors_from": "https://manga-park.com/static/t/1y56/l/2$xLWtng0.jpg",
+   "unlisted": true
   },
   "91143": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1046,7 +1978,27 @@
     "#FE648A",
     "#F47402"
    ],
-   "colors_from": "https://manga-park.com/static/t/1ybr/l/2$3vzP_gw.jpg"
+   "colors_from": "https://manga-park.com/static/t/1ybr/l/2$3vzP_gw.jpg",
+   "unlisted": true
+  },
+  "91173": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "GOOD BOY中毒",
+   "url": "https://manga-park.com/title/91173",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1ycl/l/2$9o6DgA0.jpg?cBiIC2QVZOJ8FKEGj5Rp86bt9-vmZErpUCXtBe964QY",
+   "authors": [
+    "ともち"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#6C0505",
+    "#A40100"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1ycl/l/2$9o6DgA0.jpg"
   },
   "91185": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1065,7 +2017,27 @@
     "#FEEBE3",
     "#E394AA"
    ],
-   "colors_from": "https://manga-park.com/static/t/1ycx/l/2$vubPgA0.jpg"
+   "colors_from": "https://manga-park.com/static/t/1ycx/l/2$vubPgA0.jpg",
+   "unlisted": true
+  },
+  "91299": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "恋じゃないならなんなのさ",
+   "url": "https://manga-park.com/title/91299",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/1yg3/l/2$5sPPgA0.jpg?T7yRLcPPN4t_vtTuh3maYbk83XmnTJ9ENH9hC8yng9I",
+   "authors": [
+    "渡辺祥智"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FEFEFD",
+    "#A35B6D"
+   ],
+   "colors_from": "https://manga-park.com/static/t/1yg3/l/2$5sPPgA0.jpg"
   },
   "91758": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1084,7 +2056,84 @@
     "#F5E3D3",
     "#82DDE1"
    ],
-   "colors_from": "https://manga-park.com/static/t/1ysu/l/2$3IOy_ww.jpg"
+   "colors_from": "https://manga-park.com/static/t/1ysu/l/2$3IOy_ww.jpg",
+   "unlisted": true
+  },
+  "93663": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "出来損ないの魔女は獅子公爵と蜜婚する",
+   "url": "https://manga-park.com/title/93663",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/209r/l/2$lvSpmg0.jpg?_8YyK-B-qA9CXA_rWX0ARDVObHXBn2IEzvVE3TgnvTM",
+   "authors": [
+    "水谷京子"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FE6BA4",
+    "#DCBC7D"
+   ],
+   "colors_from": "https://manga-park.com/static/t/209r/l/2$lvSpmg0.jpg"
+  },
+  "95398": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "嫌われ令嬢は銀の王子に甘やかされる～復讐から溺愛までお任せください～",
+   "url": "https://manga-park.com/title/95398",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/21ly/l/2$gMXWiQ0.jpg?4OPKq-_jjZRfzSJmUTdmvdl4X_YDm_48wdBPXafa78M",
+   "authors": [
+    "冬森雪湖"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#E4DCDB",
+    "#7D8ACB"
+   ],
+   "colors_from": "https://manga-park.com/static/t/21ly/l/2$gMXWiQ0.jpg"
+  },
+  "95428": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "死神の職場",
+   "url": "https://manga-park.com/title/95428",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/21ms/l/2$5rGtng0.jpg?Dnbq3dveL3neUAz3pIyyhtzPUXVgIhdjTw25iqPoCBU",
+   "authors": [
+    "うだつ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#323232",
+    "#FBE344"
+   ],
+   "colors_from": "https://manga-park.com/static/t/21ms/l/2$5rGtng0.jpg"
+  },
+  "95509": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "きみと一緒に通いたい",
+   "url": "https://manga-park.com/title/95509",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/21p1/l/2$poT4hw0.jpg?DBzSM_6-9KJ_gOtaqV9U2g3sq0IzY8mtLVBr-aNjo60",
+   "authors": [
+    "うおやま"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#ACACAC"
+   ],
+   "colors_from": "https://manga-park.com/static/t/21p1/l/2$poT4hw0.jpg"
   },
   "95962": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1104,7 +2153,8 @@
     "#E4C4C3",
     "#A47D7C"
    ],
-   "colors_from": "https://manga-park.com/static/t/221m/l/2$jNmziw0.jpg"
+   "colors_from": "https://manga-park.com/static/t/221m/l/2$jNmziw0.jpg",
+   "unlisted": true
   },
   "96475": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1123,7 +2173,8 @@
     "#FAD5BB",
     "#CDE4FC"
    ],
-   "colors_from": "https://manga-park.com/static/t/22fv/l/2$vPn0ig0.jpg"
+   "colors_from": "https://manga-park.com/static/t/22fv/l/2$vPn0ig0.jpg",
+   "unlisted": true
   },
   "96487": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1142,7 +2193,46 @@
     "#5D82B2",
     "#021D5C"
    ],
-   "colors_from": "https://manga-park.com/static/t/22g7/l/2$vviqiw0.jpg"
+   "colors_from": "https://manga-park.com/static/t/22g7/l/2$vviqiw0.jpg",
+   "unlisted": true
+  },
+  "97594": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "拾った年下男子に毎晩愛される",
+   "url": "https://manga-park.com/title/97594",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/23ay/l/2$9OKtjw0.jpg?DW1Y1kZMgc5RAIlP-ePytvjynTg_TWeG2a9yLamub_M",
+   "authors": [
+    "真夜あきこ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FEFEFD",
+    "#FEAC99"
+   ],
+   "colors_from": "https://manga-park.com/static/t/23ay/l/2$9OKtjw0.jpg"
+  },
+  "97627": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "クズとマリアはありふれない",
+   "url": "https://manga-park.com/title/97627",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/23bv/l/2$rs3qkg0.jpg?ya7DH9_lUr_YxgtKPWmdrsWypAFn-ja_VE2nnXy-NL0",
+   "authors": [
+    "すぐれ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FDFCFD",
+    "#FB5374"
+   ],
+   "colors_from": "https://manga-park.com/static/t/23bv/l/2$rs3qkg0.jpg"
   },
   "98459": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1161,7 +2251,8 @@
     "#FCFDFD",
     "#F5BDAB"
    ],
-   "colors_from": "https://manga-park.com/static/t/23yz/l/2$mrX4jw0.jpg"
+   "colors_from": "https://manga-park.com/static/t/23yz/l/2$mrX4jw0.jpg",
+   "unlisted": true
   },
   "99830": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1180,7 +2271,8 @@
     "#FC8BC2",
     "#FF3992"
    ],
-   "colors_from": "https://manga-park.com/static/t/2512/l/2$grvdkw0.jpg"
+   "colors_from": "https://manga-park.com/static/t/2512/l/2$grvdkw0.jpg",
+   "unlisted": true
   },
   "100223": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1199,7 +2291,27 @@
     "#DC9393",
     "#FD8ED1"
    ],
-   "colors_from": "https://manga-park.com/static/t/25bz/l/2$yLatng0.jpg"
+   "colors_from": "https://manga-park.com/static/t/25bz/l/2$yLatng0.jpg",
+   "unlisted": true
+  },
+  "100274": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "青⇔オレンジ",
+   "url": "https://manga-park.com/title/100274",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/25de/l/2$nteolA0.jpg?DgVukKh3pFmK__Ecd_70e9HM3c7ZnVu08LObMgDgwqg",
+   "authors": [
+    "本間アキラ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#7EB2FA",
+    "#01014C"
+   ],
+   "colors_from": "https://manga-park.com/static/t/25de/l/2$nteolA0.jpg"
   },
   "100367": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1218,7 +2330,8 @@
     "#FBF2D3",
     "#E35243"
    ],
-   "colors_from": "https://manga-park.com/static/t/25fz/l/2$zuColA0.jpg"
+   "colors_from": "https://manga-park.com/static/t/25fz/l/2$zuColA0.jpg",
+   "unlisted": true
   },
   "101822": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1238,7 +2351,46 @@
     "#BB0102",
     "#E3897C"
    ],
-   "colors_from": "https://manga-park.com/static/t/26ke/l/2$3PfzmQ0.jpg"
+   "colors_from": "https://manga-park.com/static/t/26ke/l/2$3PfzmQ0.jpg",
+   "unlisted": true
+  },
+  "103271": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "100回まわって愛を啼け",
+   "url": "https://manga-park.com/title/103271",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/27on/l/2$lK-AoQ0.jpg?-cNkIYNSdmpidTPsW9sCdyCdGn2yTo2qA6Icxaantqk",
+   "authors": [
+    "池ジュン子"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#BC8B94",
+    "#83CBE3"
+   ],
+   "colors_from": "https://manga-park.com/static/t/27on/l/2$lK-AoQ0.jpg"
+  },
+  "103781": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "隣の愛でたい侵略者",
+   "url": "https://manga-park.com/title/103781",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/282t/l/2$stieoQ0.jpg?fqxKGTxlbw50vxh0wTpw_5BsZpTPf-ap_SNqM76-8c0",
+   "authors": [
+    "岡おかわり"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#953C9D",
+    "#FD75BB"
+   ],
+   "colors_from": "https://manga-park.com/static/t/282t/l/2$stieoQ0.jpg"
   },
   "103889": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1257,7 +2409,8 @@
     "#CC1A6C",
     "#4C0B2C"
    ],
-   "colors_from": "https://manga-park.com/static/t/285t/g/d/2$3ICHmw0.jpg"
+   "colors_from": "https://manga-park.com/static/t/285t/g/d/2$3ICHmw0.jpg",
+   "unlisted": true
   },
   "104555": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1276,7 +2429,8 @@
     "#FEFA9D",
     "#FD8CDC"
    ],
-   "colors_from": "https://manga-park.com/static/t/28ob/l/2$uNCQnA0.jpg"
+   "colors_from": "https://manga-park.com/static/t/28ob/l/2$uNCQnA0.jpg",
+   "unlisted": true
   },
   "104981": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1297,7 +2451,8 @@
     "#2C2423",
     "#95242B"
    ],
-   "colors_from": "https://manga-park.com/static/t/2905/l/2$ksT5ng0.jpg"
+   "colors_from": "https://manga-park.com/static/t/2905/l/2$ksT5ng0.jpg",
+   "unlisted": true
   },
   "105242": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1317,7 +2472,8 @@
     "#F4D5CB",
     "#BB8374"
    ],
-   "colors_from": "https://manga-park.com/static/t/297e/l/2$ytiAnw0.jpg"
+   "colors_from": "https://manga-park.com/static/t/297e/l/2$ytiAnw0.jpg",
+   "unlisted": true
   },
   "105437": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1337,7 +2493,103 @@
     "#FEECD3",
     "#FDB3CB"
    ],
-   "colors_from": "https://manga-park.com/static/t/29ct/l/2$_Nmzog0.jpg"
+   "colors_from": "https://manga-park.com/static/t/29ct/l/2$_Nmzog0.jpg",
+   "unlisted": true
+  },
+  "105440": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "星の聖人 ～追放された男の聖女～",
+   "url": "https://manga-park.com/title/105440",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/29cw/l/2$1K3Kpw0.jpg?gUUwFZrPavfiOBPbzzUWuLIa1XqP8Q7xdyHG7Rdwbws",
+   "authors": [
+    "小夏うみれ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FCD5CA",
+    "#9AD4FC"
+   ],
+   "colors_from": "https://manga-park.com/static/t/29cw/l/2$1K3Kpw0.jpg"
+  },
+  "105446": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "抱かれた悪役令嬢は、激変王子の溺愛ルートに突入中！？",
+   "url": "https://manga-park.com/title/105446",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/29d2/l/2$vIKQow0.jpg?wwq2P8_K7MDxTDIqMV6E0csRt0Si2W5fzXck5cMCiAM",
+   "authors": [
+    "吉田にん"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#C3373D",
+    "#FEC4DA"
+   ],
+   "colors_from": "https://manga-park.com/static/t/29d2/l/2$vIKQow0.jpg"
+  },
+  "105452": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "キスはしたけど友達だよな!?",
+   "url": "https://manga-park.com/title/105452",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/29d8/l/2$rPukpA0.jpg?c5sqD_d3nPNk-ZN2WVLf75JC-d7oeeA5wO94AK1W7aY",
+   "authors": [
+    "原ペ～ニョ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FEDBD2",
+    "#FE6A6A"
+   ],
+   "colors_from": "https://manga-park.com/static/t/29d8/l/2$rPukpA0.jpg"
+  },
+  "105458": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "今から、親友やめようか。～腐れ縁同僚は甘い快楽で私を壊す～",
+   "url": "https://manga-park.com/title/105458",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/29de/l/2$zKvapA0.jpg?gPKAEL6PqnIpv1DCemJvhWgW_8rOlOkRjm0OGpb1k3k",
+   "authors": [
+    "につやまにつこ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#E37CD3",
+    "#EBCBC3"
+   ],
+   "colors_from": "https://manga-park.com/static/t/29de/l/2$zKvapA0.jpg"
+  },
+  "105464": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "バニラの甘さを証明せよ",
+   "url": "https://manga-park.com/title/105464",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/29dk/l/2$toTfqA0.jpg?OqkUrw8s7qmgEC7mqsnYimGSqBJ2sKBMq_fBF7nYkNY",
+   "authors": [
+    "峠本"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FEE3CB",
+    "#CC846A"
+   ],
+   "colors_from": "https://manga-park.com/static/t/29dk/l/2$toTfqA0.jpg"
   },
   "105593": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1356,7 +2608,8 @@
     "#EDBBCC",
     "#DB6C9B"
    ],
-   "colors_from": "https://manga-park.com/static/t/29h5/l/2$urOKoA0.jpg"
+   "colors_from": "https://manga-park.com/static/t/29h5/l/2$urOKoA0.jpg",
+   "unlisted": true
   },
   "107008": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1376,7 +2629,66 @@
     "#FCC4AB",
     "#95E2E6"
    ],
-   "colors_from": "https://manga-park.com/static/t/2akg/l/2$ssbvow0.jpg"
+   "colors_from": "https://manga-park.com/static/t/2akg/l/2$ssbvow0.jpg",
+   "unlisted": true
+  },
+  "107245": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "イグナイト・マイハート",
+   "url": "https://manga-park.com/title/107245",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/2ar1/l/2$5syBpw0.jpg?q4tzzSO0PYCm8p5oCHxxXrfGhFTECMsVnsIX5DwzhnU",
+   "authors": [
+    "もとちこゆ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FCA3EA",
+    "#565DF4"
+   ],
+   "colors_from": "https://manga-park.com/static/t/2ar1/l/2$5syBpw0.jpg"
+  },
+  "107767": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "最恐呪物令嬢 〜彼女は呪物を愛しすぎている〜",
+   "url": "https://manga-park.com/title/107767",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/2b5j/l/2$uKX4pQ0.jpg?8hxOq1cuEnXh331evQ_rBsUX7txWGhxkNOdvrlB44u8",
+   "authors": [
+    "保坂歩 ネーム構成：藤津一",
+    "法螺貝こゐ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#B383BD",
+    "#FFE4A9"
+   ],
+   "colors_from": "https://manga-park.com/static/t/2b5j/l/2$uKX4pQ0.jpg"
+  },
+  "107929": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "てぇてぇさせてよ秋良くん",
+   "url": "https://manga-park.com/title/107929",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/2ba1/l/2$irH_pg0.jpg?Wz1aPG89r_X9-uABCvW-QsEK0E9VEs242A4PoDFGvjI",
+   "authors": [
+    "山谷しき"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FED43C",
+    "#FE7BBB"
+   ],
+   "colors_from": "https://manga-park.com/static/t/2ba1/l/2$irH_pg0.jpg"
   },
   "109471": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1395,7 +2707,46 @@
     "#996CC5",
     "#D3698D"
    ],
-   "colors_from": "https://manga-park.com/static/t/2cgv/l/2$_vuoqQ0.jpg"
+   "colors_from": "https://manga-park.com/static/t/2cgv/l/2$_vuoqQ0.jpg",
+   "unlisted": true
+  },
+  "109504": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "俺のこと、好きにならないでね。",
+   "url": "https://manga-park.com/title/109504",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/2chs/l/2$moflqw0.jpg?S_xhTJzgLI-uQ1o8fs_LUGsOBeYoKbAcDcaM1ZfH6Es",
+   "authors": [
+    "シリ崎"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#F4BECE",
+    "#CD7A7D"
+   ],
+   "colors_from": "https://manga-park.com/static/t/2chs/l/2$moflqw0.jpg"
+  },
+  "109510": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "愛したがりエリートくんには秘密がある。",
+   "url": "https://manga-park.com/title/109510",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/2chy/l/2$iM66rA0.jpg?mAyJF9aWWcPS034g6D86zd4QgSwWDFInPjtHB5sATIs",
+   "authors": [
+    "すずくらはる"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#F4D4DC",
+    "#6C2C2D"
+   ],
+   "colors_from": "https://manga-park.com/static/t/2chy/l/2$iM66rA0.jpg"
   },
   "110245": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1414,7 +2765,8 @@
     "#FEB3E4",
     "#B3339A"
    ],
-   "colors_from": "https://manga-park.com/static/t/2d2d/l/2$ivXdqg0.jpg"
+   "colors_from": "https://manga-park.com/static/t/2d2d/l/2$ivXdqg0.jpg",
+   "unlisted": true
   },
   "110342": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1433,7 +2785,29 @@
     "#6C6469",
     "#FE4C6A"
    ],
-   "colors_from": "https://manga-park.com/static/t/2d52/l/2$kuvtrA0.jpg"
+   "colors_from": "https://manga-park.com/static/t/2d52/l/2$kuvtrA0.jpg",
+   "unlisted": true
+  },
+  "110348": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "夢の中でも愛して",
+   "url": "https://manga-park.com/title/110348",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/2d58/l/2$-JvurA0.jpg?Ecne9BA-RSjv0eKcLdBwfWJBVEgGcy34Ibqo52i9lAU",
+   "authors": [
+    "山田可南",
+    "原作 石川トミー",
+    "作画"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FECBCB",
+    "#93E9EB"
+   ],
+   "colors_from": "https://manga-park.com/static/t/2d58/l/2$-JvurA0.jpg"
   },
   "110816": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1452,7 +2826,8 @@
     "#FFC4ED",
     "#EBA4EB"
    ],
-   "colors_from": "https://manga-park.com/static/t/2di8/l/2$kLrWrw0.jpg"
+   "colors_from": "https://manga-park.com/static/t/2di8/l/2$kLrWrw0.jpg",
+   "unlisted": true
   },
   "111089": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1471,7 +2846,65 @@
     "#FEFEFD",
     "#CBAA9C"
    ],
-   "colors_from": "https://manga-park.com/static/t/2dpt/l/2$qPqCrg0.jpg"
+   "colors_from": "https://manga-park.com/static/t/2dpt/l/2$qPqCrg0.jpg",
+   "unlisted": true
+  },
+  "111092": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "傾国の騎士団長",
+   "url": "https://manga-park.com/title/111092",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/2dpw/l/2$_K3Arg0.jpg?Hdh7mS7Rc2k798wnkX9qbKFyyFDZPdxHUsJOF8hCM1k",
+   "authors": [
+    "福良木漁"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#F3BD94",
+    "#EC8C4C"
+   ],
+   "colors_from": "https://manga-park.com/static/t/2dpw/l/2$_K3Arg0.jpg"
+  },
+  "111317": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "明日、きみのものにして",
+   "url": "https://manga-park.com/title/111317",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/2dw5/g/d/2$6qmlsg0.jpg?f0tL2S1mob8bulxXz0gXu4B3193Dv17msB6hZy2f-bE",
+   "authors": [
+    "美山薫子"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FEFEFD",
+    "#CA6C5C"
+   ],
+   "colors_from": "https://manga-park.com/static/t/2dw5/g/d/2$6qmlsg0.jpg"
+  },
+  "113264": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "その男、恋愛営業中。",
+   "url": "https://manga-park.com/title/113264",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/2fe8/l/2$8uazrw0.jpg?GSzEQCCmtBByZOCzeANn52rKY_epdQS6A-kViC1TuF4",
+   "authors": [
+    "三浦うに"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#EB2B55",
+    "#D4A39C"
+   ],
+   "colors_from": "https://manga-park.com/static/t/2fe8/l/2$8uazrw0.jpg"
   },
   "113402": {
    "first_seen_at": "2026-12-28T00:13:21+09:00",
@@ -1490,18 +2923,38 @@
     "#6ABBFC",
     "#CAFDFF"
    ],
-   "colors_from": "https://manga-park.com/static/t/2fi2/l/2$irP8sQ0.jpg"
+   "colors_from": "https://manga-park.com/static/t/2fi2/l/2$irP8sQ0.jpg",
+   "unlisted": true
+  },
+  "113929": {
+   "first_seen_at": "2026-12-29T02:34:14+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "アポカリプスに残光の恋を。",
+   "url": "https://manga-park.com/title/113929",
+   "last_listed_at": "2026-12-29T02:34:14+09:00",
+   "thumb": "https://manga-park.com/static/t/2fwp/l/2$tsKksg0.jpg?Hj8jB1Mb8xg1ETQbG9Lhb0xsEUxeMu5fBBgQXsr9Tsw",
+   "authors": [
+    "7zu7"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#9BABE4",
+    "#3B5C8B"
+   ],
+   "colors_from": "https://manga-park.com/static/t/2fwp/l/2$tsKksg0.jpg"
   }
  },
  "colors_run": {
-  "ok": 0,
+  "ok": 72,
   "bad": 0,
   "left": 0
  },
  "last_run": {
-  "at": "2026-12-28T10:35:14+09:00",
+  "at": "2026-12-29T02:34:14+09:00",
   "mode": "light",
-  "listed": 77,
+  "listed": 76,
   "checked": 0,
   "failed": 0,
   "left": 0
