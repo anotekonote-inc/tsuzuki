@@ -30,11 +30,11 @@ export async function refreshPicks(onChange) {
 }
 
 // 並べ方：ほかの利用者のお気に入りが多い順。同じ数なら、お気に入りにしたのが早い順。
-// ほかの利用者もお気に入りにしている作品が enough 件に足りないときだけ、残りのお気に入りを、早い順に後ろへ足す
-export function orderPicks(oldestFirst, counts, enough = 40) {
+// ほかの人がまだお気に入りにしていない作品も、早い順に後ろへ続ける（全部出し終えてから「気になる」の順に移る）
+export function orderPicks(oldestFirst, counts) {
   const at = new Map(oldestFirst.map((id, i) => [id, i]));
   const shared = oldestFirst.filter(id => counts.get(id) > 0).sort((a, b) => counts.get(b) - counts.get(a) || at.get(a) - at.get(b));
-  return shared.length >= enough ? shared : [...shared, ...oldestFirst.filter(id => !(counts.get(id) > 0))];
+  return [...shared, ...oldestFirst.filter(id => !(counts.get(id) > 0))];
 }
 
 // 日本時間の「2026-12」。月替わりの区切りに使う

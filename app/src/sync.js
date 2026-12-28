@@ -301,16 +301,16 @@ async function shareFavorites() {
   const { fs, db } = fb;
   const uid = syncState.user.uid;
   // お気に入りは新しい順に入っている。早い順に直す
-  const mine = [...(collectionOf('fav')?.items || [])].filter(k => k.startsWith('work:')).map(k => k.slice(5)).reverse().slice(0, 1000);
+  const mine = [...(collectionOf('fav')?.items || [])].filter(k => k.startsWith('work:')).map(k => k.slice(5)).reverse();
   const wants = [...user.works.values()].filter(w => w.status === 'KEEP').map(w => w.work_id).sort().slice(0, 2000);
   const sig = JSON.stringify([mine, wants]), sentKey = `tsuzuki-votes-${uid}`;
   if (ls.get(sentKey) !== sig && (mine.length || wants.length || ls.get(sentKey))) {
-    await fs.setDoc(fs.doc(db, 'fav_votes', uid), { works: mine, wants, at: fs.serverTimestamp() });
+    await fs.setDoc(fs.doc(db, 'fav_votes', uid), { works: mine.slice(-1000), wants, at: fs.serverTimestamp() });
     ls.set(sentKey, sig);
   }
   if (!(await isOwner(uid))) return;
-  // 運営者の端末だけ：お気に入りが変わったとき、または30分に1回、並びを作り直す
-  if (sig === picksSig && Date.now() - picksAt < 30 * 60e3) return;
+  // 運営者の端末だけ：お気に入りが変わったとき（2分に1回まで。まとめて入れている間に何度も数え直さない）、または30分に1回、並びを作り直す
+  if (Date.now() - picksAt < (sig === picksSig ? 30 * 60e3 : 2 * 60e3)) return;
   const counts = new Map(), wanted = new Map();
   (await fs.getDocs(fs.collection(db, 'fav_votes'))).forEach(d => {
     if (d.id !== uid) for (const id of new Set(d.data().works || [])) counts.set(id, (counts.get(id) || 0) + 1);

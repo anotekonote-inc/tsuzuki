@@ -1,10 +1,11 @@
 // S-01 探す：作品名・読み・作家名で探して「気になる」「読んだ」に記録。今期のアニメから探す。登録待ちメモ
 import { app } from '../state.js';
 import { h, coverTile, sectionHead, toast, errorToast } from '../ui.js';
-import { user, addNote, deleteNote } from '../store.js';
+import { user, addNote, deleteNote, collectionOf } from '../store.js';
 import { normalizeForSearch } from '../lib/normalize.js';
 import { classicsReady, loadClassics, ensureVolumes, isClassicId } from '../classics.js';
 import { getPicks, getWants, refreshPicks, monthOf, monthlyOrder } from '../picks.js';
+import { looksAdult } from '../lib/adult.js';
 import { itemRow, hiddenToggle, swipeHint } from './rows.js';
 import { isHidden } from '../store.js';
 import { hero, statusLabel, workLink, readStatusText, authorLinks, coverOf, publisherOf } from './common.js';
@@ -29,13 +30,14 @@ let mixed = { of: null, month: '', list: [] };
 function randomWorks() {
   const month = monthOf();
   if (mixed.of !== app.ix.worksSorted || mixed.month !== month) {
-    const list = app.ix.worksSorted.map(w => [monthlyOrder(w.work_id, month), w]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+    const list = app.ix.worksSorted.filter(w => !looksAdult(w.title)).map(w => [monthlyOrder(w.work_id, month), w]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
     mixed = { of: app.ix.worksSorted, month, list };
   }
   return mixed.list;
 }
-const defaultWorks = () => [...new Set([...[...getPicks(), ...getWants()].map(id => app.ix.works.get(id)).filter(Boolean), ...randomWorks()])];
-// 「気になる」「読んだ」にした作品は、この一覧には出さない。
+const defaultWorks = () => [...new Set([...getPicks().map(id => app.ix.works.get(id)).filter(Boolean),
+  ...getWants().map(id => app.ix.works.get(id)).filter(w => w && !looksAdult(w.title)), ...randomWorks()])];
+// 「気になる」「読んだ」「お気に入り」にした作品は、この一覧には出さない。
 // ただし、ここを開いているあいだに記録したものは、開き直すまで残す（新着と同じ。続けて出る入力や取り消しができるように）
 const seenNow = new Set();
 let seenSeq = -1;
@@ -90,13 +92,15 @@ export function renderSearch(root) {
     // 検索語がないときの一覧では、興味なしにした作品を隠す（検索すれば出る）
     const hiddenCount = query.trim() ? 0 : found.filter(w => isHidden(w.work_id)).length;
     const feed = !query.trim() && !showHidden;
+    const favs = new Set(collectionOf('fav')?.items || []);
+    const done = (w) => user.works.has(w.work_id) || favs.has(`work:${w.work_id}`);
     let list = query.trim() ? found
       : showHidden ? found.filter(w => isHidden(w.work_id)) // 興味なしにした作品だけを見る
-        : found.filter(w => !isHidden(w.work_id) && (!user.works.has(w.work_id) || seenNow.has(w.work_id)));
+        : found.filter(w => !isHidden(w.work_id) && (!done(w) || seenNow.has(w.work_id)));
     // いま記録したものは残したまま、記録していない作品がいつも20件（「もっと見る」でさらに20件ずつ）並ぶようにする
     let end = shown;
     if (feed) {
-      for (let i = 0, n = 0; ; i++) { if (i >= list.length || n >= shown) { end = i; break; } if (!user.works.has(list[i].work_id)) n++; }
+      for (let i = 0, n = 0; ; i++) { if (i >= list.length || n >= shown) { end = i; break; } if (!done(list[i])) n++; }
       for (const w of list.slice(0, end)) seenNow.add(w.work_id);
     }
     results.replaceChildren();
