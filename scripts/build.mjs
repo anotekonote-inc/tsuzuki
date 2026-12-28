@@ -6,6 +6,7 @@
 //
 // エラーが1件でもあれば master.json を作らず、終了コード1で止まる（前日のデータのまま）。
 // 結果は dist/check-report.txt にも書く。
+import { readdir } from 'node:fs/promises';
 import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 import { join } from 'node:path';
 import { parseCSV } from './csv.mjs';
@@ -198,8 +199,9 @@ for (const w of master.works) {
 }
 await writeFile(join(OUT, 'classic.json'), JSON.stringify(classic));
 console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けました`);
-// 1〜2巻の作品（data/classic-more.json）と、立川まんがぱーくの蔵書にだけある作品（data/mangapark.json）は、あとから読むファイルへ。
-// 管理表・巡回・上の classic.json と、作品名も作者も同じものは除く。どちらのファイルも、消せば丸ごと外れる
+// あとから読むファイル（classic-more.json）：1〜2巻や小さな出版社の作品（data/classic-more.json）、立川まんがぱーくの蔵書にだけある作品（data/mangapark.json）、
+// Wikidata にだけある作品（data/wikidata.json）、雑誌に載った作品（data/classic-mag.json）。
+// 管理表・巡回・上の classic.json と、作品名も作者も同じものは除く。どのファイルも、消せば丸ごと外れる
 {
   const readRows = (f) => readFile(f, 'utf8').then(t => JSON.parse(t).rows, () => []);
   for (const r of classic.rows) { const k = plain(r[1]); if (!taken.has(k)) taken.set(k, new Set()); for (const a of r[3].split('、')) taken.get(k).add(plain(a)); }
@@ -209,29 +211,71 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
   const libRows = await readRows('data/mangapark.json');
   const libVols = new Map();
   for (const r of libRows) for (const a of r[3].split('、')) libVols.set(`${plain(r[1])}/${plain(a)}`, r[6]);
+  // 国立国会図書館の単行本（data/ndl/月.json。2022年〜）：作品ごとに、巻数のいちばん大きい数と、最初に出た年をまとめる
+  const ndl = new Map();
+  for (const f of (await readdir('data/ndl').catch(() => [])).filter(f => /^\d{4}-\d{2}\.json$/.test(f)).sort()) {
+    const d = JSON.parse(await readFile(join('data/ndl', f), 'utf8'));
+    for (const [title, kana, authors, publisher, label, max, books] of d.rows) {
+      if (!authors || /画集|イラスト|ガイドブック|ファンブック|公式|アンソロジー|設定資料|原画|塗り絵|ぬりえ|カレンダー|小説|ノベライズ/.test(title + label)) continue;
+      const k = `${plain(title)}/${plain(authors.split('、')[0])}`;
+      const w = ndl.get(k) || ndl.set(k, { title, kana, authors, publisher, max: 0, books: 0, year: Number(f.slice(0, 4)) }).get(k);
+      w.max = Math.max(w.max, max); w.books += books;
+    }
+  }
+  for (const w of ndl.values()) for (const a of w.authors.split('、')) libVols.set(`${plain(w.title)}/${plain(a)}`, Math.max(libVols.get(`${plain(w.title)}/${plain(a)}`) || 0, w.max));
+  const hash = s => { let h = 2166136261; for (const ch of s) h = Math.imul(h ^ ch.codePointAt(0), 16777619); return (h >>> 0).toString(16).padStart(8, '0'); };
+  // 足すのは、成人向けが中心の出版社と、成人向けらしい作品名を除いたものだけ（巻数を合わせるのには、全部を使う）
+  const ADULT_PUB = /フランス書院|コアマガジン|茜新社|ワニマガジン|三和出版|一水社|松文館|ヒット出版|富士美出版|久保書店|エンジェル出版|ティーアイネット|キルタイム|ジーウォーク|メディアックス|文苑堂|ジーオーティー|クロエ出版|三交社|大洋図書|竹書房バンブー|ジュネット|オークラ出版|海王社|ブライト出版|リブレ|ふゅーじょんぷろだくと|プランタン出版|ハーパーコリンズ|メディアソフト|笠倉出版|心交社|秋水社|彗星社|シーモア|Jパブリッシング/;
+  const ADULT_TITLE = /R-?18|18禁|セックス|SEX|エッチ|えっち|Hな|エロ|性癖|性欲|性奴|淫|絶頂|発情|媚薬|官能|ポルノ|孕|寝取|痴漢|痴女|風俗|おっぱい|巨乳|爆乳|乳首|童貞|レイプ|凌辱|陵辱|調教|人妻|ラブホ|快楽|愛撫|溺愛|執着|オメガ|抱かれ|イかせ|喘|蜜|艶|乱れ|ハーレム|うなじ|鳴いて/i;
+  const ndlRows = [...ndl.entries()].filter(([, w]) => !ADULT_PUB.test(w.publisher) && !ADULT_TITLE.test(w.title.normalize('NFKC'))).map(([k, w]) => ['N' + hash(k), w.title, w.kana, w.authors, w.publisher, '', w.max || w.books, w.max > w.books ? 0 : w.year]);
   const newer = (title, authors, n) => Math.max(n, ...authors.split('、').map(a => libVols.get(`${plain(title)}/${plain(a)}`) || 0));
+  // Wikidata のジャンル（成分）・始まった年・読みを、同じ作品（作品名が同じで、作者が分かるときは作者も1人は同じ）に付ける
+  const wikiRows = await readRows('data/wikidata.json');
+  const wiki = new Map();
+  for (const r of wikiRows) { const k = plain(r[1]); if (!wiki.has(k)) wiki.set(k, []); wiki.get(k).push({ names: r[3] ? r[3].split('、').map(plain) : [], kana: r[2], year: r[7], tags: r[8] ? r[8].split(' ') : [] }); }
+  const wikiOf = (title, names) => (wiki.get(plain(title)) || []).find(x => !x.names.length || !names.length || x.names.some(n => names.includes(n)));
+  let tagged = 0;
+  for (const w of master.works) {
+    const x = wikiOf(w.title, (w.authors || []).map(a => plain(a.name)));
+    if (x?.tags.length) { w.tags = [...new Set([...(w.tags || []), ...x.tags])]; tagged++; }
+  }
   let grown = 0;
-  for (const r of classic.rows) { const n = newer(r[1], r[3], r[6]); if (n > r[6]) { r[6] = n; grown++; } }
+  classic.keys.push('tags');
+  for (const r of classic.rows) {
+    const n = newer(r[1], r[3], r[6]); if (n > r[6]) { r[6] = n; grown++; }
+    const x = wikiOf(r[1], r[3].split('、').map(plain));
+    if (x && !r[7] && x.year) r[7] = x.year;
+    r[8] = x?.tags.join(' ') || ''; if (r[8]) tagged++;
+  }
   await writeFile(join(OUT, 'classic.json'), JSON.stringify(classic));
-  const rows = [];
-  let fromLibrary = 0;
-  for (const [file, lib] of [['data/classic-more.json', false], ['data/mangapark.json', true]]) {
-    for (const r of await readRows(file)) {
+  const rows = [], rest = []; // rest：蔵書・Wikidata・雑誌掲載（もう1つ別のファイルにして、少しずつ読む）
+  const added = { madb: 0, ndl: 0, lib: 0, wiki: 0, mag: 0 };
+  for (const [file, kind] of [['data/classic-more.json', 'madb'], [null, 'ndl'], ['data/mangapark.json', 'lib'], ['data/wikidata.json', 'wiki'], ['data/classic-mag.json', 'mag']]) {
+    for (const r of file ? await readRows(file) : ndlRows) {
       const [id, title, kana, authors, publisher, , volumes, year] = r;
       if (excluded.has(title)) continue;
-      const k = plain(title), t = taken.get(k), names = authors.split('、').map(plain);
-      if (t && (names.some(a => t.has(a)) || (lib && !authors))) continue;
-      if (lib) { if (!taken.has(k)) taken.set(k, new Set()); names.forEach(a => taken.get(k).add(a)); fromLibrary++; }
-      const n = lib ? volumes : newer(title, authors, volumes);
+      const k = plain(title), t = taken.get(k), names = authors ? authors.split('、').map(plain) : [];
+      // すでにある作品：作者が1人でも同じ。作者が分からないとき（Wikidataの一部・蔵書の一部）は、作品名が同じだけで「ある」とみなす
+      if (t && (names.some(a => t.has(a)) || !names.length || (kind !== 'madb' && !t.size) || kind === 'wiki')) continue; // Wikidata は補いなので、同じ作品名があれば足さない
+      if (!taken.has(k)) taken.set(k, new Set());
+      names.forEach(a => taken.get(k).add(a)); // あとのデータが、同じ作品をもう一度足さないように
+      const x = kind === 'wiki' ? { kana: '', year: 0, tags: r[8] ? r[8].split(' ') : [] } : wikiOf(title, names);
+      const n = kind === 'madb' ? newer(title, authors, volumes) : volumes;
       if (n > volumes) grown++;
-      rows.push([id, title, sound(kana) === sound(title) ? '' : kana, authors, publisher, n, year]);
+      const kn = kana || x?.kana || '';
+      if (x?.tags.length && kind !== 'wiki') tagged++;
+      (kind === 'madb' ? rows : rest).push([id, title, sound(kn) === sound(title) ? '' : kn, authors, publisher, n, year || x?.year || 0, x?.tags.join(' ') || '']);
+      added[kind]++;
     }
   }
   const coll2 = new Intl.Collator('ja');
-  rows.sort((a, b) => coll2.compare(a[2] || a[1], b[2] || b[1]));
-  await writeFile(join(OUT, 'classic-more.json'), JSON.stringify({ keys: ['id', 'title', 'kana', 'authors', 'publisher', 'volumes', 'year'], rows }));
-  master.classic_count = classic.rows.length + rows.length;
-  console.log(`昔の作品（1〜2巻・まんがぱーくの蔵書）${rows.length}件を classic-more.json に分けました（うち蔵書から ${fromLibrary}件。巻数を蔵書に合わせた作品 ${grown}件）`);
+  const keys = ['id', 'title', 'kana', 'authors', 'publisher', 'volumes', 'year', 'tags'];
+  for (const l of [rows, rest]) l.sort((a, b) => coll2.compare(a[2] || a[1], b[2] || b[1]));
+  await writeFile(join(OUT, 'classic-more.json'), JSON.stringify({ keys, rows }));
+  await writeFile(join(OUT, 'classic-rest.json'), JSON.stringify({ keys, rows: rest }));
+  master.classic_count = classic.rows.length + rows.length + rest.length;
+  console.log(`昔の作品（あとから読む分）${rows.length + rest.length}件を classic-more.json・classic-rest.json に分けました（1〜2巻・小さな出版社 ${added.madb}／国会図書館 ${added.ndl}／蔵書 ${added.lib}／Wikidata ${added.wiki}／雑誌掲載 ${added.mag}）`);
+  console.log(`巻数を蔵書に合わせた作品 ${grown}件・Wikidataのジャンルを付けた作品 ${tagged}件`);
 }
 const compacted = compactWorks(master);
 console.log(`巡回で足した作品 ${compacted}件を短い形にまとめました`);

@@ -2,30 +2,37 @@
 // ・data/classic.json（3巻以上の作品。作品IDは m-…）を先に読み、
 // ・data/classic-more.json（1〜2巻の作品と、立川まんがぱーくの蔵書にだけある作品。作品IDは m2-…）を、そのあとで読む
 // 出典：メディア芸術データベースデータセット（国立アートリサーチセンター）を編集・加工（作り方は tools/classic.py）、
-//       立川まんがぱーくの蔵書検索（作り方は tools/mangapark.py）
+//       立川まんがぱーくの蔵書検索（tools/mangapark.py）、Wikidata（tools/wikidata.py）、雑誌に載った作品（tools/magazine.py）
+// 巻数が 0 の作品は、単行本の情報がない作品（雑誌に載った作品など）
 import { app } from './state.js';
 
-export const isClassicId = (id) => /^m2?-[CT]\w+$/.test(id || '');
+export const isClassicId = (id) => /^m2?-[CTQN]\w+$/.test(id || '');
 const isMoreId = (id) => /^m2-/.test(id || '');
 // id を渡すと、その作品が入っているファイルを読み終えたか。渡さなければ、先に読むほうを読み終えたか
 export const classicsReady = (id) => !!(isMoreId(id) ? app.ix?.classicsMore : app.ix?.classics);
 export const classicsAllReady = () => !!(app.ix?.classics && app.ix?.classicsMore);
 
-function loader(file, prefix, slot) {
+function loader(files, prefix, slot) {
   let loading = null;
   return () => {
     if (loading) return loading;
     loading = (async () => {
+      const list = [];
+      for (const file of files) {
       const res = await fetch(file, { cache: 'no-cache' });
       if (!res.ok) throw new Error(`昔の作品のデータを取得できませんでした（${res.status}）`);
       const d = await res.json();
       const k = Object.fromEntries(d.keys.map((x, i) => [x, i]));
-      const list = d.rows.map(r => ({
+      for (const r of d.rows) list.push({
         work_id: prefix + r[k.id], title: r[k.title], title_kana: r[k.kana], format: '単行本', volumes_complete: true, is_classic: true,
         authors: r[k.authors] ? r[k.authors].split('、').map(name => ({ name, role: '' })) : [],
-        publisher: r[k.publisher], magazine: '', label: k.label === undefined ? '' : r[k.label], volume_count: r[k.volumes] || 1, year: r[k.year] || null, read_at: [],
+        publisher: r[k.publisher], magazine: '', label: k.label === undefined ? '' : r[k.label], volume_count: r[k.volumes] || 0, year: r[k.year] || null, read_at: [],
+        tags: k.tags !== undefined && r[k.tags] ? r[k.tags].split(' ') : undefined, // Wikidata のジャンル
+        from_ndl: String(r[k.id]).startsWith('N'), // 国立国会図書館のデータから足した作品（2022年〜）
+        from_wiki: String(r[k.id]).startsWith('Q'), // Wikidata から足した作品
         from_library: String(r[k.id]).startsWith('T'), // 立川まんがぱーくの蔵書検索から足した作品
-      }));
+      });
+      }
       for (const w of list) if (!app.ix.works.has(w.work_id)) app.ix.works.set(w.work_id, w);
       app.ix[slot] = list;
       return list;
@@ -34,8 +41,8 @@ function loader(file, prefix, slot) {
     return loading;
   };
 }
-const loadMain = loader('data/classic.json', 'm-', 'classics');
-const loadMore = loader('data/classic-more.json', 'm2-', 'classicsMore');
+const loadMain = loader(['data/classic.json'], 'm-', 'classics');
+const loadMore = loader(['data/classic-more.json', 'data/classic-rest.json'], 'm2-', 'classicsMore');
 // id を渡すと、その作品が入っているファイルまで読む。渡さなければ、先に読むほうだけ
 export const loadClassics = (id) => (isMoreId(id) ? loadMain().then(loadMore) : loadMain());
 export const loadClassicsMore = () => loadMain().then(loadMore);

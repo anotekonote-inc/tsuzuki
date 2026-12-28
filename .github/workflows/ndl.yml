@@ -1,0 +1,61 @@
+# 国立国会図書館サーチから、新しく出た漫画の単行本（作品名・作者・巻数）を読む。
+# メディア芸術データベースのデータが2022年ごろまでなので、それ以降の作品と巻数を補う（tools/ndl-books.mjs）
+name: 国会図書館から単行本を読む
+
+on:
+  schedule:
+    - cron: '10 19 4 * *'   # 日本時間 毎月5日 4:10（先月と今月の分を読み直す）
+  workflow_dispatch:
+    inputs:
+      from:
+        description: 'いつから（例：2022-01）'
+        default: '2022-01'
+      until:
+        description: 'いつまで（例：2026-12）'
+        default: '2026-12'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: ndl
+  cancel-in-progress: false
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 読む
+        run: |
+          FROM="${{ inputs.from }}"; UNTIL="${{ inputs.until }}"
+          # 毎月の自動の回：読み終えていない月があれば続きから。なければ先月と今月だけ
+          [ -z "$FROM" ] && FROM=2022-01
+          [ -z "$UNTIL" ] && UNTIL=$(TZ=Asia/Tokyo date +%Y-%m)
+          NDL_BUDGET_MIN=280 node tools/ndl-books.mjs "$FROM" "$UNTIL"
+      - name: 結果を保存する
+        if: always()
+        run: |
+          git config user.name "tsuzuki-crawler"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/ndl && cp data/ndl/*.json /tmp/ndl/ 2>/dev/null || { echo "変化なし"; exit 0; }
+          for i in 1 2 3 4; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            mkdir -p data/ndl && cp /tmp/ndl/*.json data/ndl/
+            git add data/ndl
+            if git diff --cached --quiet; then echo "変化なし"; break; fi
+            git commit -qm "国会図書館の単行本を更新（$(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M')）"
+            if git push -q; then gh workflow run daily.yml --ref main; break; fi
+            sleep $((RANDOM % 20 + 5))
+          done
+          # 読み終えていない月が残っていれば、続きを動かす
+          LEFT=$(node -e "const fs=require('fs');let n=0;const now=new Date(Date.now()+9*3600e3).toISOString().slice(0,7);for(let y=2022;y<=+now.slice(0,4);y++)for(let m=1;m<=12;m++){const k=y+'-'+String(m).padStart(2,'0');if(k<=now&&!fs.existsSync('data/ndl/'+k+'.json'))n++}console.log(n)")
+          echo "読み終えていない月：$LEFT"
+          if [ "$LEFT" != "0" ] && [ "${{ job.status }}" = "success" ]; then gh workflow run ndl.yml --ref main -f from=2022-01 -f until=$(TZ=Asia/Tokyo date +%Y-%m); fi
+        env:
+          GH_TOKEN: ${{ github.token }}

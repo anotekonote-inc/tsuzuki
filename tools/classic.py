@@ -19,6 +19,10 @@ SPECIAL = re.compile(r'文庫|ワイド|愛蔵|デラックス|DX|全集|完全�
 BAD_BRAND = re.compile(r'アニメ|フィルム|学習|ガイド|イラスト|画集|ゲーム攻略|攻略|成年|アダルト|美少女|ビーストシリーズ|レモン・?コミックス|歴史まんが|伝記|キャラクター')
 BAD_TITLE = re.compile(r'アニメ(版|コミック)|ガイドブック|ファンブック|画集|アンソロジー|公式|クイズ|塗り絵|攻略|日本の歴史|世界の歴史|テレビ版|TV版|劇場版|名作選|英語版')
 
+# 成人向けが中心の出版社（成人向けの印が付いていない作品も、まとめて除く）
+ADULT_PUB = re.compile(r'フランス書院|コアマガジン|茜新社|ワニマガジン|三和出版|一水社|松文館|ヒット出版|富士美出版|東京三世社|久保書店|司書房|桜桃書房|シュベール|エンジェル出版|ティーアイネット|キルタイム|ジーウォーク|オークス|メディアックス|文苑堂|ジーオーティー|クロエ出版|若生出版|スコラマガジン|マックス|晋遊舎|三交社|メディエイション|ダイアプレス|辰巳出版|大洋図書|ミリオン出版|サン出版|光彩書房|蒼竜社|心交社|二見書房|笠倉出版|白夜書房|竹書房バンブー|ジュネット|マガジン・マガジン|ヒット出版社|オークラ出版|海王社|ブライト出版|リブレ|ビブロス|ふゅーじょんぷろだくと|幻冬舎コミックス|プランタン出版|イースト・プレス|宙出版|ハーパーコリンズ|ハーレクイン')
+ADULT_TITLE = re.compile(r'R-?18|18禁|セックス|SEX|エッチ|Hな|エロ|性癖|性欲|性奴|淫|絶頂|発情|媚薬|官能|ポルノ|孕|寝取|痴漢|痴女|風俗|おっぱい|巨乳|爆乳|乳首|童貞|処女|レイプ|凌辱|陵辱|調教|人妻|ラブホ|快楽|快感|愛撫|悶|濡れ|蜜|艶|乱れ|いけない|イケナイ|秘書|女教師|未亡人|ナース|熟女|義母|若妻|団地妻|奥さま|奥様|おねだり|ハーレム|下着|パンティ|ブルマ|スケベ|変態', re.I)
+
 def text(v):
     v = v if isinstance(v, list) else [v]
     return next((x for x in v if isinstance(x, str)), '')
@@ -55,18 +59,21 @@ for x in rows:
     if publisher(x) and text(x.get('brand')): votes[text(x['brand'])][publisher(x)] += 1
 
 groups = collections.defaultdict(list)
+groups2 = collections.defaultdict(list)
 for x in rows:
     try: n = int(x.get('numberOfItems') or 0)
     except ValueError: n = 0
     title, brand, who = str(x.get('label') or '').strip(), text(x.get('brand')), people(x)
     if not title or not who or n < 1 or x.get('contentRating') or BAD_BRAND.search(brand) or BAD_TITLE.search(title): continue
     pub = publisher(x) or (votes[brand].most_common(1)[0][0] if votes.get(brand) else '')
-    if pub not in OK: continue
-    groups[norm(title)].append(dict(x=x, n=n, title=title, brand=brand, who=who, pub=pub, special=bool(SPECIAL.search(brand)),
+    # 主な出版社でない作品は、成人向けが中心の出版社と、成人向けらしい作品名を除いて、あとから読むファイルへ
+    wide = pub not in OK
+    if wide and (not pub or ADULT_PUB.search(pub) or ADULT_TITLE.search(title) or n < 1): continue
+    (groups2 if wide else groups)[norm(title)].append(dict(x=x, n=n, title=title, brand=brand, who=who, pub=pub, special=bool(SPECIAL.search(brand)),
         first=year(x.get('datePublished')), last=year(x.get('datePublishedFinal'))))
 # 同じ作品名の中で、作者が1人でも同じ版を1つにまとめる（作者の並び順や、原作者の書き漏れがあるため）
 clusters = []
-for g in groups.values():
+for g in [*groups.values(), *[[dict(e, wide=True) for e in g] for k, g in groups2.items() if k not in groups]]:
     parts = []
     for e in g:
         names = {norm(w) for w in e['who']}
@@ -76,7 +83,7 @@ for g in groups.values():
     clusters += [q[1] for q in parts]
 out, more = [], []
 for g in clusters:
-    small = max(e['n'] for e in g) < 3
+    small = max(e['n'] for e in g) < 3 or g[0].get('wide')
     # 雑誌のコミックスとして出た版を代表にする（なければ巻数の多い版）
     main = sorted(g, key=lambda e: (e['special'], -e['n']))[0]
     if main['n'] < 3 and not small: main = max(g, key=lambda e: e['n'])

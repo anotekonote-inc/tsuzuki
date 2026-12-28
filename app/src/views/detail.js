@@ -307,9 +307,9 @@ export function renderDetail(root, workId) {
     fresh.vols || fresh.chs ? h('div', { class: 'box box-point' }, h('p', { class: 'body strong' }, `${[fresh.vols ? `まだ読んでいない新刊が${fresh.vols}冊` : '', fresh.chs ? `前回見たあとに最新話が${fresh.chs}話` : ''].filter(Boolean).join('・')}あります`)) : null,
     readPlaces(work), tagRow(workId));
   root.append(backButton(),
-    h('div', { class: 'detail-hero' }, coverTile(work.title, { src: coverOf(workId), color: colorOf(workId) }), hero(work.title, work.format === 'Web連載' ? 'Web連載（巻なし）' : work.is_classic ? ['単行本', work.publisher, work.year ? `${work.year}年〜` : ''].filter(Boolean).join('・') : '単行本'), favStar(`work:${workId}`, work.title)),
+    h('div', { class: 'detail-hero' }, coverTile(work.title, { src: coverOf(workId), color: colorOf(workId) }), hero(work.title, work.format === 'Web連載' ? 'Web連載（巻なし）' : work.is_classic ? [work.volume_count ? '単行本' : work.from_wiki ? '漫画' : '雑誌掲載', work.publisher, work.year ? `${work.year}年〜` : ''].filter(Boolean).join('・') : '単行本'), favStar(`work:${workId}`, work.title)),
     ...(authorLinks(work.authors || work.author) ? [h('p', { class: 'section-s body' }, authorLinks(work.authors || work.author))] : []),
-    ...(work.is_classic ? [h('p', { class: 'note section-s' }, work.from_library ? '巻数は、立川まんがぱーくの蔵書検索（2026年12月）にあった数です。' : '巻数は2022年ごろまでの情報です。その後に出た巻は入っていません。')] : []),
+    ...(work.is_classic ? [h('p', { class: 'note section-s' }, !work.volume_count ? (work.from_wiki ? '作品名だけが分かっている作品です（出典：Wikidata）。巻の情報はありません。' : '雑誌に載った作品です。単行本の情報はありません。') : work.from_library ? '巻数は、立川まんがぱーくの蔵書検索（2026年12月）にあった数です。' : work.from_ndl ? '巻数は、国立国会図書館のデータ（毎月更新）にあった数です。' : work.from_wiki ? '巻数は Wikidata の情報です。' : '巻数は2022年ごろまでの情報です。その後に出た巻は入っていません。')] : []),
     ...(info.childElementCount ? [info] : []),
     ...sections);
   // 開いたので「新刊あり」「更新あり」の印を消す（この画面の表示はそのまま）

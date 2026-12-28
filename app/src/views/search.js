@@ -104,7 +104,7 @@ const byLine = (w) => h('span', {}, authorLinks(w.authors), publisherOf(w.work_i
 function resultRow(w) {
   ensureVolumes(w.work_id);
   const st = statusLabel(w.work_id);
-  return itemRow(w, { meta: [byLine(w), [w.is_oneshot ? '読切' : w.is_classic ? `単行本${w.year ? `・${w.year}年〜` : ''}` : '', st === '未登録' ? '未登録' : `登録：${st}`, readStatusText(w.work_id)].filter(Boolean).join('　')] });
+  return itemRow(w, { meta: [byLine(w), [w.is_oneshot ? '読切' : w.is_classic ? `${w.volume_count ? '単行本' : w.from_wiki ? '漫画' : '雑誌掲載'}${w.year ? `・${w.year}年〜` : ''}` : '', st === '未登録' ? '未登録' : `登録：${st}`, readStatusText(w.work_id)].filter(Boolean).join('　')] });
 }
 
 export function notesList() {
