@@ -147,25 +147,27 @@ export function mergeCrawls(master, crawls, now = new Date()) {
 
 // 巡回で足した話を、作品ごとの別ファイルに分ける（master.json を軽くするため）。
 // master の作品には ch: { n: 話数, last: 最新話の日付 } だけを残す。アプリは作品詳細を開いたときに読み込む。
-// 同じ作品（作品名も作者も同じ）が、いくつかのサイトの巡回で別々に見つかったとき、1つにまとめる。
+// 同じ作品（作品名が同じで、作者が1人でも同じ）が、いくつかのサイトの巡回で別々に見つかったとき、1つにまとめる。
 // ・残すのは、話がいちばん多く取れている作品（同じなら先に見つけたほう）。ほかは「読める場所」（also）に足す
 // ・まとめられた側の作品IDで記録していた人のために、引っ越し先（master.moved）を残す
 // ・いまの新連載の候補になっている作品は、新着の表示がずれないように、まとめない
 export function mergeSameWorks(master) {
   const plain = s => (s || '').normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{S}]+/gu, '');
-  const key = (w) => {
-    const names = (w.authors || []).map(a => plain(a.name)).filter(Boolean).sort();
-    return names.length ? `${plain(w.title)}\u0001${names.join('\u0001')}` : null;
-  };
   const fresh = new Set((master.candidates || []).map(c => c.candidate_id));
-  const groups = new Map();
+  // 作品名が同じ作品を集めて、その中で、作者が1人でも同じものを1組にする（サイトによって、原作者を書いたり書かなかったりするため）
+  const byTitle = new Map();
   for (const w of master.works) {
     if (!w.from_crawl || !w.site_id || !w.url || fresh.has(w.work_id)) continue;
-    const k = key(w);
-    if (!k) continue;
-    if (!groups.has(k)) groups.set(k, []);
-    groups.get(k).push(w);
+    const names = new Set((w.authors || []).map(a => plain(a.name)).filter(Boolean));
+    if (!names.size) continue;
+    const k = plain(w.title);
+    if (!byTitle.has(k)) byTitle.set(k, []);
+    const parts = byTitle.get(k);
+    const same = parts.filter(q => [...names].some(n => q.names.has(n)));
+    const joined = { names: new Set([...names, ...same.flatMap(q => [...q.names])]), works: [...same.flatMap(q => q.works), w] };
+    byTitle.set(k, [...parts.filter(q => !same.includes(q)), joined]);
   }
+  const groups = new Map([...byTitle].flatMap(([k, parts]) => parts.map((q, i) => [`${k}/${i}`, q.works])));
   const drop = new Map();
   for (const g of groups.values()) {
     if (g.length < 2) continue;
