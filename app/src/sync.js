@@ -6,7 +6,7 @@
 // ・コレクション（お気に入りなど）は、両方の中身を合わせる
 import { SYNC_STORES, STORES, getAll, getOutbox, write, onWrite, clearLocal } from './db.js';
 import { loadUserData, collectionOf } from './store.js';
-import { orderPicks, setPicks } from './picks.js';
+import { orderPicks, setPicks, orderWants, monthOf } from './picks.js';
 import { app } from './state.js';
 
 const SDK = 'https://www.gstatic.com/firebasejs/13.5.1';
@@ -286,8 +286,8 @@ async function doSync({ pull = true } = {}) {
 }
 
 // ---- 「探す」の並び（お気に入りの集計） ----
-// ・fav_votes/{利用者ID}：その人がお気に入りにした作品のIDだけ。本人が書き、運営者だけが読める（ほかの利用者には見えない）
-// ・public/picks：運営者のお気に入りを並べたもの。だれでも読める。人数は入れない
+// ・fav_votes/{利用者ID}：その人がお気に入り（works）と「気になる」（wants）にした作品のIDだけ。本人が書き、運営者だけが読める（ほかの利用者には見えない）
+// ・public/picks：運営者のお気に入り（works）と、みんなの「気になる」が多い順（wants。月に1回だけ数え直す）。だれでも読める。人数は入れない
 // ・運営者かどうかは、運営者だけが読める場所（owner/me）を読めるかで見分ける（メールアドレスをプログラムに書かないため）
 let picksAt = 0, picksSig = '';
 async function isOwner(uid) {
@@ -302,21 +302,27 @@ async function shareFavorites() {
   const uid = syncState.user.uid;
   // お気に入りは新しい順に入っている。早い順に直す
   const mine = [...(collectionOf('fav')?.items || [])].filter(k => k.startsWith('work:')).map(k => k.slice(5)).reverse().slice(0, 1000);
-  const sig = JSON.stringify(mine), sentKey = `tsuzuki-votes-${uid}`;
-  if (ls.get(sentKey) !== sig && (mine.length || ls.get(sentKey))) {
-    await fs.setDoc(fs.doc(db, 'fav_votes', uid), { works: mine, at: fs.serverTimestamp() });
+  const wants = [...user.works.values()].filter(w => w.status === 'KEEP').map(w => w.work_id).sort().slice(0, 2000);
+  const sig = JSON.stringify([mine, wants]), sentKey = `tsuzuki-votes-${uid}`;
+  if (ls.get(sentKey) !== sig && (mine.length || wants.length || ls.get(sentKey))) {
+    await fs.setDoc(fs.doc(db, 'fav_votes', uid), { works: mine, wants, at: fs.serverTimestamp() });
     ls.set(sentKey, sig);
   }
   if (!(await isOwner(uid))) return;
   // 運営者の端末だけ：お気に入りが変わったとき、または30分に1回、並びを作り直す
   if (sig === picksSig && Date.now() - picksAt < 30 * 60e3) return;
-  const counts = new Map();
+  const counts = new Map(), wanted = new Map();
   (await fs.getDocs(fs.collection(db, 'fav_votes'))).forEach(d => {
     if (d.id !== uid) for (const id of new Set(d.data().works || [])) counts.set(id, (counts.get(id) || 0) + 1);
+    for (const id of new Set(d.data().wants || [])) wanted.set(id, (wanted.get(id) || 0) + 1);
   });
   const list = orderPicks(mine, counts);
-  await fs.setDoc(fs.doc(db, 'public', 'picks'), { works: list, at: fs.serverTimestamp() });
-  setPicks(list); picksSig = sig; picksAt = Date.now();
+  // 「気になる」の順は、月が替わったときだけ作り直す
+  const month = monthOf();
+  const before = (await fs.getDoc(fs.doc(db, 'public', 'picks'))).data() || {};
+  const wantsList = before.month === month ? before.wants || [] : orderWants(wanted, month);
+  await fs.setDoc(fs.doc(db, 'public', 'picks'), { works: list, wants: wantsList, month, at: fs.serverTimestamp() });
+  setPicks(list, wantsList); picksSig = sig; picksAt = Date.now();
 }
 
 // 送り残しの数（ログアウト前の確認用）

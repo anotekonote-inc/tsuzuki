@@ -86,7 +86,7 @@ function accountSection() {
     if (st.phase === 'loading') rows.push(h('p', { class: 'note' }, 'ログインの状態を確かめています…'));
     if (st.phase === 'error' || st.phase === 'expired') rows.push(h('div', { class: 'box box-warn' }, h('p', { class: 'body' }, st.error)));
     rows.push(h('p', { class: 'body' }, 'Googleでログインすると、記録がクラウドにも保存され、スマホとパソコンで同じ記録を使えます。ログインしなくても、この端末だけで使えます。'));
-    rows.push(h('p', { class: 'note' }, 'はじめてログインしたときは、この端末の記録とクラウドの記録を合わせます（同じ作品は新しく記録した方を残します）。お気に入りの作品名は「探す」の並び順の集計に使います（だれのものかは、ほかの利用者には見えません）。'));
+    rows.push(h('p', { class: 'note' }, 'はじめてログインしたときは、この端末の記録とクラウドの記録を合わせます（同じ作品は新しく記録した方を残します）。お気に入りと「気になる」の作品は「探す」の並び順の集計に使います（だれのものかは、ほかの利用者には見えません）。'));
     const inApp = inAppBrowser();
     if (inApp) {
       // アプリの中の画面ではGoogleがログインを断るので、ボタンの代わりにブラウザで開く案内を出す
@@ -165,7 +165,7 @@ export function renderSettings(root) {
       syncState.user
         ? h('div', { class: 'box stack-s' },
           h('p', { class: 'body strong' }, '記録はこの端末と、あなた専用のクラウドの両方に保存されています'),
-          h('p', { class: 'note' }, 'お気に入りの作品名は、「探す」の並び順を決めるための集計に使います。だれのお気に入りかは、ほかの利用者には見えません。'),
+          h('p', { class: 'note' }, 'お気に入りと「気になる」の作品は、「探す」の並び順を決めるための集計に使います。だれのものかは、ほかの利用者には見えません。'),
           h('p', { class: 'body' }, '通信できないときも記録でき、つながったときにクラウドへ送ります。機種変更しても、同じGoogleアカウントでログインすれば記録が戻ります。'))
         : h('div', { class: 'box box-warn stack-s' },
           h('p', { class: 'body strong' }, '注意：記録はこの端末のこのブラウザの中にだけ保存されています'),

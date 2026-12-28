@@ -19,13 +19,15 @@ service cloud.firestore {
                     'user_chapters', 'user_log'];
     }
 
-    // お気に入りの集計用：作品のIDだけ。本人が書き、運営者だけが読める
+    // お気に入り（works）と「気になる」（wants）の集計用：作品のIDだけ。本人が書き、運営者だけが読める
     match /fav_votes/{uid} {
       allow create, update: if request.auth != null
         && request.auth.uid == uid
-        && request.resource.data.keys().hasOnly(['works', 'at'])
+        && request.resource.data.keys().hasOnly(['works', 'wants', 'at'])
         && request.resource.data.works is list
-        && request.resource.data.works.size() <= 1000;
+        && request.resource.data.works.size() <= 1000
+        && (!('wants' in request.resource.data)
+            || (request.resource.data.wants is list && request.resource.data.wants.size() <= 2000));
       allow read: if isOwner();
     }
 
