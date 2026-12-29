@@ -67,6 +67,12 @@ export function volumeLabel(v) {
   return v.label || `${v.number}巻`;
 }
 
+// 原作との対応の確認が終わっていないアニメ話に付ける印（終わっていれば空）
+export function unconfirmedMark(episode) {
+  const st = episode?.coverage_status;
+  return st === '未確認' || st === '一部確認' ? `（${st}）` : '';
+}
+
 // 原作話 → アニメ（すべて表示）
 export function animeForChapter(ix, chapterId) {
   const ch = ix.chapters.get(chapterId);
@@ -101,8 +107,9 @@ export function animeForVolume(ix, volumeId) {
   const seasons = new Map();
   for (const c of chapters) {
     for (const r of animeForChapter(ix, c.chapter_id)) {
-      if (!seasons.has(r.season.season_id)) seasons.set(r.season.season_id, { season: r.season, episodes: [], partial: false, cut: false });
+      if (!seasons.has(r.season.season_id)) seasons.set(r.season.season_id, { season: r.season, episodes: [], partial: false, cut: false, unconfirmed: false });
       const g = seasons.get(r.season.season_id);
+      if (unconfirmedMark(r.episode)) g.unconfirmed = true;
       if (r.kind === 'カット') g.cut = true;
       else { g.episodes.push(r.episode); if (r.kind === '一部対応') g.partial = true; }
     }
