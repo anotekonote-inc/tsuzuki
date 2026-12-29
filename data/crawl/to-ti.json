@@ -15,7 +15,7 @@
    "kind": "連載",
    "title": "107号室通信",
    "url": "https://to-ti.in/product/107",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "カシワイ",
@@ -92,7 +92,7 @@
    "kind": "連載",
    "title": "トーチとの遭遇",
    "url": "https://to-ti.in/product/encounto-ti",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "thumb": "https://to-ti.in/wp-content/uploads/2026/06/b736cb47ba8a2b72f79d5776c1888f23.jpg",
    "list_date": "2026/12/31",
    "authors": [
@@ -183,7 +183,7 @@
    "kind": "連載",
    "title": "獅子と牡丹",
    "url": "https://to-ti.in/product/shishitobotan",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "thumb": "https://to-ti.in/wp-content/uploads/2023/10/shishitobotan_banner02-02.jpg",
    "list_date": "2026/12/26",
    "authors": [
@@ -293,7 +293,7 @@
    "kind": "連載",
    "title": "マキナにおまかせ",
    "url": "https://to-ti.in/product/maquina",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "thumb": "https://to-ti.in/wp-content/uploads/2024/07/4dbd4e64e8fe94a1f665d2feb018cbe5.jpg",
    "list_date": "2026/12/24",
    "authors": [
@@ -370,7 +370,7 @@
    "kind": "連載",
    "title": "ありさま",
    "url": "https://to-ti.in/product/arisama",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "thumb": "https://to-ti.in/wp-content/uploads/2026/08/2745ecc8fe32ec761c977bc41b3fb6a0.webp",
    "list_date": "2026/12/24",
    "authors": [
@@ -419,7 +419,7 @@
    "kind": "連載",
    "title": "はにま通信",
    "url": "https://to-ti.in/product/hanima",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "thumb": "https://to-ti.in/wp-content/uploads/2023/12/5ce39a0ca0c618b3fbd8738faaa6dd7a.jpg",
    "list_date": "2026/12/22",
    "authors": [
@@ -494,7 +494,7 @@
    "kind": "連載",
    "title": "旅の恥はカキステーゼ",
    "url": "https://to-ti.in/product/kakisuthese",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "thumb": "https://to-ti.in/wp-content/uploads/2026/05/150fca0bc929fa8a7ef1b341c9a82689.webp",
    "list_date": "2026/12/21",
    "authors": [
@@ -550,7 +550,7 @@
    "kind": "連載",
    "title": "ひかりのくにの子どもたち",
    "url": "https://to-ti.in/product/hikarinokuni",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "thumb": "https://to-ti.in/wp-content/uploads/2025/01/hikarinokuni_banner4-02.jpg",
    "list_date": "2026/12/19",
    "authors": [
@@ -655,8 +655,8 @@
    "kind": "連載",
    "title": "龍子 RYUKO 華港編",
    "url": "https://to-ti.in/product/ryukoinwahkong",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
-   "thumb": "https://to-ti.in/wp-content/uploads/2026/04/2185046dd844e8de2b0ddb2a5b1ddc75.webp",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
+   "thumb": "https://to-ti.in/wp-content/uploads/2026/04/36fc7ffc6795b11ec683a8a6731f0dc8.webp",
    "list_date": "2026/12/28",
    "authors": [
     "エルド吉水",
@@ -734,10 +734,11 @@
    "volumes": [],
    "checked_at": "2026-12-29T02:20:44+09:00",
    "colors": [
-    "#010101",
-    "#004355"
+    "#000000",
+    "#003A4A"
    ],
-   "colors_from": "https://to-ti.in/wp-content/uploads/2026/04/2185046dd844e8de2b0ddb2a5b1ddc75.webp"
+   "colors_from": "https://to-ti.in/wp-content/uploads/2026/04/36fc7ffc6795b11ec683a8a6731f0dc8.webp",
+   "changed": false
   },
   "kotobanokemono": {
    "first_seen_at": "2026-12-27T17:11:22+09:00",
@@ -745,9 +746,9 @@
    "kind": "連載",
    "title": "言葉の獣",
    "url": "https://to-ti.in/product/kotobanokemono",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
-   "thumb": "https://to-ti.in/wp-content/uploads/2021/06/kotoba-kemono_banner_square.webp",
-   "list_date": "2026/12/11",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
+   "thumb": "https://to-ti.in/wp-content/uploads/2021/06/kotoba-kemono_banner_main_ver2.webp",
+   "list_date": "",
    "authors": [
     "鯨庭"
    ],
@@ -799,13 +800,12 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-27T17:31:05+09:00",
-   "changed": false,
+   "checked_at": "2026-12-30T01:38:22+09:00",
    "colors": [
-    "#7C7A7B",
-    "#D3BEBC"
+    "#6D6B6B",
+    "#B5B3B4"
    ],
-   "colors_from": "https://to-ti.in/wp-content/uploads/2021/06/kotoba-kemono_banner_square.webp"
+   "colors_from": "https://to-ti.in/wp-content/uploads/2021/06/kotoba-kemono_banner_main_ver2.webp"
   },
   "oblivion": {
    "first_seen_at": "2026-12-27T17:11:22+09:00",
@@ -813,7 +813,7 @@
    "kind": "連載",
    "title": "暗黒巡礼オブリビオン",
    "url": "https://to-ti.in/product/oblivion",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "thumb": "https://to-ti.in/wp-content/uploads/2026/12/ec84991938ba43c0ac005e6ee4143483.png",
    "list_date": "",
    "authors": [
@@ -839,7 +839,8 @@
     "#4D2542",
     "#8BA101"
    ],
-   "colors_from": "https://to-ti.in/wp-content/uploads/2026/12/ec84991938ba43c0ac005e6ee4143483.png"
+   "colors_from": "https://to-ti.in/wp-content/uploads/2026/12/ec84991938ba43c0ac005e6ee4143483.png",
+   "changed": false
   },
   "ro-go": {
    "first_seen_at": "2026-12-27T17:11:22+09:00",
@@ -847,7 +848,7 @@
    "kind": "連載",
    "title": "老後を考える",
    "url": "https://to-ti.in/product/ro-go",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "トーチ編集部",
@@ -2380,7 +2381,7 @@
    "kind": "連載",
    "title": "評判すぎる文学作品をだいたい10ページくらいの漫画で読む。",
    "url": "https://to-ti.in/product/bungaku10",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "ドリヤス工場",
@@ -2436,7 +2437,7 @@
    "kind": "連載",
    "title": "蝶のみちゆき／SADGiRL",
    "url": "https://to-ti.in/product/michiyuki",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "高浜 寛"
@@ -2497,7 +2498,7 @@
    "kind": "連載",
    "title": "バロン吉元 画俠伝",
    "url": "https://to-ti.in/product/gakyoden",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "バロン吉元",
@@ -2588,7 +2589,7 @@
    "kind": "連載",
    "title": "スペシャル",
    "url": "https://to-ti.in/product/special",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "平方イコルスン",
@@ -2651,7 +2652,7 @@
    "kind": "連載",
    "title": "平太郎に怖いものはない",
    "url": "https://to-ti.in/product/heitaro",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "スケラッコ",
@@ -2763,7 +2764,7 @@
    "kind": "連載",
    "title": "サザンと彗星の少女",
    "url": "https://to-ti.in/product/sazan",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "赤瀬由里子",
@@ -2882,7 +2883,7 @@
    "kind": "連載",
    "title": "盆の国",
    "url": "https://to-ti.in/product/bonnokuni",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "スケラッコ",
@@ -2952,7 +2953,7 @@
    "kind": "連載",
    "title": "SHORT / WONDER / SHORT /",
    "url": "https://to-ti.in/product/short-wonder-short",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "佐々木 充彦",
@@ -3008,7 +3009,7 @@
    "kind": "連載",
    "title": "漫画として表れるであろうあらゆる恋のためのプロレゴメナ",
    "url": "https://to-ti.in/product/prolegomena",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "窓ハルカ",
@@ -3057,7 +3058,7 @@
    "kind": "連載",
    "title": "横山さんちの理不尽むすこ",
    "url": "https://to-ti.in/product/musuore",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "横山 了一",
@@ -3134,7 +3135,7 @@
    "kind": "連載",
    "title": "彼女のやりかた",
    "url": "https://to-ti.in/product/yarikata",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "田所コウ",
@@ -3197,7 +3198,7 @@
    "kind": "連載",
    "title": "大魔王のOFF",
    "url": "https://to-ti.in/product/maoff_top",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "水野まどか",
@@ -3267,7 +3268,7 @@
    "kind": "連載",
    "title": "ニュクスの角灯",
    "url": "https://to-ti.in/product/nyx",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "高浜 寛",
@@ -3337,7 +3338,7 @@
    "kind": "連載",
    "title": "百合好きくんと百合好き好きくん",
    "url": "https://to-ti.in/product/yurizukikun",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "U-temo",
@@ -3407,7 +3408,7 @@
    "kind": "連載",
    "title": "アマゾネス・キス",
    "url": "https://to-ti.in/product/ishitsuyo",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "意志強ナツ子",
@@ -3449,7 +3450,7 @@
    "kind": "連載",
    "title": "FANTASTIC WORLD",
    "url": "https://to-ti.in/product/fw",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "ひらのりょう",
@@ -3526,7 +3527,7 @@
    "kind": "連載",
    "title": "飛行文学",
    "url": "https://to-ti.in/product/hikobungaku",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "しゃんおずん"
@@ -3601,7 +3602,7 @@
    "kind": "連載",
    "title": "太郎は水になりたかった",
    "url": "https://to-ti.in/product/taro",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "大橋裕之",
@@ -3734,7 +3735,7 @@
    "kind": "連載",
    "title": "いちげき",
    "url": "https://to-ti.in/product/ichigeki",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "松本次郎　原作／永井義男",
@@ -3783,7 +3784,7 @@
    "kind": "連載",
    "title": "What’s Golden",
    "url": "https://to-ti.in/product/whats-golden",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "永美太郎",
@@ -3825,7 +3826,7 @@
    "kind": "連載",
    "title": "電話・睡眠・音楽　-川勝徳重二十代劇画作品集-",
    "url": "https://to-ti.in/product/kawakatsu_tokushige",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "川勝徳重",
@@ -3874,7 +3875,7 @@
    "kind": "連載",
    "title": "Ｇのサムライ",
    "url": "https://to-ti.in/product/g_samurai",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "田中 圭一",
@@ -3965,7 +3966,7 @@
    "kind": "連載",
    "title": "トキワブルーに憧れて",
    "url": "https://to-ti.in/product/tokiwa",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "牧 鉄兵",
@@ -4070,7 +4071,7 @@
    "kind": "連載",
    "title": "ストレンジ",
    "url": "https://to-ti.in/product/strange_top",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "つゆきゆるこ",
@@ -4112,7 +4113,7 @@
    "kind": "連載",
    "title": "政宗さまと景綱くん",
    "url": "https://to-ti.in/product/masamunesama",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "重野 なおき",
@@ -4182,7 +4183,7 @@
    "kind": "連載",
    "title": "窓ハルカ短編マンガ集成",
    "url": "https://to-ti.in/product/%e7%aa%93%e3%83%8f%e3%83%ab%e3%82%ab%e7%9f%ad%e7%b7%a8%e3%83%9e%e3%83%b3%e3%82%ac%e9%9b%86%e6%88%90",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "窓ハルカ",
@@ -4224,7 +4225,7 @@
    "kind": "連載",
    "title": "くも漫。",
    "url": "https://to-ti.in/product/kumoman",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "中川学",
@@ -4280,7 +4281,7 @@
    "kind": "連載",
    "title": "俗の金字塔",
    "url": "https://to-ti.in/product/zokukin",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "窓ハルカ",
@@ -4336,7 +4337,7 @@
    "kind": "連載",
    "title": "みちくさ日記",
    "url": "https://to-ti.in/product/michikusa",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "道草晴子",
@@ -4448,7 +4449,7 @@
    "kind": "連載",
    "title": "人生山あり谷口",
    "url": "https://to-ti.in/product/yama_taniguchi",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "谷口 菜津子",
@@ -4504,7 +4505,7 @@
    "kind": "連載",
    "title": "窓ハルカ漫画大賞",
    "url": "https://to-ti.in/product/madoharutaisho",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "窓ハルカ",
@@ -4595,7 +4596,7 @@
    "kind": "連載",
    "title": "名も無き一夜のファンタジー",
    "url": "https://to-ti.in/product/namonaki_fantasy",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "窓ハルカ",
@@ -4672,7 +4673,7 @@
    "kind": "連載",
    "title": "お猫さまにふまれたい！",
    "url": "https://to-ti.in/product/onekosama",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "松本 藍",
@@ -4735,7 +4736,7 @@
    "kind": "連載",
    "title": "ままごとは、ほんのむし。",
    "url": "https://to-ti.in/product/mamagoto",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "たからもも。",
@@ -4791,7 +4792,7 @@
    "kind": "連載",
    "title": "かさぶた部",
    "url": "https://to-ti.in/product/%e3%81%8b%e3%81%95%e3%81%b6%e3%81%9f%e9%83%a8",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "辺 音夢",
@@ -4826,7 +4827,7 @@
    "kind": "連載",
    "title": "三島芳治作品集",
    "url": "https://to-ti.in/product/mishimayoshiharu",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "三島芳治",
@@ -4861,7 +4862,7 @@
    "kind": "連載",
    "title": "goldwrap",
    "url": "https://to-ti.in/product/goldwrap",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "瑞山可子",
@@ -4896,7 +4897,7 @@
    "kind": "連載",
    "title": "光と窓",
    "url": "https://to-ti.in/product/kashiwai",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "カシワイ",
@@ -4952,7 +4953,7 @@
    "kind": "連載",
    "title": "死都調布 南米紀行",
    "url": "https://to-ti.in/product/shit_gangsta",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "斎藤潤一郎",
@@ -5008,7 +5009,7 @@
    "kind": "連載",
    "title": "エコール・ド・プラトーン",
    "url": "https://to-ti.in/product/e-d-p",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "永美太郎"
@@ -5062,7 +5063,7 @@
    "kind": "連載",
    "title": "大きい犬",
    "url": "https://to-ti.in/product/bigdog",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "スケラッコ",
@@ -5104,7 +5105,7 @@
    "kind": "連載",
    "title": "少年アヤ『果てしのない世界め』特別寄稿企画",
    "url": "https://to-ti.in/product/hateshinonai",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "少年アヤ",
@@ -5139,7 +5140,7 @@
    "kind": "連載",
    "title": "苺とチョコレート",
    "url": "https://to-ti.in/product/fraise_et_chocolat",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "オレリア・オリタ",
@@ -5195,7 +5196,7 @@
    "kind": "連載",
    "title": "パンダ探偵社",
    "url": "https://to-ti.in/product/panda",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "澤江ポンプ",
@@ -5244,7 +5245,7 @@
    "kind": "連載",
    "title": "シバタヒカリ作品集",
    "url": "https://to-ti.in/product/shibatahikari",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "シバタヒカリ",
@@ -5286,7 +5287,7 @@
    "kind": "連載",
    "title": "ニッポン夜枕ばなし",
    "url": "https://to-ti.in/product/yomakura",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "山田参助",
@@ -5349,7 +5350,7 @@
    "kind": "連載",
    "title": "児玉まりあ文学集成",
    "url": "https://to-ti.in/product/mariakodama",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "三島芳治"
@@ -5452,7 +5453,7 @@
    "kind": "連載",
    "title": "小倉アンのおいしい生活。",
    "url": "https://to-ti.in/product/oishii",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "渡邉ポポ",
@@ -5494,7 +5495,7 @@
    "kind": "連載",
    "title": "NMCT",
    "url": "https://to-ti.in/product/nevermind_come_together",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "しゃんおずん"
@@ -5562,7 +5563,7 @@
    "kind": "連載",
    "title": "僕だけに優しい物語",
    "url": "https://to-ti.in/product/a_gentle_story_only_for_me",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "田所コウ",
@@ -5611,7 +5612,7 @@
    "kind": "連載",
    "title": "宙に参る",
    "url": "https://to-ti.in/product/sora_ni",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "肋骨凹介"
@@ -5742,7 +5743,7 @@
    "kind": "連載",
    "title": "奈良へ",
    "url": "https://to-ti.in/product/gotonara",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "大山海",
@@ -5819,7 +5820,7 @@
    "kind": "連載",
    "title": "あばよ 〜ベイビーイッツユー〜",
    "url": "https://to-ti.in/product/biy",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "不吉霊二",
@@ -5875,7 +5876,7 @@
    "kind": "連載",
    "title": "雪が降って嬉しい",
    "url": "https://to-ti.in/product/yukigafutteuresii",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "見富拓哉",
@@ -5910,7 +5911,7 @@
    "kind": "連載",
    "title": "千の夏と夢",
    "url": "https://to-ti.in/product/kujiraba",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "鯨庭"
@@ -5950,7 +5951,7 @@
    "kind": "連載",
    "title": "愛人 ラマン",
    "url": "https://to-ti.in/product/lamant",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "高浜 寛",
@@ -5992,7 +5993,7 @@
    "kind": "連載",
    "title": "サラウンド",
    "url": "https://to-ti.in/product/surround",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "紺 津名子"
@@ -6116,7 +6117,7 @@
    "kind": "連載",
    "title": "第1回トーチ漫画賞",
    "url": "https://to-ti.in/product/award",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "トーチ編集部",
@@ -6158,7 +6159,7 @@
    "kind": "連載",
    "title": "柔俠伝",
    "url": "https://to-ti.in/product/jukyoden",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "バロン吉元",
@@ -6193,7 +6194,7 @@
    "kind": "連載",
    "title": "自転車屋さんの高橋くん",
    "url": "https://to-ti.in/product/takahashikun",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "松虫あられ"
@@ -6310,7 +6311,7 @@
    "kind": "連載",
    "title": "にわか雨のてがみ",
    "url": "https://to-ti.in/product/nerunodaisuki",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "ネルノダイスキ",
@@ -6345,7 +6346,7 @@
    "kind": "連載",
    "title": "神様は沼の中",
    "url": "https://to-ti.in/product/mesomeso",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "めそめそ",
@@ -6380,7 +6381,7 @@
    "kind": "連載",
    "title": "円紫さんと私シリーズ",
    "url": "https://to-ti.in/product/enshisan_watashi",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "タナカミホ",
@@ -6415,7 +6416,7 @@
    "kind": "連載",
    "title": "年上のひと",
    "url": "https://to-ti.in/product/unesoeur",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "バスティアン・ヴィヴェス（Bastien Vivès）",
@@ -6471,7 +6472,7 @@
    "kind": "連載",
    "title": "火と煙とアクビ",
    "url": "https://to-ti.in/product/akubi",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "朴ノ木二郎",
@@ -6513,7 +6514,7 @@
    "kind": "連載",
    "title": "かしこくて勇気ある子ども",
    "url": "https://to-ti.in/product/kashikokute_yukiaru_kodomo",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "山本美希",
@@ -6562,7 +6563,7 @@
    "kind": "連載",
    "title": "姉の友人",
    "url": "https://to-ti.in/product/battan",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "ばったん",
@@ -6611,7 +6612,7 @@
    "kind": "連載",
    "title": "神様",
    "url": "https://to-ti.in/product/shinzo",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "奥田亜紀子",
@@ -6646,7 +6647,7 @@
    "kind": "連載",
    "title": "絶対発明メイカちゃん",
    "url": "https://to-ti.in/product/maker_chan",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "てらおか現象",
@@ -6709,7 +6710,7 @@
    "kind": "連載",
    "title": "シシファック",
    "url": "https://to-ti.in/product/horikitakamome",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "堀北カモメ",
@@ -6744,7 +6745,7 @@
    "kind": "連載",
    "title": "牛乳配達DIARY",
    "url": "https://to-ti.in/product/gyunyuhaitatsu_diary",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "INA"
@@ -6798,7 +6799,7 @@
    "kind": "連載",
    "title": "ナイトメアバスターズ",
    "url": "https://to-ti.in/product/nightmarebusters",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "赤瀬由里子"
@@ -6845,7 +6846,7 @@
    "kind": "連載",
    "title": "死都調布 ミステリーアメリカ",
    "url": "https://to-ti.in/product/shit_misteryusa",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "斎藤潤一郎",
@@ -6887,7 +6888,7 @@
    "kind": "連載",
    "title": "しょうゆさしの食いしん本スペシャル",
    "url": "https://to-ti.in/product/kuishimbon_special",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "スケラッコ",
@@ -6978,7 +6979,7 @@
    "kind": "連載",
    "title": "第2回トーチ漫画賞",
    "url": "https://to-ti.in/product/award2",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "トーチ編集部",
@@ -7034,7 +7035,7 @@
    "kind": "連載",
    "title": "つつがない生活",
    "url": "https://to-ti.in/product/tsutsukatsu",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "INA"
@@ -7102,7 +7103,7 @@
    "kind": "連載",
    "title": "扇島歳時記",
    "url": "https://to-ti.in/product/ogishima",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "高浜 寛",
@@ -7158,7 +7159,7 @@
    "kind": "連載",
    "title": "まめで四角でやわらかで",
    "url": "https://to-ti.in/product/mameshika",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "ウルバノヴィチ香苗"
@@ -7254,7 +7255,7 @@
    "kind": "連載",
    "title": "生活保護特区を出よ。",
    "url": "https://to-ti.in/product/mantra-arya",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "まどめクレテック"
@@ -7364,7 +7365,7 @@
    "kind": "連載",
    "title": "千年ダーリン",
    "url": "https://to-ti.in/product/darling",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "岩澤美翠"
@@ -7481,7 +7482,7 @@
    "kind": "連載",
    "title": "船場センタービルの漫画",
    "url": "https://to-ti.in/product/semba_center_comic",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "町田 洋",
@@ -7516,7 +7517,7 @@
    "kind": "連載",
    "title": "アントロポセンの犬泥棒",
    "url": "https://to-ti.in/product/kawakatsu_tokushige02",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "川勝徳重",
@@ -7551,7 +7552,7 @@
    "kind": "連載",
    "title": "魔術師A",
    "url": "https://to-ti.in/product/magiciana",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "意志強ナツ子",
@@ -7593,7 +7594,7 @@
    "kind": "連載",
    "title": "死都調布",
    "url": "https://to-ti.in/product/shit-chofu",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "斎藤潤一郎",
@@ -7635,7 +7636,7 @@
    "kind": "連載",
    "title": "ゲモノが通す",
    "url": "https://to-ti.in/product/gemono",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "堀北カモメ",
@@ -7761,7 +7762,7 @@
    "kind": "連載",
    "title": "哺乳瓶ビールの夏",
    "url": "https://to-ti.in/product/babybottlebeer",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "ベン・グッドマン",
@@ -7803,7 +7804,7 @@
    "kind": "連載",
    "title": "よりみち日記",
    "url": "https://to-ti.in/product/yorimichi",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "道草晴子",
@@ -7880,7 +7881,7 @@
    "kind": "連載",
    "title": "わかめとなみとむげんのものがたり",
    "url": "https://to-ti.in/product/wakameandwaveandinfinity",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "リトルサンダー",
@@ -7957,7 +7958,7 @@
    "kind": "連載",
    "title": "9月の友人",
    "url": "https://to-ti.in/product/9gatsu",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "小町谷涼花",
@@ -7992,7 +7993,7 @@
    "kind": "連載",
    "title": "まばたき -ばったん短編集-",
    "url": "https://to-ti.in/product/mabataki",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "ばったん",
@@ -8034,7 +8035,7 @@
    "kind": "連載",
    "title": "みやこまちクロニクル",
    "url": "https://to-ti.in/product/miyakomachi",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "ちほちほ"
@@ -8172,7 +8173,7 @@
    "kind": "連載",
    "title": "京都精華大学新世代マンガコース優秀作品",
    "url": "https://to-ti.in/product/shinsedai2020",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "トーチ編集部",
@@ -8214,7 +8215,7 @@
    "kind": "連載",
    "title": "2年1組うちのクラスの女子がヤバい",
    "url": "https://to-ti.in/product/erisawa",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "衿沢世衣子"
@@ -8275,7 +8276,7 @@
    "kind": "連載",
    "title": "第3回トーチ漫画賞",
    "url": "https://to-ti.in/product/award3",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "トーチ編集部",
@@ -8324,7 +8325,7 @@
    "kind": "連載",
    "title": "梓義朗作品集　浮・遊・感・覚",
    "url": "https://to-ti.in/product/yoshiroazusa",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "梓義朗"
@@ -8364,7 +8365,7 @@
    "kind": "連載",
    "title": "うみべのストーブ　大白小蟹短編集",
    "url": "https://to-ti.in/product/oshiro",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "大白小蟹",
@@ -8406,7 +8407,7 @@
    "kind": "連載",
    "title": "新やる気まんまん オット！どっこい",
    "url": "https://to-ti.in/product/dokkoi",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "山田参助",
@@ -8504,7 +8505,7 @@
    "kind": "連載",
    "title": "COVID-33",
    "url": "https://to-ti.in/product/covid-33",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "山本美希",
@@ -8546,7 +8547,7 @@
    "kind": "連載",
    "title": "墓じまい",
    "url": "https://to-ti.in/product/dotsumitsuko",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "どつみつこ",
@@ -8581,7 +8582,7 @@
    "kind": "連載",
    "title": "令和元年のえずくろしい",
    "url": "https://to-ti.in/product/ezukuro",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "大山海",
@@ -8644,7 +8645,7 @@
    "kind": "連載",
    "title": "武蔵野",
    "url": "https://to-ti.in/product/musashino",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "斎藤潤一郎",
@@ -8693,7 +8694,7 @@
    "kind": "連載",
    "title": "だめな数学",
    "url": "https://to-ti.in/product/kazuman",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "中川学",
@@ -8728,7 +8729,7 @@
    "kind": "連載",
    "title": "彼岸花",
    "url": "https://to-ti.in/product/higanbana",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "青色ひよこ",
@@ -8791,7 +8792,7 @@
    "kind": "連載",
    "title": "蟹を食べる",
    "url": "https://to-ti.in/product/kanitabe",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "野口明宏",
@@ -8826,7 +8827,7 @@
    "kind": "連載",
    "title": "ある晩夏",
    "url": "https://to-ti.in/product/battan2",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "ばったん",
@@ -8861,7 +8862,7 @@
    "kind": "連載",
    "title": "鬼娘恋愛禁止令",
    "url": "https://to-ti.in/product/kimusume",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "松虫あられ"
@@ -8894,7 +8895,7 @@
    "kind": "連載",
    "title": "マオニ",
    "url": "https://to-ti.in/product/maoni",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "意志強ナツ子"
@@ -8948,7 +8949,7 @@
    "kind": "連載",
    "title": "あみかはポテトになりたかった　小川しらす作品集",
    "url": "https://to-ti.in/product/amika_potato",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "小川しらす"
@@ -8981,7 +8982,7 @@
    "kind": "連載",
    "title": "コント「ファミレス」",
    "url": "https://to-ti.in/product/famires",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "タナカミホ",
@@ -9016,7 +9017,7 @@
    "kind": "連載",
    "title": "半分姉弟",
    "url": "https://to-ti.in/product/hanbun_kyodai",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "藤見よいこ"
@@ -9070,7 +9071,7 @@
    "kind": "連載",
    "title": "20光年　—INA短編集—",
    "url": "https://to-ti.in/product/ina_short",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "INA"
@@ -9110,7 +9111,7 @@
    "kind": "連載",
    "title": "don’t like this",
    "url": "https://to-ti.in/product/dlt",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "鶴谷香央理",
@@ -9137,7 +9138,7 @@
    "kind": "連載",
    "title": "第4回トーチ漫画賞",
    "url": "https://to-ti.in/product/award4",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "トーチ編集部",
@@ -9186,7 +9187,7 @@
    "kind": "連載",
    "title": "神田ごくら町職人ばなし",
    "url": "https://to-ti.in/product/gokuracho",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "坂上暁仁"
@@ -9240,7 +9241,7 @@
    "kind": "連載",
    "title": "堀北カモメのキラキラ通信",
    "url": "https://to-ti.in/product/kirakira_tsushin",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "堀北カモメ",
@@ -9324,7 +9325,7 @@
    "kind": "連載",
    "title": "武蔵野 ロストハイウェイ",
    "url": "https://to-ti.in/product/musashino-lh",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "斎藤潤一郎",
@@ -9366,7 +9367,7 @@
    "kind": "連載",
    "title": "不老不死にならなくちゃ〈やうやうと短編シリーズ〉",
    "url": "https://to-ti.in/product/yauyauto",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "やうやうと"
@@ -9406,7 +9407,7 @@
    "kind": "連載",
    "title": "金沢職人ばなし",
    "url": "https://to-ti.in/product/kanazawa",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "坂上暁仁"
@@ -9460,7 +9461,7 @@
    "kind": "連載",
    "title": "線場のひと",
    "url": "https://to-ti.in/product/frontlines",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "小宮りさ麻吏奈",
@@ -9544,7 +9545,7 @@
    "kind": "連載",
    "title": "地層の女",
    "url": "https://to-ti.in/product/chisou",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "山中美容室",
@@ -9579,7 +9580,7 @@
    "kind": "連載",
    "title": "こどもたつ",
    "url": "https://to-ti.in/product/kodomotatsu",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "あぶらめちかた",
@@ -9614,7 +9615,7 @@
    "kind": "連載",
    "title": "第5回トーチ漫画賞",
    "url": "https://to-ti.in/product/award5",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "トーチ編集部",
@@ -9670,7 +9671,7 @@
    "kind": "連載",
    "title": "緑の予感たち",
    "url": "https://to-ti.in/product/midori-no-yokan",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "千葉ミドリ"
@@ -9710,7 +9711,7 @@
    "kind": "連載",
    "title": "龍子 RYUKO",
    "url": "https://to-ti.in/product/ryuko",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "エルド吉水",
@@ -9752,7 +9753,7 @@
    "kind": "連載",
    "title": "サピア＝キッズ・モノローグ",
    "url": "https://to-ti.in/product/mikushiraishi",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "白石海空",
@@ -9787,7 +9788,7 @@
    "kind": "連載",
    "title": "夏のモノクローム",
    "url": "https://to-ti.in/product/monochrome",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "永美太郎"
@@ -9897,7 +9898,7 @@
    "kind": "連載",
    "title": "The Manga of Semba Center Bldg.",
    "url": "https://to-ti.in/product/semba_center_comic_en",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "町田 洋",
@@ -9932,7 +9933,7 @@
    "kind": "連載",
    "title": "薔薇が咲くとき",
    "url": "https://to-ti.in/product/rose",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "高浜 寛",
@@ -9974,7 +9975,7 @@
    "kind": "連載",
    "title": "カイの砂漠",
    "url": "https://to-ti.in/product/kay-no-sabaku",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "相澤いくえ",
@@ -10086,7 +10087,7 @@
    "kind": "連載",
    "title": "トー通",
    "url": "https://to-ti.in/product/to-tsu",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "トーチ編集部",
@@ -10156,7 +10157,7 @@
    "kind": "連載",
    "title": "三日で後悔しない人生を送る",
    "url": "https://to-ti.in/product/taniguchi_short",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "2026/12/28",
    "authors": [
     "谷口 菜津子",
@@ -10166,7 +10167,7 @@
    "schedule": "",
    "next_update": null,
    "total": 6,
-   "thumb": "https://to-ti.in/wp-content/uploads/2023/08/64a16d5a22fe0dae5136d37ce5f2b76f.webp",
+   "thumb": "https://to-ti.in/wp-content/uploads/2023/08/afadc941030754d0cdbe22f8c3dec0af.webp",
    "chapters": [
     {
      "cid": "utsukushii",
@@ -10214,10 +10215,11 @@
    "volumes": [],
    "checked_at": "2026-12-29T02:20:44+09:00",
    "colors": [
-    "#944A4A",
-    "#FA5A5A"
+    "#FA5959",
+    "#247CE2"
    ],
-   "colors_from": "https://to-ti.in/wp-content/uploads/2023/08/64a16d5a22fe0dae5136d37ce5f2b76f.webp"
+   "colors_from": "https://to-ti.in/wp-content/uploads/2023/08/afadc941030754d0cdbe22f8c3dec0af.webp",
+   "changed": false
   },
   "natsukofujii": {
    "first_seen_at": "2026-12-27T17:11:22+09:00",
@@ -10225,7 +10227,7 @@
    "kind": "連載",
    "title": "明るくなるまで待って",
    "url": "https://to-ti.in/product/natsukofujii",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "藤井夏子",
@@ -10267,7 +10269,7 @@
    "kind": "連載",
    "title": "高輪のゲートウェイ",
    "url": "https://to-ti.in/product/zajirogh_short",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "座二郎",
@@ -10351,7 +10353,7 @@
    "kind": "連載",
    "title": "Kylooe",
    "url": "https://to-ti.in/product/kylooe",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "リトルサンダー"
@@ -10398,7 +10400,7 @@
    "kind": "連載",
    "title": "痩我慢の説",
    "url": "https://to-ti.in/product/yasegaman",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "川勝徳重",
@@ -10440,7 +10442,7 @@
    "kind": "連載",
    "title": "創作文芸サークル「キャロット通信」の崩壊",
    "url": "https://to-ti.in/product/carrot",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "綿本おふとん",
@@ -10475,7 +10477,7 @@
    "kind": "連載",
    "title": "豪雨を待つ",
    "url": "https://to-ti.in/product/go-u",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "えさしか",
@@ -10524,7 +10526,7 @@
    "kind": "連載",
    "title": "夜の扉 episode.8",
    "url": "https://to-ti.in/product/nekukiha_short",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "根茎葉",
@@ -10566,7 +10568,7 @@
    "kind": "連載",
    "title": "ミーコ〈松井陸 読切シリーズ〉",
    "url": "https://to-ti.in/product/matsuiriku",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "松井陸",
@@ -10622,7 +10624,7 @@
    "kind": "連載",
    "title": "多摩ニューおーるどCITY",
    "url": "https://to-ti.in/product/tamanewoldcity",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "日向山葵",
@@ -10678,7 +10680,7 @@
    "kind": "連載",
    "title": "回 -KAI-",
    "url": "https://to-ti.in/product/kai",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "イルリヒト",
@@ -10762,7 +10764,7 @@
    "kind": "連載",
    "title": "ツッパリ探偵怪人メルヘン心中",
    "url": "https://to-ti.in/product/keiichitatsumura",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "龍村景一",
@@ -10797,7 +10799,7 @@
    "kind": "連載",
    "title": "第6回トーチ漫画賞",
    "url": "https://to-ti.in/product/award6",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "トーチ編集部"
@@ -10851,7 +10853,7 @@
    "kind": "連載",
    "title": "フェイバリッツ FAVORITES",
    "url": "https://to-ti.in/product/favorites",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "mememe"
@@ -10905,7 +10907,7 @@
    "kind": "連載",
    "title": "グッバイ、ペンローズ",
    "url": "https://to-ti.in/product/futabasuzuki",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "双葉すずき",
@@ -10940,7 +10942,7 @@
    "kind": "連載",
    "title": "BEM",
    "url": "https://to-ti.in/product/bem",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "斎藤潤一郎",
@@ -10982,7 +10984,7 @@
    "kind": "連載",
    "title": "太郎とTARO",
    "url": "https://to-ti.in/product/taro_taro",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "大白小蟹"
@@ -11022,7 +11024,7 @@
    "kind": "連載",
    "title": "マーマーブルブルプラネット",
    "url": "https://to-ti.in/product/mmbbp",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "黄島点心"
@@ -11153,7 +11155,7 @@
    "kind": "連載",
    "title": "すばるの恥",
    "url": "https://to-ti.in/product/tochunohanashi",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "あぶらめちかた",
@@ -11209,7 +11211,7 @@
    "kind": "連載",
    "title": "ヘンカイパン",
    "url": "https://to-ti.in/product/henkaipan",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "エルド吉水",
@@ -11251,7 +11253,7 @@
    "kind": "連載",
    "title": "一人の泉〈えさしか短編シリーズ〉",
    "url": "https://to-ti.in/product/esashika_shorts",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "えさしか",
@@ -11321,7 +11323,7 @@
    "kind": "連載",
    "title": "ソウル・サーチン 〜「沖縄」を描き続ける男・新里堅進作品選集および評伝〜",
    "url": "https://to-ti.in/product/soulsearchin",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "新里堅進",
@@ -11447,7 +11449,7 @@
    "kind": "連載",
    "title": "ニーハオ、おいしい東京日和。",
    "url": "https://to-ti.in/product/nihaotokyo",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "ZON"
@@ -11522,7 +11524,7 @@
    "kind": "連載",
    "title": "モノローガー",
    "url": "https://to-ti.in/product/monologuer",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "田口ヒロト",
@@ -11557,7 +11559,7 @@
    "kind": "連載",
    "title": "昭和柔俠伝",
    "url": "https://to-ti.in/product/showajukyoden",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "バロン吉元"
@@ -11611,7 +11613,7 @@
    "kind": "連載",
    "title": "マリ〈やうやうと短編シリーズ〉",
    "url": "https://to-ti.in/product/yauyauto2",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "やうやうと"
@@ -11658,7 +11660,7 @@
    "kind": "連載",
    "title": "はみだし者たちへ捧ぐ！スクリーンに現れた悪女たち",
    "url": "https://to-ti.in/product/badgirl",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "青色ひよこ",
@@ -11833,7 +11835,7 @@
    "kind": "連載",
    "title": "えんちゃんち",
    "url": "https://to-ti.in/product/enchanchi",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "最後の手段",
@@ -11896,7 +11898,7 @@
    "kind": "連載",
    "title": "ああ資本主義の悪の華はいつまで咲き誇るのか。",
    "url": "https://to-ti.in/product/ahshiho",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "今井新",
@@ -11973,7 +11975,7 @@
    "kind": "連載",
    "title": "We are connected",
    "url": "https://to-ti.in/product/weareconnected",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "菜緒都",
@@ -12008,7 +12010,7 @@
    "kind": "連載",
    "title": "東東京区区",
    "url": "https://to-ti.in/product/easttokyo",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "かつしかけいた",
@@ -12078,7 +12080,7 @@
    "kind": "連載",
    "title": "レタイトナイト",
    "url": "https://to-ti.in/product/leteitenite",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "香山哲",
@@ -12190,7 +12192,7 @@
    "kind": "連載",
    "title": "書店様へ",
    "url": "https://to-ti.in/product/store_information",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "トーチ編集部",
@@ -12288,7 +12290,7 @@
    "kind": "連載",
    "title": "はみだし者たちへ捧ぐ！スクリーンに現れた悪女たち２",
    "url": "https://to-ti.in/product/https-to-ti-in-product-badgirl02",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "青色ひよこ",
@@ -12414,14 +12416,14 @@
    "kind": "連載",
    "title": "アンカリング・ダッチマン",
    "url": "https://to-ti.in/product/anchoring_dutchman",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
-   "list_date": "",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
+   "list_date": "2026/12/29",
    "authors": [
     "高浜 寛"
    ],
    "schedule": "",
    "next_update": null,
-   "total": 4,
+   "total": 5,
    "thumb": "https://to-ti.in/wp-content/uploads/2026/03/814919914e9f39b46ab42c3b522b1cd2.jpg",
    "chapters": [
     {
@@ -12449,18 +12451,24 @@
      "cid": "adm04",
      "label": "第4話",
      "subtitle": "",
-     "date": "2026/11/12",
+     "date": null,
+     "badge": null
+    },
+    {
+     "cid": "adm05",
+     "label": "第5話",
+     "subtitle": "",
+     "date": "2026/12/29",
      "badge": null
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-27T18:04:48+09:00",
+   "checked_at": "2026-12-30T01:38:22+09:00",
    "colors": [
     "#334574",
     "#547DAE"
    ],
-   "colors_from": "https://to-ti.in/wp-content/uploads/2026/03/814919914e9f39b46ab42c3b522b1cd2.jpg",
-   "changed": false
+   "colors_from": "https://to-ti.in/wp-content/uploads/2026/03/814919914e9f39b46ab42c3b522b1cd2.jpg"
   },
   "charihashi-marumaru": {
    "first_seen_at": "2026-12-27T17:11:22+09:00",
@@ -12468,7 +12476,7 @@
    "kind": "連載",
    "title": "チャリ橋くんと〇〇",
    "url": "https://to-ti.in/product/charihashi-marumaru",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "松虫あられ",
@@ -12587,7 +12595,7 @@
    "kind": "連載",
    "title": "みどりちゃん、あのね",
    "url": "https://to-ti.in/product/midorichan",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "大白小蟹"
@@ -12648,7 +12656,7 @@
    "kind": "連載",
    "title": "とうめい",
    "url": "https://to-ti.in/product/toumei",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "小宮りさ麻吏奈",
@@ -12683,7 +12691,7 @@
    "kind": "連載",
    "title": "エリナ",
    "url": "https://to-ti.in/product/erina",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "青色ひよこ",
@@ -12725,7 +12733,7 @@
    "kind": "連載",
    "title": "すべての美しい嘘",
    "url": "https://to-ti.in/product/beutiful_liars",
-   "last_listed_at": "2026-12-29T02:20:44+09:00",
+   "last_listed_at": "2026-12-30T01:38:22+09:00",
    "list_date": "",
    "authors": [
     "シン キシカワ（岸川真）",
@@ -12768,10 +12776,10 @@
   "left": 0
  },
  "last_run": {
-  "at": "2026-12-29T02:20:44+09:00",
+  "at": "2026-12-30T01:38:22+09:00",
   "mode": "light",
   "listed": 182,
-  "checked": 3,
+  "checked": 2,
   "failed": 0,
   "left": 0
  }

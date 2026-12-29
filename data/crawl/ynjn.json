@@ -15,7 +15,7 @@
    "kind": "連載",
    "title": "サラリーマン金太郎",
    "url": "https://ynjn.jp/title/62",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -31,7 +31,7 @@
    "kind": "連載",
    "title": "新サラリーマン金太郎",
    "url": "https://ynjn.jp/title/69",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -47,7 +47,7 @@
    "kind": "連載",
    "title": "サラリーマン金太郎 五十歳",
    "url": "https://ynjn.jp/title/75",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -63,7 +63,7 @@
    "kind": "連載",
    "title": "テラフォーマーズ",
    "url": "https://ynjn.jp/title/95",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -81,7 +81,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "105": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -89,15 +90,24 @@
    "kind": "連載",
    "title": "明日ちゃんのセーラー服",
    "url": "https://ynjn.jp/title/105",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "博"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "109": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -105,7 +115,7 @@
    "kind": "連載",
    "title": "キングダム",
    "url": "https://ynjn.jp/title/109",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -132,7 +142,7 @@
    "kind": "連載",
    "title": "DINER ダイナー",
    "url": "https://ynjn.jp/title/123",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
    "authors": [
@@ -149,7 +159,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "126": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -157,15 +168,24 @@
    "kind": "連載",
    "title": "憂鬱くんとサキュバスさん",
    "url": "https://ynjn.jp/title/126",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "さかめがね"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "137": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -173,7 +193,7 @@
    "kind": "連載",
    "title": "BUNGO―ブンゴ―",
    "url": "https://ynjn.jp/title/137",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -200,7 +220,7 @@
    "kind": "連載",
    "title": "ブラックナイトパレード",
    "url": "https://ynjn.jp/title/147",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎月19日前後",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
@@ -217,7 +237,7 @@
    "kind": "連載",
    "title": "キャプテン翼",
    "url": "https://ynjn.jp/title/379",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -233,7 +253,7 @@
    "kind": "連載",
    "title": "キャプテン翼 ワールドユース編",
    "url": "https://ynjn.jp/title/380",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -249,7 +269,7 @@
    "kind": "連載",
    "title": "キャプテン翼 GOLDEN-23",
    "url": "https://ynjn.jp/title/381",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -265,7 +285,7 @@
    "kind": "連載",
    "title": "キャプテン翼 ROAD TO 2002",
    "url": "https://ynjn.jp/title/382",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -281,7 +301,7 @@
    "kind": "連載",
    "title": "サラリーマン金太郎―マネーウォーズ編―",
    "url": "https://ynjn.jp/title/516",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -297,7 +317,7 @@
    "kind": "連載",
    "title": "ラジエーションハウス",
    "url": "https://ynjn.jp/title/658",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -313,7 +333,7 @@
    "kind": "連載",
    "title": "まだ、生きてる…",
    "url": "https://ynjn.jp/title/660",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -329,7 +349,7 @@
    "kind": "連載",
    "title": "昼まで寝太郎",
    "url": "https://ynjn.jp/title/661",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -345,7 +365,7 @@
    "kind": "連載",
    "title": "猛き黄金の国 斎藤道三",
    "url": "https://ynjn.jp/title/662",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -361,7 +381,7 @@
    "kind": "連載",
    "title": "幕末紅蓮隊",
    "url": "https://ynjn.jp/title/663",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -377,7 +397,7 @@
    "kind": "連載",
    "title": "猛き黄金の国 柳生宗矩",
    "url": "https://ynjn.jp/title/664",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -393,7 +413,7 @@
    "kind": "連載",
    "title": "俺の嫁はあいつの妻",
    "url": "https://ynjn.jp/title/665",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -409,7 +429,7 @@
    "kind": "連載",
    "title": "風の陣",
    "url": "https://ynjn.jp/title/666",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -425,7 +445,7 @@
    "kind": "連載",
    "title": "グッドジョブ",
    "url": "https://ynjn.jp/title/682",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -441,7 +461,7 @@
    "kind": "連載",
    "title": "シャドーハウス カラー版",
    "url": "https://ynjn.jp/title/735",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -459,7 +479,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "777": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -467,15 +488,24 @@
    "kind": "連載",
    "title": "殺人無罪",
    "url": "https://ynjn.jp/title/777",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "上田宏 熊谷純"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "783": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -483,7 +513,7 @@
    "kind": "連載",
    "title": "俺の空 刑事編",
    "url": "https://ynjn.jp/title/783",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -499,7 +529,7 @@
    "kind": "連載",
    "title": "瞬きのソーニャ",
    "url": "https://ynjn.jp/title/849",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -515,7 +545,7 @@
    "kind": "連載",
    "title": "シャドーハウス",
    "url": "https://ynjn.jp/title/931",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -533,7 +563,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "946": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -541,15 +572,24 @@
    "kind": "連載",
    "title": "嫌な顔されながらおパンツ見せてもらいたい ～余はパンツが見たいぞ～",
    "url": "https://ynjn.jp/title/946",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "キドジロウ 40原 新木伸"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "994": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -557,7 +597,7 @@
    "kind": "連載",
    "title": "リアル",
    "url": "https://ynjn.jp/title/994",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -575,7 +615,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "1036": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -583,7 +624,7 @@
    "kind": "連載",
    "title": "キャプテン翼 ライジングサン",
    "url": "https://ynjn.jp/title/1036",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -599,7 +640,7 @@
    "kind": "連載",
    "title": "あをによし、それもよし",
    "url": "https://ynjn.jp/title/1038",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -615,7 +656,7 @@
    "kind": "連載",
    "title": "こううんりゅうすい",
    "url": "https://ynjn.jp/title/1048",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -631,7 +672,7 @@
    "kind": "連載",
    "title": "来世ではちゃんとします",
    "url": "https://ynjn.jp/title/1049",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -647,7 +688,7 @@
    "kind": "連載",
    "title": "金魚妻",
    "url": "https://ynjn.jp/title/1050",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -663,7 +704,7 @@
    "kind": "連載",
    "title": "エロスの種子",
    "url": "https://ynjn.jp/title/1051",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -679,7 +720,7 @@
    "kind": "連載",
    "title": "レイコ",
    "url": "https://ynjn.jp/title/1057",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -695,7 +736,7 @@
    "kind": "連載",
    "title": "君のことが大大大大大好きな100人の彼女",
    "url": "https://ynjn.jp/title/1060",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -713,7 +754,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "1077": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -721,15 +763,24 @@
    "kind": "連載",
    "title": "GANTZ:E",
    "url": "https://ynjn.jp/title/1077",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "奥浩哉 花月仁"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "1107": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -737,15 +788,24 @@
    "kind": "連載",
    "title": "転生ゴブリンだけど質問ある？",
    "url": "https://ynjn.jp/title/1107",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "三木なずな 荒木宰"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "1108": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -753,7 +813,7 @@
    "kind": "連載",
    "title": "只野工業高校の日常",
    "url": "https://ynjn.jp/title/1108",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎月19日前後",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
@@ -770,7 +830,7 @@
    "kind": "連載",
    "title": "Shrink～精神科医ヨワイ～",
    "url": "https://ynjn.jp/title/1169",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -786,7 +846,7 @@
    "kind": "連載",
    "title": "ドラフトキング",
    "url": "https://ynjn.jp/title/1171",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -802,7 +862,7 @@
    "kind": "連載",
    "title": "もっこり半兵衛",
    "url": "https://ynjn.jp/title/1192",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -818,15 +878,24 @@
    "kind": "連載",
    "title": "竜馬がくる",
    "url": "https://ynjn.jp/title/1213",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "森沢晴行 春日みかげ はなや ８ＫＥＹ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "1214": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -834,7 +903,7 @@
    "kind": "連載",
    "title": "ジャンケットバンク",
    "url": "https://ynjn.jp/title/1214",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -852,7 +921,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "1229": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -860,7 +930,7 @@
    "kind": "連載",
    "title": "僕、いますよ。",
    "url": "https://ynjn.jp/title/1229",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -876,7 +946,7 @@
    "kind": "連載",
    "title": "こういうのがいい",
    "url": "https://ynjn.jp/title/1267",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
    "authors": [
@@ -893,7 +963,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "1315": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -901,7 +972,7 @@
    "kind": "連載",
    "title": "キャプテン2",
    "url": "https://ynjn.jp/title/1315",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -917,7 +988,7 @@
    "kind": "連載",
    "title": "痴女レッスン",
    "url": "https://ynjn.jp/title/1324",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -933,7 +1004,7 @@
    "kind": "連載",
    "title": "職場でトロけちゃダメですか？",
    "url": "https://ynjn.jp/title/1332",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -949,7 +1020,7 @@
    "kind": "連載",
    "title": "渇望する果実",
    "url": "https://ynjn.jp/title/1333",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -965,7 +1036,7 @@
    "kind": "連載",
    "title": "老トイプーと私",
    "url": "https://ynjn.jp/title/1343",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -981,7 +1052,7 @@
    "kind": "連載",
    "title": "#DRCL midnight children",
    "url": "https://ynjn.jp/title/1348",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -997,7 +1068,7 @@
    "kind": "連載",
    "title": "この犯罪は物語が始まる前に終わりました。",
    "url": "https://ynjn.jp/title/1350",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1013,7 +1084,7 @@
    "kind": "連載",
    "title": "キャプテン翼短編集 DREAM FIELD",
    "url": "https://ynjn.jp/title/2499",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1029,7 +1100,7 @@
    "kind": "連載",
    "title": "男一匹ガキ大将 集英社版",
    "url": "https://ynjn.jp/title/2634",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1045,7 +1116,7 @@
    "kind": "連載",
    "title": "ボクは岬太郎 高橋陽一短編集",
    "url": "https://ynjn.jp/title/2671",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1061,7 +1132,7 @@
    "kind": "連載",
    "title": "ハイスペ夫、捨てました。",
    "url": "https://ynjn.jp/title/3299",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1077,7 +1148,7 @@
    "kind": "連載",
    "title": "ヴァルハラ・オティンティン館",
    "url": "https://ynjn.jp/title/3306",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎月19日前後",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
@@ -1094,7 +1165,7 @@
    "kind": "連載",
    "title": "キャプテン翼MEMORIES",
    "url": "https://ynjn.jp/title/3380",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1110,7 +1181,7 @@
    "kind": "連載",
    "title": "岩元先輩ノ推薦",
    "url": "https://ynjn.jp/title/3626",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎月19日前後",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
@@ -1127,7 +1198,7 @@
    "kind": "連載",
    "title": "赤鬼の涙",
    "url": "https://ynjn.jp/title/3745",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1143,7 +1214,7 @@
    "kind": "連載",
    "title": "猛き黄金の国 伊能忠敬",
    "url": "https://ynjn.jp/title/4272",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1159,7 +1230,7 @@
    "kind": "連載",
    "title": "超人X",
    "url": "https://ynjn.jp/title/4275",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
    "authors": [
@@ -1176,7 +1247,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "4606": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1184,15 +1256,24 @@
    "kind": "連載",
    "title": "アクマノススメ",
    "url": "https://ynjn.jp/title/4606",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "甘酒縞"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "4608": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1200,15 +1281,24 @@
    "kind": "連載",
    "title": "最後の不良",
    "url": "https://ynjn.jp/title/4608",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "山本隆一郎"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "4609": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1216,15 +1306,24 @@
    "kind": "連載",
    "title": "NEETING LIFE ニーティング・ライフ",
    "url": "https://ynjn.jp/title/4609",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "筒井哲也"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "4610": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1232,15 +1331,24 @@
    "kind": "連載",
    "title": "粛正の解毒師",
    "url": "https://ynjn.jp/title/4610",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "栗原正尚"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "5148": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1248,15 +1356,24 @@
    "kind": "連載",
    "title": "DOOOOM―ドゥーム―",
    "url": "https://ynjn.jp/title/5148",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "あかほりさとる 一宮幽"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "5153": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1264,7 +1381,7 @@
    "kind": "連載",
    "title": "新グッドジョブ",
    "url": "https://ynjn.jp/title/5153",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1280,15 +1397,24 @@
    "kind": "連載",
    "title": "境界のエンドフィール",
    "url": "https://ynjn.jp/title/5154",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "近藤たかし アントンシク"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "5176": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1296,7 +1422,7 @@
    "kind": "連載",
    "title": "Dr.Eggs ドクターエッグス",
    "url": "https://ynjn.jp/title/5176",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1312,7 +1438,7 @@
    "kind": "連載",
    "title": "猛き黄金の国 二宮金次郎",
    "url": "https://ynjn.jp/title/5247",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1328,7 +1454,7 @@
    "kind": "連載",
    "title": "バツハレ",
    "url": "https://ynjn.jp/title/5290",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1344,7 +1470,7 @@
    "kind": "連載",
    "title": "カモのネギには毒がある 加茂教授の人間経済学講義",
    "url": "https://ynjn.jp/title/5473",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1360,15 +1486,24 @@
    "kind": "連載",
    "title": "未来のムスコ～恋人いない歴10年の私に息子が降ってきた！",
    "url": "https://ynjn.jp/title/5475",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "阿相クミコ 黒麦はぢめ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "5669": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1376,15 +1511,22 @@
    "kind": "連載",
    "title": "TIGER & BUNNY 2 THE COMIC",
    "url": "https://ynjn.jp/title/5669",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "5722": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1392,7 +1534,7 @@
    "kind": "連載",
    "title": "イリオス",
    "url": "https://ynjn.jp/title/5722",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -1410,7 +1552,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "6107": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1418,7 +1561,7 @@
    "kind": "連載",
    "title": "【世界最強の執事】ブラック職場を追放された俺、氷の令嬢に拾われる",
    "url": "https://ynjn.jp/title/6107",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1434,15 +1577,24 @@
    "kind": "連載",
    "title": "異世界ひろゆき",
    "url": "https://ynjn.jp/title/6297",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "戸塚たくす 西出ケンゴロー ひろゆき"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "6394": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1450,7 +1602,7 @@
    "kind": "連載",
    "title": "レッドムーダン",
    "url": "https://ynjn.jp/title/6394",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1466,7 +1618,7 @@
    "kind": "連載",
    "title": "4軍くん（仮）",
    "url": "https://ynjn.jp/title/6477",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -1484,7 +1636,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "6659": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1492,15 +1645,24 @@
    "kind": "連載",
    "title": "ヤンキー君と科学ごはん",
    "url": "https://ynjn.jp/title/6659",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "岡叶"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "6695": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1508,15 +1670,24 @@
    "kind": "連載",
    "title": "となりの百怪見聞録",
    "url": "https://ynjn.jp/title/6695",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "綿貫芳子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "6706": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1524,15 +1695,24 @@
    "kind": "連載",
    "title": "俺だけ不遇スキルの異世界召喚叛逆記～最弱スキル【吸収】が全てを飲み込むまで～",
    "url": "https://ynjn.jp/title/6706",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "すかいふぁーむ 高幡隆盛"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "6708": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1540,7 +1720,7 @@
    "kind": "連載",
    "title": "救世主《メシア》～異世界を救った元勇者が魔物のあふれる現実世界を無双する～",
    "url": "https://ynjn.jp/title/6708",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1556,7 +1736,7 @@
    "kind": "連載",
    "title": "スカイハイ ヘヴン",
    "url": "https://ynjn.jp/title/7448",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1572,7 +1752,7 @@
    "kind": "連載",
    "title": "カテナチオ",
    "url": "https://ynjn.jp/title/7590",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -1590,7 +1770,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "8172": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1598,7 +1779,7 @@
    "kind": "連載",
    "title": "怨み屋本舗DIABLO",
    "url": "https://ynjn.jp/title/8172",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1614,7 +1795,7 @@
    "kind": "連載",
    "title": "猛き黄金の国 由利公正",
    "url": "https://ynjn.jp/title/8174",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1630,7 +1811,7 @@
    "kind": "連載",
    "title": "機動戦士ガンダム ラストホライズン",
    "url": "https://ynjn.jp/title/8176",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1646,7 +1827,7 @@
    "kind": "連載",
    "title": "ダイヤモンドの功罪",
    "url": "https://ynjn.jp/title/8764",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -1664,7 +1845,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "9009": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1672,15 +1854,24 @@
    "kind": "連載",
    "title": "ゴールデンエッグ",
    "url": "https://ynjn.jp/title/9009",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "横幕智裕 鈴木大四郎"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "9107": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1688,7 +1879,7 @@
    "kind": "連載",
    "title": "災悪のアヴァロン",
    "url": "https://ynjn.jp/title/9107",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1704,7 +1895,7 @@
    "kind": "連載",
    "title": "ジョジョの奇妙な冒険 第9部",
    "url": "https://ynjn.jp/title/9459",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎月19日前後",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
@@ -1721,15 +1912,24 @@
    "kind": "連載",
    "title": "ウマ娘 プリティーダービー スターブロッサム",
    "url": "https://ynjn.jp/title/9613",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "保谷伸 文殊咲 Cygames"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "9699": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1737,7 +1937,7 @@
    "kind": "連載",
    "title": "女子高生除霊師アカネ！",
    "url": "https://ynjn.jp/title/9699",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1753,7 +1953,7 @@
    "kind": "連載",
    "title": "シェパードハウス・ホテル",
    "url": "https://ynjn.jp/title/9728",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎月19日前後",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
@@ -1770,7 +1970,7 @@
    "kind": "連載",
    "title": "静かなるドン―もうひとつの最終章―",
    "url": "https://ynjn.jp/title/9859",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1786,7 +1986,7 @@
    "kind": "連載",
    "title": "聖母の断罪",
    "url": "https://ynjn.jp/title/9892",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
    "authors": [
@@ -1803,7 +2003,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "10172": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1811,7 +2012,7 @@
    "kind": "連載",
    "title": "猛き黄金の国 高橋是清",
    "url": "https://ynjn.jp/title/10172",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1827,7 +2028,7 @@
    "kind": "連載",
    "title": "グールが世界を救ったことを私だけが知っている",
    "url": "https://ynjn.jp/title/10425",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1843,7 +2044,7 @@
    "kind": "連載",
    "title": "のあ先輩はともだち。",
    "url": "https://ynjn.jp/title/10427",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -1861,7 +2062,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "10666": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1869,7 +2071,7 @@
    "kind": "連載",
    "title": "ドッグスレッド",
    "url": "https://ynjn.jp/title/10666",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -1887,7 +2089,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "10670": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1895,15 +2098,24 @@
    "kind": "連載",
    "title": "SIX-推しと私のディスタンス-",
    "url": "https://ynjn.jp/title/10670",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "坂本拓"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "10672": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1911,7 +2123,7 @@
    "kind": "連載",
    "title": "復讐の転生貴族～全てを奪われた大賢者、己を【複製】して二度目の生を得る～",
    "url": "https://ynjn.jp/title/10672",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1927,7 +2139,7 @@
    "kind": "連載",
    "title": "ガス灯野良犬探偵団",
    "url": "https://ynjn.jp/title/10734",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -1945,7 +2157,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "11420": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1953,7 +2166,7 @@
    "kind": "連載",
    "title": "一緒に暮らしていいですか？",
    "url": "https://ynjn.jp/title/11420",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -1969,15 +2182,24 @@
    "kind": "連載",
    "title": "皇帝の孫に転生する皇帝",
    "url": "https://ynjn.jp/title/11644",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "三木なずな おおもりあめ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "11677": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -1985,7 +2207,7 @@
    "kind": "連載",
    "title": "魔法少女201",
    "url": "https://ynjn.jp/title/11677",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎月19日前後",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
@@ -2002,15 +2224,24 @@
    "kind": "連載",
    "title": "しれっとすげぇこと言ってるギャル。―私立パラの丸高校の日常―",
    "url": "https://ynjn.jp/title/11987",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "松浦太一（Plott） おつじ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "12102": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -2018,15 +2249,24 @@
    "kind": "連載",
    "title": "バカ女26時",
    "url": "https://ynjn.jp/title/12102",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "遠野めざ 彩乃浦助"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "12145": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -2034,7 +2274,7 @@
    "kind": "連載",
    "title": "ラブライブ！flowers＊―蓮ノ空女学院スクールアイドルクラブ―",
    "url": "https://ynjn.jp/title/12145",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎月19日前後",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
@@ -2051,7 +2291,7 @@
    "kind": "連載",
    "title": "みらい話",
    "url": "https://ynjn.jp/title/12231",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2067,7 +2307,7 @@
    "kind": "連載",
    "title": "魔力絶無の竜拳使い～魔力ゼロの竜王の息子、ぼっち故に、友達を作るために魔導学園で無双する～",
    "url": "https://ynjn.jp/title/12322",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2083,15 +2323,24 @@
    "kind": "連載",
    "title": "スライム聖女",
    "url": "https://ynjn.jp/title/12333",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "八緒あいら 午子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "12708": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -2099,15 +2348,24 @@
    "kind": "連載",
    "title": "ポン太がヒトになりまして。",
    "url": "https://ynjn.jp/title/12708",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "濱田賢治"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "12794": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -2115,15 +2373,24 @@
    "kind": "連載",
    "title": "バグエゴ",
    "url": "https://ynjn.jp/title/12794",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "ONE 設楽清人"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "12795": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -2131,15 +2398,24 @@
    "kind": "連載",
    "title": "あなた達それでも先生ですかっ！",
    "url": "https://ynjn.jp/title/12795",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "石坂リューダイ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "12844": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -2147,7 +2423,7 @@
    "kind": "連載",
    "title": "姉のともだち",
    "url": "https://ynjn.jp/title/12844",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
    "authors": [
@@ -2164,7 +2440,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "12848": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -2172,7 +2449,7 @@
    "kind": "連載",
    "title": "とりま民宿やどり的な！",
    "url": "https://ynjn.jp/title/12848",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2188,7 +2465,7 @@
    "kind": "連載",
    "title": "むかし話",
    "url": "https://ynjn.jp/title/13025",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2204,7 +2481,7 @@
    "kind": "連載",
    "title": "濡れ衣で追放された最強解呪士、幻の古代王国を再興させて無双する～呪破の王と奈落の姫～",
    "url": "https://ynjn.jp/title/13765",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2220,7 +2497,7 @@
    "kind": "連載",
    "title": "キャプテン翼 ライジングサン FINALS",
    "url": "https://ynjn.jp/title/13810",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2236,7 +2513,7 @@
    "kind": "連載",
    "title": "オトナノススメ",
    "url": "https://ynjn.jp/title/14280",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2252,7 +2529,7 @@
    "kind": "連載",
    "title": "慰謝料狩り",
    "url": "https://ynjn.jp/title/14519",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2268,7 +2545,7 @@
    "kind": "連載",
    "title": "ハボウの轍～公安調査庁調査官・土師空也～",
    "url": "https://ynjn.jp/title/14826",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2284,7 +2561,7 @@
    "kind": "連載",
    "title": "いとこのお姉ちゃんに甘えちゃう？",
    "url": "https://ynjn.jp/title/14827",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎月19日前後",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
@@ -2301,7 +2578,7 @@
    "kind": "連載",
    "title": "転生アラサー女子の異世改活 政略結婚は嫌なので、雑学知識で楽しい改革ライフを決行しちゃいます！",
    "url": "https://ynjn.jp/title/14828",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎月19日前後",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
@@ -2318,7 +2595,7 @@
    "kind": "連載",
    "title": "人生色々",
    "url": "https://ynjn.jp/title/15134",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2334,7 +2611,7 @@
    "kind": "連載",
    "title": "ねがいあい～ハジメテ同士のはじらい遊戯～",
    "url": "https://ynjn.jp/title/15135",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2350,15 +2627,24 @@
    "kind": "連載",
    "title": "共飯グルメ！",
    "url": "https://ynjn.jp/title/15199",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "スガワラエスコ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "15282": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -2366,7 +2652,7 @@
    "kind": "連載",
    "title": "GANTZ:T",
    "url": "https://ynjn.jp/title/15282",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -2384,7 +2670,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "15313": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -2392,7 +2679,7 @@
    "kind": "連載",
    "title": "釣って食べたいギャル澤さん",
    "url": "https://ynjn.jp/title/15313",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2408,15 +2695,24 @@
    "kind": "連載",
    "title": "生意気なギャル姉を解らせる話",
    "url": "https://ynjn.jp/title/15824",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "江垣沼"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "16783": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -2424,15 +2720,24 @@
    "kind": "連載",
    "title": "ふるさと頂きます",
    "url": "https://ynjn.jp/title/16783",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "天宮久 由井ひな子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "16787": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -2440,7 +2745,7 @@
    "kind": "連載",
    "title": "ベイビー車中ハッカーズ",
    "url": "https://ynjn.jp/title/16787",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎月19日前後",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
@@ -2457,7 +2762,7 @@
    "kind": "連載",
    "title": "怪しいおまわりさん",
    "url": "https://ynjn.jp/title/18131",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
    "authors": [
@@ -2474,7 +2779,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "18708": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -2482,7 +2788,7 @@
    "kind": "連載",
    "title": "これってハラスメントですか？",
    "url": "https://ynjn.jp/title/18708",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2498,7 +2804,7 @@
    "kind": "連載",
    "title": "奥田の細道",
    "url": "https://ynjn.jp/title/18768",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2514,7 +2820,7 @@
    "kind": "連載",
    "title": "TimeTuberゆかり",
    "url": "https://ynjn.jp/title/18772",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2530,7 +2836,7 @@
    "kind": "連載",
    "title": "えんま",
    "url": "https://ynjn.jp/title/19989",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2546,7 +2852,7 @@
    "kind": "連載",
    "title": "社畜テイマー、可愛いスライムのおかげで無自覚なまま無双する～うっかり国内トップの配信に映り込んで最強がバレました～",
    "url": "https://ynjn.jp/title/20136",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎月19日前後",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
@@ -2563,7 +2869,7 @@
    "kind": "連載",
    "title": "げにかすり",
    "url": "https://ynjn.jp/title/20374",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -2581,7 +2887,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "20482": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -2589,7 +2896,7 @@
    "kind": "連載",
    "title": "夫婦のヒケツは晩酌です",
    "url": "https://ynjn.jp/title/20482",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2605,7 +2912,7 @@
    "kind": "連載",
    "title": "左遷された第三王女は『辺境改革』を始めます!!",
    "url": "https://ynjn.jp/title/20626",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2621,7 +2928,7 @@
    "kind": "連載",
    "title": "解体真処",
    "url": "https://ynjn.jp/title/20629",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -2639,7 +2946,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "20857": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -2647,7 +2955,7 @@
    "kind": "連載",
    "title": "最強の剣聖と賢者のもとに転生した俺は無自覚無双する",
    "url": "https://ynjn.jp/title/20857",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2663,7 +2971,7 @@
    "kind": "連載",
    "title": "月刊トリレンマ",
    "url": "https://ynjn.jp/title/20858",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎月19日前後",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
@@ -2680,7 +2988,7 @@
    "kind": "連載",
    "title": "やめろ好きになってしまう",
    "url": "https://ynjn.jp/title/21346",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -2707,7 +3015,7 @@
    "kind": "連載",
    "title": "ミナミザスーパーエボリューション",
    "url": "https://ynjn.jp/title/21485",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎月19日前後",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
@@ -2724,7 +3032,7 @@
    "kind": "連載",
    "title": "喫茶牢獄",
    "url": "https://ynjn.jp/title/22162",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2740,7 +3048,7 @@
    "kind": "連載",
    "title": "こんづくし",
    "url": "https://ynjn.jp/title/22445",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎月19日前後",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
@@ -2757,7 +3065,7 @@
    "kind": "連載",
    "title": "私と相性良い人、いませんか？",
    "url": "https://ynjn.jp/title/22612",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2773,7 +3081,7 @@
    "kind": "連載",
    "title": "剣を持たない剣聖、貴族に支配された騎士学園で無双する",
    "url": "https://ynjn.jp/title/22643",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2789,15 +3097,24 @@
    "kind": "連載",
    "title": "ゾンビのバカヤロー!!!",
    "url": "https://ynjn.jp/title/22749",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "荒井小豆 おさとう"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "22750": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -2805,7 +3122,7 @@
    "kind": "連載",
    "title": "二周目賢者の英雄譚 ～生まれ変わった最強、前世で鍛えた魔法で学園無双する～",
    "url": "https://ynjn.jp/title/22750",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2821,7 +3138,7 @@
    "kind": "連載",
    "title": "令嬢アリスの英雄譚～貴族の少女に転生した英雄はやがて最強となり人々を救うため無双する～",
    "url": "https://ynjn.jp/title/22997",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2837,7 +3154,7 @@
    "kind": "連載",
    "title": "ココハ家族ガキエル町",
    "url": "https://ynjn.jp/title/23244",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2853,7 +3170,7 @@
    "kind": "連載",
    "title": "嫁がくる！",
    "url": "https://ynjn.jp/title/23245",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -2869,7 +3186,7 @@
    "kind": "連載",
    "title": "おさななななじみ",
    "url": "https://ynjn.jp/title/23485",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -2887,7 +3204,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "23553": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -2895,7 +3213,7 @@
    "kind": "連載",
    "title": "理想郷女子図鑑～私の結婚生活、とっても幸せです～",
    "url": "https://ynjn.jp/title/23553",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
    "authors": [
@@ -2912,7 +3230,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "23973": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -2920,15 +3239,24 @@
    "kind": "連載",
    "title": "東京KINOKO～世界ランキング1位のコミュ力最弱JK～",
    "url": "https://ynjn.jp/title/23973",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "四葉夕卜 加藤よし江"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "24045": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -2936,15 +3264,24 @@
    "kind": "連載",
    "title": "どこよりも遠い場所にいる君へ",
    "url": "https://ynjn.jp/title/24045",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "阿部暁子 チノハルカ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "24163": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -2952,7 +3289,7 @@
    "kind": "連載",
    "title": "カミキル-KAMI KILL-",
    "url": "https://ynjn.jp/title/24163",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -2970,7 +3307,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "24426": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -2978,15 +3316,24 @@
    "kind": "連載",
    "title": "転生格ゲーマー ～オジでも勝てる異世界攻略～",
    "url": "https://ynjn.jp/title/24426",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "山口ミコト オギノユーヘイ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "24844": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -2994,7 +3341,7 @@
    "kind": "連載",
    "title": "怨み屋本舗 STREAM",
    "url": "https://ynjn.jp/title/24844",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -3010,7 +3357,7 @@
    "kind": "連載",
    "title": "剣と魔法とNTR",
    "url": "https://ynjn.jp/title/25323",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -3026,15 +3373,24 @@
    "kind": "連載",
    "title": "高みの鷹見さん",
    "url": "https://ynjn.jp/title/25547",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "谷垣岳"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "26150": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -3042,15 +3398,24 @@
    "kind": "連載",
    "title": "メランコ・キリング",
    "url": "https://ynjn.jp/title/26150",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "おうじ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "26200": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -3058,7 +3423,7 @@
    "kind": "連載",
    "title": "商人令嬢アニエス 辺境に追放された悪役令嬢は商才を発揮し成り上がる",
    "url": "https://ynjn.jp/title/26200",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -3074,7 +3439,7 @@
    "kind": "連載",
    "title": "さよなら僕のアイドル",
    "url": "https://ynjn.jp/title/26585",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -3092,7 +3457,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "26785": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -3100,7 +3466,7 @@
    "kind": "連載",
    "title": "ハイこちら解奇部です",
    "url": "https://ynjn.jp/title/26785",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎月19日前後",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
@@ -3117,7 +3483,7 @@
    "kind": "連載",
    "title": "やがて絵筆を映ろし君は",
    "url": "https://ynjn.jp/title/27021",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -3135,7 +3501,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "27297": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -3143,7 +3510,7 @@
    "kind": "連載",
    "title": "義母の愛はママならないっ！",
    "url": "https://ynjn.jp/title/27297",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎月19日前後",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
@@ -3160,7 +3527,7 @@
    "kind": "連載",
    "title": "英雄少女と呪われの銀姫",
    "url": "https://ynjn.jp/title/27600",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎月19日前後",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
@@ -3177,7 +3544,7 @@
    "kind": "連載",
    "title": "みんな○んじゃえ",
    "url": "https://ynjn.jp/title/27937",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
    "authors": [
@@ -3194,7 +3561,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "28663": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -3202,7 +3570,7 @@
    "kind": "連載",
    "title": "勇者遺族",
    "url": "https://ynjn.jp/title/28663",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
    "authors": [
@@ -3219,7 +3587,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "29335": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -3227,7 +3596,7 @@
    "kind": "連載",
    "title": "私のこと好きじゃなかったのかよ!?",
    "url": "https://ynjn.jp/title/29335",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -3254,15 +3623,24 @@
    "kind": "連載",
    "title": "読心貴族～男女比1：99世界の悪役令息～",
    "url": "https://ynjn.jp/title/30097",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "マサイ ウエダマサヒロ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "30101": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -3270,7 +3648,7 @@
    "kind": "連載",
    "title": "シリアルさんといっしょ",
    "url": "https://ynjn.jp/title/30101",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -3286,7 +3664,7 @@
    "kind": "連載",
    "title": "エニグマティカ",
    "url": "https://ynjn.jp/title/30107",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -3304,7 +3682,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "30504": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -3312,7 +3691,7 @@
    "kind": "連載",
    "title": "YJブルーム【WEB限定グラビア】",
    "url": "https://ynjn.jp/title/30504",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -3328,7 +3707,7 @@
    "kind": "連載",
    "title": "ワンダラスト",
    "url": "https://ynjn.jp/title/30993",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎月19日前後",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
@@ -3345,7 +3724,7 @@
    "kind": "連載",
    "title": "やる気なんかありません",
    "url": "https://ynjn.jp/title/31496",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎月19日前後",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
@@ -3362,7 +3741,7 @@
    "kind": "連載",
    "title": "山劇",
    "url": "https://ynjn.jp/title/31506",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -3380,7 +3759,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "31718": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -3388,15 +3768,24 @@
    "kind": "連載",
    "title": "ただのおっさん×魔王の娘の辺境ワンダフルライフ",
    "url": "https://ynjn.jp/title/31718",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
-   "changed": false,
    "list_date": "",
    "colors": [
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "authors": [
+    "かなりつ 斎藤由翔"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2026-12-30T01:34:59+09:00"
   },
   "35859": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -3404,7 +3793,7 @@
    "kind": "連載",
    "title": "蜜月大正浪漫譚",
    "url": "https://ynjn.jp/title/35859",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
    "authors": [
@@ -3421,7 +3810,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "36252": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -3429,7 +3819,7 @@
    "kind": "連載",
    "title": "シュガーハイに放課後",
    "url": "https://ynjn.jp/title/36252",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
    "authors": [
@@ -3446,7 +3836,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "36608": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -3454,7 +3845,7 @@
    "kind": "連載",
    "title": "太陽の王国っ！",
    "url": "https://ynjn.jp/title/36608",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -3470,7 +3861,7 @@
    "kind": "連載",
    "title": "都市伝説解体センター Another Record",
    "url": "https://ynjn.jp/title/37145",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
    "authors": [],
@@ -3485,7 +3876,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "37180": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -3493,7 +3885,7 @@
    "kind": "連載",
    "title": "勇者ユキオ",
    "url": "https://ynjn.jp/title/37180",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎月19日前後",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
@@ -3510,7 +3902,7 @@
    "kind": "連載",
    "title": "つづら先輩は元カノだから",
    "url": "https://ynjn.jp/title/37196",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
    "authors": [
@@ -3527,7 +3919,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "37423": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -3535,7 +3928,7 @@
    "kind": "連載",
    "title": "モンキーハンティング",
    "url": "https://ynjn.jp/title/37423",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -3553,7 +3946,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "37879": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -3561,7 +3955,7 @@
    "kind": "連載",
    "title": "魔王さまの金曜日",
    "url": "https://ynjn.jp/title/37879",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
    "authors": [
@@ -3578,7 +3972,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "38165": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -3586,7 +3981,7 @@
    "kind": "連載",
    "title": "チクビ×バディ",
    "url": "https://ynjn.jp/title/38165",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -3604,7 +3999,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "38366": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -3612,7 +4008,7 @@
    "kind": "連載",
    "title": "森野さんだるがらむ",
    "url": "https://ynjn.jp/title/38366",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -3639,7 +4035,7 @@
    "kind": "連載",
    "title": "サラマンダ",
    "url": "https://ynjn.jp/title/38590",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -3657,7 +4053,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "39869": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -3665,7 +4062,7 @@
    "kind": "連載",
    "title": "アステカの廻天",
    "url": "https://ynjn.jp/title/39869",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -3692,7 +4089,7 @@
    "kind": "連載",
    "title": "田舎者のおっさんは無自覚に無双する～たった一人で門番をしてたら、いつの間にか最強になっていた～",
    "url": "https://ynjn.jp/title/42189",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -3708,7 +4105,7 @@
    "kind": "連載",
    "title": "異世界転生した途端追放されましたが、ハズレスキル【調理】は世界で唯一魔物を従えられるスキルだったので魔物だらけの見捨てられた辺境領地を最強にします",
    "url": "https://ynjn.jp/title/42224",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -3724,7 +4121,7 @@
    "kind": "連載",
    "title": "ラジオ・パンデミック",
    "url": "https://ynjn.jp/title/42411",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "list_schedule": "毎週木曜",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_date": "",
@@ -3742,7 +4139,8 @@
     "#D2E7FD",
     "#CEE5FD"
    ],
-   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp"
+   "colors_from": "https://ynjn.jp/renewal/img/default_square.webp",
+   "changed": false
   },
   "42414": {
    "first_seen_at": "2026-12-27T19:14:24+09:00",
@@ -3750,7 +4148,7 @@
    "kind": "連載",
    "title": "ドラゴンティーチャーハルヒト",
    "url": "https://ynjn.jp/title/42414",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -3766,7 +4164,7 @@
    "kind": "読切",
    "title": "笑う門には",
    "url": "https://ynjn.jp/title/42621",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_only": true,
    "colors": [
@@ -3781,7 +4179,7 @@
    "kind": "連載",
    "title": "寧々子ママのお気に召すまま",
    "url": "https://ynjn.jp/title/42623",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "changed": false,
    "list_date": "",
@@ -3797,7 +4195,7 @@
    "kind": "読切",
    "title": "竜と天魔",
    "url": "https://ynjn.jp/title/42624",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_only": true,
    "colors": [
@@ -3812,7 +4210,7 @@
    "kind": "読切",
    "title": "キミの理想はむずかしい",
    "url": "https://ynjn.jp/title/42625",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_only": true,
    "colors": [
@@ -3827,7 +4225,7 @@
    "kind": "読切",
    "title": "♡劇薬お姉さん♡",
    "url": "https://ynjn.jp/title/42626",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_only": true,
    "colors": [
@@ -3842,7 +4240,7 @@
    "kind": "読切",
    "title": "春はめぐる",
    "url": "https://ynjn.jp/title/42627",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_only": true,
    "colors": [
@@ -3857,7 +4255,7 @@
    "kind": "読切",
    "title": "おねえさん舐めないで",
    "url": "https://ynjn.jp/title/42628",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_only": true,
    "colors": [
@@ -3872,7 +4270,7 @@
    "kind": "読切",
    "title": "ヒミツの遊びは煙のなかで",
    "url": "https://ynjn.jp/title/42629",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_only": true,
    "colors": [
@@ -3887,7 +4285,7 @@
    "kind": "読切",
    "title": "君はローカルスーパーアイドル",
    "url": "https://ynjn.jp/title/42630",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_only": true,
    "colors": [
@@ -3902,7 +4300,7 @@
    "kind": "読切",
    "title": "陽菜ちゃんとチィ",
    "url": "https://ynjn.jp/title/42631",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_only": true,
    "colors": [
@@ -3917,7 +4315,7 @@
    "kind": "読切",
    "title": "家庭教師ならどり～むまで",
    "url": "https://ynjn.jp/title/42632",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_only": true,
    "colors": [
@@ -3932,7 +4330,7 @@
    "kind": "読切",
    "title": "お母さんは神様",
    "url": "https://ynjn.jp/title/42916",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_only": true,
    "colors": [
@@ -3947,7 +4345,7 @@
    "kind": "読切",
    "title": "鬼の居る間にじゃりん子",
    "url": "https://ynjn.jp/title/43678",
-   "last_listed_at": "2026-12-29T02:11:26+09:00",
+   "last_listed_at": "2026-12-30T01:34:59+09:00",
    "thumb": "https://ynjn.jp/renewal/img/default_square.webp",
    "list_only": true,
    "colors": [
@@ -3958,16 +4356,16 @@
   }
  },
  "colors_run": {
-  "ok": 216,
+  "ok": 0,
   "bad": 0,
   "left": 0
  },
  "last_run": {
-  "at": "2026-12-29T02:11:26+09:00",
+  "at": "2026-12-30T01:34:59+09:00",
   "mode": "light",
   "listed": 218,
   "checked": 40,
   "failed": 0,
-  "left": 160
+  "left": 120
  }
 }
