@@ -32,7 +32,7 @@ async function moveRecords() {
   for (const [id, v] of [...user.volumes]) {
     const to = moved[v.work_id], n = (id.match(/-v(\d+)$/) || [])[1];
     if (!to || !n) continue;
-    const vid = `${to}-v${n.padStart(2, '0')}`;
+    const vid = `${to}-v${isClassicId(to) ? n : n.padStart(2, '0')}`; // 昔の作品の巻のIDは「-v3」（classics.js の ensureVolumes）
     const next = user.volumes.get(vid) || { ...v, work_id: to, volume_id: vid };
     ops.push({ store: 'user_volumes', put: next }, { store: 'user_volumes', del: id });
     user.volumes.delete(id); user.volumes.set(vid, next);
