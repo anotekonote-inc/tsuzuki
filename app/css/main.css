@@ -628,7 +628,7 @@ body.is-collect-dragging { user-select: none; -webkit-user-select: none; }
 
 /* 手順（ホーム画面に追加など）：番号つきの短い手順 */
 .steps { margin: 0; padding: var(--l) var(--l) var(--l) calc(var(--l) + 1.4em); display: flex; flex-direction: column; gap: var(--s); font-size: 15px; line-height: 1.6; }
-.steps li::marker { font-family: var(--en); font-weight: 700; color: var(--point-text); }
+.steps li::marker { font-family: var(--en); font-weight: 700; color: var(--text); }
 .stack > .steps:not(:first-child) { margin-top: var(--m); }
 
 /* 背表紙の下の ☆ */
@@ -695,3 +695,14 @@ body.is-collect-dragging { user-select: none; -webkit-user-select: none; }
 .welcome-dot.is-on { background: var(--main); }
 .welcome-actions { display: flex; gap: var(--s); }
 .welcome-actions .btn { flex: 1 1 0; justify-content: center; white-space: nowrap; padding: 0 var(--s); }
+
+/* 暗い画面（2026-12-30 の点検）：地の色にとけて見えなくなるものを直す */
+@media (prefers-color-scheme: dark) {
+  /* 箱の中の丸いタグ：箱と同じ色になるので、画面の地の色にする */
+  .box .chip:not(.is-on), .disclosure-wrap .chip:not(.is-on) { background: var(--bg); }
+  /* 黒に近い背表紙・表紙：うすい明るいふちを付ける */
+  .spine-drawn { outline-color: rgba(237, 235, 228, 0.28); }
+  .cover.has-color { outline: 1px solid rgba(237, 235, 228, 0.28); outline-offset: -1px; }
+  /* 使い方の案内の絵：黒い線で描いてあるので、明るい地にのせる */
+  .welcome-pic { background: #F7F6F1; }
+}

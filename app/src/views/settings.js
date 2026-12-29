@@ -7,7 +7,7 @@ import { hero } from './common.js';
 import { openWelcome } from './welcome.js';
 import { acquisitionText } from '../flows.js';
 import { isMemoryMode } from '../db.js';
-import { syncState, signIn, signOut, runSync, deleteAccount, ownerNow, inAppBrowser, externalUrl } from '../sync.js';
+import { syncState, signIn, signOut, runSync, deleteAccount, ownerNow, prepareSignIn, inAppBrowser, externalUrl } from '../sync.js';
 import { installState, promptInstall, onInstallChange } from '../lib/install.js';
 
 export const APP_VERSION = '1.1.0';
@@ -106,7 +106,7 @@ function accountSection() {
         h('p', { class: 'body' }, 'Googleの安全のための決まりで、アプリの中で開いたページからはログインできません。Chromeなどのブラウザで開き直してから、ログインしてください。'),
         h('p', { class: 'note' }, 'この画面で付けた記録は、ブラウザで開いたツヅキとは別に保存されています。'),
         h('a', { class: 'btn', href: externalUrl(), target: '_blank', rel: 'noopener' }, 'ブラウザで開く')));
-    } else rows.push(loginBtn);
+    } else { rows.push(loginBtn); prepareSignIn(); }
   }
   return h('section', { class: 'section stack' }, sectionHead('ACCOUNT', 'ログインと同期'), ...rows);
 }

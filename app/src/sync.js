@@ -2,10 +2,11 @@
 // ・ログインは任意。ログインしていない人には Firebase を読み込まない（通信量を増やさない）
 // ・記録はまず端末（IndexedDB）に保存し、ログイン中はあとからクラウドへ送る（通信できない場所でも記録できる）
 // ・クラウドの置き場所：users/{利用者ID}/{記録の種類}/{記録のID}。本人しか読み書きできない（Firestore のルール）
-// ・同じ記録が端末とクラウドの両方で変わっていたら、更新日時 _u が新しい方を残す
-// ・コレクション（お気に入りなど）は、両方の中身を合わせる
+// ・同じ記録が端末とクラウドの両方で変わっていたら、更新日時 _u が新しい方を残す（送る直前にもクラウドの日時を確かめ、新しい記録を上書きしない）
+// ・設定とコレクション（お気に入りなど）は、前に合わせたときの控えと比べて、両方の「足した・外した」を反映する（lib/merge.js）
 import { SYNC_STORES, STORES, getAll, getOutbox, write, onWrite, clearLocal } from './db.js';
-import { user, loadUserData, collectionOf } from './store.js';
+import { user, loadUserData, collectionOf, applySettings } from './store.js';
+import { mergeSettings } from './lib/merge.js';
 import { orderPicks, setPicks, orderWants, monthOf } from './picks.js';
 import { sharedTags, setSharedTags, toShared, mergeExperts, loadMyTags, setMyTags, myTags } from './tags.js';
 import { app } from './state.js';
@@ -23,6 +24,7 @@ const CONFIG = {
 const FLAG = 'tsuzuki-signed-in';          // ログイン中の利用者ID（次に開いたとき Firebase を読み込むかの目印）
 const REDIRECTING = 'tsuzuki-redirecting'; // ポップアップが使えず、ページ移動でログイン中
 const marksKey = (uid) => `tsuzuki-sync-${uid}`;
+const baseKey = (uid) => `tsuzuki-sync-base-${uid}`; // 前に合わせたときの設定の控え
 
 // 画面に見せる同期の状態
 export const syncState = {
@@ -40,8 +42,16 @@ const store = (k) => ({
 });
 const ls = store('localStorage'), ss = store('sessionStorage');
 
-async function loadFirebase() {
-  if (fb) return fb;
+// ログインの画面を出したときに、先に部品を読み込んでおく。
+// iPhoneのSafariは、ボタンを押してからログインの小窓を開くまでに時間がかかると、小窓を止めてしまうため
+export const prepareSignIn = () => { if (!inAppBrowser()) loadFirebase().catch(() => {}); };
+
+let loadingFb = null;
+function loadFirebase() {
+  if (!loadingFb) { loadingFb = loadFirebaseOnce(); loadingFb.catch(() => { loadingFb = null; }); }
+  return loadingFb;
+}
+async function loadFirebaseOnce() {
   const [a, au, fs] = await Promise.all([
     import(`${SDK}/firebase-app.js`), import(`${SDK}/firebase-auth.js`), import(`${SDK}/firebase-firestore.js`),
   ]).catch((e) => {
@@ -67,6 +77,8 @@ export async function initSync() {
     // 画面に戻ってきたら、ほかの端末の変更を取りにいく（短い間に何度も取りにいかない）
     if (document.visibilityState === 'visible' && syncState.user && Date.now() - (syncState.lastAt || 0) > 60000) runSync();
   });
+  // 電波が戻ったら、送り残しを送る
+  window.addEventListener('online', () => { if (syncState.user) runSync(); });
   const was = ls.get(FLAG), redirecting = ss.get(REDIRECTING);
   if (!was && !redirecting) return;
   ss.del(REDIRECTING);
@@ -92,7 +104,7 @@ function listen() {
 async function signedIn(u) {
   // 前にこの端末で別のアカウントを使っていたら、その記録が混ざらないよう先に消す
   const prev = ls.get(FLAG);
-  if (prev && prev !== u.uid) { await clearLocal(); ls.del(marksKey(prev)); await loadUserData(); }
+  if (prev && prev !== u.uid) { await clearLocal(); ls.del(marksKey(prev)); ls.del(baseKey(prev)); await loadUserData(); }
   syncState.user = { uid: u.uid, name: u.displayName || '', email: u.email || '', photo: u.photoURL || '' };
   ls.set(FLAG, u.uid);
   loadMyTags(u.uid);
@@ -139,8 +151,10 @@ export async function signIn() {
     listen();
     if (!syncState.user || syncState.user.uid !== r.user.uid) await signedIn(r.user);
   } catch (e) {
-    // ポップアップが開けない環境では、ページを移動してログインする
-    if (['auth/popup-blocked', 'auth/operation-not-supported-in-this-environment'].includes(e.code)) {
+    // 小窓を止められたとき：もう一度押せば開くことが多い。ページを移動するログインは、SafariやChromeでは完了できないので使わない
+    // （アプリの住所と authDomain が違うため。https://firebase.google.com/docs/auth/web/redirect-best-practices）
+    if (e.code === 'auth/popup-blocked') throw new Error('ログインの小窓が開けませんでした。もう一度「Googleでログイン」を押してください');
+    if (e.code === 'auth/operation-not-supported-in-this-environment') {
       ss.set(REDIRECTING, '1');
       await au.signInWithRedirect(auth, provider);
       return;
@@ -152,12 +166,16 @@ export async function signIn() {
 // ログアウト：送り残しがないことを確かめてから、この端末の記録を消す（クラウドには残る）
 export async function signOut() {
   if (!fb || !syncState.user) throw new Error('ログインしていません');
+  // 動いている同期が終わるのを待ってから送る（ログアウトのあとに、同期の続きが動かないように）
+  clearTimeout(pushTimer); clearTimeout(retryTimer);
+  while (running) await running;
   await runSync({ pull: false, throwOnError: true });
+  while (running) await running;
   const left = await unsentCount();
   if (left) throw new Error(`まだクラウドに送れていない記録が${left}件あります。通信できる所でもう一度試してください`);
   const uid = syncState.user.uid;
   await fb.au.signOut(fb.auth);
-  ls.del(FLAG); ls.del(marksKey(uid));
+  ls.del(FLAG); ls.del(marksKey(uid)); ls.del(baseKey(uid));
   syncState.user = null;
   loadMyTags(null);
   await clearLocal();
@@ -184,7 +202,7 @@ export async function deleteAccount(onStep = () => {}) {
 
   // ここから先は、記録するたびの同期を止める（消したそばから送り直さないように）
   leaving = true;
-  clearTimeout(pushTimer);
+  clearTimeout(pushTimer); clearTimeout(retryTimer);
   while (running) await running.catch(() => {});
   let step = '集計用のデータ';
   try {
@@ -210,14 +228,14 @@ export async function deleteAccount(onStep = () => {}) {
     console.error(e);
     // 途中で止まったら、この端末に残っている記録をクラウドへ送り直して、元に戻す
     ls.set(FLAG, uid);
-    ls.del(marksKey(uid)); ls.del(`tsuzuki-sync-base-${uid}`); ls.del(`tsuzuki-votes-${uid}`);
+    ls.del(marksKey(uid)); ls.del(baseKey(uid)); ls.del(`tsuzuki-votes-${uid}`);
     leaving = false;
     runSync();
     throw new Error(`${step}を消せなかったため、退会は終わっていません（${e.code || e.message}）。この端末の記録は残っています。通信できる所でもう一度試してください`);
   }
   // アカウントはもうないので、この先は失敗しても退会は済んでいる
   syncState.user = null; syncState.lastAt = null;
-  [marksKey(uid), `tsuzuki-sync-base-${uid}`, `tsuzuki-votes-${uid}`, `tsuzuki-mytags-${uid}`, `tsuzuki-owner-${uid}`].forEach(ls.del);
+  [marksKey(uid), baseKey(uid), `tsuzuki-votes-${uid}`, `tsuzuki-mytags-${uid}`, `tsuzuki-owner-${uid}`].forEach(ls.del);
   ss.del(`tsuzuki-owner-${uid}`);
   leaving = false;
   loadMyTags(null);
@@ -234,7 +252,7 @@ function reauthMessage(e) {
 }
 
 // ---- 同期の本体 ----
-let running = null, again = false, pushTimer = null;
+let running = null, again = false, againPull = false, pushTimer = null, retryTimer = null, retries = 0;
 let leaving = false; // 退会の手続き中（同期を止める）
 function schedulePush() {
   if (!syncState.user || leaving) return;
@@ -244,22 +262,28 @@ function schedulePush() {
 
 export function runSync(opts = {}) {
   if (!syncState.user || leaving) return Promise.resolve();
-  if (running) { again = true; return running; }
+  if (running) { again = true; if (opts.pull !== false) againPull = true; return running; }
   running = (async () => {
+    await null; // running に入れ終わってから始める（すぐ失敗したとき、「動いている」印が残らないように）
     try {
       // 送るだけのとき（記録するたびの同期）は、画面を描き直さない（入力中の文字が消えないように）
       const quiet = opts.pull === false;
       if (!quiet) setPhase('syncing');
+      if (navigator.onLine === false) throw new Error('電波がありません。つながったら自動で送ります');
       await doSync(opts);
-      syncState.lastAt = Date.now();
+      syncState.lastAt = Date.now(); retries = 0;
       setPhase('ok', null, !quiet);
     } catch (e) {
       console.error(e);
-      setPhase('error', e.code === 'permission-denied' ? 'クラウドの記録を読み書きできませんでした（権限がありません）' : `同期できませんでした：${e.message}`);
+      setPhase('error', e.code === 'permission-denied' ? 'クラウドの記録を読み書きできませんでした（権限がありません）'
+        : e.code === 'resource-exhausted' ? 'クラウドの今日の利用上限に達したため、同期できませんでした。記録はこの端末に残っていて、あとで自動で送ります' : `同期できませんでした：${e.message}`);
+      // 少し待って、もう一度試す（15秒後・1分後・5分後まで。電波がないときは、戻ったときに試す）
+      clearTimeout(retryTimer);
+      if (navigator.onLine !== false && e.code !== 'permission-denied' && retries < 3) retryTimer = setTimeout(() => runSync(), [15e3, 60e3, 300e3][retries++]);
       if (opts.throwOnError) throw e;
     } finally {
       running = null;
-      if (again) { again = false; runSync({ pull: false }); }
+      if (again) { const pull = againPull; again = againPull = false; runSync({ pull }); }
     }
   })();
   return running;
@@ -268,93 +292,129 @@ export function runSync(opts = {}) {
 const fallbackU = (r) => r._u || r.updated_at || r.created_at || r.at || '';
 const strip = (d) => { const o = { ...d }; delete o._s; delete o._k; delete o._del; return o; };
 
-// 設定を合わせる：項目ごとに新しい方を使う。ただし新しい方が空（未設定）なら古い方を残す。
-// コレクションは、同じIDは新しい方の並びを先に、もう一方にしかない作品を後ろに足す
-const isEmpty = (v) => v == null || (Array.isArray(v) && v.length === 0);
-function mergeSettings(newer, older) {
-  const out = { ...older };
-  for (const [k, v] of Object.entries(newer)) if (!isEmpty(v) || isEmpty(older[k])) out[k] = v;
-  const byId = new Map((older.collections || []).map(c => [c.id, c]));
-  const cols = (newer.collections || []).map(c => {
-    const o = byId.get(c.id); byId.delete(c.id);
-    return o ? { ...c, items: [...c.items, ...o.items.filter(k => !c.items.includes(k))] } : c;
-  });
-  out.collections = [...cols, ...byId.values()];
-  out.toasts_seen = [...new Set([...(newer.toasts_seen || []), ...(older.toasts_seen || [])])];
-  return out;
-}
+const REC_STORES = SYNC_STORES.filter(x => x !== 'settings'); // 設定は syncSettings で別に合わせる
+const docId = (key) => encodeURIComponent(String(key));
+const OVERLAP = 10000; // 新しい記録を受け取った次の1回だけ、10秒前から見直す（ちょうど同じころにほかの端末が送った記録を見落とさないため）。
+// 毎回見直すと、まとめて送った記録を開くたびに読み直して、無料枠をむだに使う
 
-async function doSync({ pull = true } = {}) {
+async function doSync({ pull = true, retried = false } = {}) {
   const { fs, db } = fb;
   const uid = syncState.user.uid;
   const marks = JSON.parse(ls.get(marksKey(uid)) || '{}');
   const col = (store) => fs.collection(db, 'users', uid, store);
-  const docId = (key) => encodeURIComponent(String(key));
-  const pulled = new Set();   // クラウドから受け取った記録（送り返さない）
-  const resend = [];          // 合わせた結果、送り直す記録
+  const saveMarks = () => ls.set(marksKey(uid), JSON.stringify(marks));
+  if (marks.push !== true) {
+    const first = marks.push === undefined, before = marks.push || '';
+    // このアカウントではじめて同期するとき：ログイン前にこの端末で消した記録は、クラウドからは消さない（前に使っていた記録を守る）
+    const ops = first ? (await getOutbox()).filter(o => !o.put).map(o => ({ store: 'sync_outbox', del: o.id })) : [];
+    // 端末の記録を送り待ちに入れる（はじめてなら全部。marks.push が日時だった前の版からは、その日時よりあとの分だけ）。
+    // 送り待ちに入れておけば、途中で止まっても、次は続きから送れる
+    for (const store of REC_STORES) for (const r of await getAll(store)) {
+      const u = fallbackU(r), key = r[STORES[store]];
+      if (first || u > before) ops.push({ store: 'sync_outbox', put: { id: `${store}/${key}`, store, key, _u: u, put: true } });
+    }
+    if (ops.length) await write(ops, { local: true });
+    if (before) marks.legacy = before; // 設定の控えを作るときに使う（syncSettings）
+    marks.push = true; saveMarks();
+  }
 
   if (pull) {
     const outbox = new Map((await getOutbox()).map(o => [o.id, o]));
-    let maxS = marks.pull || 0;
-    for (const store of SYNC_STORES) {
-      const keyPath = STORES[store];
-      const q = marks.pull ? fs.query(col(store), fs.where('_s', '>', fs.Timestamp.fromMillis(marks.pull))) : col(store);
-      const snap = await fs.getDocs(q);
-      if (snap.empty) continue;
+    // どこまで受け取ったかは、記録の種類ごとに覚える（1つにまとめると、順に読んでいる間に届いた記録を見落とす）
+    const pulls = marks.pulls || Object.fromEntries(REC_STORES.map(x => [x, marks.pull || 0]));
+    const settled = marks.settled = marks.settled || {}; // 見直しが済んだところ
+    for (const store of REC_STORES) {
+      const keyPath = STORES[store], from = pulls[store] || 0, back = settled[store] === from ? 0 : OVERLAP;
+      const snap = await fs.getDocs(from ? fs.query(col(store), fs.where('_s', '>', fs.Timestamp.fromMillis(from - back))) : col(store));
+      if (snap.metadata.fromCache) throw new Error('クラウドにつながりませんでした。つながったら自動で送ります');
+      if (snap.empty) { settled[store] = from; continue; }
+      let maxS = from;
       const local = new Map((await getAll(store)).map(r => [r[keyPath], r]));
       const ops = [];
       snap.forEach(d => {
         const r = d.data();
         if (r._s) maxS = Math.max(maxS, r._s.toMillis());
         const key = r._del ? r._k : (r[keyPath] ?? r._k);
-        const mine = local.get(key), del = outbox.get(`${store}/${key}`);
+        const mine = local.get(key), wait = outbox.get(`${store}/${key}`), del = wait && !wait.put ? wait : null;
         const mineU = del ? del._u : (mine ? fallbackU(mine) : '');
-        if ((r._u || '') > mineU) {
-          // クラウドの方が新しい
-          if (r._del) { if (mine) ops.push({ store, del: key }); }
-          else ops.push({ store, put: strip(r) });
-          if (del) ops.push({ store: 'sync_outbox', del: del.id });
-          pulled.add(`${store}/${key}`);
-        } else if (store === 'settings' && mine && !r._del && !del) {
-          // 設定は、端末の方が新しくてもコレクションの中身を合わせる
-          resend.push({ store, put: mergeSettings(mine, strip(r)) });
-        }
+        if (wait && (r._u || '') === mineU) ops.push({ store: 'sync_outbox', del: wait.id, ifOlder: r._u }); // 同じものがもうある
+        if ((r._u || '') <= mineU) return;
+        // クラウドの方が新しい（書き込む瞬間にも、端末の記録がもっと新しくなっていないかを確かめる）
+        if (r._del) { if (mine) ops.push({ store, del: key, ifOlder: r._u }); }
+        else ops.push({ store, put: strip(r), ifOlder: r._u });
+        if (wait) ops.push({ store: 'sync_outbox', del: wait.id, ifOlder: r._u });
       });
       if (ops.length) await write(ops, { local: true });
+      if (maxS === from) settled[store] = from;
+      pulls[store] = maxS; marks.pulls = pulls; saveMarks(); // 途中で止まっても、読み終えた種類は読み直さない
     }
-    marks.pull = maxS;
+    marks.pulls = pulls; delete marks.pull;
   }
-  if (resend.length) await write(resend);
+  await syncSettings(uid, marks, pull);
 
-  // 送る：前回送ったあとに変わった記録と、消した記録
-  const batchOps = [];
-  let maxU = marks.push || '';
-  for (const store of SYNC_STORES) {
-    const keyPath = STORES[store];
-    for (const r of await getAll(store)) {
-      const u = fallbackU(r);
-      if (marks.push && u <= marks.push) continue;
-      if (pulled.has(`${store}/${r[keyPath]}`)) continue;
-      batchOps.push({ ref: fs.doc(col(store), docId(r[keyPath])), data: { ...r, _u: u, _k: r[keyPath], _s: fs.serverTimestamp() } });
-      if (u > maxU) maxU = u;
-    }
-  }
-  const outbox = await getOutbox();
+  // 送る：送り待ちの記録
+  const sends = new Map();
+  const outbox = (await getOutbox()).filter(o => o.store !== 'settings');
+  const need = new Set(outbox.filter(o => o.put).map(o => o.store));
+  const rows = new Map();
+  for (const store of need) rows.set(store, new Map((await getAll(store)).map(r => [r[STORES[store]], r])));
   for (const o of outbox) {
-    batchOps.push({ ref: fs.doc(col(o.store), docId(o.key)), data: { _k: o.key, _del: true, _u: o._u, _s: fs.serverTimestamp() } });
+    const r = o.put ? rows.get(o.store).get(o.key) : null;
+    if (r) sends.set(o.id, { store: o.store, key: o.key, _u: fallbackU(r), data: r, wait: o });
+    else if (!o.put) sends.set(o.id, { store: o.store, key: o.key, _u: o._u, wait: o });
   }
+  const body = (x) => x.data ? { ...x.data, _u: x._u, _k: x.key, _s: fs.serverTimestamp() } : { _k: x.key, _del: true, _u: x._u, _s: fs.serverTimestamp() };
   // 1回にまとめて送れるのは500件までなので、400件ずつ送る
-  for (let i = 0; i < batchOps.length; i += 400) {
-    const b = fs.writeBatch(db);
-    batchOps.slice(i, i + 400).forEach(x => b.set(x.ref, x.data));
-    await b.commit();
+  const all = [...sends.values()];
+  let conflict = false;
+  for (let i = 0; i < all.length; i += 400) {
+    const part = all.slice(i, i + 400).map(x => ({ ...x, ref: fs.doc(col(x.store), docId(x.key)) }));
+    // 送る直前にクラウドの日時を確かめ、向こうが新しければ送らない（履歴は1件ずつ別の記録なので、確かめずに送る）
+    const check = part.filter(x => x.store !== 'user_log');
+    const newer = await fs.runTransaction(db, async (tx) => {
+      const now = await Promise.all(check.map(x => tx.get(x.ref)));
+      const lost = new Set(check.filter((x, j) => now[j].exists() && (now[j].data()._u || '') > x._u).map(x => x.ref.path));
+      part.forEach(x => { if (!lost.has(x.ref.path)) tx.set(x.ref, body(x)); });
+      return lost;
+    });
+    if (newer.size) conflict = true;
+    // 送り終えた分を送り待ちから外す（送っている間に付け直した記録は、日時が新しいので残る）
+    const done = part.filter(x => x.wait).map(x => ({ store: 'sync_outbox', del: x.wait.id, ifOlder: x._u }));
+    if (done.length) await write(done, { local: true });
   }
-  if (outbox.length) await write(outbox.map(o => ({ store: 'sync_outbox', del: o.id })), { local: true });
-  marks.push = maxU;
-  ls.set(marksKey(uid), JSON.stringify(marks));
+  delete marks.legacy; saveMarks();
+  // クラウドの方が新しい記録があったら、受け取り直す
+  if (conflict && !retried) return doSync({ pull: true, retried: true });
   if (pull) { await loadUserData(); }
   // お気に入りの集計は「おまけ」なので、失敗しても記録の同期は成功のままにする
   try { await shareFavorites(); } catch (e) { console.warn('お気に入りの集計を送れませんでした', e.code || e.message); }
+}
+
+// 設定とコレクションを合わせる。変わっていなければ書き込まない
+const readBase = (uid) => { try { return JSON.parse(ls.get(baseKey(uid))); } catch { return null; } };
+const mySettings = async () => (await getAll('settings')).find(r => r.key === 'main') || null;
+async function syncSettings(uid, marks, pull) {
+  const { fs, db } = fb;
+  let base = readBase(uid);
+  const mine = await mySettings();
+  if (!mine || (!pull && base && base._u === mine._u)) return;
+  const ref = fs.doc(db, 'users', uid, 'settings', 'main');
+  const merged = await fs.runTransaction(db, async (tx) => {
+    const d = await tx.get(ref);
+    const theirs = d.exists() && !d.data()._del ? strip(d.data()) : null;
+    // 控えがない前の版から引き継ぐとき：クラウドの設定がこの端末の送ったものなら、それを控えとみなす
+    const from = base || (theirs && marks.legacy && (theirs._u || '') <= marks.legacy ? theirs : null);
+    const out = theirs ? mergeSettings(from, mine, theirs) : { ...mine, _u: mine._u || new Date().toISOString() };
+    if (out !== theirs) tx.set(ref, { ...out, _k: 'main', _s: fs.serverTimestamp() });
+    return out;
+  });
+  // 合わせている間に設定を変えていたら、その変更も重ねる（次の同期で送る）
+  const now = await mySettings();
+  const next = now && now._u !== mine._u ? mergeSettings(mine, now, merged) : merged;
+  if (next._u !== now?._u) await applySettings(next);
+  ls.set(baseKey(uid), JSON.stringify(merged));
+  const wait = (await getOutbox()).filter(o => o.store === 'settings');
+  if (wait.length) await write(wait.map(o => ({ store: 'sync_outbox', del: o.id, ifOlder: merged._u })), { local: true });
 }
 
 // ---- 「探す」の並び（お気に入りの集計） ----
@@ -438,9 +498,4 @@ export async function saveMyTags(workId, tags) {
 }
 
 // 送り残しの数（ログアウト前の確認用）
-async function unsentCount() {
-  const marks = JSON.parse(ls.get(marksKey(syncState.user.uid)) || '{}');
-  let n = (await getOutbox()).length;
-  for (const store of SYNC_STORES) n += (await getAll(store)).filter(r => !marks.push || fallbackU(r) > marks.push).length;
-  return n;
-}
+const unsentCount = async () => (await getOutbox()).length;

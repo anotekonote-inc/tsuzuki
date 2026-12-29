@@ -32,7 +32,7 @@ async function moveRecords() {
   for (const [id, v] of [...user.volumes]) {
     const to = moved[v.work_id], n = (id.match(/-v(\d+)$/) || [])[1];
     if (!to || !n) continue;
-    const vid = `${to}-v${n.padStart(2, '0')}`;
+    const vid = `${to}-v${isClassicId(to) ? n : n.padStart(2, '0')}`; // 昔の作品の巻のIDは「-v3」（classics.js の ensureVolumes）
     const next = user.volumes.get(vid) || { ...v, work_id: to, volume_id: vid };
     ops.push({ store: 'user_volumes', put: next }, { store: 'user_volumes', del: id });
     user.volumes.delete(id); user.volumes.set(vid, next);
@@ -213,6 +213,12 @@ export async function addNote(text) {
 export async function deleteNote(id) {
   await write([{ store: 'wishlist_notes', del: id }]);
   user.notes.delete(id);
+}
+
+// 同期で合わせた設定を、この端末に入れる（送り待ちには入れない）
+export async function applySettings(next) {
+  await write([{ store: 'settings', put: next }], { local: true });
+  user.settings = { ...DEFAULT_SETTINGS(), ...next };
 }
 
 export async function saveSettings(changes) {

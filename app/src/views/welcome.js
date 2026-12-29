@@ -3,7 +3,7 @@
 // ・絵は、色の四角と線だけで描く（本の背表紙・しおり・雲）
 import { h, errorToast, toast } from '../ui.js';
 import { user, saveSettings } from '../store.js';
-import { syncState, signIn, inAppBrowser } from '../sync.js';
+import { syncState, signIn, inAppBrowser, prepareSignIn } from '../sync.js';
 import { app } from '../state.js';
 
 const KEY = 'tsuzuki-welcome';
@@ -56,6 +56,7 @@ export function openWelcome() {
   const wrap = h('div', { class: 'welcome-wrap' }, card);
   const draw = () => {
     const s = slides[page], last = page === slides.length - 1;
+    if (last && !syncState.user) prepareSignIn();
     card.replaceChildren(...[
       h('div', { class: 'welcome-top' },
         h('p', { class: 'welcome-en' }, s.en),

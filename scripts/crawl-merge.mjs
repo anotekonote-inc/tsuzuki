@@ -162,13 +162,14 @@ export function mergeCrawls(master, crawls, now = new Date()) {
 // ・残すのは、話がいちばん多く取れている作品（同じなら先に見つけたほう）。ほかは「読める場所」（also）に足す
 // ・まとめられた側の作品IDで記録していた人のために、引っ越し先（master.moved）を残す
 // ・いまの新連載の候補になっている作品は、新着の表示がずれないように、まとめない
-export function mergeSameWorks(master) {
+// ・aligned：読みがなを外して名前をそろえた作品名。この作品だけは、管理表・手入力・書き写したリストの作品も1つにまとめる（管理表の作品があれば、それを残す）
+export function mergeSameWorks(master, aligned = new Set()) {
   const plain = s => (s || '').normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{S}]+/gu, '');
   const fresh = new Set((master.candidates || []).map(c => c.candidate_id));
   // 作品名が同じ作品を集めて、その中で、作者が1人でも同じものを1組にする（サイトによって、原作者を書いたり書かなかったりするため）
   const byTitle = new Map();
   for (const w of master.works) {
-    if (!w.from_crawl || !w.site_id || !w.url || fresh.has(w.work_id)) continue;
+    if (fresh.has(w.work_id) || (!aligned.has(plain(w.title)) && (!w.from_crawl || !w.site_id || !w.url))) continue;
     const names = new Set((w.authors || []).map(a => plain(a.name)).filter(Boolean));
     if (!names.size) continue;
     const k = plain(w.title);
@@ -182,10 +183,10 @@ export function mergeSameWorks(master) {
   const drop = new Map();
   for (const g of groups.values()) {
     if (g.length < 2) continue;
-    const main = g.reduce((a, b) => ((b.ch?.n || 0) > (a.ch?.n || 0) ? b : a));
+    const main = g.find(w => !w.from_crawl && !w.from_memo) || g.reduce((a, b) => ((b.ch?.n || 0) > (a.ch?.n || 0) ? b : a));
     for (const w of g) {
       if (w === main) continue;
-      if (w.site_id !== main.site_id && !(main.also ||= []).some(x => x[0] === w.site_id)) main.also.push([w.site_id, w.url]);
+      if (w.url && w.site_id !== main.site_id && !(main.also ||= []).some(x => x[0] === w.site_id)) main.also.push([w.site_id, w.url]);
       if (!main.schedule && w.schedule) main.schedule = w.schedule;
       if (!main.cover_color && w.cover_color) { main.cover_color = w.cover_color; main.cover_color_bottom = w.cover_color_bottom; }
       if (!main.title_kana && w.title_kana) main.title_kana = w.title_kana;

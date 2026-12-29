@@ -15,7 +15,7 @@ export const STORES = {
   user_chapters: 'chapter_id', // 話ごとの既読（2026-12-24）
   user_log: 'id',           // 記録の履歴：いつ・何を・どうしたか（まとめ・年間の振り返り用）
 };
-// ログイン中にクラウドへ送る記録の種類（上の全部）。sync_outbox は「消したこと」を送るまで覚えておく場所で、送らない
+// ログイン中にクラウドへ送る記録の種類（上の全部）。sync_outbox は「変えたこと・消したこと」を送るまで覚えておく場所で、送らない
 export const SYNC_STORES = Object.keys(STORES);
 const OUTBOX = 'sync_outbox';
 const ALL_STORES = { ...STORES, [OUTBOX]: 'id' };
@@ -62,8 +62,20 @@ export async function getAll(store) {
 }
 
 export const getOutbox = () => getAll(OUTBOX);
+async function getOne(store, key) {
+  let db;
+  try { db = await openDB(); } catch { return useMemory()[store].map.get(key); }
+  return new Promise((resolve, reject) => {
+    const req = db.transaction(store, 'readonly').objectStore(store).get(key);
+    req.onsuccess = () => resolve(req.result);
+    req.onerror = () => reject(req.error);
+  });
+}
+const later = (t, prev) => (prev && prev >= t ? new Date(Date.parse(prev) + 1).toISOString() : t);
 
 // ops: [{ store, put: obj } | { store, del: key } | { store, clear: true }]
+// 送り待ち（sync_outbox）の1件は { id, store, key, _u }。put: true なら「変えた」、なければ「消した」
+// ifOlder: 日時 … 同期用。いま端末にある記録がその日時より新しければ、何もしない（同期の途中で付けた記録を消さないため）
 // すべて1つのトランザクションで書く。途中で失敗したら全部取り消される。
 // 記録には更新日時 _u を付ける（同期で「新しい方」を決めるため）。
 // local: true … この端末だけの書き込み（同期で受け取った記録・ログアウト時の消去）。日時を付け直さず、送り待ちにも入れない
@@ -71,18 +83,21 @@ export async function write(ops, { local = false } = {}) {
   const t = new Date().toISOString();
   const all = [];
   for (const o of ops) {
-    if (o.put && !local) o.put._u = t;
+    // 日時は、もとの記録より必ず新しくする（時計の進んだ端末で付けた記録を直したとき、古い扱いにならないように）
+    if (o.put && !local) o.put._u = later(t, o.put._u);
     if (o.store === OUTBOX || local) { all.push(o); continue; }
     if (o.del !== undefined) {
-      all.push(o, { store: OUTBOX, put: { id: `${o.store}/${o.del}`, store: o.store, key: o.del, _u: t } });
+      const prev = await getOne(o.store, o.del);
+      all.push(o, { store: OUTBOX, put: { id: `${o.store}/${o.del}`, store: o.store, key: o.del, _u: later(t, prev?._u) } });
     } else if (o.clear) {
       // 全部消すときも、消した記録を1件ずつ送り待ちに入れる
       const keyPath = STORES[o.store];
       const rows = await getAll(o.store);
-      all.push(o, ...rows.map(r => ({ store: OUTBOX, put: { id: `${o.store}/${r[keyPath]}`, store: o.store, key: r[keyPath], _u: t } })));
+      all.push(o, ...rows.map(r => ({ store: OUTBOX, put: { id: `${o.store}/${r[keyPath]}`, store: o.store, key: r[keyPath], _u: later(t, r._u) } })));
     } else {
-      // 消したあとに同じ記録を作り直したら、「消した」の送り待ちは取り下げる
-      all.push(o, { store: OUTBOX, del: `${o.store}/${o.put[STORES[o.store]]}` });
+      // 消したあとに同じ記録を作り直したら、「消した」の送り待ちは「変えた」に置きかわる
+      const key = o.put[STORES[o.store]];
+      all.push(o, { store: OUTBOX, put: { id: `${o.store}/${key}`, store: o.store, key, _u: o.put._u, put: true } });
     }
   }
   await rawWrite(all);
@@ -95,6 +110,7 @@ async function rawWrite(ops) {
     const m = useMemory();
     for (const o of ops) {
       const s = m[o.store];
+      if (o.ifOlder !== undefined && (s.map.get(o.del ?? o.put[s.key])?._u || '') > o.ifOlder) continue;
       if (o.clear) s.map.clear(); else if (o.del !== undefined) s.map.delete(o.del); else s.map.set(o.put[s.key], structuredClone(o.put));
     }
     return;
@@ -105,9 +121,10 @@ async function rawWrite(ops) {
     const tx = db.transaction(names, 'readwrite');
     for (const o of ops) {
       const s = tx.objectStore(o.store);
+      const run = () => { if (o.del !== undefined) s.delete(o.del); else s.put(o.put); };
       if (o.clear) s.clear();
-      else if (o.del !== undefined) s.delete(o.del);
-      else s.put(o.put);
+      else if (o.ifOlder !== undefined) { const req = s.get(o.del ?? o.put[s.keyPath]); req.onsuccess = () => { if ((req.result?._u || '') <= o.ifOlder) run(); }; }
+      else run();
     }
     tx.oncomplete = () => resolve();
     tx.onerror = () => reject(tx.error || new Error('保存に失敗しました'));
