@@ -28,6 +28,8 @@ service cloud.firestore {
         && request.resource.data.works.size() <= 1000
         && (!('wants' in request.resource.data)
             || (request.resource.data.wants is list && request.resource.data.wants.size() <= 2000));
+      // 退会：本人は、自分が送ったものを消せる
+      allow delete: if request.auth != null && request.auth.uid == uid;
       allow read: if isOwner();
     }
 
@@ -39,6 +41,8 @@ service cloud.firestore {
         && request.resource.data.tags is string
         && request.resource.data.tags.size() <= 200000
         && request.resource.data.reads is int;
+      // 退会：本人は、自分が送ったものを消せる
+      allow delete: if request.auth != null && request.auth.uid == uid;
       allow read: if isOwner();
     }
 
