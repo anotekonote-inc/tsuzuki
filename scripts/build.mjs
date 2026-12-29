@@ -342,7 +342,7 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
     const k = `${y}-${String(m).padStart(2, '0')}`;
     if (k > thisMonth) continue;
     const d = months.get(k), link = `https://ndlsearch.ndl.go.jp/search?cs=bib&ndc=726.1&from-year=${y}&from-month=${m}&to-year=${y}&to-month=${m}`;
-    if (!d) rows.push(['国会図書館（2022年〜の単行本）', `${y}年${m}月`, link, 'まだ読んでいない（自動で少しずつ読む）', 'この月に出た単行本の新しい作品・巻数', '待つ（毎月5日と、読み終わるまで自動で動く）', '']);
+    if (!d) rows.push(['国会図書館（2022年〜の単行本）', `${y}年${m}月`, link, 'まだ読んでいない（自動で少しずつ読む）', 'この月に出た単行本の新しい作品・巻数', '待つ（読み終わるまで、毎晩自動で続きを読む）', '']);
     else if (d.total - d.read > 30) rows.push(['国会図書館（2022年〜の単行本）', `${y}年${m}月`, link, `${d.total}冊のうち ${d.read}冊を読んだ`, `残り ${d.total - d.read}冊（主な出版社50社以外の本）`, 'リンク先で出版社を見て、気になる作品を「手入力」タブに足す', '']);
   }
   // 4. 仕組みとして入らないもの（data/gaps-notes.csv に手で書いた一覧）
