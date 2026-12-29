@@ -4,13 +4,16 @@
 // ・ここでは、その並びを読むだけ。ログインしていない人も読める。人数や利用者のことは入っていない
 const URL_PICKS = 'https://firestore.googleapis.com/v1/projects/tsuzuki-manga/databases/(default)/documents/public/picks?key=AIzaSyACdMd_ulGyvqWyCycPu9Q6GZY-K3t7Eq8';
 import { setSharedTags } from './tags.js';
+import { app } from './state.js';
 const KEY = 'tsuzuki-picks';
 let picks = (() => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch { return []; } })();
 const KEY_WANTS = 'tsuzuki-wants';
 let wants = (() => { try { return JSON.parse(localStorage.getItem(KEY_WANTS)) || []; } catch { return []; } })();
 let asked = false;
-export const getPicks = () => picks;
-export const getWants = () => wants;
+// クラウドの並びに前の作品IDが残っていても見つかるように、引っ越し先のIDに直して渡す
+const nowIds = (list) => [...new Set(list.map(id => app.master?.moved?.[id] || id))];
+export const getPicks = () => nowIds(picks);
+export const getWants = () => nowIds(wants);
 export function setPicks(list, wanted = wants) {
   const changed = JSON.stringify([list, wanted]) !== JSON.stringify([picks, wants]);
   picks = list; wants = wanted;
