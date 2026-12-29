@@ -7,7 +7,7 @@ import { hero } from './common.js';
 import { openWelcome } from './welcome.js';
 import { acquisitionText } from '../flows.js';
 import { isMemoryMode } from '../db.js';
-import { syncState, signIn, signOut, runSync, inAppBrowser, externalUrl } from '../sync.js';
+import { syncState, signIn, signOut, runSync, deleteAccount, ownerNow, inAppBrowser, externalUrl } from '../sync.js';
 import { installState, promptInstall, onInstallChange } from '../lib/install.js';
 
 export const APP_VERSION = '1.1.0';
@@ -111,6 +111,34 @@ function accountSection() {
   return h('section', { class: 'section stack' }, sectionHead('ACCOUNT', 'ログインと同期'), ...rows);
 }
 
+// ---- 退会 ----
+function leaveSection() {
+  const head = sectionHead('LEAVE', '退会');
+  if (!syncState.user) return h('section', { class: 'section stack' }, head,
+    h('p', { class: 'note' }, 'ログインしていないときは、退会の手続きはありません。この端末の記録は、上の「記録をすべて削除」で消せます。ログインして使ったことがある人は、もう一度ログインすると、ここから退会できます。'));
+  if (ownerNow()) return h('section', { class: 'section stack' }, head,
+    h('p', { class: 'note' }, '運営者のアカウントは、ここからは退会できません（「探す」の並びと成分を更新する人がいなくなるため）。ほかの人の画面では、ここに「退会する」ボタンが出ます。'));
+  const status = h('p', { class: 'note', role: 'status' });
+  const btn = h('button', { class: 'btn btn-danger-outline', onclick: async () => {
+    const ok = await confirmSheet({ title: '退会', okLabel: '退会する', danger: true, twice: true,
+      message: `ログインのアカウントと、クラウドとこの端末にある記録（作品${user.works.size}件、登録待ちメモ${user.notes.size}件、コレクション、設定）をすべて消します。集計のために送ったお気に入り・「気になる」と、漫画博士として送った成分も消します。次の画面で、本人かを確かめるためにGoogleアカウントを選んでください。` });
+    if (!ok) return;
+    btn.disabled = true;
+    try {
+      await deleteAccount((t) => { status.textContent = t; });
+      toast('退会しました。いままで使っていただき、ありがとうございました');
+    } catch (e) { console.error(e); toast(e.message, 'error'); }
+    app.render();
+  } }, '退会する');
+  return h('section', { class: 'section stack' }, head,
+    h('p', { class: 'note' }, 'ツヅキのログインのアカウントと、記録をすべて消します。消した記録は元に戻せません。Googleアカウントそのものは消えません。'),
+    h('ul', { class: 'plain-list' },
+      h('li', { class: 'note' }, '漫画博士として送った成分は、運営者が次にアプリを開いたときに、みんなの画面からも消えます。'),
+      h('li', { class: 'note' }, '「探す」の人気の並び順には、次の月の更新まで、集計した結果だけが残ります（だれのものかは分かりません）。'),
+      h('li', { class: 'note' }, 'ほかの端末に残った記録は、その端末で「記録をすべて削除」を押すと消えます。')),
+    btn, status);
+}
+
 export function renderSettings(root) {
   const hidden = new Set(user.settings.hidden_app_ids || []);
   const appRows = app.ix.appsSorted.map(a => {
@@ -204,12 +232,13 @@ export function renderSettings(root) {
           h('p', { class: 'body' }, 'ログインしていないあいだは、ほかの端末と同期しません。ブラウザのデータ消去・アプリの再インストール・機種変更などで記録が失われます。上の「Googleでログイン」で、クラウドにも保存できます。')),
       persistLine),
     h('section', { class: 'section stack' }, sectionHead('RESET', '記録の全削除'),
-      h('p', { class: 'note' }, '気になる／読んだ・既読・きっかけ・入手方法・視聴・登録待ちメモ・コレクション・設定をすべて消して、最初の状態に戻します。作品のデータは消えません。'),
+      h('p', { class: 'note' }, '気になる／読んだ・既読・きっかけ・入手方法・視聴・登録待ちメモ・コレクション・設定をすべて消して、最初の状態に戻します。作品のデータは消えません。ログインのアカウントも消したいときは、下の「退会」を使ってください。'),
       h('button', { class: 'btn btn-danger-outline', onclick: async () => {
         const ok = await confirmSheet({ title: '記録をすべて削除', message: `あなたの記録（作品${user.works.size}件、登録待ちメモ${user.notes.size}件、設定）をすべて削除します。元に戻せません。`, okLabel: 'すべて削除', danger: true, twice: true });
         if (!ok) return;
         try { await clearAllUserData(); toast('記録をすべて削除しました'); app.render(); } catch (e) { errorToast(e); }
       } }, '記録をすべて削除')),
+    leaveSection(),
     h('section', { class: 'section stack' }, sectionHead('ABOUT', 'このアプリについて'),
       h('dl', { class: 'about' },
         h('dt', {}, 'アプリ'), h('dd', {}, h('span', { class: 'num' }, `v${APP_VERSION}`)),

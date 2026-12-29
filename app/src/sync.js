@@ -165,16 +165,85 @@ export async function signOut() {
   setPhase('off');
 }
 
+// ---- 退会：クラウドの記録・集計用に送ったもの・ログインのアカウントを消し、最後にこの端末の記録も消す ----
+// ・先にGoogleで本人かを確かめる。アカウントの削除は「ログインしたばかり」でないと断られるため、
+//   確かめる前に記録だけ消えてしまうことを防ぐ
+// ・消す順番：集計用 → 記録 → アカウント。アカウントを先に消すと、記録を消す権限がなくなる
+// ・運営者は退会できない（「探す」の並びや成分を更新する人がいなくなるため）
+export async function deleteAccount(onStep = () => {}) {
+  if (!fb || !syncState.user) throw new Error('ログインしていません');
+  const { au, auth, fs, db } = fb;
+  const uid = syncState.user.uid;
+  if (await isOwner(uid)) throw new Error('運営者のアカウントは、アプリからは退会できません');
+  onStep('Googleで本人かを確かめています…');
+  try {
+    const provider = new au.GoogleAuthProvider();
+    provider.setCustomParameters({ login_hint: syncState.user.email });
+    await au.reauthenticateWithPopup(auth.currentUser, provider);
+  } catch (e) { throw new Error(`${reauthMessage(e)}。まだ何も消していません`); }
+
+  // ここから先は、記録するたびの同期を止める（消したそばから送り直さないように）
+  leaving = true;
+  clearTimeout(pushTimer);
+  if (running) await running.catch(() => {});
+  let step = '集計用のデータ';
+  try {
+    onStep('クラウドの記録を消しています…');
+    // 使われていないIDでも、消す操作は成功する（漫画博士でない人にも同じ手順を使う）
+    await fs.deleteDoc(fs.doc(db, 'fav_votes', uid));
+    await fs.deleteDoc(fs.doc(db, 'tag_votes', uid));
+    step = 'クラウドの記録';
+    for (const store of SYNC_STORES) {
+      // 必ずサーバーの中身を見て消す（通信できないときは、ここで失敗させる）
+      const docs = (await fs.getDocsFromServer(fs.collection(db, 'users', uid, store))).docs;
+      for (let i = 0; i < docs.length; i += 400) {
+        const b = fs.writeBatch(db);
+        docs.slice(i, i + 400).forEach(d => b.delete(d.ref));
+        await b.commit();
+      }
+    }
+    step = 'ログインのアカウント';
+    onStep('アカウントを消しています…');
+    ls.del(FLAG); // 「ログインが切れました」と出さないように、先に目印を外す
+    await au.deleteUser(auth.currentUser);
+  } catch (e) {
+    console.error(e);
+    // 途中で止まったら、この端末に残っている記録をクラウドへ送り直して、元に戻す
+    ls.set(FLAG, uid);
+    ls.del(marksKey(uid)); ls.del(`tsuzuki-votes-${uid}`);
+    leaving = false;
+    runSync();
+    throw new Error(`${step}を消せなかったため、退会は終わっていません（${e.code || e.message}）。この端末の記録は残っています。通信できる所でもう一度試してください`);
+  }
+  // アカウントはもうないので、この先は失敗しても退会は済んでいる
+  syncState.user = null; syncState.lastAt = null;
+  [marksKey(uid), `tsuzuki-votes-${uid}`, `tsuzuki-mytags-${uid}`, `tsuzuki-owner-${uid}`].forEach(ls.del);
+  ss.del(`tsuzuki-owner-${uid}`);
+  leaving = false;
+  loadMyTags(null);
+  try { await clearLocal(); await loadUserData(); }
+  finally { setPhase('off'); }
+}
+function reauthMessage(e) {
+  const c = e && e.code || '';
+  if (c === 'auth/user-mismatch') return 'ログイン中とは別のGoogleアカウントが選ばれました';
+  if (c === 'auth/popup-blocked') return '確認の画面を開けませんでした。ブラウザの設定でポップアップを許可してください';
+  if (c === 'auth/popup-closed-by-user' || c === 'auth/cancelled-popup-request') return '本人の確認をやめました';
+  if (c === 'auth/network-request-failed') return '通信できませんでした';
+  return `本人の確認ができませんでした（${c || (e && e.message) || '不明なエラー'}）`;
+}
+
 // ---- 同期の本体 ----
 let running = null, again = false, pushTimer = null;
+let leaving = false; // 退会の手続き中（同期を止める）
 function schedulePush() {
-  if (!syncState.user) return;
+  if (!syncState.user || leaving) return;
   clearTimeout(pushTimer);
   pushTimer = setTimeout(() => runSync({ pull: false }), 1500);
 }
 
 export function runSync(opts = {}) {
-  if (!syncState.user) return Promise.resolve();
+  if (!syncState.user || leaving) return Promise.resolve();
   if (running) { again = true; return running; }
   running = (async () => {
     try {
