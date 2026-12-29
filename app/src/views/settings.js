@@ -111,6 +111,15 @@ function accountSection() {
   return h('section', { class: 'section stack' }, sectionHead('ACCOUNT', 'ログインと同期'), ...rows);
 }
 
+// 取得元の一覧：数が多いので、押したときだけ開く。同期で画面を描き直しても、開いたままにする
+let sitesOpen = false;
+function sitesFold() {
+  const names = [...app.ix.sites.values()].map(x => x.name);
+  return h('details', { class: 'fold', open: sitesOpen, ontoggle: (e) => { sitesOpen = e.currentTarget.open; } },
+    h('summary', {}, `${names.length}サイト（一覧を見る）`),
+    h('p', {}, names.join('、')));
+}
+
 // ---- 退会 ----
 function leaveSection() {
   const head = sectionHead('LEAVE', '退会');
@@ -184,7 +193,7 @@ export function renderSettings(root) {
       h('dt', {}, '最終更新'), h('dd', {}, h('span', { class: 'num' }, fmt(log.last_success_at))),
       h('dt', {}, '前回の実行'), h('dd', {}, `${fmt(log.last_run_at)}・${log.last_status || '不明'}`),
       h('dt', {}, '追加した数'), h('dd', {}, `新刊${added.volumes || 0}冊・最新話${added.chapters || 0}話・新連載${added.candidates || 0}件・読切${added.oneshots || 0}件`),
-      h('dt', {}, '取得元'), h('dd', {}, [...app.ix.sites.values()].map(x => x.name).join('、'))),
+      h('dt', {}, '取得元'), h('dd', {}, sitesFold())),
     h('p', { class: 'note' }, '毎日1回、自動で作品データを更新しています。検証で問題が見つかった日は更新せず、前日までのデータを使います。'));
 
   root.append(
