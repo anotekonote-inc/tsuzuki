@@ -185,7 +185,7 @@ export async function deleteAccount(onStep = () => {}) {
   // ここから先は、記録するたびの同期を止める（消したそばから送り直さないように）
   leaving = true;
   clearTimeout(pushTimer);
-  if (running) await running.catch(() => {});
+  while (running) await running.catch(() => {});
   let step = '集計用のデータ';
   try {
     onStep('クラウドの記録を消しています…');
@@ -210,14 +210,14 @@ export async function deleteAccount(onStep = () => {}) {
     console.error(e);
     // 途中で止まったら、この端末に残っている記録をクラウドへ送り直して、元に戻す
     ls.set(FLAG, uid);
-    ls.del(marksKey(uid)); ls.del(`tsuzuki-votes-${uid}`);
+    ls.del(marksKey(uid)); ls.del(`tsuzuki-sync-base-${uid}`); ls.del(`tsuzuki-votes-${uid}`);
     leaving = false;
     runSync();
     throw new Error(`${step}を消せなかったため、退会は終わっていません（${e.code || e.message}）。この端末の記録は残っています。通信できる所でもう一度試してください`);
   }
   // アカウントはもうないので、この先は失敗しても退会は済んでいる
   syncState.user = null; syncState.lastAt = null;
-  [marksKey(uid), `tsuzuki-votes-${uid}`, `tsuzuki-mytags-${uid}`, `tsuzuki-owner-${uid}`].forEach(ls.del);
+  [marksKey(uid), `tsuzuki-sync-base-${uid}`, `tsuzuki-votes-${uid}`, `tsuzuki-mytags-${uid}`, `tsuzuki-owner-${uid}`].forEach(ls.del);
   ss.del(`tsuzuki-owner-${uid}`);
   leaving = false;
   loadMyTags(null);
