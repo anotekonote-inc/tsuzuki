@@ -10,7 +10,7 @@ import {
 } from '../flows.js';
 import {
   animeForChapter, animeForVolume, chaptersForEpisode, continuationFor, seasonFullyConfirmed,
-  placeOriginals, volumeLabel,
+  placeOriginals, unconfirmedMark, volumeLabel,
 } from '../lib/mapping.js';
 import { needsChapterFile, loadChapterFile, chaptersState } from '../lib/chapters.js';
 import { hero, readStats, readStatusText, backButton, newSince, autoMark, authorLinks, coverOf, colorOf, favStar } from './common.js';
@@ -27,9 +27,10 @@ function chapterRangeOfVolume(volumeId) {
 }
 
 function animeRefText(r) {
-  if (r.kind === 'カット') return `カット（${r.season.name}）`;
+  const mark = unconfirmedMark(r.episode);
+  if (r.kind === 'カット') return `カット（${r.season.name}）${mark}`;
   const base = `${r.season.name} ${r.episode ? r.episode.label : ''}`.trim();
-  return r.kind === '一部対応' ? `${base}（一部対応${r.note ? '：' + r.note : ''}）` : `${base}${r.note ? '（' + r.note + '）' : ''}`;
+  return (r.kind === '一部対応' ? `${base}（一部対応${r.note ? '：' + r.note : ''}）` : `${base}${r.note ? '（' + r.note + '）' : ''}`) + mark;
 }
 
 // ---- 続きの目安の表示 ----
@@ -112,7 +113,9 @@ function seasonCard(work, s) {
     const text = e.coverage_status === 'アニメオリジナル' ? 'アニメオリジナル'
       : rs.length ? rs.map(r => `${r.volumes.length ? r.volumes.map(volumeLabel).join('・') + ' ' : ''}${r.label}${r.kind === '一部対応' ? '（一部）' : ''}`).join('、')
       : e.coverage_status === '未確認' ? '未確認' : '—';
-    return h('tr', {}, h('td', { class: 'num' }, e.label), h('td', {}, text));
+    // 範囲が入っていても、確認が終わっていない話には印を付ける（確定した情報に見せないため）
+    const mark = rs.length ? unconfirmedMark(e) : '';
+    return h('tr', {}, h('td', { class: 'num' }, e.label), h('td', {}, text, mark ? h('span', { class: 'muted' }, mark) : null));
   });
   const coverage = eps.length ? h('details', { class: 'coverage' },
     h('summary', { class: 'label' }, `${s.name}の話ごとの原作の範囲`),
@@ -162,7 +165,7 @@ function volumeRow(work, v) {
           h('span', { class: 'heading' }, volumeLabel(v)), icon('chevron', 16)),
         v.origin === '自動取得' ? h('span', { class: 'note' }, autoMark(), ` ${(v.fetched_at || '').slice(0, 10).replaceAll('-', '/')}に自動で追加`) : null,
         chapters.length ? h('span', { class: 'note' }, `収録：${chapterRangeOfVolume(v.volume_id)}${v.chapters_complete ? '' : '（登録分）'}`) : h('span', { class: 'note' }, '収録話は未登録'),
-        anime.length ? h('span', { class: 'note' }, 'アニメ：', anime.map(a => [a.season.name, a.text, a.partial ? '（一部対応あり）' : '', a.cut ? `（カット：${a.season.name}）` : ''].join(' ').trim()).join('／')) : null,
+        anime.length ? h('span', { class: 'note' }, 'アニメ：', anime.map(a => [a.season.name, a.text, a.partial ? '（一部対応あり）' : '', a.unconfirmed ? '（未確認を含む）' : '', a.cut ? `（カット：${a.season.name}）` : ''].join(' ').trim()).join('／')) : null,
         user.works.has(work.work_id) ? h('span', { class: 'note' }, `入手：${acquisitionText(acq.acq, acq.appId)}${acq.own ? '（この巻だけ）' : ''}`) : null),
       check),
     h('div', { class: 'vol-actions' },

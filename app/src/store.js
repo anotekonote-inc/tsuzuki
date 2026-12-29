@@ -28,6 +28,21 @@ async function moveRecords() {
     ops.push({ store: 'user_works', put: next }, { store: 'user_works', del: id });
     user.works.delete(id); user.works.set(to, next);
   }
+  // 巻と話の既読も引っ越す。話のIDは変わらない。巻のIDは「前の作品ID-v3」→「今の作品ID-v03」（管理表の付け方）
+  for (const [id, v] of [...user.volumes]) {
+    const to = moved[v.work_id], n = (id.match(/-v(\d+)$/) || [])[1];
+    if (!to || !n) continue;
+    const vid = `${to}-v${n.padStart(2, '0')}`;
+    const next = user.volumes.get(vid) || { ...v, work_id: to, volume_id: vid };
+    ops.push({ store: 'user_volumes', put: next }, { store: 'user_volumes', del: id });
+    user.volumes.delete(id); user.volumes.set(vid, next);
+  }
+  for (const [id, c] of [...user.chapters]) {
+    if (!moved[c.work_id]) continue;
+    const next = { ...c, work_id: moved[c.work_id] };
+    ops.push({ store: 'user_chapters', put: next });
+    user.chapters.set(id, next);
+  }
   for (const l of user.log) if (moved[l.work_id]) { l.work_id = moved[l.work_id]; ops.push({ store: 'user_log', put: l }); }
   const swap = (k) => { const to = moved[k.replace(/^work:/, '')]; return to ? k.replace(/^work:.*/, `work:${to}`) : k; };
   if (user.settings.collections.some(c => c.items.some(k => swap(k) !== k))) {
