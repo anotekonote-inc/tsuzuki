@@ -198,6 +198,19 @@ const taken = new Map();
 for (const w of master.works) { if (w.from_list) continue; const k = plain(w.title); if (!taken.has(k)) taken.set(k, new Set()); for (const a of w.authors || []) taken.get(k).add(plain(a.name)); }
 const classic = JSON.parse(await readFile('data/classic.json', 'utf8'));
 { const n = classic.rows.length; classic.rows = classic.rows.filter(r => !NOT_WORK.test(r[1].normalize('NFKC'))); notWork += n - classic.rows.length; }
+// 管理表の作品（巡回・手入力でないもの）に置きかわる昔の作品：前のID（m-…・m2-…・m3-…）で記録していた人のために、引っ越し先を残す。
+// あわせて巻数を覚えておき、管理表に巻が1つもない単行本の作品の、巻の一覧（仮）に使う
+const sheetByTitle = new Map();
+for (const w of master.works) if (!w.from_crawl && !w.from_memo) { const k = plain(w.title); if (!sheetByTitle.has(k)) sheetByTitle.set(k, []); sheetByTitle.get(k).push(w); }
+const sheetVolumes = new Map(); // 作品ID → 分かっている巻数
+function toSheet(prefix, r) {
+  const names = (r[3] || '').split('、').map(plain).filter(Boolean);
+  const w = (sheetByTitle.get(plain(r[1])) || []).find(x => !names.length || (x.authors || []).some(a => names.includes(plain(a.name))));
+  if (!w) return;
+  (master.moved ||= {})[prefix + r[0]] = w.work_id;
+  sheetVolumes.set(w.work_id, Math.max(sheetVolumes.get(w.work_id) || 0, Number(r[6]) || 0));
+}
+classic.rows.forEach(r => toSheet('m-', r));
 classic.rows = classic.rows.filter(r => { const t = taken.get(plain(r[1])); return !t || !r[3].split('、').some(a => t.has(plain(a))); });
 // 除いた作品の読みがなは、巡回の作品に移す（「ワンピース」で ONE PIECE が見つかるように）
 const kanaOf = new Map(JSON.parse(await readFile('data/classic.json', 'utf8')).rows.map(r => [plain(r[1]), r]));
@@ -265,6 +278,7 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
       const [id, title, kana, authors, publisher, , volumes, year] = r;
       if (excluded.has(title)) continue;
       if (NOT_WORK.test(title.normalize('NFKC'))) { notWork++; continue; }
+      toSheet('m2-', r);
       const k = plain(title), t = taken.get(k), names = authors ? authors.split('、').map(plain) : [];
       // すでにある作品：作者が1人でも同じ。作者が分からないとき（Wikidataの一部・蔵書の一部）は、作品名が同じだけで「ある」とみなす
       if (t && (names.some(a => t.has(a)) || !names.length || (kind !== 'madb' && !t.size) || kind === 'wiki')) continue; // Wikidata は補いなので、同じ作品名があれば足さない
@@ -286,12 +300,23 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
   for (const r of [...await readRows('data/classic-adult.json'), ...ndlAdult]) {
     const [id, title, kana, authors, publisher, , volumes, year] = r;
     if (NOT_WORK.test(title.normalize('NFKC'))) { notWork++; continue; }
+    toSheet('m3-', r);
     const k = plain(title), t = taken.get(k), names = authors ? authors.split('、').map(plain) : [];
     if (t && (names.some(a => t.has(a)) || !names.length)) continue;
     if (!taken.has(k)) taken.set(k, new Set());
     names.forEach(a => taken.get(k).add(a));
     adult.push([id, title, sound(kana) === sound(title) ? '' : kana, authors, publisher, volumes, year, '', '']);
   }
+  // 管理表に巻がまだない単行本の作品は、昔の作品のデータの巻数だけ「1巻〜」を仮で並べる（管理表に巻を入れれば、そちらになる）
+  const hasVolumes = new Set(master.volumes.map(v => v.work_id));
+  let filled = 0;
+  for (const [id, n] of sheetVolumes) {
+    const w = master.works.find(x => x.work_id === id);
+    if (!n || !w || w.format !== '単行本' || hasVolumes.has(id)) continue;
+    for (let i = 1; i <= n; i++) master.volumes.push({ volume_id: `${id}-v${String(i).padStart(2, '0')}`, work_id: id, number: i, label: null, isbn: null, release_date: null, release_month: null, chapters_complete: false, provisional: true });
+    filled++;
+  }
+  if (filled) console.log(`管理表に巻がない作品 ${filled}件に、分かっている巻数だけ巻を並べました`);
   const keys = ['id', 'title', 'kana', 'authors', 'publisher', 'volumes', 'year', 'tags', 'mag'];
   // 作者名のゆれをまとめる：字のゆれだけが違う名前は、1つの書き方にそろえる（作者のページが2つに分かれないように）
   // そろえる先：巡回・管理表の作品に出てくる書き方。なければ、いちばん多く使われている書き方

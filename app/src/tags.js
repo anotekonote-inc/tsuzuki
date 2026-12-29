@@ -62,26 +62,37 @@ export function setMyTags(uid, map) { mine = map; version++; keep(`tsuzuki-mytag
 export const myTags = () => mine;
 export const tagsVersion = () => version; // 成分の中身が変わるたびに増える（索引を作り直す目印）
 
+// 作品のIDが変わったとき（管理表に足した作品など）：前のIDに付いている成分も使う。今のIDの分があれば、そちらが優先
+let formerOf = null, formerSrc = null;
+function editsOf(map, workId) {
+  if (map[workId]) return map[workId];
+  const moved = app.master?.moved;
+  if (!moved) return undefined;
+  if (formerSrc !== moved) { formerSrc = moved; formerOf = new Map(); for (const [from, to] of Object.entries(moved)) formerOf.set(to, [...(formerOf.get(to) || []), from]); }
+  const from = (formerOf.get(workId) || []).find(id => map[id]);
+  return from ? map[from] : undefined;
+}
+
 // その作品の成分
 export function tagsOf(workId) {
   if (mergedAt !== version) { merged.clear(); mergedAt = version; }
   let t = merged.get(workId);
   if (t) return t;
   const w = app.ix.works.get(workId);
-  t = apply(apply(apply(w ? baseTags(w) : [], experts[workId]), mine[workId]), owner[workId]);
+  t = apply(apply(apply(w ? baseTags(w) : [], editsOf(experts, workId)), editsOf(mine, workId)), editsOf(owner, workId));
   merged.set(workId, t);
   return t;
 }
 // 運営者が付けた成分（漫画博士には外せない）
-export const ownerTagsOf = (workId) => (owner[workId] || []).filter(x => !x.startsWith('-'));
+export const ownerTagsOf = (workId) => (editsOf(owner, workId) || []).filter(x => !x.startsWith('-'));
 // 保存する形に直す。運営者：選んだ成分を全部と、外した成分。漫画博士：いまの成分との違いだけ
 export function toShared(workId, tags, who = 'owner') {
   const w = app.ix.works.get(workId);
   if (who === 'owner') {
-    const before = apply(w ? baseTags(w) : [], experts[workId]);
+    const before = apply(w ? baseTags(w) : [], editsOf(experts, workId));
     return [...tags, ...before.filter(t => !tags.includes(t)).map(t => `-${t}`)];
   }
-  const before = apply(apply(w ? baseTags(w) : [], experts[workId]), owner[workId]);
+  const before = apply(apply(w ? baseTags(w) : [], editsOf(experts, workId)), editsOf(owner, workId));
   const locked = ownerTagsOf(workId);
   return [...tags.filter(t => !before.includes(t)), ...before.filter(t => !tags.includes(t) && !locked.includes(t)).map(t => `-${t}`)];
 }

@@ -65,6 +65,12 @@ export function mergeCrawls(master, crawls, now = new Date()) {
   const notes = [];
   const today = jstDay(now), cut = jstDay(new Date(now - NEW_DAYS * 864e5));
   const byTitle = new Map(master.works.map(w => [norm(w.title), w]));
+  // 作品名が同じでも、作者が1人も重ならないなら別の作品（「ブレス」など）。作者がどちらかで分からないときは同じとみなす
+  const nameKey = s => (s || '').normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{S}]+/gu, '');
+  const sameAuthor = (w, names) => {
+    const a = (w.authors || []).map(x => nameKey(x.name)).filter(Boolean), b = (names || []).map(nameKey).filter(Boolean);
+    return !a.length || !b.length || a.some(x => b.some(y => x.includes(y) || y.includes(x)));
+  };
   const chapterCount = new Map();
   for (const c of master.chapters) chapterCount.set(c.work_id, (chapterCount.get(c.work_id) || 0) + 1);
   const urlOwner = (site, id) => master.works.find(w =>
@@ -95,7 +101,8 @@ export function mergeCrawls(master, crawls, now = new Date()) {
         shots++;
         continue;
       }
-      const sheet = urlOwner(site, id) || byTitle.get(norm(t.title));
+      const named = byTitle.get(norm(t.title));
+      const sheet = urlOwner(site, id) || (named && sameAuthor(named, t.authors) ? named : null);
       const target = sheet ? sheet.work_id : wid;
       const toChapters = () => chs.map((c, i) => ({
         chapter_id: `${wid}-${c.cid || i + 1}`, work_id: target, volume_id: null, sort_order: i + 1,
@@ -108,10 +115,13 @@ export function mergeCrawls(master, crawls, now = new Date()) {
       const schedule = (t.schedule === '不定期' ? '' : t.schedule) || guessSchedule(dates.length ? dates : (t.seen_dates || []).map(isoDate), today) || t.schedule || '';
       const next = nextIso(t.next_update, today);
       if (sheet) {
+        // 巡回の作品として記録していた人のために、IDの引っ越し先を残す。読めるサイトのリンクも引き継ぐ
+        if (wid !== sheet.work_id) (master.moved ||= {})[wid] = sheet.work_id;
+        if (t.url && !(sheet.read_at ||= []).some(r => r.url === t.url)) sheet.read_at.push({ label: site.name, url: t.url });
         if (!sheet.schedule && schedule) sheet.schedule = schedule;
         if (!sheet.next && next) sheet.next = next;
         // 読める場所や形式は管理表が決める。話を足すのは、管理表でWeb連載の作品に話が1件もないときだけ
-        if (sheet.format === 'Web連載' && !chapterCount.get(sheet.work_id)) { master.chapters.push(...toChapters()); merged++; }
+        if (sheet.format === 'Web連載' && !chapterCount.get(sheet.work_id)) { const add = toChapters(); master.chapters.push(...add); chapterCount.set(sheet.work_id, add.length); if (add.length) merged++; }
         if (sheet.latest_chapter == null && latest) sheet.latest_chapter = latest;
         // 色は管理表が空のときだけ、作品画像から取った色を使う
         if (!sheet.cover_color && t.colors) { sheet.cover_color = t.colors[0]; sheet.cover_color_bottom = sheet.cover_color_bottom || t.colors[1]; }
@@ -302,7 +312,7 @@ export function mergeHand(master, table, { fromList = false } = {}) {
       if (!(have.authors || []).length && names.length) have.authors = names.map(name => ({ name, role: '' }));
       if (!have.title_kana && kana) have.title_kana = kana;
       // 書き写したリストの作品として記録していた人のために、IDの引っ越し先を残す
-      if (have.from_crawl) (master.moved ||= {})[`hand-${hash(link ? keyOf(link) : plain(title))}`] = have.work_id;
+      if (!have.from_memo) (master.moved ||= {})[`hand-${hash(link ? keyOf(link) : plain(title))}`] = have.work_id;
       joined++; continue;
     }
     if (day === '読切' && ((link && shotUrls.has(keyOf(link))) || shotNames.has(plain(title) + '|' + plain(names[0])))) { joined++; continue; }
