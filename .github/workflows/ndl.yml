@@ -3,16 +3,21 @@
 name: 国会図書館から単行本を読む
 
 on:
-  schedule:
-    - cron: '40 17 * * *'   # 日本時間 毎日 2:40（読み終えていない月を少しずつ。毎月5日は、先月と今月の分も読み直す）
+  # 毎晩の自動実行は休止中（2026-12-30〜）。ブラウザからは開けるのに、自動の読み込みだけ503で断られているため。
+  # 国立国会図書館に確かめて、使ってよいと分かったら、下の2行の先頭の「# 」を外して再開する
+  # schedule:
+  #   - cron: '40 17 * * *'   # 日本時間 毎日 2:40（読み終えていない月の続き。最近の月は、25日たったら読み直す）
   workflow_dispatch:
     inputs:
       from:
         description: 'いつから（例：2022-01）'
         default: '2022-01'
       until:
-        description: 'いつまで（例：2026-12）'
-        default: '2026-12'
+        description: 'いつまで（例：2026-12。空なら今月）'
+        default: ''
+      months:
+        description: '何か月分だけ読むか（空なら、読めるだけ）'
+        default: ''
 
 permissions:
   contents: write
@@ -25,7 +30,7 @@ concurrency:
 jobs:
   read:
     runs-on: ubuntu-latest
-    timeout-minutes: 330
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -34,29 +39,32 @@ jobs:
       - name: 読む
         run: |
           FROM="${{ inputs.from }}"; UNTIL="${{ inputs.until }}"
-          # 毎月の自動の回：読み終えていない月があれば続きから。なければ先月と今月だけ
+          # 自動の回：読み終えていない月の続きから。何も読めずに断られたときは、ここが失敗（赤）になり、メールで知らせが届く
           [ -z "$FROM" ] && FROM=2022-01
           [ -z "$UNTIL" ] && UNTIL=$(TZ=Asia/Tokyo date +%Y-%m)
-          # 先月と今月の読み直しは、毎月5日だけ
-          [ "$(TZ=Asia/Tokyo date +%-d)" = "5" ] || export NDL_NO_REDO=1
-          NDL_BUDGET_MIN=240 node tools/ndl-books.mjs "$FROM" "$UNTIL"
+          NDL_BUDGET_MIN=120 NDL_MAX_MONTHS="${{ inputs.months }}" node tools/ndl-books.mjs "$FROM" "$UNTIL"
       - name: 結果を保存する
         if: always()
         run: |
           git config user.name "tsuzuki-crawler"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           mkdir -p /tmp/ndl && cp data/ndl/*.json /tmp/ndl/ 2>/dev/null || { echo "変化なし"; exit 0; }
+          SAVED=""
           for i in 1 2 3 4; do
             git fetch -q origin main && git reset -q --hard origin/main
             mkdir -p data/ndl && cp /tmp/ndl/*.json data/ndl/
             git add data/ndl
-            if git diff --cached --quiet; then echo "変化なし"; break; fi
+            if git diff --cached --quiet; then echo "変化なし"; SAVED=1; break; fi
+            # 読み終えた月があるときだけ、アプリへ反映する（途中の控え progress.json だけなら動かさない）
+            MONTHS=$(git diff --cached --name-only | grep -cE '/[0-9]{4}-[0-9]{2}\.json$' || true)
             git commit -qm "国会図書館の単行本を更新（$(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M')）"
-            if git push -q; then gh workflow run daily.yml --ref main; break; fi
+            if git push -q; then
+              SAVED=1
+              if [ "$MONTHS" != "0" ]; then gh workflow run daily.yml --ref main; fi
+              break
+            fi
             sleep $((RANDOM % 20 + 5))
           done
-          # 読み終えていない月（残りは、次の夜に続きを読む）
-          LEFT=$(node -e "const fs=require('fs');let n=0;const now=new Date(Date.now()+9*3600e3).toISOString().slice(0,7);for(let y=2022;y<=+now.slice(0,4);y++)for(let m=1;m<=12;m++){const k=y+'-'+String(m).padStart(2,'0');if(k<=now&&!fs.existsSync('data/ndl/'+k+'.json'))n++}console.log(n)")
-          echo "読み終えていない月：$LEFT"
+          [ -n "$SAVED" ] || { echo "::error title=国会図書館の読み込み::読んだ結果を保存できませんでした"; exit 1; }
         env:
           GH_TOKEN: ${{ github.token }}
