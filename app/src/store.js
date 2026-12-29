@@ -200,6 +200,12 @@ export async function deleteNote(id) {
   user.notes.delete(id);
 }
 
+// 同期で合わせた設定を、この端末に入れる（送り待ちには入れない）
+export async function applySettings(next) {
+  await write([{ store: 'settings', put: next }], { local: true });
+  user.settings = { ...DEFAULT_SETTINGS(), ...next };
+}
+
 export async function saveSettings(changes) {
   const next = { ...user.settings, ...changes };
   await write([{ store: 'settings', put: next }]);
