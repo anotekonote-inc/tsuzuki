@@ -31,6 +31,7 @@ import { renderList } from './views/list.js';
 import { renderDetail } from './views/detail.js';
 import { renderSettings } from './views/settings.js';
 import { renderNews } from './views/news.js';
+import { maybeWelcome } from './views/welcome.js';
 import { initInstall } from './lib/install.js';
 import { renderMypage } from './views/mypage.js';
 import { renderAuthor } from './views/author.js';
@@ -174,6 +175,7 @@ async function boot() {
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
   window.addEventListener('hashchange', render);
   render();
+  maybeWelcome(); // はじめての人への案内（3枚）
   // ログインしていたら、クラウドとの同期を始める（終わったら画面を描き直す）
   initSync();
 }

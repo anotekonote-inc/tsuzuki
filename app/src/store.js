@@ -233,12 +233,18 @@ export async function markWorkSeen(workId) {
 export const collections = () => user.settings.collections || [];
 export const collectionOf = (id) => collections().find(c => c.id === id) || null;
 const saveCollections = (list) => saveSettings({ collections: list });
+// お気に入りにしたことのある作品（いまのお気に入り＋外したもの）
+export const favEver = () => [...new Set([...(collectionOf('fav')?.items || []), ...(user.settings.fav_ever || [])])];
 export const isFavorite = (key) => !!collectionOf('fav')?.items.includes(key);
 // 2026-12-24 その3：自分で作るコレクションは「お気に入りの仕分け」。
 // ・☆を外すと、すべてのコレクションから外れる
 // ・お気に入りでない作品をコレクションに入れると、お気に入りにも入る
 export async function toggleFavorite(key) {
-  if (isFavorite(key)) { await saveCollections(collections().map(x => ({ ...x, items: x.items.filter(k => k !== key) }))); return false; }
+  if (isFavorite(key)) {
+    // 外した作品も「お気に入りにしたことのある作品」として覚えておく（新着のお知らせで、その作者の新作を出すため）
+    await saveSettings({ collections: collections().map(x => ({ ...x, items: x.items.filter(k => k !== key) })), fav_ever: [...new Set([key, ...(user.settings.fav_ever || [])])].slice(0, 3000) });
+    return false;
+  }
   await saveCollections(collections().map(x => x.id === 'fav' ? { ...x, items: [key, ...x.items] } : x));
   return true;
 }

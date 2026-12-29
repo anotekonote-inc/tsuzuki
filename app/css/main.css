@@ -665,3 +665,33 @@ body.is-collect-dragging { user-select: none; -webkit-user-select: none; }
 .sum-stack-note { font-size: 11px; opacity: 0.7; }
 .shelf-shot { display: block; width: 100%; height: auto; border-radius: var(--r); background: var(--box); }
 .chip.is-locked { opacity: 0.55; cursor: default; }
+
+/* 作品詳細：同じ作者・同じ成分の作品 */
+.similar .news-shelf { grid-auto-columns: 30%; }
+@media (min-width: 600px) { .similar .news-shelf { grid-auto-columns: 130px; } }
+.similar .news-meta { min-height: 1.3em; }
+
+/* マイページ：本棚の成分（円グラフ） */
+.taste { display: flex; align-items: center; gap: var(--l); }
+.taste-pie { flex: 0 0 120px; width: 120px; }
+.taste-pie svg { display: block; width: 100%; height: auto; }
+.taste-legend { list-style: none; margin: 0; padding: 0; flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: var(--s); font-size: 13px; line-height: 1.3; }
+.taste-legend li { display: flex; align-items: center; gap: var(--s); }
+.taste-dot { flex: 0 0 12px; width: 12px; height: 12px; border-radius: 2px; }
+.taste-tag { color: var(--link); text-decoration: underline; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.taste-num { margin-left: auto; font-family: var(--en); font-weight: 700; }
+
+/* はじめての人への案内（3枚） */
+.welcome-wrap { position: fixed; inset: 0; z-index: 40; background: rgba(0, 0, 0, 0.45); display: flex; align-items: center; justify-content: center; padding: var(--l); }
+.welcome { width: 100%; max-width: 420px; max-height: 92vh; overflow-y: auto; background: var(--bg); color: var(--text); border-radius: var(--r); padding: var(--l); display: flex; flex-direction: column; gap: var(--m); }
+.welcome-top { display: flex; align-items: center; justify-content: space-between; }
+.welcome-en { margin: 0; font-family: var(--en); font-weight: 700; font-size: 11px; letter-spacing: 0.14em; color: var(--main); }
+.welcome-pic { background: var(--box); border-radius: var(--r); padding: var(--m); }
+.welcome-pic svg { display: block; width: 100%; height: auto; max-height: 34vh; }
+.welcome-title { margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3; letter-spacing: 0.08em; }
+.welcome-body { margin: 0; line-height: 1.6; }
+.welcome-dots { display: flex; justify-content: center; gap: var(--s); }
+.welcome-dot { width: 8px; height: 8px; border-radius: 2px; background: var(--tile); }
+.welcome-dot.is-on { background: var(--main); }
+.welcome-actions { display: flex; gap: var(--s); }
+.welcome-actions .btn { flex: 1 1 0; justify-content: center; white-space: nowrap; padding: 0 var(--s); }

@@ -19,7 +19,7 @@ export function renderAuthor(root, name) {
     h('div', { class: 'section' }, h('button', {
       class: 'btn' + (following ? ' is-on' : ''), 'aria-pressed': String(following),
       onclick: async () => {
-        try { const now = await toggleAuthor(name); (now ? toastOnce('follow-on', `${name}さんを追いかけます。新作は「新着」の一番上に出ます`) : toastOnce('follow-off', '追いかけるのをやめました')); app.render(); } catch (e) { errorToast(e); }
+        try { const now = await toggleAuthor(name); (now ? toastOnce('follow-on', `${name}さんを追いかけます。新作は「新着」のいちばん上の「あなたへのお知らせ」に出ます`) : toastOnce('follow-off', '追いかけるのをやめました')); app.render(); } catch (e) { errorToast(e); }
       },
     }, following ? '✓ 追いかけ中' : 'この作家を追う')),
     h('section', { class: 'section stack' }, sectionHead('WORKS', '連載作品'), swipeHint('keep'),

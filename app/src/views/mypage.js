@@ -9,6 +9,7 @@ import {
 import { stackLine, shareShelf } from './fun.js';
 import { workLink, coverOf, colorOf, favStar, spineOf, shelfViewSwitch, shelfView } from './common.js';
 import { renderList } from './list.js';
+import { tagsOf } from '../tags.js';
 
 const view = { col: 'fav', sorting: false };
 
@@ -190,10 +191,49 @@ function collectionSection() {
     !view.sorting && works.length ? h('p', { class: 'note' }, pc ? '☆を押すとお気に入り、横の「▾」でコレクションに分けられます。' : '☆を押すとお気に入り、長押しでコレクションに分けられます。書影を長押しすると並べ替え。') : null);
 }
 
+// ---- 本棚の成分（円グラフ）----
+// 「読んだ」作品のうち、成分のある作品だけで計算する。1作品を1として、成分が3つある作品は3分の1ずつ数える
+const TASTE_COLORS = ['#009968', '#EA5415', '#065192', '#FFDF00', '#CCFFCC', '#EEE9D2'];
+export function tasteOf(workIds) {
+  const sum = new Map();
+  let works = 0;
+  for (const id of workIds) {
+    const t = tagsOf(id);
+    if (!t.length) continue;
+    works++;
+    for (const x of t) sum.set(x, (sum.get(x) || 0) + 1 / t.length);
+  }
+  const all = [...sum].sort((a, b) => b[1] - a[1]);
+  const top = all.slice(0, TASTE_COLORS.length).map(([tag, v], i) => ({ tag, rate: v / works, color: TASTE_COLORS[i] }));
+  const rest = all.slice(TASTE_COLORS.length).reduce((s, x) => s + x[1], 0);
+  if (rest > 0) top.push({ tag: 'そのほか', rate: rest / works, color: '#BDBDBD', other: true });
+  return { works, parts: top };
+}
+function tasteSection() {
+  const ids = [...user.works.values()].filter(w => w.status === 'CHECK' && app.ix.works.has(w.work_id)).map(w => w.work_id);
+  const { works, parts } = tasteOf(ids);
+  if (works < 3) return null; // 少なすぎると、かたよった数字になるので出さない
+  const R = 40, C = 2 * Math.PI * R;
+  let at = 0;
+  const arcs = parts.map(p => { const len = p.rate * C; const s = `<circle cx="60" cy="60" r="${R}" fill="none" stroke="${p.color}" stroke-width="26" stroke-dasharray="${Math.max(0, len - 1.2).toFixed(2)} ${(C - Math.max(0, len - 1.2)).toFixed(2)}" stroke-dashoffset="${(-at).toFixed(2)}" transform="rotate(-90 60 60)"/>`; at += len; return s; }).join('');
+  const pic = h('div', { class: 'taste-pie' });
+  const pct = (r) => Math.round(r * 100);
+  pic.innerHTML = `<svg viewBox="0 0 120 120" role="img" aria-label="本棚の成分：${parts.map(p => `${p.tag}${pct(p.rate)}%`).join('、')}">${arcs}</svg>`;
+  const lead = parts.filter(p => !p.other).slice(0, 3).map(p => `${p.tag}${pct(p.rate)}%`).join('、');
+  return h('section', { class: 'section stack' }, sectionHead('TASTE', '本棚の成分'),
+    h('p', { class: 'body strong' }, `あなたの本棚は、${lead}`),
+    h('div', { class: 'taste' }, pic,
+      h('ul', { class: 'taste-legend' }, parts.map(p => h('li', {},
+        h('span', { class: 'taste-dot', style: `background:${p.color}` }),
+        p.other ? h('span', {}, p.tag) : h('a', { class: 'taste-tag', href: `#search-tag-${encodeURIComponent(p.tag)}` }, p.tag),
+        h('span', { class: 'num taste-num' }, `${pct(p.rate)}%`))))),
+    h('p', { class: 'note' }, `「読んだ」${ids.length}作品のうち、成分のある${works}作品で計算しています。成分の名前を押すと、その成分の作品を探せます。`));
+}
+
 export function renderMypage(root) {
   const read = h('section', { class: 'section stack' }, h('div', { class: 'section-head-row' }, sectionHead('READ', '読んだ'), shelfViewSwitch()));
   renderList(read, 'CHECK', { embedded: true, paged: true, star: true });
   const readList = readWorks().sort((a, b) => (b.check_at || '').localeCompare(a.check_at || '')).map(u => app.ix.works.get(u.work_id));
   if (readList.length) read.append(h('div', { class: 'choice-row' }, h('button', { class: 'btn btn-s', onclick: () => shareShelf(readList, '読んだ漫画') }, '画像にする')));
-  root.append(heroBlock(), summarySection(), collectionSection(), read);
+  root.append(...[heroBlock(), summarySection(), tasteSection(), collectionSection(), read].filter(Boolean));
 }

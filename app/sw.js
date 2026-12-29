@@ -5,11 +5,12 @@
 //   → 電車の中など、電波がないときでも前回のデータで開ける
 // - 話の一覧（data/chapters/）：同じく最新優先。控えは新しい順に 300 作品分まで（端末を圧迫しないため）
 // - 表紙の画像とフォント：一度取ったら控えを使う（ほとんど変わらないため）
+// - 昔の作品のデータ（data/classic*.json）：アプリ側が端末に残す（中身が変わったときだけ取り直す）。ここでは扱わない
 // - ログインや同期（別のサイトへの通信）には手を出さない
 //
 // 控えの形を変えたときだけ VERSION を上げる（古い控えはまとめて消える）
 
-const VERSION = 'v2';
+const VERSION = 'v3';
 const SHELL = `tsuzuki-shell-${VERSION}`;
 const CHAPTERS = `tsuzuki-chapters-${VERSION}`;
 const STATIC = `tsuzuki-static-${VERSION}`;
@@ -28,7 +29,7 @@ self.addEventListener('install', (event) => {
 
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
-    const keep = new Set([SHELL, CHAPTERS, STATIC]);
+    const keep = new Set([SHELL, CHAPTERS, STATIC, 'tsuzuki-data-v1']); // tsuzuki-data-v1：昔の作品のデータ（src/classics.js が管理）
     for (const key of await caches.keys()) if (key.startsWith('tsuzuki-') && !keep.has(key)) await caches.delete(key);
     await self.clients.claim();
   })());
@@ -44,6 +45,8 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return; // ログイン・同期などには手を出さない
   if (!url.pathname.startsWith(new URL('./', self.location).pathname)) return;
   if (/\/covers\/|\/icons\//.test(url.pathname)) { event.respondWith(cacheFirst(req, STATIC)); return; }
+  // 昔の作品のデータ（数MB）は、アプリ側が中身の印つきで端末に残す（src/classics.js）。ここでは控えを作らない（二重に持たないため）
+  if (/\/data\/classic[\w-]*\.json$/.test(url.pathname)) return;
   if (url.pathname.includes('/data/chapters/')) { event.respondWith(networkFirst(req, CHAPTERS, true)); return; }
   event.respondWith(networkFirst(req, SHELL, false));
 });

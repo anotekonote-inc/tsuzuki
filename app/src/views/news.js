@@ -4,8 +4,8 @@
 // ・興味なしにしたものを新着でもう一度表示する切り替えはない（1週間で自然に消えるため）
 import { app } from '../state.js';
 import { h, sectionHead, coverTile, toast, errorToast, onLongPress, isPointerFine, openSheet } from '../ui.js';
-import { user, isHidden, setHidden, saveSettings } from '../store.js';
-import { hero, authorLinks, workLink, colorOf, coverOf, favStar, publisherOf, spineOf, shelfView, shelfViewSwitch } from './common.js';
+import { user, isHidden, setHidden, saveSettings, favEver } from '../store.js';
+import { hero, authorLinks, workLink, colorOf, coverOf, favStar, publisherOf, spineOf, shelfView, shelfViewSwitch, newSince } from './common.js';
 import { itemRow, readLink } from './rows.js';
 import { statusButtons } from '../flows.js';
 import { nextDate } from '../lib/schedule.js';
@@ -76,13 +76,53 @@ function longPressHint() {
 }
 
 // 追いかけ中の作家の新作（新着の一番上）
-function followedSection(all) {
+// ---- あなたへのお知らせ（新着のいちばん上）----
+// 1. お気に入りにしたことのある作品の作者（と、追いかけ中の作家）の、新連載・読切
+// 2. 「気になる」にした作品の更新（この1週間に新しい話が出た・新刊が入った）
+// 設定の「新着のお知らせ」で消せる（news_for_you === false）
+const authorNames = (s) => (s || '').split(/[、,\t]/).map(x => x.trim()).filter(Boolean);
+function myAuthors() {
   const names = new Set(user.authors.keys());
-  if (!names.size) return null;
-  const list = all.filter(e => names.has(e.author));
+  for (const key of favEver()) {
+    if (!key.startsWith('work:')) continue;
+    for (const a of app.ix.works.get(key.slice(5))?.authors || []) if (a.name) names.add(a.name);
+  }
+  return names;
+}
+function wantUpdates() {
+  const weekAgo = new Date(Date.parse(TODAY) - (DAYS - 1) * 864e5).toISOString().slice(0, 10);
+  const out = [];
+  for (const u of user.works.values()) {
+    if (u.status !== 'KEEP') continue;
+    const w = app.ix.works.get(u.work_id);
+    if (!w || w.is_oneshot || w.is_candidate) continue;
+    const seen = (u.seen_at || u.keep_at || '').slice(0, 10);
+    const last = (w.ch?.last || '').slice(0, 10);
+    const fresh = newSince(u.work_id);
+    const what = fresh.vols ? '新刊あり' : (fresh.chs || (last && last >= weekAgo && last > seen)) ? '更新あり' : '';
+    if (what) out.push({ w, what, last });
+  }
+  return out.sort((a, b) => b.last.localeCompare(a.last)).slice(0, 20);
+}
+function forYouSection(all) {
+  if (user.settings.news_for_you === false) return null;
+  const names = myAuthors();
+  const keeps = [...user.works.values()].some(u => u.status === 'KEEP');
+  if (!names.size && !keeps) return null;
+  const list = all.filter(e => authorNames(e.author).some(n => names.has(n)));
+  const ups = wantUpdates();
+  const off = h('a', { class: 'btn-link note', href: '#settings' }, '設定で消せます');
+  if (!list.length && !ups.length) return h('section', { class: 'section stack-s' },
+    h('div', { class: 'section-head-row' }, sectionHead('FOR YOU', 'あなたへのお知らせ'), off),
+    h('p', { class: 'note' }, 'いまは、お知らせはありません。お気に入りにした作品の作者の新作と、「気になる」にした作品の更新があると、ここに出ます。'));
   return h('section', { class: 'section stack' },
-    sectionHead('FOLLOWING', '追いかけ中の作家の新作'),
-    list.length ? shelf(list) : h('p', { class: 'note' }, `追いかけ中の作家（${[...names].join('、')}）の新作は、この1週間ありません。`));
+    h('div', { class: 'section-head-row' }, sectionHead('FOR YOU', 'あなたへのお知らせ'), off),
+    list.length ? h('div', { class: 'stack-s' }, h('p', { class: 'label' }, `お気に入りの作品の作者の新作（${list.length}）`), shelf(list)) : null,
+    ups.length ? h('div', { class: 'stack-s' }, h('p', { class: 'label' }, `「気になる」作品の更新（${ups.length}）`),
+      h('ul', { class: 'news-shelf' }, ups.map(({ w, what }) => h('li', { class: 'news-card' },
+        workLink(w.work_id, coverTile(w.title, { src: coverOf(w.work_id), color: colorOf(w.work_id) }), 'news-cover'),
+        h('p', { class: 'news-meta' }, h('span', { class: 'badge badge-new' }, what), placeOf(w)),
+        workLink(w.work_id, h('span', { class: 'news-title' }, w.title), 'news-title-link'))))) : null);
 }
 
 function siteChips(all) {
@@ -195,7 +235,7 @@ export function renderNews(root, seg) {
   root.append(...[
     mine ? hero('私の本棚', '読んでいる連載が、次の連載日の順に並びます。')
       : hero('この1週間の新着', '自動で見つかった新連載と読切です。「気になる」「読んだ」にした作品と、興味なしにした作品は、ここから消えます。'),
-    mine ? null : followedSection(all),
+    mine ? null : forYouSection(all),
     h('section', { class: 'section stack' },
       h('div', { class: 'seg seg-4', role: 'group', 'aria-label': '表示の切り替え' },
         segBtn('all', 'すべて'), segBtn('new', '新連載'), segBtn('oneshot', '読切'), segBtn('mine', '私の本棚')),

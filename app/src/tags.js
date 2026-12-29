@@ -60,6 +60,7 @@ export const sharedTags = () => owner;
 export function loadMyTags(uid) { mine = uid ? read(`tsuzuki-mytags-${uid}`) : {}; version++; }
 export function setMyTags(uid, map) { mine = map; version++; keep(`tsuzuki-mytags-${uid}`, map); }
 export const myTags = () => mine;
+export const tagsVersion = () => version; // 成分の中身が変わるたびに増える（索引を作り直す目印）
 
 // その作品の成分
 export function tagsOf(workId) {

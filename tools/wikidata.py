@@ -4,6 +4,7 @@
 読み方：公開の問い合わせ窓口（query.wikidata.org）に、「漫画」に分類された項目の 日本語名・読み・作者・ジャンル・出版社・始まった年・巻数 を
         5,000件ずつ聞いて保存したもの（tools/wikidata-fetch.py）を使う。
 使い方：python3 -I tools/wikidata.py <保存した json> data/wikidata.json
+取るもの：上に加えて、掲載誌（1つめ）。
 使い道：(1) ほかのデータにない作品を足す (2) すでにある作品に、ジャンルを「成分」として付ける（scripts/build.mjs）
 """
 import json, re, sys, unicodedata
@@ -25,11 +26,13 @@ for x in json.load(open(sys.argv[1], encoding='utf8')):
     seen.add(qid)
     tags = list(dict.fromkeys(t for g in gs for t in GENRE.get(g, [])))
     authors = [a for a in v(x, 'authors').split('、') if a and not re.match(r'^Q\d+$', a)][:3]
+    # 掲載誌（1つめ）。番号だけのもの・長すぎるものは使わない
+    mag = next((m.strip() for m in v(x, 'mags').split('、') if m.strip() and not re.match(r'^Q\d+$', m.strip()) and len(m.strip()) <= 30), '')
     try: vols = int(float(v(x, 'vols') or 0))
     except ValueError: vols = 0
-    out.append([qid, title, v(x, 'kana'), '、'.join(authors), (v(x, 'pubs').split('、') or [''])[0], '', vols if 0 < vols < 400 else 0, int(v(x, 'start')[:4]) if re.match(r'(18|19|20)\d\d', v(x, 'start')) else 0, ' '.join(tags)])
+    out.append([qid, title, v(x, 'kana'), '、'.join(authors), (v(x, 'pubs').split('、') or [''])[0], '', vols if 0 < vols < 400 else 0, int(v(x, 'start')[:4]) if re.match(r'(18|19|20)\d\d', v(x, 'start')) else 0, ' '.join(tags), mag])
 out.sort(key=lambda r: r[1])
 with open(sys.argv[2], 'w', encoding='utf8') as f:
-    f.write('{"source":"Wikidata（CC0）を編集・加工","keys":' + json.dumps(['id', 'title', 'kana', 'authors', 'publisher', 'label', 'volumes', 'year', 'tags']) + ',"rows":[\n')
+    f.write('{"source":"Wikidata（CC0）を編集・加工","keys":' + json.dumps(['id', 'title', 'kana', 'authors', 'publisher', 'label', 'volumes', 'year', 'tags', 'mag']) + ',"rows":[\n')
     f.write(',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in out) + '\n]}\n')
 print(len(out), '作品（ジャンルつき', sum(1 for r in out if r[8]), '）')

@@ -4,12 +4,23 @@ import { h, sectionHead, toast, errorToast, confirmSheet } from '../ui.js';
 import { user, saveSettings, addNote, clearAllUserData } from '../store.js';
 import { notesList } from './search.js';
 import { hero } from './common.js';
+import { openWelcome } from './welcome.js';
 import { acquisitionText } from '../flows.js';
 import { isMemoryMode } from '../db.js';
 import { syncState, signIn, signOut, runSync, inAppBrowser, externalUrl } from '../sync.js';
 import { installState, promptInstall, onInstallChange } from '../lib/install.js';
 
-export const APP_VERSION = '1.0.0';
+export const APP_VERSION = '1.1.0';
+// 「12月29日 2:40」の形
+const jst = (iso) => { const m = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(iso || ''); return m ? `${Number(m[2])}月${Number(m[3])}日 ${Number(m[4])}:${m[5]}` : '不明'; };
+// いつのデータか：連載サイトの巡回・データの作成・単行本（国会図書館）
+function dataDates() {
+  const m = app.master;
+  return h('ul', { class: 'plain-list' },
+    h('li', {}, `連載サイトの巡回：${jst(m.crawled_at)} のもの`),
+    h('li', {}, `データの作成：${jst(m.generated_at)}`),
+    m.books_until ? h('li', {}, `新しい単行本：${Number(m.books_until.slice(0, 4))}年${Number(m.books_until.slice(5, 7))}月の分まで（国立国会図書館）`) : null);
+}
 
 // ---- ホーム画面に追加（アプリとして入れる） ----
 function installSection() {
@@ -159,6 +170,15 @@ export function renderSettings(root) {
         d ? h('button', { class: 'btn btn-s', onclick: async () => { try { await saveSettings({ default_acq: null }); toast('いつもの入手方法をやめました'); app.render(); } catch (e) { errorToast(e); } } }, 'やめる（毎回選ぶ）')
           : h('p', { class: 'note' }, '「読んだ」にしたときに出る入手方法の選択で「次からもこれにする」を付けると設定できます。')); })(),
       h('ul', { class: 'plain-list check-list' }, appRows)),
+    h('section', { class: 'section stack' }, sectionHead('NEWS', '新着のお知らせ'),
+      h('label', { class: 'check-row' },
+        h('input', { type: 'checkbox', checked: user.settings.news_for_you !== false, onchange: async (e) => {
+          const on = e.target.checked;
+          try { await saveSettings({ news_for_you: on }); toast(on ? '「新着」のいちばん上に、あなたへのお知らせを出します' : 'あなたへのお知らせを出さないようにしました'); }
+          catch (err) { errorToast(err); e.target.checked = !on; }
+        } }),
+        h('span', { class: 'body' }, '「新着」のいちばん上に、あなたへのお知らせを出す')),
+      h('p', { class: 'note' }, 'お気に入りにしたことのある作品の作者の新連載・読切と、「気になる」にした作品の更新を、まとめて出します。スマホの通知（プッシュ通知）は送りません。アプリを開いたときに見る場所です。')),
     h('section', { class: 'section stack' }, sectionHead('SHOW', '探せる作品'),
       h('label', { class: 'check-row' },
         h('input', { type: 'checkbox', checked: !!user.settings.show_adult, onchange: async (e) => {
@@ -193,9 +213,11 @@ export function renderSettings(root) {
     h('section', { class: 'section stack' }, sectionHead('ABOUT', 'このアプリについて'),
       h('dl', { class: 'about' },
         h('dt', {}, 'アプリ'), h('dd', {}, h('span', { class: 'num' }, `v${APP_VERSION}`)),
-        h('dt', {}, '作品データ'), h('dd', {}, `${app.ix.works.size}作品（作成：${(app.master.generated_at || '').slice(0, 10) || '不明'}）`),
+        h('dt', {}, '作品データ'), h('dd', {}, `${app.ix.works.size.toLocaleString('ja-JP')}作品（いま読み込んでいる数）`),
+        h('dt', {}, 'データの日付'), h('dd', {}, dataDates()),
         h('dt', {}, '保存場所'), h('dd', {}, syncState.user ? 'このブラウザのIndexedDB／クラウド（Firebase・東京）' : 'このブラウザのIndexedDB'),
         h('dt', {}, 'データの出典'), h('dd', {}, h('a', { href: 'https://ndlsearch.ndl.go.jp/', target: '_blank', rel: 'noopener' }, 'NDLサーチ'), 'のAPIを使っています（巻のISBN・発売年月）。昔の作品は、', h('a', { href: 'https://github.com/mediaarts-db/dataset', target: '_blank', rel: 'noopener' }, 'メディア芸術データベースデータセット'), '（国立アートリサーチセンター。自由に二次利用できるデータ）を編集・加工して使っています。一部の作品名・作者・巻数は、', h('a', { href: 'https://mangapark.jp/', target: '_blank', rel: 'noopener' }, '立川まんがぱーく'), 'の蔵書検索で確かめたものです。一部の作品とジャンルは、', h('a', { href: 'https://www.wikidata.org/', target: '_blank', rel: 'noopener' }, 'Wikidata'), '（CC0）のものです'),
         h('dt', {}, 'フォント'), h('dd', {}, 'Zen Maru Gothic、Montserrat（SIL Open Font License 1.1／Google Fonts）')),
-      h('p', { class: 'note' }, '作品データの対応表には、確認中の仮データが含まれます。')));
+      h('p', { class: 'note' }, '作品データの対応表には、確認中の仮データが含まれます。'),
+      h('div', {}, h('button', { class: 'btn btn-s', onclick: openWelcome }, '使い方の案内を見る'))));
 }

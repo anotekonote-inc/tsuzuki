@@ -17,17 +17,17 @@ const plain = s => (s || '').normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p
 
 async function ask(query) {
   const url = `${API}?operation=searchRetrieve&maximumRecords=500&recordSchema=dcndl&query=${encodeURIComponent(query)}`;
-  for (let i = 0; i < 6; i++) {
+  for (let i = 0; i < 10; i++) {
     try {
       const res = await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(240000) });
-      if (res.status === 429) { await sleep(90000); throw new Error('混み合っています（429）'); } // 少し休んでから試し直す
+      if (res.status === 429) { await sleep(300000); throw new Error('混み合っています（429）'); } // 5分休んでから試し直す
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const xml = await res.text();
       if (xml.includes('Record does not exist')) return { total: 0, records: [] }; // 0件のときは、件数ではなくこの知らせが返る
       const total = Number((xml.match(/<numberOfRecords>(\d+)/) || [])[1] ?? NaN);
       if (Number.isNaN(total)) throw new Error('件数が読めませんでした');
       return { total, records: xml.split('<recordData>').slice(1).map(x => decode(x.split('</recordData>')[0])) };
-    } catch (e) { if (i === 5) throw e; await sleep(20000 * (i + 1)); }
+    } catch (e) { if (i === 9) throw e; await sleep(20000 * (i + 1)); }
     finally { await sleep(6000); }
   }
 }
@@ -89,7 +89,9 @@ for (let [y, m] = until.split('-').map(Number); `${y}-${String(m).padStart(2, '0
   const old = await readFile(file, 'utf8').then(JSON.parse, () => null);
   if (old && !(redo.has(month) && !process.env.NDL_NO_REDO)) continue;
   if (Date.now() > deadline) { console.log(`時間切れ：${month} より前は次の回に読みます`); break; }
-  const d = await readMonth(month);
+  let d;
+  try { d = await readMonth(month); }
+  catch (e) { console.log(`${month}：読めませんでした（${e.message}）。ここまでを保存して、次の回に続きを読みます`); break; }
   await writeFile(file, '{"month":' + JSON.stringify(d.month) + `,"total":${d.total},"read":${d.read},"keys":${JSON.stringify(d.keys)},"rows":[\n` + d.rows.map(r => JSON.stringify(r)).join(',\n') + '\n]}\n');
   console.log(`${month}：国会図書館にある漫画 ${d.total}冊のうち ${d.read}冊を読み、${d.rows.length}作品にまとめました${d.over ? `（500冊をこえた出版社 ${d.over}）` : ''}`);
 }

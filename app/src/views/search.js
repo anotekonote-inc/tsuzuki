@@ -4,7 +4,7 @@ import { h, icon, coverTile, sectionHead, toast, errorToast } from '../ui.js';
 import { tagsOf, allTags } from '../tags.js';
 import { user, addNote, deleteNote, collectionOf } from '../store.js';
 import { normalizeForSearch } from '../lib/normalize.js';
-import { classicsReady, classicsAllReady, loadClassics, loadClassicsMore, loadClassicsAdult, adultReady, ensureVolumes, isClassicId } from '../classics.js';
+import { classicsReady, classicsAllReady, loadClassics, loadClassicsMore, loadClassicsAdult, adultReady, ensureVolumes, isClassicId, classicsOnDevice } from '../classics.js';
 import { getPicks, getWants, refreshPicks, monthOf, monthlyOrder } from '../picks.js';
 import { looksAdult } from '../lib/adult.js';
 import { itemRow, hiddenToggle, swipeHint } from './rows.js';
@@ -54,11 +54,30 @@ export function searchWorks(q) {
 }
 
 // ---- 絞り込み（種類・成分・年代・出版社）。別の種類の条件は「すべて満たす」、成分は「選んだものを全部ふくむ」 ----
-const filter = { open: false, kind: '', tags: new Set(), decade: 0, pub: '' };
+const filter = { open: false, kind: '', tags: new Set(), decade: 0, pub: '', mag: '' };
 const KINDS = [['serial', '連載中'], ['finished', '完結'], ['book', '単行本'], ['oneshot', '読切']];
 const DECADES = [[1970, '〜70年代'], [1980, '80年代'], [1990, '90年代'], [2000, '00年代'], [2010, '10年代'], [2020, '20年代']];
 const PUBS = ['集英社', '講談社', '小学館', 'KADOKAWA', '秋田書店', '白泉社', 'スクウェア・エニックス', '双葉社', '芳文社', '竹書房', '一迅社', '新潮社'];
-const filterCount = () => (filter.kind ? 1 : 0) + filter.tags.size + (filter.decade ? 1 : 0) + (filter.pub ? 1 : 0);
+const filterCount = () => (filter.kind ? 1 : 0) + filter.tags.size + (filter.decade ? 1 : 0) + (filter.pub ? 1 : 0) + (filter.mag ? 1 : 0);
+// 掲載サイト（いまの連載）と掲載誌（昔の作品。Wikidata で分かるものだけ）：作品の多い順に、それぞれ上から選べるようにする
+let magList = { site: [], mag: [] }, magKey = -1;
+function topMagazines() {
+  if (magKey === app.ix.works.size) return magList;
+  const site = new Map(), mag = new Map();
+  for (const w of app.ix.works.values()) {
+    if (!w.magazine || w.is_candidate || w.is_adult) continue;
+    const n = w.is_classic ? mag : site;
+    n.set(w.magazine, (n.get(w.magazine) || 0) + 1);
+  }
+  const top = (n, max) => [...n].sort((a, b) => b[1] - a[1]).slice(0, max).map(x => x[0]);
+  magList = { site: top(site, 16), mag: top(mag, 24).filter(m => !site.has(m)) };
+  // 同じ名前の雑誌とサイト（週刊少年ジャンプ など）は、1つにまとめて「掲載誌」の先頭へ
+  const both = top(mag, 24).filter(m => site.has(m));
+  magList.site = magList.site.filter(m => !both.includes(m));
+  magList.mag = [...both, ...magList.mag];
+  magKey = app.ix.works.size;
+  return magList;
+}
 const needsBooks = () => filterCount() > 0 && !['serial', 'oneshot', 'finished'].includes(filter.kind); // 絞り込み中は、昔の単行本もふくめて探す（連載中・読切だけを見るとき以外）
 function passes(w) {
   if (filter.kind === 'serial' && (w.is_classic || w.is_oneshot || w.finished || w.format !== 'Web連載')) return false;
@@ -72,6 +91,7 @@ function passes(w) {
     if (d !== filter.decade) return false;
   }
   if (filter.pub && !publisherOf(w.work_id).includes(filter.pub === 'KADOKAWA' ? 'KADOKAWA' : filter.pub) && !(filter.pub === 'KADOKAWA' && /角川/.test(publisherOf(w.work_id)))) return false;
+  if (filter.mag && w.magazine !== filter.mag) return false;
   if (filter.tags.size) { const t = tagsOf(w.work_id); for (const x of filter.tags) if (!t.includes(x)) return false; }
   return true;
 }
@@ -80,8 +100,12 @@ function filterPanel(update) {
   const set = (fn) => () => { fn(); shown = query.trim() ? PAGE : FEED; update(); };
   const chip = (label, on, fn) => h('button', { class: 'chip chip-toggle' + (on ? ' is-on' : ''), 'aria-pressed': String(on), onclick: set(fn) }, label);
   const group = (label, chips) => h('div', { class: 'stack-s' }, h('p', { class: 'label' }, label), h('div', { class: 'chips' }, chips));
-  const now = [KINDS.find(k => k[0] === filter.kind)?.[1], ...filter.tags, DECADES.find(d => d[0] === filter.decade)?.[1], filter.pub].filter(Boolean).join('・');
-  const head = h('button', { class: 'disclosure', 'aria-expanded': String(filter.open), onclick: () => { filter.open = !filter.open; update(); } },
+  const now = [KINDS.find(k => k[0] === filter.kind)?.[1], ...filter.tags, DECADES.find(d => d[0] === filter.decade)?.[1], filter.pub, filter.mag].filter(Boolean).join('・');
+  const head = h('button', { class: 'disclosure', 'aria-expanded': String(filter.open), onclick: () => {
+    filter.open = !filter.open; update();
+    // 昔の作品のデータが端末に残っていれば、掲載誌を選べるように読んでおく（通信なし）
+    if (filter.open && !classicsAllReady()) classicsOnDevice().then(ok => ok && loadClassicsMore().then(update)).catch(() => {});
+  } },
     h('span', {}, `くわしく設定：絞り込み（いまは${n ? now : 'すべて表示'}）`), icon('chevron', 18));
   if (!filter.open) return h('div', { class: 'disclosure-wrap search-filter' }, head);
   return h('div', { class: 'disclosure-wrap search-filter' }, head, h('div', { class: 'filter-body stack' },
@@ -89,8 +113,14 @@ function filterPanel(update) {
     group('成分', allTags().map(t => chip(t, filter.tags.has(t), () => { filter.tags.has(t) ? filter.tags.delete(t) : filter.tags.add(t); }))),
     group('年代（単行本が出はじめた年）', DECADES.map(([v, l]) => chip(l, filter.decade === v, () => { filter.decade = filter.decade === v ? 0 : v; }))),
     group('出版社', PUBS.map(p => chip(p, filter.pub === p, () => { filter.pub = filter.pub === p ? '' : p; }))),
-    n ? h('button', { class: 'btn btn-s', onclick: set(() => { filter.kind = ''; filter.tags.clear(); filter.decade = 0; filter.pub = ''; }) }, '絞り込みを解除') : null,
-    h('p', { class: 'note' }, '成分は、選んだものを全部ふくむ作品だけが出ます。成分は作品名から自動で付けたものが多く、付いていない作品もあります。')));
+    ...(() => {
+      const { site, mag } = topMagazines();
+      const chips = (list) => list.map(m => chip(m, filter.mag === m, () => { filter.mag = filter.mag === m ? '' : m; }));
+      const extra = filter.mag && !site.includes(filter.mag) && !mag.includes(filter.mag) ? [filter.mag] : [];
+      return [group('掲載サイト（いまの連載）', chips(site)), mag.length || extra.length ? group('掲載誌', chips([...extra, ...mag])) : null].filter(Boolean);
+    })(),
+    n ? h('button', { class: 'btn btn-s', onclick: set(() => { filter.kind = ''; filter.tags.clear(); filter.decade = 0; filter.pub = ''; filter.mag = ''; }) }, '絞り込みを解除') : null,
+    h('p', { class: 'note' }, '成分は、選んだものを全部ふくむ作品だけが出ます。成分は作品名から自動で付けたものが多く、付いていない作品もあります。掲載サイト・掲載誌は、作品の多い順です。昔の作品は、掲載誌が分かるものだけが出ます（出典：Wikidata）。掲載誌は、昔の作品のデータを読み込んだあとに選べます。')));
 }
 
 // BL・TL・成人向けの作品：設定で「表示する」を選んだ人だけ、検索と絞り込みで出す（おすすめの並びには出さない）
@@ -125,7 +155,8 @@ const allCount = () => (Math.floor((app.ix.worksSorted.length + app.ix.oneshots.
 
 export function renderSearch(root, arg) {
   // 「#search-tag-ファンタジー」で開いたら、その成分で絞り込む（作品詳細の成分から来る）
-  if (arg && arg.startsWith('tag-') && lastArg !== arg) { filter.kind = ''; filter.decade = 0; filter.pub = ''; filter.tags = new Set([arg.slice(4)]); filter.open = true; query = ''; tab = 'title'; }
+  if (arg && arg.startsWith('mag-') && lastArg !== arg) { filter.kind = ''; filter.decade = 0; filter.pub = ''; filter.tags = new Set(); filter.mag = arg.slice(4); filter.open = true; query = ''; tab = 'title'; }
+  if (arg && arg.startsWith('tag-') && lastArg !== arg) { filter.kind = ''; filter.decade = 0; filter.pub = ''; filter.mag = ''; filter.tags = new Set([arg.slice(4)]); filter.open = true; query = ''; tab = 'title'; }
   lastArg = arg || null;
   const input = h('input', { type: 'search', class: 'input input-search', placeholder: '作品名・読み・作家名で探す', value: query, 'aria-label': '作品名で検索', enterkeyhint: 'search' });
   const results = h('div', {});

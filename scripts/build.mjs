@@ -186,10 +186,18 @@ const coll = new Intl.Collator('ja');
 master.works.sort((a, b) => coll.compare(a.title_kana || a.title, b.title_kana || b.title));
 const totalWorks = master.works.length;
 // 昔の作品（data/classic.json）。管理表・巡回の作品と、作品名も作者も同じものは除いて別のファイルにする（アプリは検索のときだけ読む）
-const plain = s => (s || '').normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{S}]+/gu, '');
+// 字のゆれ（旧字・異体字）は同じ字として比べる：山岸涼子／山岸凉子、高橋／髙橋、渡辺／渡邊 など
+const VARIANT = { 凉: '涼', 髙: '高', 﨑: '崎', 嵜: '崎', 邊: '辺', 邉: '辺', 澤: '沢', 齋: '斎', 齊: '斎', 斉: '斎', 廣: '広', 濱: '浜', 嶋: '島', 嶌: '島', 國: '国', 眞: '真', 惠: '恵', 櫻: '桜', 龍: '竜', 德: '徳', 壽: '寿',
+  榮: '栄', 澁: '渋', 瀨: '瀬', 萬: '万', 靜: '静', 學: '学', 實: '実', 藏: '蔵', 彌: '弥', 禮: '礼', 條: '条', 豐: '豊', 淺: '浅', 賴: '頼', 𠮷: '吉', 圓: '円', 會: '会', 澤: '沢', 冨: '富', 槇: '槙', 遙: '遥', 曾: '曽', 驒: '騨', 峯: '峰', 舘: '館', 檜: '桧', 藪: '薮', 祕: '秘', 晧: '皓' };
+const VARIANT_RE = new RegExp(`[${Object.keys(VARIANT).join('')}]`, 'gu');
+const plain = s => (s || '').normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{S}]+/gu, '').replace(VARIANT_RE, c => VARIANT[c]);
+// 総集編・画集・傑作選など、作品そのものではない本（昔の作品のデータに混ざっているもの）は入れない
+const NOT_WORK = /総集編|(?<![漫劇戯怪])画集|COLOR ?WALK|イラスト集|イラストレーションズ|ファンブック|ガイドブック|公式.{0,8}ブック|設定資料|原画集|キャラクターブック|キャラクターズブック|ビジュアルブック|データブック|アートブック|ARTBOOK|ART ?WORKS|パーフェクトブック|完全ガイド|名場面集|塗り絵|ぬりえ|ポストカード|セレクション$|傑作選$|ベストセレクション|[:：]\s*小説$|^英訳・|フィルムコミック|アニメコミック/i;
+let notWork = 0;
 const taken = new Map();
 for (const w of master.works) { if (w.from_list) continue; const k = plain(w.title); if (!taken.has(k)) taken.set(k, new Set()); for (const a of w.authors || []) taken.get(k).add(plain(a.name)); }
 const classic = JSON.parse(await readFile('data/classic.json', 'utf8'));
+{ const n = classic.rows.length; classic.rows = classic.rows.filter(r => !NOT_WORK.test(r[1].normalize('NFKC'))); notWork += n - classic.rows.length; }
 classic.rows = classic.rows.filter(r => { const t = taken.get(plain(r[1])); return !t || !r[3].split('、').some(a => t.has(plain(a))); });
 // 除いた作品の読みがなは、巡回の作品に移す（「ワンピース」で ONE PIECE が見つかるように）
 const kanaOf = new Map(JSON.parse(await readFile('data/classic.json', 'utf8')).rows.map(r => [plain(r[1]), r]));
@@ -234,39 +242,41 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
   // Wikidata のジャンル（成分）・始まった年・読みを、同じ作品（作品名が同じで、作者が分かるときは作者も1人は同じ）に付ける
   const wikiRows = await readRows('data/wikidata.json');
   const wiki = new Map();
-  for (const r of wikiRows) { const k = plain(r[1]); if (!wiki.has(k)) wiki.set(k, []); wiki.get(k).push({ names: r[3] ? r[3].split('、').map(plain) : [], kana: r[2], year: r[7], tags: r[8] ? r[8].split(' ') : [] }); }
+  for (const r of wikiRows) { const k = plain(r[1]); if (!wiki.has(k)) wiki.set(k, []); wiki.get(k).push({ names: r[3] ? r[3].split('、').map(plain) : [], kana: r[2], year: r[7], tags: r[8] ? r[8].split(' ') : [], mag: r[9] || '' }); }
   const wikiOf = (title, names) => (wiki.get(plain(title)) || []).find(x => !x.names.length || !names.length || x.names.some(n => names.includes(n)));
   let tagged = 0;
   for (const w of master.works) {
     const x = wikiOf(w.title, (w.authors || []).map(a => plain(a.name)));
     if (x?.tags.length) { w.tags = [...new Set([...(w.tags || []), ...x.tags])]; tagged++; }
   }
-  let grown = 0;
-  classic.keys.push('tags');
+  let grown = 0, withMag = 0;
+  classic.keys.push('tags', 'mag');
   for (const r of classic.rows) {
     const n = newer(r[1], r[3], r[6]); if (n > r[6]) { r[6] = n; grown++; }
     const x = wikiOf(r[1], r[3].split('、').map(plain));
     if (x && !r[7] && x.year) r[7] = x.year;
     r[8] = x?.tags.join(' ') || ''; if (r[8]) tagged++;
+    r[9] = x?.mag || ''; if (r[9]) withMag++;
   }
-  await writeFile(join(OUT, 'classic.json'), JSON.stringify(classic));
   const rows = [], rest = []; // rest：蔵書・Wikidata・雑誌掲載（もう1つ別のファイルにして、少しずつ読む）
   const added = { madb: 0, ndl: 0, lib: 0, wiki: 0, mag: 0 };
   for (const [file, kind] of [['data/classic-more.json', 'madb'], [null, 'ndl'], ['data/mangapark.json', 'lib'], ['data/wikidata.json', 'wiki'], ['data/classic-mag.json', 'mag']]) {
     for (const r of file ? await readRows(file) : ndlRows) {
       const [id, title, kana, authors, publisher, , volumes, year] = r;
       if (excluded.has(title)) continue;
+      if (NOT_WORK.test(title.normalize('NFKC'))) { notWork++; continue; }
       const k = plain(title), t = taken.get(k), names = authors ? authors.split('、').map(plain) : [];
       // すでにある作品：作者が1人でも同じ。作者が分からないとき（Wikidataの一部・蔵書の一部）は、作品名が同じだけで「ある」とみなす
       if (t && (names.some(a => t.has(a)) || !names.length || (kind !== 'madb' && !t.size) || kind === 'wiki')) continue; // Wikidata は補いなので、同じ作品名があれば足さない
       if (!taken.has(k)) taken.set(k, new Set());
       names.forEach(a => taken.get(k).add(a)); // あとのデータが、同じ作品をもう一度足さないように
-      const x = kind === 'wiki' ? { kana: '', year: 0, tags: r[8] ? r[8].split(' ') : [] } : wikiOf(title, names);
+      const x = kind === 'wiki' ? { kana: '', year: 0, tags: r[8] ? r[8].split(' ') : [], mag: r[9] || '' } : wikiOf(title, names);
       const n = kind === 'madb' ? newer(title, authors, volumes) : volumes;
       if (n > volumes) grown++;
       const kn = kana || x?.kana || '';
       if (x?.tags.length && kind !== 'wiki') tagged++;
-      (kind === 'madb' ? rows : rest).push([id, title, sound(kn) === sound(title) ? '' : kn, authors, publisher, n, year || x?.year || 0, x?.tags.join(' ') || '']);
+      (kind === 'madb' ? rows : rest).push([id, title, sound(kn) === sound(title) ? '' : kn, authors, publisher, n, year || x?.year || 0, x?.tags.join(' ') || '', x?.mag || '']);
+      if (x?.mag) withMag++;
       added[kind]++;
     }
   }
@@ -275,13 +285,29 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
   const adult = [];
   for (const r of [...await readRows('data/classic-adult.json'), ...ndlAdult]) {
     const [id, title, kana, authors, publisher, , volumes, year] = r;
+    if (NOT_WORK.test(title.normalize('NFKC'))) { notWork++; continue; }
     const k = plain(title), t = taken.get(k), names = authors ? authors.split('、').map(plain) : [];
     if (t && (names.some(a => t.has(a)) || !names.length)) continue;
     if (!taken.has(k)) taken.set(k, new Set());
     names.forEach(a => taken.get(k).add(a));
-    adult.push([id, title, sound(kana) === sound(title) ? '' : kana, authors, publisher, volumes, year, '']);
+    adult.push([id, title, sound(kana) === sound(title) ? '' : kana, authors, publisher, volumes, year, '', '']);
   }
-  const keys = ['id', 'title', 'kana', 'authors', 'publisher', 'volumes', 'year', 'tags'];
+  const keys = ['id', 'title', 'kana', 'authors', 'publisher', 'volumes', 'year', 'tags', 'mag'];
+  // 作者名のゆれをまとめる：字のゆれだけが違う名前は、1つの書き方にそろえる（作者のページが2つに分かれないように）
+  // そろえる先：巡回・管理表の作品に出てくる書き方。なければ、いちばん多く使われている書き方
+  const spell = new Map();
+  const count = (name, n) => { const k = plain(name); if (!k) return; const m = spell.get(k) || spell.set(k, new Map()).get(k); m.set(name, (m.get(name) || 0) + n); };
+  for (const w of master.works) for (const a of w.authors || []) count(a.name, 100000);
+  for (const l of [classic.rows, rows, rest, adult]) for (const row of l) for (const a of (row[3] || '').split('、')) count(a, 1);
+  const best = new Map([...spell].filter(([, m]) => m.size > 1).map(([k, m]) => [k, [...m].sort((a, b) => b[1] - a[1])[0][0]]));
+  let respelled = 0;
+  for (const l of [classic.rows, rows, rest, adult]) for (const row of l) {
+    if (!row[3]) continue;
+    const next = [...new Set(row[3].split('、').map(a => best.get(plain(a)) || a))].join('、');
+    if (next !== row[3]) { row[3] = next; respelled++; }
+  }
+  console.log(`作者名の書き方をそろえた作品 ${respelled}件（ゆれのあった作者 ${best.size}人）・総集編や画集などを除いた数 ${notWork}件・掲載誌の分かる作品 ${withMag}件`);
+  await writeFile(join(OUT, 'classic.json'), JSON.stringify(classic));
   adult.sort((a, b) => (a[2] || a[1]).localeCompare(b[2] || b[1], 'ja'));
   await writeFile(join(OUT, 'classic-adult.json'), JSON.stringify({ keys, rows: adult }));
   master.adult_count = adult.length;
@@ -331,5 +357,22 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
 }
 const compacted = compactWorks(master);
 console.log(`巡回で足した作品 ${compacted}件を短い形にまとめました`);
+// いちばん新しい巡回の日時（設定の画面に出す）
+{
+  let at = '';
+  for (const f of (await readdir('data/crawl').catch(() => [])).filter(f => f.endsWith('.json'))) {
+    const t = JSON.parse(await readFile(join('data/crawl', f), 'utf8')).last_run?.at || '';
+    if (t > at) at = t;
+  }
+  if (at) master.crawled_at = at;
+  const months = (await readdir('data/ndl').catch(() => [])).filter(f => /^\d{4}-\d{2}\.json$/.test(f)).sort();
+  if (months.length) master.books_until = months[months.length - 1].slice(0, 7);
+  // 昔の作品のファイルの「中身の印」。中身が変わらないかぎり、アプリは端末に残した分を使い、取り直さない
+  const { createHash } = await import('node:crypto');
+  master.files = {};
+  for (const f of ['classic.json', 'classic-more.json', 'classic-rest.json', 'classic-adult.json']) {
+    master.files[f] = createHash('sha1').update(await readFile(join(OUT, f))).digest('hex').slice(0, 12);
+  }
+}
 await writeFile(join(OUT, 'master.json'), JSON.stringify(master) + '\n');
 console.log(`作品 ${totalWorks}・巻 ${master.volumes.length}・話 ${master.chapters.length}・アニメのシーズン ${master.anime_seasons.length}`);
