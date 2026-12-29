@@ -56,7 +56,7 @@
    "kind": "連載",
    "title": "上杉くんは女の子をやめたい",
    "url": "https://ciao.shogakukan.co.jp/comics/title/00577",
-   "last_listed_at": "2026-12-29T02:27:49+09:00",
+   "last_listed_at": "2026-12-30T02:28:17+09:00",
    "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/577/banner_20241010111212f365f8af9d18764f3dc09d78b690f417.jpg",
    "generic": true,
    "list_only": true,
@@ -72,7 +72,7 @@
    "kind": "連載",
    "title": "メイドは恋する蜂谷くん",
    "url": "https://ciao.shogakukan.co.jp/comics/title/00247",
-   "last_listed_at": "2026-12-29T02:27:49+09:00",
+   "last_listed_at": "2026-12-30T02:28:17+09:00",
    "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/247/banner_20260220104232e47a5478c5c30a341c72e782832e9064.jpg",
    "generic": true,
    "list_only": true,
@@ -88,7 +88,7 @@
    "kind": "連載",
    "title": "１２歳。",
    "url": "https://ciao.shogakukan.co.jp/comics/title/00121",
-   "last_listed_at": "2026-12-29T02:27:49+09:00",
+   "last_listed_at": "2026-12-30T02:28:17+09:00",
    "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/121/banner_2023120716305227d1bae25716c2ef6060e178dc8b42d4.jpg",
    "generic": true,
    "list_only": true,
@@ -104,7 +104,7 @@
    "kind": "連載",
    "title": "シャイニング！",
    "url": "https://ciao.shogakukan.co.jp/comics/title/00279",
-   "last_listed_at": "2026-12-29T02:27:49+09:00",
+   "last_listed_at": "2026-12-30T02:28:17+09:00",
    "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/279/banner_20231207163052a1ca37eaa0844ebc71f7818f487fd08c.jpg",
    "generic": true,
    "list_only": true,
@@ -152,7 +152,7 @@
    "kind": "連載",
    "title": "ふしぎな猫のまち メルティア",
    "url": "https://ciao.shogakukan.co.jp/comics/title/00511",
-   "last_listed_at": "2026-12-29T02:27:49+09:00",
+   "last_listed_at": "2026-12-30T02:28:17+09:00",
    "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/511/banner_2026101611195222eb6a7af95cb33ae3f5754390a27763.jpg",
    "generic": true,
    "list_only": true,
@@ -184,7 +184,7 @@
    "kind": "連載",
    "title": "大人はわかってくれない。",
    "url": "https://ciao.shogakukan.co.jp/comics/title/00122",
-   "last_listed_at": "2026-12-29T02:27:49+09:00",
+   "last_listed_at": "2026-12-30T02:28:17+09:00",
    "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/122/banner_202312071630527790942c7d7ceaed0635a8ac3a27ec4d.jpg",
    "generic": true,
    "list_only": true,
@@ -216,7 +216,7 @@
    "kind": "連載",
    "title": "極上!! めちゃモテ委員長",
    "url": "https://ciao.shogakukan.co.jp/comics/title/00045",
-   "last_listed_at": "2026-12-29T02:27:49+09:00",
+   "last_listed_at": "2026-12-30T02:28:17+09:00",
    "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/45/banner_202312271200551dbcbbfbbdaad406e217e6fc46eea09c.jpg",
    "generic": true,
    "list_only": true,
@@ -248,7 +248,7 @@
    "kind": "連載",
    "title": "ミルモでポン！にゅ～",
    "url": "https://ciao.shogakukan.co.jp/comics/title/00840",
-   "last_listed_at": "2026-12-29T02:27:49+09:00",
+   "last_listed_at": "2026-12-30T02:28:17+09:00",
    "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/840/banner_202603051048157502a499812304e94a9c520149c17407.jpg",
    "generic": true,
    "list_only": true,
@@ -257,17 +257,186 @@
     "#B2E2FB"
    ],
    "colors_from": "https://cdn.ciao.shogakukan.co.jp/static/titles/840/banner_202603051048157502a499812304e94a9c520149c17407.jpg"
+  },
+  "00749": {
+   "first_seen_at": "2026-12-30T02:28:17+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "スマホ探偵 小鳥遊凛",
+   "url": "https://ciao.shogakukan.co.jp/comics/title/00749",
+   "last_listed_at": "2026-12-30T02:28:17+09:00",
+   "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/749/banner_202505261748575822b559532587dc971770519448dc4a.jpg",
+   "authors": [
+    "志駕晃",
+    "雨縞しなと"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#111111",
+    "#8C8B08"
+   ],
+   "colors_from": "https://cdn.ciao.shogakukan.co.jp/static/titles/749/banner_202505261748575822b559532587dc971770519448dc4a.jpg"
+  },
+  "00835": {
+   "first_seen_at": "2026-12-30T02:28:17+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "逆転劇！〜悪役令嬢にお任せあれ〜",
+   "url": "https://ciao.shogakukan.co.jp/comics/title/00835",
+   "last_listed_at": "2026-12-30T02:28:17+09:00",
+   "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/835/banner_20260119163628fff5e222682596c6f97e89742463f813.jpg",
+   "authors": [
+    "ナッツ",
+    "天壱"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#4B6ACD",
+    "#5464A5"
+   ],
+   "colors_from": "https://cdn.ciao.shogakukan.co.jp/static/titles/835/banner_20260119163628fff5e222682596c6f97e89742463f813.jpg"
+  },
+  "00813": {
+   "first_seen_at": "2026-12-30T02:28:17+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "妖カツ！！",
+   "url": "https://ciao.shogakukan.co.jp/comics/title/00813",
+   "last_listed_at": "2026-12-30T02:28:17+09:00",
+   "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/813/banner_20251218163749a028a82edb2f683942aee16719ccefee.jpg",
+   "authors": [
+    "永尾柚乃",
+    "えびなしお"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#FF739A",
+    "#6CE67A"
+   ],
+   "colors_from": "https://cdn.ciao.shogakukan.co.jp/static/titles/813/banner_20251218163749a028a82edb2f683942aee16719ccefee.jpg"
+  },
+  "00070": {
+   "first_seen_at": "2026-12-30T02:28:17+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ブラックアリス",
+   "url": "https://ciao.shogakukan.co.jp/comics/title/00070",
+   "last_listed_at": "2026-12-30T02:28:17+09:00",
+   "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/70/banner_202312071630526acf4d13c6bd5ff26ffdcb3660cf3ac0.jpg",
+   "authors": [
+    "なかむらさとみ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#029ADC",
+    "#CBCBCD"
+   ],
+   "colors_from": "https://cdn.ciao.shogakukan.co.jp/static/titles/70/banner_202312071630526acf4d13c6bd5ff26ffdcb3660cf3ac0.jpg"
+  },
+  "00814": {
+   "first_seen_at": "2026-12-30T02:28:17+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "幽拐少女",
+   "url": "https://ciao.shogakukan.co.jp/comics/title/00814",
+   "last_listed_at": "2026-12-30T02:28:17+09:00",
+   "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/814/banner_20251218163749ca85153bc5b131d2f3fc07e9d6f069af.jpg",
+   "authors": [
+    "第四境界",
+    "もりちかこ"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#5B2665",
+    "#E4BDE3"
+   ],
+   "colors_from": "https://cdn.ciao.shogakukan.co.jp/static/titles/814/banner_20251218163749ca85153bc5b131d2f3fc07e9d6f069af.jpg"
+  },
+  "00692": {
+   "first_seen_at": "2026-12-30T02:28:17+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "かけぬけろ！超ときめき♡宣伝部",
+   "url": "https://ciao.shogakukan.co.jp/comics/title/00692",
+   "last_listed_at": "2026-12-30T02:28:17+09:00",
+   "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/692/banner_20250203182819840131c85a1e7bc9ba2dfd7705d46b0e.jpg",
+   "authors": [
+    "おりとかほり"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#E49BCC",
+    "#6CDBFB"
+   ],
+   "colors_from": "https://cdn.ciao.shogakukan.co.jp/static/titles/692/banner_20250203182819840131c85a1e7bc9ba2dfd7705d46b0e.jpg"
+  },
+  "00028": {
+   "first_seen_at": "2026-12-30T02:28:17+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ＪＳ研究所",
+   "url": "https://ciao.shogakukan.co.jp/comics/title/00028",
+   "last_listed_at": "2026-12-30T02:28:17+09:00",
+   "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/28/banner_20231207163052503ef12b75cfaac7128b98c42d8f6de6.jpg",
+   "authors": [
+    "くろだまめた"
+   ],
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#EC9BB3",
+    "#FE8CFD"
+   ],
+   "colors_from": "https://cdn.ciao.shogakukan.co.jp/static/titles/28/banner_20231207163052503ef12b75cfaac7128b98c42d8f6de6.jpg"
+  },
+  "00894": {
+   "first_seen_at": "2026-12-30T02:28:17+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "サンタバイトは終わってる",
+   "url": "https://ciao.shogakukan.co.jp/comics/title/00894",
+   "last_listed_at": "2026-12-30T02:28:17+09:00",
+   "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/894/banner_20261224200505ca8cd8231eb5740f61f14b7f48434ef3.jpg",
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#E4F3F5",
+    "#03AC9C"
+   ],
+   "colors_from": "https://cdn.ciao.shogakukan.co.jp/static/titles/894/banner_20261224200505ca8cd8231eb5740f61f14b7f48434ef3.jpg"
+  },
+  "00811": {
+   "first_seen_at": "2026-12-30T02:28:17+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "からぴちタウンへGO!!",
+   "url": "https://ciao.shogakukan.co.jp/comics/title/00811",
+   "last_listed_at": "2026-12-30T02:28:17+09:00",
+   "thumb": "https://cdn.ciao.shogakukan.co.jp/static/titles/811/banner_20251202180535944afbc962444bba63f9626ad75d458b.jpg",
+   "generic": true,
+   "list_only": true,
+   "colors": [
+    "#9CDDF6",
+    "#FAC543"
+   ],
+   "colors_from": "https://cdn.ciao.shogakukan.co.jp/static/titles/811/banner_20251202180535944afbc962444bba63f9626ad75d458b.jpg"
   }
  },
  "colors_run": {
-  "ok": 2,
+  "ok": 9,
   "bad": 0,
   "left": 0
  },
  "last_run": {
-  "at": "2026-12-29T02:27:49+09:00",
+  "at": "2026-12-30T02:28:17+09:00",
   "mode": "light",
-  "listed": 11,
+  "listed": 17,
   "checked": 0,
   "failed": 0,
   "left": 0
