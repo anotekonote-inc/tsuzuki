@@ -10,6 +10,7 @@ const NEW_DAYS = 30;
 const SKIP_TITLE = /コインレンタル|グリーティングカード/;
 // 宣伝の回（「1巻コミックPR」など）は話として数えない
 const SKIP_CHAPTER = /PR$|PR[＆&]|コミックPR|お知らせ|告知/;
+const SHOT = /読切|読み切り/;
 const norm = s => (s || '').normalize('NFKC').replace(/[\s　・、。！!？?「」『』（）()【】~〜\-－]/g, '').toLowerCase();
 const isoDate = d => d ? d.replace(/\//g, '-') : null;
 
@@ -76,6 +77,16 @@ export function mergeCrawls(master, crawls, now = new Date()) {
   const urlOwner = (site, id) => master.works.find(w =>
     [w.source_url, ...(w.read_at || []).map(r => r.url)].some(u => u && u.includes(`${site.host}/manga/${id}/`)));
 
+  const shotIds = new Set(); // ガンガンONLINEで読切と分かった作品（下の foldSameShots で使う）
+  const readable = t => (t.chapters || []).filter(c => !SKIP_CHAPTER.test(c.label) && !SKIP_CHAPTER.test(c.subtitle || ''));
+  const shotOnly = (t, chs) => chs.length > 0 && chs.length <= 2 && !(t.total > chs.length) && chs.every(c => SHOT.test(`${c.label} ${c.subtitle || ''}`));
+  const serialKeys = new Set();
+  for (const { site, titles } of crawls) for (const t of Object.values(titles)) {
+    if (t.kind !== '連載' || !t.title || (site.site_id === 'kadocomi' && t.status !== 'ongoing')) continue;
+    const chs = readable(t);
+    if ((chs.length || t.generic || t.ended) && !shotOnly(t, chs)) for (const a of t.authors || []) serialKeys.add(`${norm(t.title)}|${norm(a)}`);
+  }
+
   for (const crawl of crawls) {
     const site = crawl.site;
     if (!master.sites.some(s => s.site_id === site.site_id)) master.sites.push({ site_id: site.site_id, name: site.name, url: site.url, publisher: site.publisher || '' });
@@ -83,12 +94,14 @@ export function mergeCrawls(master, crawls, now = new Date()) {
     // サイトマップから読んだサイトは、同じ作品の別の巻のページが並ぶことがある。作品名が同じものは1つにまとめる
     const seenTitles = new Set();
     for (const [id, t] of Object.entries(crawl.titles)) {
-      const chs = (t.chapters || []).filter(c => !SKIP_CHAPTER.test(c.label) && !SKIP_CHAPTER.test(c.subtitle || ''));
+      const chs = readable(t);
       // 話の一覧がない作品は載せない。ただしサイトマップから読んだサイト（generic）は、話がなくても作品として載せる
       if (t.title === '（読み取り待ち）') continue;
       if ((!chs.length && !t.generic && t.kind !== '読切' && !t.ended) || !t.title || SKIP_TITLE.test(t.title)) continue;
       // カドコミは作品数が非常に多いので、いまは連載中の作品だけ載せる（完結作品はデータが軽くなる仕組みができてから）
-      if (site.site_id === 'kadocomi' && t.status !== 'ongoing') continue;
+      // 読切には連載の状態が付かない（unknown）ので、この決まりの対象にしない
+      if (site.site_id === 'kadocomi' && t.status !== 'ongoing' && t.kind !== '読切') continue;
+      if (t.kind === '対象外') continue;
       // 成人向け（R18）と示された作品は載せない。カドコミの「adult」は大人向け（青年向けなど）で、成人向けではないので載せる
       if (t.rating && /r-?18|adult_only|x_rated/i.test(t.rating)) continue;
       // 日本語以外の版（「English Ver.」など）は、元の作品と重なるので載せない
@@ -96,8 +109,18 @@ export function mergeCrawls(master, crawls, now = new Date()) {
       if (t.generic) { const k = norm(t.title); if (seenTitles.has(k)) continue; seenTitles.add(k); }
       const wid = `${site.site_id === 'manga-one' ? 'mo' : site.site_id}-${id}`;
       const author = (t.authors || []).join('、');
-      if (t.kind === '読切' && chs.length <= 2) {
-        master.oneshots.push({ oneshot_id: wid, title: t.title, site_id: site.site_id, url: t.url, author, published_at: isoDate(chs[0]?.date) || '', award_name: null, award_rank: null, cover: null, cover_color: t.colors?.[0] || null, cover_color_bottom: t.colors?.[1] || null });
+      // いくつもの読切が並ぶページ（「読切FES」など）は、中の1作ずつを読切として出す
+      if (t.collection) {
+        for (const c of chs) { master.oneshots.push({ oneshot_id: `${wid}-${c.cid}`, title: c.label, site_id: site.site_id, url: `${t.url}/chapter/${c.cid}`, author: (c.authors || []).join('、'), published_at: isoDate(c.date) || '', award_name: null, award_rank: null, cover: null, cover_color: t.colors?.[0] || null, cover_color_bottom: t.colors?.[1] || null }); shots++; }
+        continue;
+      }
+      // サイトが連載の一覧に並べていても、読める話の名前がすべて「読切」なら読切とみなす（一迅プラス・マグコミなど）
+      // ただし、同じ作品名・作者の連載がほかにあるときや、管理表にある作品は、これまでどおり1つの作品にまとめる（読切と連載に分かれて2つ並ばないように）
+      const labelled = shotOnly(t, chs) && !urlOwner(site, id) && !byTitle.get(norm(t.title)) && !(t.authors || []).some(a => serialKeys.has(`${norm(t.title)}|${norm(a)}`));
+      // カドコミは、サイトが「読切」と示している作品なら、前後編などに分かれていても読切とする（ほかのサイトも、話の名前がすべて「読切」なら同じ）
+      if (labelled || (t.kind === '読切' && (chs.length <= 2 || site.site_id === 'kadocomi' || chs.every(c => SHOT.test(c.label))))) {
+        if (site.site_id === 'gangan-online') shotIds.add(wid);
+        master.oneshots.push({ oneshot_id: wid, title: t.title, site_id: site.site_id, url: t.url, author, published_at: isoDate(chs[0]?.date || t.published) || '', award_name: null, award_rank: null, cover: null, cover_color: t.colors?.[0] || null, cover_color_bottom: t.colors?.[1] || null });
         shots++;
         continue;
       }
@@ -153,7 +176,37 @@ export function mergeCrawls(master, crawls, now = new Date()) {
     }
     notes.unshift(`${site.name}：作品を ${added}件足し、管理表の ${merged}件に話を足しました。読切 ${shots}件・新連載 ${cands}件（最終巡回 ${crawl.last_run?.at || '不明'}）`);
   }
+  const folded = foldSameShots(master, shotIds);
+  if (folded) notes.push(`読切：同じ出版社の別のサイトにもある同じ読切 ${folded}件を、1つにまとめました`);
   return notes;
+}
+
+// ガンガンONLINEの読切は、同じ出版社のマンガUP!・pixivコミックの棚にも、同じ作品名・同じ作者で並んでいることが多い。
+// マンガUP!は一覧に話が出ず、読切でも「連載」になってしまうので、ガンガンONLINEで読切と分かったものにまとめる（2026-12-30に3作をマンガUP!の画面で見て、読み切りと確認）。
+// 話の中身が分かっていて読切ではないもの（連載になった作品）は、まとめない。前の作品IDの記録は、引っ越し先（master.moved）で引き継ぐ
+function foldSameShots(master, shotIds) {
+  const site = new Map(master.sites.map(x => [x.site_id, x.publisher]));
+  const key = (title, author) => `${norm(title)}|${norm((author || '').split('、')[0])}`;
+  const main = new Map(master.oneshots.filter(o => shotIds.has(o.oneshot_id) && o.author).map(o => [key(o.title, o.author), o]));
+  if (!main.size) return 0;
+  const labels = new Map();
+  for (const c of master.chapters) { if (!labels.has(c.work_id)) labels.set(c.work_id, []); labels.get(c.work_id).push(c.label); }
+  const goneIds = new Set();
+  const fold = (id, siteId, title, author, date, color, color2) => {
+    const o = main.get(key(title, author));
+    if (!o || o.oneshot_id === id || site.get(siteId) !== site.get(o.site_id)) return;
+    if (!o.published_at && date) o.published_at = date;
+    if (!o.cover_color && color) { o.cover_color = color; o.cover_color_bottom = color2; }
+    (master.moved ||= {})[id] = o.oneshot_id; goneIds.add(id);
+  };
+  for (const w of master.works) if (w.from_crawl && (labels.get(w.work_id) || []).every(l => SHOT.test(l))) {
+    fold(w.work_id, w.site_id, w.title, w.authors[0]?.name, master.chapters.find(c => c.work_id === w.work_id)?.release_date, w.cover_color, w.cover_color_bottom);
+  }
+  for (const o of master.oneshots) if (!shotIds.has(o.oneshot_id)) fold(o.oneshot_id, o.site_id, o.title, o.author, o.published_at, o.cover_color, o.cover_color_bottom);
+  master.works = master.works.filter(w => !goneIds.has(w.work_id));
+  master.oneshots = master.oneshots.filter(o => !goneIds.has(o.oneshot_id));
+  master.chapters = master.chapters.filter(c => !goneIds.has(c.work_id));
+  return goneIds.size;
 }
 
 // 巡回で足した話を、作品ごとの別ファイルに分ける（master.json を軽くするため）。

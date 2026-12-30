@@ -4,7 +4,8 @@
 // 取るもの：連載一覧（作品名・作者・曜日）、RSS（話の番号・日付・無料になる日）。画像や作品紹介の文章は保存しない。
 import { decodeHtml, jstDate } from '../lib.mjs';
 
-export function makeGigaViewer(site) {
+// awards：新人賞の受賞作が並ぶページ（'/newcomer' など）。書いたサイトだけ、読切として読む
+export function makeGigaViewer(site, { awards = [] } = {}) {
   const BASE = site.url.replace(/\/$/, "");
   const idFromUrl = () => null; // URLの話IDから作品IDは分からないので、URLメモではページを開いて調べる（下の readTitle）
 
@@ -120,12 +121,53 @@ export function makeGigaViewer(site) {
     return out;
   }
 
-  async function listOneshots(b) {
+  async function readOneshots(b) {
     let page;
     try { page = await b.get(`${BASE}/series/oneshot`); } catch { return new Map(); }
     if (!/読切|読み切り/.test(page.replace(/<nav[\s\S]*?<\/nav>/g, ''))) return new Map();
     const out = cards(page);
     for (const v of out.values()) { v.listOnly = !(v.at && Date.now() - v.at < RECENT_DAYS * 864e5); delete v.at; }
+    return out;
+  }
+
+  // 新人賞のページ。作品の画像に作品IDがあれば cards で、なければ（うぇぶりの形）受賞作の枠から、作品名・作者・URLを取る。
+  //   枠の形には作品IDがないので、話のIDから「ep話のID」と名付ける。
+  //   初めて読む回は、一覧に出ている情報だけを使う（数百件を1つずつ開かないため）。そのあとに増えた作品だけ、RSSを読んで公開日を調べる。
+  function awardItems(page) {
+    const out = new Map();
+    for (const m of page.matchAll(/<li class="award-item">([\s\S]*?)<\/li>/g)) {
+      const pick = re => decodeHtml((m[1].match(re) || [])[1] || '');
+      const url = pick(/href="(https?:\/\/[^"]+\/episode\/\d+)"/);
+      const title = pick(/class="series-title"[^>]*>([\s\S]*?)<\/h\d>/) || pick(/alt="([^"]*)"/);
+      if (!url || !title) continue;
+      const src = pick(/data-src="(https?:[^"]+)"/);
+      out.set(`ep${url.match(/(\d+)$/)[1]}`, { title, url, author: pick(/class="author"[^>]*>([\s\S]*?)<\/p>/), thumb: src || undefined });
+    }
+    return out;
+  }
+  async function listOneshots(b, { titles = {}, serials = new Map() } = {}) {
+    const out = await readOneshots(b);
+    const urls = new Set([...out.values(), ...serials.values()].map(v => v.url));
+    // 前の回に別の一覧で見つけた作品（作品IDの付いたもの）と同じURLなら、二重に足さない
+    for (const [id, t] of Object.entries(titles)) if (!id.startsWith('ep')) urls.add(t.url);
+    const first = !Object.values(titles).some(t => t.award);
+    for (const path of awards) {
+      let page;
+      try { page = await b.get(BASE + path); } catch (e) { console.log(`  新人賞のページ ${path} を読めませんでした：${e.message}`); continue; }
+      let found = cards(page);
+      if (!found.size) found = awardItems(page);
+      console.log(`  新人賞のページ ${path}：${found.size}件`);
+      if (!found.size) console.log('  ※受賞作が1件も読めません。画面の作りが変わった可能性があります');
+      for (const [id, { at, ...v }] of found) {
+        const old = titles[id];
+        // 連載になった作品は、連載のまま扱う
+        if (out.has(id) || serials.has(id) || old?.ended || (old?.kind === '連載' && old.chapters?.length > 2) || (id.startsWith('ep') && urls.has(v.url))) continue;
+        const recent = at && Date.now() - at < RECENT_DAYS * 864e5;
+        v.listOnly = !(recent || (old ? !old.list_only : !first));
+        v.award = true;
+        out.set(id, v);
+      }
+    }
     return out;
   }
 
