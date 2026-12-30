@@ -16,7 +16,7 @@
    "kind": "連載",
    "title": "グリムコネクト 赤ずきんの章",
    "url": "https://manga.nicovideo.jp/comic/77093",
-   "last_listed_at": "2026-12-30T01:29:15+09:00",
+   "last_listed_at": "2026-12-31T01:23:05+09:00",
    "thumb": "https://deliver.cdn.nicomanga.jp/material/26c135/18006460qa?1781667075",
    "authors": [
     "漫画：芥子カズ 原作：十利ハレ キャラ原案：にゃんぽ"
@@ -161,7 +161,7 @@
    "kind": "連載",
    "title": "赤々黒々、パラダイス地獄劇",
    "url": "https://manga.nicovideo.jp/comic/77094",
-   "last_listed_at": "2026-12-30T01:29:15+09:00",
+   "last_listed_at": "2026-12-31T01:23:05+09:00",
    "thumb": "https://deliver.cdn.nicomanga.jp/material/b6a740/18046022qa?1774434152",
    "authors": [
     "漫画：福原蓮士 原作：雪村勝久 キャラ原案：メ脳",
@@ -300,13 +300,13 @@
    "kind": "連載",
    "title": "戦国涅槃・異聞",
    "url": "https://manga.nicovideo.jp/comic/77095",
-   "last_listed_at": "2026-12-30T01:29:15+09:00",
+   "last_listed_at": "2026-12-31T01:23:05+09:00",
    "thumb": "https://deliver.cdn.nicomanga.jp/material/964ef9/18046008qa?1774434071",
    "authors": [
     "漫画：吉野彫 原作：十文字青 キャラ原案：ニジハヤシ",
     "増田幹生"
    ],
-   "list_date": "12/24更新",
+   "list_date": "12/30更新",
    "schedule": "",
    "next_update": null,
    "total": 19,
@@ -420,14 +420,14 @@
      "cid": "mg1168387",
      "label": "第8話",
      "subtitle": "兄貴①",
-     "date": "2026/11/18",
+     "date": null,
      "badge": null
     },
     {
      "cid": "mg1168392",
      "label": "第8話",
      "subtitle": "兄貴②",
-     "date": null,
+     "date": "2026/12/30",
      "badge": null
     },
     {
@@ -446,13 +446,12 @@
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-27T07:10:27+09:00",
+   "checked_at": "2026-12-31T01:23:05+09:00",
    "colors": [
     "#2A241A",
     "#7C5C34"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/material/964ef9/18046008qa",
-   "changed": false
+   "colors_from": "https://deliver.cdn.nicomanga.jp/material/964ef9/18046008qa"
   }
  },
  "colors_run": {
@@ -461,10 +460,10 @@
   "left": 0
  },
  "last_run": {
-  "at": "2026-12-30T01:29:15+09:00",
+  "at": "2026-12-31T01:23:05+09:00",
   "mode": "light",
   "listed": 3,
-  "checked": 0,
+  "checked": 1,
   "failed": 0,
   "left": 0
  }
