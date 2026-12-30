@@ -1,3 +1,5 @@
+// 【休止中】2026-12-30 から、このAPIは自動の読み込みを503で断っている。いまは配布ファイルを読む ndl-marc.mjs を使う。
+//
 // 国立国会図書館サーチ（NDLサーチ）のAPIから、月ごとの漫画の単行本を読んで、作品ごとにまとめる（data/ndl/2026-11.json など）。
 // メディア芸術データベースのデータが2022年ごろまでなので、それ以降に出た作品と巻数を補うために使う。
 //
@@ -12,6 +14,7 @@
 //         環境変数 NDL_BUDGET_MIN（何分で切り上げるか。既定 120）、NDL_MAX_MONTHS（試すときに、読む月の数をしぼる）、
 //                  NDL_PUBLISHERS（出版社をしぼる。カンマ区切り）、NDL_API・NDL_WAIT_SCALE（点検用：問い合わせ先と、待ち時間の倍率）
 import { appendFile, mkdir, readFile, writeFile } from 'node:fs/promises';
+import { KEYS, people, toRows } from './ndl-lib.mjs';
 
 const API = process.env.NDL_API || 'https://ndlsearch.ndl.go.jp/api/sru';
 const SCALE = Number(process.env.NDL_WAIT_SCALE || 1);
@@ -19,7 +22,6 @@ const UA = 'TsuzukiBot/0.1 (+https://app.anotekonote-inc.com/tsuzuki-manga/)';
 const PUBLISHERS = (process.env.NDL_PUBLISHERS || '講談社,集英社,小学館,KADOKAWA,秋田書店,白泉社,双葉社,スクウェア・エニックス,芳文社,竹書房,一迅社,日本文芸社,少年画報社,新潮社,徳間書店,マッグガーデン,祥伝社,リイド社,ぶんか社,宙出版,新書館,アルファポリス,オーバーラップ,TOブックス,マイクロマガジン社,ホビージャパン,フロンティアワークス,主婦と生活社,実業之日本社,幻冬舎コミックス,イースト・プレス,アース・スターエンターテイメント,SBクリエイティブ,ブシロードワークス,Cygames,コアミックス,ヒーローズ,文藝春秋,朝日新聞出版,光文社,宝島社,太田出版,リブレ,ジーオーティー,スターツ出版,一二三書房,インプレス,トゥーヴァージンズ,KADOKAWA Game Linkage,小学館クリエイティブ').split(',');
 const sleep = ms => new Promise(r => setTimeout(r, ms * SCALE));
 const decode = s => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, '&');
-const plain = s => (s || '').normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{S}]+/gu, '');
 
 const deadline = Date.now() + Number(process.env.NDL_BUDGET_MIN || 120) * 60e3;
 class OutOfTime extends Error {}
@@ -59,16 +61,6 @@ async function ask(query) {
   }
 }
 
-// 「尾田栄一郎 著」「原作:A 漫画:B」などから、名前だけを取り出す（編者・訳者は除く）
-function people(list) {
-  const out = [];
-  for (const raw of list) for (const part of raw.split(/[,，;；]|\s{2,}/)) {
-    if (/編|訳|監修|協力|デザイン|解説|企画/.test(part) && !/原作|漫画|作画|著/.test(part)) continue;
-    const name = part.replace(/[\[［(（][^\]］)）]*[\]］)）]/g, '').replace(/(原作|漫画|作画|著者?|作|画|原案|キャラクター原案|キャラクターデザイン|構成|脚本|ネーム|原著)\s*[:：]/g, '').replace(/\s+(原作|漫画|作画|著|作|画|原案|キャラクター原案|キャラクターデザイン|構成|脚本|ネーム|原著|ほか)(・(原作|漫画|作画|著|作|画|原案|構成|脚本))*$/g, '').trim();
-    if (name && name.length <= 30 && !out.includes(name)) out.push(name);
-  }
-  return out.slice(0, 3);
-}
 function parse(rec) {
   const pick = (re) => decode((rec.match(re) || [])[1]?.trim() || ''); // 文字の置きかえ（&amp; など）が二重になっていることがある
   const title = pick(/<dc:title>\s*<rdf:Description>\s*<rdf:value>([^<]*)<\/rdf:value>/);
@@ -120,16 +112,8 @@ async function readMonth(month) {
     if (left() <= ENOUGH) break;
     await step(`publisher:${p}`, `${base} AND publisher="${p}"`);
   }
-  // 作品ごとにまとめる：作品名＋最初の作者。巻数は、巻の番号のいちばん大きいもの（番号がなければ冊数）
-  const works = new Map();
-  for (const b of books.values()) {
-    const k = `${plain(b.title)}/${plain(b.authors[0] || '')}`;
-    const w = works.get(k) || works.set(k, { title: b.title, kana: b.kana, authors: b.authors, publisher: b.publisher, label: b.label, max: 0, n: 0 }).get(k);
-    const num = Number((b.vol.normalize('NFKC').match(/\d+/) || [])[0] || 0);
-    w.max = Math.max(w.max, num < 400 ? num : 0); w.n++;
-  }
-  const rows = [...works.values()].map(w => [w.title, w.kana, w.authors.join('、'), w.publisher, w.label, w.max, w.n]);
-  return { month, total: st.total, read: books.size, asks: st.done.length, keys: ['title', 'kana', 'authors', 'publisher', 'label', 'max_volume', 'books'], rows };
+  const rows = toRows(books.values());
+  return { month, total: st.total, read: books.size, asks: st.done.length, keys: KEYS, rows };
 }
 
 const [from, until] = process.argv.slice(2);
