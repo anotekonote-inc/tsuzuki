@@ -8,6 +8,7 @@ import {
 export const ACQ_LABELS = {
   paper_buy: '紙の本を購入',
   paper_borrow: '紙の本を借りた',
+  manga_cafe: '漫画喫茶',
   digital: '電子書籍・漫画アプリ',
   other: 'その他',
 };
@@ -74,8 +75,8 @@ export function openRecommendationSheet(workId) {
 }
 
 // ---- 入手方法をボタンのすぐ上で選ぶ（指を上下に動かさない） ----
-const ACQ_ICONS = { paper_buy: 'book', paper_borrow: 'borrow', digital: 'phone', other: 'dots' };
-const ACQ_SHORT = { paper_buy: '紙で購入', paper_borrow: '借りた', digital: '電子', other: 'その他' };
+const ACQ_ICONS = { paper_buy: 'book', paper_borrow: 'borrow', manga_cafe: 'cup', digital: 'phone', other: 'dots' };
+const ACQ_SHORT = { paper_buy: '紙で購入', paper_borrow: '借りた', manga_cafe: '漫画喫茶', digital: '電子', other: 'その他' };
 export function openQuickAcquisition(workId, anchor) {
   if (!anchor || !anchor.getBoundingClientRect) { openAcquisitionSheet({ workId }); return; }
   document.querySelectorAll('.pop-wrap').forEach(x => x.remove());
