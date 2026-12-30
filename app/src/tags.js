@@ -9,7 +9,13 @@
 // 用語：画面では「成分」、プログラムでは tag
 import { app } from './state.js';
 
-export const DEFAULT_TAGS = ['ファンタジー', '異世界', 'バトル', '恋愛', 'ラブコメ', 'ギャグ', '日常', 'スポーツ', '学園', 'お仕事', 'グルメ', 'ミステリー', 'サスペンス', 'ホラー', 'SF', '歴史', 'ヒューマンドラマ', '動物', '音楽', '百合', 'BL', 'エッセイ', '悪役令嬢', '冒険', 'ロボット', '魔法少女', '医療', 'サバイバル', 'オカルト', 'ダークファンタジー', '終末', '野球', '4コマ', 'ギャンブル'];
+export const DEFAULT_TAGS = ['ファンタジー', '異世界', 'バトル', '恋愛', 'ラブコメ', 'ギャグ', 'コメディ', '日常', 'スポーツ', '学園', 'お仕事', 'グルメ', 'ミステリー', 'サスペンス', 'ホラー', 'SF', '歴史', 'ヒューマンドラマ', '動物', '音楽', '百合', 'BL', 'エッセイ', '悪役令嬢', '冒険', 'ロボット', '魔法少女', '医療', 'サバイバル', 'オカルト', 'ダークファンタジー', '終末', '野球', '4コマ', 'ギャンブル',
+  '家族', '子育て', '友情', '復讐', '妖怪', '神話', '戦争', '裏社会', '警察', '芸能界', 'アイドル', 'ゲーム', '格闘技', 'バスケ', '田舎暮らし', '年の差'];
+
+// 名前を変えた成分（前の名前 → 今の名前）。保存ずみの一覧は、読むときに今の名前へ直す
+const RENAMED = new Map([['うっすら恋愛要素', 'ほんのり恋愛要素']]);
+const nowName = (t) => { if (typeof t !== 'string') return t; const off = t.startsWith('-') ? '-' : '', name = t.slice(off.length); return off + (RENAMED.get(name) || name); };
+const renamed = (map) => Object.fromEntries(Object.entries(map || {}).map(([id, list]) => [id, Array.isArray(list) ? [...new Set(list.map(nowName))] : list]));
 
 // 作品名から付ける成分（上から順に、当てはまるものを全部）
 const RULES = [
@@ -45,19 +51,20 @@ const apply = (list, edits) => { let out = list; for (const e of edits || []) ou
 
 const read = (key) => { try { return JSON.parse(localStorage.getItem(key)) || {}; } catch { return {}; } };
 const keep = (key, map) => { try { localStorage.setItem(key, JSON.stringify(map)); } catch { /* 保存できなくても動かす */ } };
-let owner = read('tsuzuki-tags'), experts = read('tsuzuki-tags2'), mine = {};
+let owner = renamed(read('tsuzuki-tags')), experts = renamed(read('tsuzuki-tags2')), mine = {};
 let version = 0;                 // 成分が変わるたびに増える（まとめた結果の控えを作り直す目印）
 const merged = new Map();
 let mergedAt = 0;
 export function setSharedTags(ownerMap, expertMap = experts) {
-  if (JSON.stringify([ownerMap || {}, expertMap || {}]) === JSON.stringify([owner, experts])) return false;
-  owner = ownerMap || {}; experts = expertMap || {}; version++;
+  ownerMap = renamed(ownerMap); expertMap = renamed(expertMap);
+  if (JSON.stringify([ownerMap, expertMap]) === JSON.stringify([owner, experts])) return false;
+  owner = ownerMap; experts = expertMap; version++;
   keep('tsuzuki-tags', owner); keep('tsuzuki-tags2', experts);
   return true;
 }
 export const sharedTags = () => owner;
 // 漫画博士の、自分の成分（利用者ごとにこの端末へ控える）
-export function loadMyTags(uid) { mine = uid ? read(`tsuzuki-mytags-${uid}`) : {}; version++; }
+export function loadMyTags(uid) { mine = uid ? renamed(read(`tsuzuki-mytags-${uid}`)) : {}; version++; }
 export function setMyTags(uid, map) { mine = map; version++; keep(`tsuzuki-mytags-${uid}`, map); }
 export const myTags = () => mine;
 export const tagsVersion = () => version; // 成分の中身が変わるたびに増える（索引を作り直す目印）
@@ -99,7 +106,7 @@ export function toShared(workId, tags, who = 'owner') {
 // 何人かの漫画博士の成分を、送られた順に重ねて1つにする（運営者の端末で使う）
 export function mergeExperts(maps) {
   const out = {};
-  for (const map of maps) for (const [id, edits] of Object.entries(map || {})) {
+  for (const map of maps) for (const [id, edits] of Object.entries(renamed(map))) {
     if (!Array.isArray(edits)) continue;
     let adds = (out[id] || []).filter(x => !x.startsWith('-')), offs = (out[id] || []).filter(x => x.startsWith('-'));
     for (const e of edits.filter(x => typeof x === 'string' && x.length <= 17).slice(0, 30)) {
@@ -114,14 +121,14 @@ export function mergeExperts(maps) {
 export function allTags() {
   const extra = new Set();
   for (const map of [owner, experts, mine]) for (const list of Object.values(map)) for (const t of list) if (!t.startsWith('-')) extra.add(t);
-  return [...new Set([...DEFAULT_TAGS, ...GROUP_OF.おすすめ, ...extra])];
+  return [...new Set([...DEFAULT_TAGS, ...GROUP_OF.好み, ...GROUP_OF.おすすめ, ...extra])];
 }
 
 // 成分の分け方（探すの絞り込みで、4つに分けて出す）。ここにない成分（あとから足したもの）は「要素」に入れる
 const GROUP_OF = {
   ジャンル: ['ファンタジー', '恋愛', 'ラブコメ', 'ギャグ', 'コメディ', 'バトル', '冒険', '日常', 'スポーツ', 'ミステリー', 'サスペンス', 'ホラー', 'SF', '歴史', 'ヒューマンドラマ', 'エッセイ', '青春'],
-  好み: ['台詞がいい', '漫画表現が面白い', 'かわいい', '強い', 'がんばる', 'うっすら恋愛要素'],
-  おすすめ: ['子どもにもおすすめ', '何も考えたくないときに', '爆笑したいとき', '頭を使いたい', '泣ける漫画', '愛について', '元気が出る', 'わくわくしたい'], // 読む人が、したいこと
+  好み: ['台詞がいい', '漫画表現が面白い', 'かわいい', '強い', 'がんばる', 'ほんのり恋愛要素', '絵がきれい', '伏線がすごい', 'どんでん返し', 'テンポがいい', 'キャラが濃い', '世界観が深い', '余韻が残る', '1話完結'],
+  おすすめ: ['子どもにもおすすめ', '何も考えたくないときに', '爆笑したいとき', '頭を使いたい', '泣ける漫画', '愛について', '元気が出る', 'わくわくしたい', 'きゅんとしたい', '癒やされたい', 'ぞくぞくしたい', '一気読みしたい', 'すき間時間に', '大人になって読みたい', '知識が増える'], // 読む人が、したいこと
 };
 export const TAG_GROUPS = ['ジャンル', '要素', '好み', 'おすすめ'];
 export const groupOfTag = (t) => Object.keys(GROUP_OF).find(g => GROUP_OF[g].includes(t)) || '要素';
