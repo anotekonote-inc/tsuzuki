@@ -100,7 +100,7 @@ const TAG_TOP = 12; // はじめに出す数
 let tagGroup = TAG_GROUPS[0], tagAll = false, tagLists = null, tagListsKey = '';
 function tagPicker(chip, update) {
   const key = `${app.ix.works.size}/${tagsVersion()}`;
-  if (tagListsKey !== key) { tagLists = groupedTags(); tagListsKey = key; }
+  if (tagListsKey !== key) { tagLists = groupedTags(true); tagListsKey = key; }
   const list = tagLists[tagGroup], show = tagAll ? list : list.slice(0, TAG_TOP);
   const toggle = (t) => chip(t, filter.tags.has(t), () => { filter.tags.has(t) ? filter.tags.delete(t) : filter.tags.add(t); });
   const others = [...filter.tags].filter(t => !show.includes(t));

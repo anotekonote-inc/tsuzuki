@@ -2,7 +2,7 @@
 import { app } from '../state.js';
 import { h, openSheet, errorToast } from '../ui.js';
 import { user, saveSettings } from '../store.js';
-import { tagsOf, allTags, ownerTagsOf } from '../tags.js';
+import { tagsOf, groupedTags, groupOfTag, ownerTagsOf, TAG_GROUPS } from '../tags.js';
 import { ownerNow, doctorNow, saveWorkTags, saveMyTags } from '../sync.js';
 
 // この作品の成分を変えられる立場か。運営者：どの作品でも。漫画博士：自分が「読んだ」作品だけ
@@ -28,7 +28,8 @@ export function openTagSheet(workId) {
   if (!w || !role) return;
   const locked = role === 'doctor' ? ownerTagsOf(workId) : []; // 運営者が付けた成分は、漫画博士には外せない
   let mine = [...tagsOf(workId)];
-  const list = h('div', { class: 'chips' });
+  const list = h('div', { class: 'stack' });
+  const groups = groupedTags();
   const input = h('input', { class: 'input', placeholder: '新しい成分（例：タイムリープ）', 'aria-label': '新しい成分の名前', maxlength: 16 });
   const state = h('p', { class: 'note', role: 'status' });
   const save = async (next) => {
@@ -38,13 +39,14 @@ export function openTagSheet(workId) {
     catch (e) { mine = before; draw(); state.textContent = ''; errorToast(e); }
   };
   const draw = () => {
-    // 付いている成分を先に、そのあとに選べる成分
-    const names = [...new Set([...mine, ...allTags()])];
-    list.replaceChildren(...names.map(t => {
+    // 「ジャンル・要素・好み・おすすめ」に分けて並べる。この小窓で新しく足した成分も、入る場所に出す
+    for (const t of mine) if (!groups[groupOfTag(t)].includes(t)) groups[groupOfTag(t)].push(t);
+    const chipOf = (t) => {
       const on = mine.includes(t);
       if (locked.includes(t)) return h('button', { class: 'chip chip-toggle is-on is-locked', 'aria-pressed': 'true', disabled: true, title: '運営者が付けた成分です' }, t);
       return h('button', { class: 'chip chip-toggle' + (on ? ' is-on' : ''), 'aria-pressed': String(on), onclick: () => save(on ? mine.filter(x => x !== t) : [...mine, t]) }, t);
-    }));
+    };
+    list.replaceChildren(...TAG_GROUPS.map(g => h('div', { class: 'stack-s' }, h('p', { class: 'label' }, g), h('div', { class: 'chips' }, groups[g].map(chipOf)))));
   };
   const add = () => {
     const t = input.value.trim().replace(/^-+/, '');
