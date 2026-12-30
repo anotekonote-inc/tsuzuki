@@ -268,11 +268,11 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
   const ndl = new Map();
   for (const [f, d] of ndlMonths) {
     for (const r of d.rows) {
-      const [title, kana, authors, publisher, label, max, books] = r;
+      const [title, kana, authors, publisher, label, max, books, adult] = r;
       if (!authors || /画集|イラスト|ガイドブック|ファンブック|公式|アンソロジー|設定資料|原画|塗り絵|ぬりえ|カレンダー|小説|ノベライズ/.test(title + label)) continue;
       const k = `${plain(title)}/${plain(authors.split('、')[0])}`;
       const w = ndl.get(k) || ndl.set(k, { title, kana, authors, publisher, max: 0, books: 0, year: Number(f.slice(0, 4)) }).get(k);
-      w.max = Math.max(w.max, max); w.books += books;
+      w.max = Math.max(w.max, max); w.books += books; if (adult) w.adult = true; // adult は、国立国会図書館のデータにある「成年コミック」の印
       if (r.was) (w.was ||= new Set()).add(`${plain(r.was)}/${plain(authors.split('、')[0])}`);
     }
   }
@@ -281,7 +281,7 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
   // 足すのは、成人向けが中心の出版社と、成人向けらしい作品名を除いたものだけ（巻数を合わせるのには、全部を使う）
   const ADULT_PUB = /フランス書院|コアマガジン|茜新社|ワニマガジン|三和出版|一水社|松文館|ヒット出版|富士美出版|久保書店|エンジェル出版|ティーアイネット|キルタイム|ジーウォーク|メディアックス|文苑堂|ジーオーティー|クロエ出版|三交社|大洋図書|竹書房バンブー|ジュネット|オークラ出版|海王社|ブライト出版|リブレ|ふゅーじょんぷろだくと|プランタン出版|ハーパーコリンズ|メディアソフト|笠倉出版|心交社|秋水社|彗星社|シーモア|Jパブリッシング/;
   const ADULT_TITLE = /R-?18|18禁|セックス|SEX|エッチ|えっち|Hな|エロ|性癖|性欲|性奴|淫|絶頂|発情|媚薬|官能|ポルノ|孕|寝取|痴漢|痴女|風俗|おっぱい|巨乳|爆乳|乳首|童貞|レイプ|凌辱|陵辱|調教|人妻|ラブホ|快楽|愛撫|溺愛|執着|オメガ|抱かれ|イかせ|喘|蜜|艶|乱れ|ハーレム|うなじ|鳴いて/i;
-  const isAdult = (w) => ADULT_PUB.test(w.publisher) || ADULT_TITLE.test(w.title.normalize('NFKC'));
+  const isAdult = (w) => w.adult || ADULT_PUB.test(w.publisher) || ADULT_TITLE.test(w.title.normalize('NFKC'));
   const ndlAdult = [...ndl.entries()].filter(([, w]) => isAdult(w)).map(([k, w]) => ['N' + hash(k), w.title, w.kana, w.authors, w.publisher, '', w.max || w.books, w.max > w.books ? 0 : w.year]);
   const ndlRows = [...ndl.entries()].filter(([, w]) => !isAdult(w)).map(([k, w]) => ['N' + hash(k), w.title, w.kana, w.authors, w.publisher, '', w.max || w.books, w.max > w.books ? 0 : w.year]);
   const newer = (title, authors, n) => Math.max(n, ...authors.split('、').map(a => libVols.get(`${plain(title)}/${plain(a)}`) || 0));
@@ -314,6 +314,8 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
     r[9] = x?.mag || ''; if (r[9]) withMag++;
   }
   const rows = [], rest = []; // rest：蔵書・Wikidata・雑誌掲載（もう1つ別のファイルにして、少しずつ読む）
+  const byNdl = new Map(); // 国立国会図書館のデータで足した作品名 → [{ id, 作者 }]。前からあったデータの作品と重なったら、前のIDをこちらへ移す
+  const onlyNdl = new Set(); // そのうち、ほかのデータにはなかった作品名
   const added = { madb: 0, ndl: 0, lib: 0, wiki: 0, mag: 0 };
   for (const [file, kind] of [['data/classic-more.json', 'madb'], [null, 'ndl'], ['data/mangapark.json', 'lib'], ['data/wikidata.json', 'wiki'], ['data/classic-mag.json', 'mag']]) {
     for (const r of file ? await readRows(file) : ndlRows) {
@@ -323,11 +325,18 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
       toSheet('m2-', r);
       const k = plain(title), t = taken.get(k), names = authors ? authors.split('、').map(plain) : [];
       // すでにある作品：作者が1人でも同じ。作者が分からないとき（Wikidataの一部・蔵書の一部）は、作品名が同じだけで「ある」とみなす
-      if (t && (names.some(a => t.has(a)) || !names.length || (kind !== 'madb' && !t.size) || kind === 'wiki')) { if (authors) movedTo(title, authors.split('、'), 'm2-' + id, volumes); continue; } // Wikidata は補いなので、同じ作品名があれば足さない
+      if (t && (names.some(a => t.has(a)) || !names.length || (kind !== 'madb' && !t.size) || (kind === 'wiki' && !onlyNdl.has(k)))) {
+        if (authors) movedTo(title, authors.split('、'), 'm2-' + id, volumes);
+        const to = kind !== 'ndl' && (byNdl.get(k) || []).find(o => !names.length || o.names.some(n => names.includes(n)));
+        if (to && !master.moved?.['m2-' + id]) (master.moved ||= {})['m2-' + id] = to.id;
+        continue;
+      } // Wikidata は補いなので、同じ作品名があれば足さない
+      if (kind === 'ndl' && !t) onlyNdl.add(k);
+      if (kind === 'ndl') byNdl.set(k, [...(byNdl.get(k) || []), { id: 'm2-' + id, names }]);
       if (!taken.has(k)) taken.set(k, new Set());
       names.forEach(a => taken.get(k).add(a)); // あとのデータが、同じ作品をもう一度足さないように
       const x = kind === 'wiki' ? { kana: '', year: 0, tags: r[8] ? r[8].split(' ') : [], mag: r[9] || '' } : wikiOf(title, names);
-      const n = kind === 'madb' ? newer(title, authors, volumes) : volumes;
+      const n = kind === 'madb' || kind === 'ndl' ? newer(title, authors, volumes) : volumes;
       if (n > volumes) grown++;
       const kn = kana || x?.kana || '';
       if (x?.tags.length && kind !== 'wiki') tagged++;
@@ -426,7 +435,7 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
     const k = `${y}-${String(m).padStart(2, '0')}`;
     if (k > thisMonth) continue;
     const d = months.get(k), link = `https://ndlsearch.ndl.go.jp/search?cs=bib&ndc=726.1&from-year=${y}&from-month=${m}&to-year=${y}&to-month=${m}`;
-    if (!d) rows.push(['国会図書館（2022年〜の単行本）', `${y}年${m}月`, link, 'まだ読んでいない（自動の読み込みは休止中）', 'この月に出た単行本の新しい作品・巻数', 'リンク先で見て、気になる作品を「手入力」タブに足す（国会図書館に確認できたら自動を再開する）', '']);
+    if (!d || d.partial) rows.push(['国会図書館（2022年〜の単行本）', `${y}年${m}月`, link, d ? `一部だけ（${d.read}冊）` : 'まだ読んでいない', 'この月に出た単行本の新しい作品・巻数', 'リンク先で見て、気になる作品を「手入力」タブに足す', '']);
     else if (d.total - d.read > 30) rows.push(['国会図書館（2022年〜の単行本）', `${y}年${m}月`, link, `${d.total}冊のうち ${d.read}冊を読んだ`, `残り ${d.total - d.read}冊（主な出版社50社以外の本）`, 'リンク先で出版社を見て、気になる作品を「手入力」タブに足す', '']);
   }
   // 4. 仕組みとして入らないもの（data/gaps-notes.csv に手で書いた一覧）
@@ -449,7 +458,7 @@ console.log(`巡回で足した作品 ${compacted}件を短い形にまとめま
     if (t > at) at = t;
   }
   if (at) master.crawled_at = at;
-  const months = (await readdir('data/ndl').catch(() => [])).filter(f => /^\d{4}-\d{2}\.json$/.test(f)).sort();
+  const months = (await readdir('data/ndl').catch(() => [])).filter(f => /^\d{4}-\d{2}\.json$/.test(f)).sort().filter(f => f.slice(0, 7) <= new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 7)); // 発売前の本の月は、日付としては出さない
   if (months.length) master.books_until = months[months.length - 1].slice(0, 7);
   // 昔の作品のファイルの「中身の印」。中身が変わらないかぎり、アプリは端末に残した分を使い、取り直さない
   const { createHash } = await import('node:crypto');
