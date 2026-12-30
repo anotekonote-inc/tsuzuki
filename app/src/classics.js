@@ -7,9 +7,6 @@
 // 巻数が 0 の作品は、単行本の情報がない作品（雑誌に載った作品など）
 import { app } from './state.js';
 
-// 読者層（レーベル・掲載誌からの推定）。データには番号で入っている（scripts/label-tags.mjs の AUDIENCES と同じ並び）
-export const AUDIENCES = ['', '子ども', '少年', '少女', '青年', '女性'];
-
 export const isClassicId = (id) => /^m[23]?-[CTQN]\w+$/.test(id || '');
 const isAdultId = (id) => /^m3-/.test(id || '');
 const isMoreId = (id) => /^m2-/.test(id || '');
@@ -71,7 +68,6 @@ function loader(files, prefix, slot) {
         authors: r[k.authors] ? r[k.authors].split('、').map(name => ({ name, role: '' })) : [],
         publisher: r[k.publisher], magazine: k.mag === undefined ? '' : (r[k.mag] || ''), label: k.label === undefined ? '' : r[k.label], volume_count: r[k.volumes] || 0, year: r[k.year] || null, read_at: [],
         tags: k.tags !== undefined && r[k.tags] ? r[k.tags].split(' ') : undefined, // Wikidata のジャンルと、レーベル・掲載誌から付けた成分
-        audience: AUDIENCES[r[k.aud] || 0] || '', // 読者層
         from_ndl: String(r[k.id]).startsWith('N'), // 国立国会図書館のデータから足した作品（2022年〜）
         from_wiki: String(r[k.id]).startsWith('Q'), // Wikidata から足した作品
         is_adult: prefix === 'm3-', // BL・TL・成人向け（設定で選んだ人だけが読むファイルの作品）

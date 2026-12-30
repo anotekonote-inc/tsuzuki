@@ -14,7 +14,7 @@ import { SPEC, checkAll } from './rules.mjs';
 import { loadCrawls, mergeCrawls, splitCrawledChapters, mergeSameWorks, mergeMemo, mergeHand, compactWorks, borrowColors, sheetSchedules } from './crawl-merge.mjs';
 import { toCSV } from './csv.mjs';
 import { alignReadings, plainTitle } from './readings.mjs';
-import { audienceOf, labelTags } from './label-tags.mjs';
+import { labelTags } from './label-tags.mjs';
 
 const config = JSON.parse(await readFile(new URL('../sheet.config.json', import.meta.url), 'utf8'));
 const args = process.argv.slice(2);
@@ -296,21 +296,20 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
     if (x?.tags.length) { w.tags = [...new Set([...(w.tags || []), ...x.tags])]; tagged++; }
   }
   let grown = 0, withMag = 0;
-  // レーベル・掲載誌から分かる、読者層（番号）と成分（label-tags.mjs）
-  let withAud = 0, byLabel = 0;
+  // レーベル・掲載誌から分かる成分（label-tags.mjs）
+  let byLabel = 0;
   const describe = (label, x) => {
-    const own = labelTags(label, x?.mag), aud = audienceOf(label, x?.mag);
-    if (aud) withAud++;
+    const own = labelTags(label, x?.mag);
     if (own.length) byLabel++;
-    return [[...new Set([...(x?.tags || []), ...own])].join(' '), aud];
+    return [...new Set([...(x?.tags || []), ...own])].join(' ');
   };
-  classic.keys.push('tags', 'mag', 'aud');
+  classic.keys.push('tags', 'mag');
   for (const r of classic.rows) {
     const n = newer(r[1], r[3], r[6]); if (n > r[6]) { r[6] = n; grown++; }
     const x = wikiOf(r[1], r[3].split('、').map(plain));
     if (x && !r[7] && x.year) r[7] = x.year;
     if (x?.tags.length) tagged++;
-    [r[8], r[10]] = describe(r[5], x);
+    r[8] = describe(r[5], x);
     r[9] = x?.mag || ''; if (r[9]) withMag++;
   }
   const rows = [], rest = []; // rest：蔵書・Wikidata・雑誌掲載（もう1つ別のファイルにして、少しずつ読む）
@@ -340,8 +339,8 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
       if (n > volumes) grown++;
       const kn = kana || x?.kana || '';
       if (x?.tags.length && kind !== 'wiki') tagged++;
-      const [tags, aud] = describe(label, x);
-      const row = [id, title, sound(kn) === sound(title) ? '' : kn, authors, publisher, n, year || x?.year || 0, tags, x?.mag || '', aud];
+      const tags = describe(label, x);
+      const row = [id, title, sound(kn) === sound(title) ? '' : kn, authors, publisher, n, year || x?.year || 0, tags, x?.mag || ''];
       (kind === 'madb' ? rows : rest).push(row);
       if (authors) keepOne(title, authors.split('、'), { id: 'm2-' + id, row, vol: 5 });
       if (x?.mag) withMag++;
@@ -385,7 +384,7 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
   for (const w of master.works) w.title_kana = withKana(w.title, w.title_kana || '', (w.authors || []).map(a => a.name));
   for (const l of [classic.rows, rows, rest, adult]) for (const r of l) r[2] = withKana(r[1], r[2] || '', (r[3] || '').split('、'));
   if (aligned.size) console.log(`読みがな付きの作品名 ${aligned.size}件を、読みがなのない同じ作品にそろえました`);
-  const keys = ['id', 'title', 'kana', 'authors', 'publisher', 'volumes', 'year', 'tags', 'mag', 'aud'];
+  const keys = ['id', 'title', 'kana', 'authors', 'publisher', 'volumes', 'year', 'tags', 'mag'];
   // 作者名のゆれをまとめる：字のゆれだけが違う名前は、1つの書き方にそろえる（作者のページが2つに分かれないように）
   // そろえる先：巡回・管理表の作品に出てくる書き方。なければ、いちばん多く使われている書き方
   const spell = new Map();
@@ -410,7 +409,7 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
   await writeFile(join(OUT, 'classic-rest.json'), JSON.stringify({ keys, rows: rest }));
   master.classic_count = classic.rows.length + rows.length + rest.length;
   console.log(`昔の作品（あとから読む分）${rows.length + rest.length}件を classic-more.json・classic-rest.json に分けました（1〜2巻・小さな出版社 ${added.madb}／国会図書館 ${added.ndl}／蔵書 ${added.lib}／Wikidata ${added.wiki}／雑誌掲載 ${added.mag}）`);
-  console.log(`巻数を蔵書に合わせた作品 ${grown}件・Wikidataのジャンルを付けた作品 ${tagged}件・読者層の分かる作品 ${withAud}件・レーベルから成分を付けた作品 ${byLabel}件`);
+  console.log(`巻数を蔵書に合わせた作品 ${grown}件・Wikidataのジャンルを付けた作品 ${tagged}件・レーベルから成分を付けた作品 ${byLabel}件`);
 }
 // ---- まだ入っていないものの一覧（dist/gaps.csv）。管理表の「まだ入っていないもの」タブが読む ----
 // 手で調べるための目印。データを作るたびに作り直すので、いつも今の状態になる
