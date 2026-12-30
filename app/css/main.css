@@ -708,3 +708,12 @@ body.is-collect-dragging { user-select: none; -webkit-user-select: none; }
   /* 使い方の案内の絵：黒い線で描いてあるので、明るい地にのせる */
   .welcome-pic { background: #F7F6F1; }
 }
+
+/* 起動画面：印を画面の真ん中に置き（スマホが先に出すアイコンと同じ位置）、その下にロゴを出す
+   プログラムが動かなかったときに画面をふさぎ続けないよう、10秒たったら自動で消える */
+.splash { position: fixed; inset: 0; z-index: 70; background: var(--bg); color: var(--text); animation: splash-out 0.25s 10s forwards; }
+.splash svg { position: absolute; left: 50%; transform: translateX(-50%); display: block; }
+.splash-mark { width: 96px; height: 96px; top: calc(50% - 48px); }
+.splash-logo { width: 150px; height: auto; top: calc(50% + 66px); }
+.splash.is-done { animation: splash-out 0.25s forwards; pointer-events: none; }
+@keyframes splash-out { to { opacity: 0; visibility: hidden; } }

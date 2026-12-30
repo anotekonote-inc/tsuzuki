@@ -106,7 +106,16 @@ function render() {
   }
 }
 
+// 起動画面（index.html の #splash）を消す。読み込みが速くてもロゴが一瞬で消えないよう、開いてから0.7秒は出しておく
+const SPLASH_MIN = 700;
+function hideSplash() {
+  const el = document.getElementById('splash');
+  if (!el) return;
+  setTimeout(() => { el.classList.add('is-done'); setTimeout(() => el.remove(), 300); }, Math.max(0, SPLASH_MIN - performance.now()));
+}
+
 function fatal(message) {
+  hideSplash();
   document.getElementById('main').replaceChildren(h('div', { class: 'section box box-warn stack-s' },
     h('p', { class: 'body strong' }, 'ツヅキを開けませんでした'), h('p', { class: 'body' }, message),
     h('button', { class: 'btn', onclick: () => location.reload() }, '読み込み直す')));
@@ -175,6 +184,7 @@ async function boot() {
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
   window.addEventListener('hashchange', render);
   render();
+  hideSplash();
   maybeWelcome(); // はじめての人への案内（3枚）
   // ログインしていたら、クラウドとの同期を始める（終わったら画面を描き直す）
   initSync();
