@@ -24,6 +24,11 @@ export function makeSitemapSite(site, { sitemaps, workRe, keyOf = m => m[1], par
         if (!prev || (m[2] && m[2] > (prev.list_date || ''))) out.set(id, { title: '', url, list_date: m[2] || prev?.list_date || '' });
       }
     }
+    // 更新日時がどの作品も同じサイト（サイトマップを作った時刻が入るマンガUP!など）では、更新の見分けに使えない。
+    // 使うと毎日すべての作品を読み直してしまうので、日時を捨てて、作品ページは初めて見つけたときだけ読む
+    const minutes = new Map();
+    for (const v of out.values()) if (v.list_date) { const k = v.list_date.slice(0, 16); minutes.set(k, (minutes.get(k) || 0) + 1); }
+    if (out.size >= 50 && Math.max(0, ...minutes.values()) > out.size * 0.9) for (const v of out.values()) delete v.list_date;
     return out;
   }
 
