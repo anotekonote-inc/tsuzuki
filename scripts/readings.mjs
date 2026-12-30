@@ -6,6 +6,19 @@
 // ここでは名前をそろえるだけ。同じ名前・同じ作者になった作品を1つにまとめるのは build.mjs と crawl-merge.mjs
 export const plainTitle = s => (s || '').normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{S}]+/gu, '');
 
+// 作品名も作者の1人も同じ2つの作品が、本当に同じ作品か（authorsA・authorsB は作者名の並び）
+// 原作者だけが同じで、漫画を描いた人が違う作品（ますむらひろしの『銀河鉄道の夜』と、まんがで読破の『銀河鉄道の夜』など）は、別の作品
+// 見分け方：どちらにも相手にいない作者がいて、しかも先頭の作者（ふつうは漫画を描いた人）が相手にいないなら、別の作品とみなす
+export function sameWork(authorsA, authorsB, key = plainTitle) {
+  const clean = l => l.map(a => key((a || '').replace(/[（(].*?[）)]/g, ''))).filter(Boolean);
+  const a = clean(authorsA), b = clean(authorsB);
+  if (!a.some(x => b.includes(x))) return false;
+  const near = (x, y) => x.includes(y) || y.includes(x) || (x.length === y.length && x.length >= 3 && [...x].filter((c, i) => c !== y[i]).length === 1); // 字の書きまちがい1つまでは同じ人
+  const within = (l, m) => l.every(x => m.some(y => near(x, y)));
+  if (within(a, b) || within(b, a)) return true;
+  return b.some(y => near(a[0], y)) && a.some(x => near(b[0], x));
+}
+
 const BRACKETS = /[(\[〈<《【]([^()\[\]〈〉<>《》【】]+)[)\]〉>》】]/gu;
 // 読みがなに見えても、版やレーベルの名前などのもの
 const NOT_READING = /コミック|ブックス|カラー|モノクロ|タテヨミ|ノベル|アンソロジー|シーズン|シリーズ|リメイク/;

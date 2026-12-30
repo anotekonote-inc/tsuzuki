@@ -83,7 +83,7 @@ function passes(w) {
   if (filter.kind === 'serial' && (w.is_classic || w.is_oneshot || w.finished || w.format !== 'Web連載')) return false;
   // 完結：巡回や管理表で、完結が分かっている作品だけ（昔の単行本は、完結かどうかのデータがないので出ない）
   if (filter.kind === 'finished' && !(w.finished || (w.format === '単行本' && w.volumes_complete && !w.is_classic))) return false;
-  if (filter.kind === 'book' && !(w.is_classic || w.format === '単行本')) return false;
+  if (filter.kind === 'book' && !(w.is_classic || w.format === '単行本' || w.volume_count)) return false;
   if (filter.kind === 'oneshot' && !w.is_oneshot) return false;
   if (filter.decade) {
     if (!w.year) return false;

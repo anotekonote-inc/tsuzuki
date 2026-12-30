@@ -388,7 +388,7 @@ export function mergeHand(master, table, { fromList = false } = {}) {
 
 // 巡回で足した作品を、短い配列の形にまとめる（同じ項目名を何千回も書かないため。アプリ側で元の形に戻す）
 // 並び：[作品ID, 作品名, 作家（タブ区切り）, サイトID, URL（サイトのURLからの続き）, 上の色, 下の色, 最新話, 話数, 最新話の日付, サイト上の全話数, 更新曜日, 完結/一覧から消えた, 仮]
-export const COMPACT_KEYS = ['work_id', 'title', 'authors', 'site_id', 'url', 'cover_color', 'cover_color_bottom', 'latest_chapter', 'ch_n', 'ch_last', 'ch_total', 'schedule', 'finished', 'provisional', 'next', 'kana', 'also', 'tags'];
+export const COMPACT_KEYS = ['work_id', 'title', 'authors', 'site_id', 'url', 'cover_color', 'cover_color_bottom', 'latest_chapter', 'ch_n', 'ch_last', 'ch_total', 'schedule', 'finished', 'provisional', 'next', 'kana', 'also', 'tags', 'vols', 'pub', 'year'];
 export function compactWorks(master) {
   const site = new Map(master.sites.map(x => [x.site_id, x]));
   const keep = [], rows = [];
@@ -400,7 +400,9 @@ export function compactWorks(master) {
       (w.cover_color || '').replace('#', ''), (w.cover_color_bottom || '').replace('#', ''), w.latest_chapter ?? 0,
       w.ch?.n ?? 0, w.ch?.last || '', w.ch?.total ?? 0, w.schedule || '', w.finished ? 1 : 0, w.provisional ? 1 : 0, w.next || '', w.title_kana || '',
       // ほかに読める場所：「サイトID URL」を空白区切りで（URLに空白は入らない）
-      (w.also || []).map(x => `${x[0]} ${x[1]}`).join('\t'), (w.tags || []).join(' ')]);
+      (w.also || []).map(x => `${x[0]} ${x[1]}`).join('\t'), (w.tags || []).join(' '),
+      // 同じ作品の単行本から：巻数・出版社・始まった年（なければ空）
+      w.vols || 0, w.book_publisher || '', w.year || 0]);
   }
   master.works = keep;
   master.works_c = { keys: COMPACT_KEYS, rows };
