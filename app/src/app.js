@@ -144,7 +144,7 @@ function expandCompactWorks(master) {
       work_id: r[at.work_id], title: r[at.title], title_kana: r[at.kana] || '', format: 'Web連載', volumes_complete: false,
       latest_chapter: r[at.latest_chapter] || null,
       authors: r[at.authors] ? r[at.authors].split('\t').map(name => ({ name, role: '' })) : [],
-      publisher: s?.publisher || '', magazine: s?.name || '',
+      publisher: r[at.pub] || s?.publisher || '', year: r[at.year] || null, volume_count: r[at.vols] || 0, magazine: s?.name || '',
       cover_color: r[at.cover_color] ? '#' + r[at.cover_color] : null, cover_color_bottom: r[at.cover_color_bottom] ? '#' + r[at.cover_color_bottom] : null,
       // ほかのサイトでも読める作品は「読める場所」に並べる
       read_at: (r[at.also] || '').split('\t').filter(Boolean).map(x => { const [id, u] = x.split(' '); return { label: site.get(id)?.name || id, url: u }; }),
@@ -154,6 +154,8 @@ function expandCompactWorks(master) {
       ch: r[at.ch_n] ? { n: r[at.ch_n], last: r[at.ch_last], ...(r[at.ch_total] ? { total: r[at.ch_total] } : {}) } : undefined,
     });
   }
+  // 単行本も出ているWeb連載は、分かっている巻数だけ巻を並べる（巻のIDは「作品ID-v01」。store.js の引っ越しと同じ形）
+  for (const r of c.rows) for (let i = 1; i <= (r[at.vols] || 0); i++) (master.volumes ||= []).push({ volume_id: `${r[at.work_id]}-v${String(i).padStart(2, '0')}`, work_id: r[at.work_id], number: i, provisional: true });
   delete master.works_c;
 }
 

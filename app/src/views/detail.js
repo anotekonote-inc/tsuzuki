@@ -266,7 +266,8 @@ export function renderDetail(root, workId) {
   }
 
   // 5. 巻一覧 / 6. 話一覧
-  if (work.format === 'Web連載') {
+  // 単行本の巻が分かっていて、話が1つも登録されていない作品は、巻一覧だけを出す
+  if (work.format === 'Web連載' && (!volumes.length || work.ch || (app.ix.chaptersByWork.get(workId) || []).length)) {
     const chapters = app.ix.chaptersByWork.get(workId) || [];
     sections.push(h('section', { class: 'section stack' },
       sectionHead('CHAPTERS', '話一覧（Web連載）'),
@@ -276,7 +277,8 @@ export function renderDetail(root, workId) {
         ? h('p', { class: 'note' }, '話の一覧を読み込めませんでした。通信状態を確認して、開き直してください。')
         : chapterList(chapters, '話はまだ登録されていません。', workId),
       h('p', { class: 'note' }, '「—」は対応するアニメが登録されていない話です。アニメ化されていないとは限りません（未確認の場合があります）。')));
-  } else {
+  }
+  if (work.format !== 'Web連載' || volumes.length) {
     const st = readStats(workId);
     const place = placeOriginals(app.ix, workId);
     const items = [];
@@ -311,7 +313,7 @@ export function renderDetail(root, workId) {
     fresh.vols || fresh.chs ? h('div', { class: 'box box-point' }, h('p', { class: 'body strong' }, `${[fresh.vols ? `まだ読んでいない新刊が${fresh.vols}冊` : '', fresh.chs ? `前回見たあとに最新話が${fresh.chs}話` : ''].filter(Boolean).join('・')}あります`)) : null,
     readPlaces(work), tagRow(workId));
   root.append(backButton(),
-    h('div', { class: 'detail-hero' }, coverTile(work.title, { src: coverOf(workId), color: colorOf(workId) }), hero(work.title, work.format === 'Web連載' ? 'Web連載（巻なし）' : work.is_classic ? [work.volume_count ? '単行本' : work.from_wiki ? '漫画' : '雑誌掲載', work.publisher, work.year ? `${work.year}年〜` : ''].filter(Boolean).join('・') : '単行本'), favStar(`work:${workId}`, work.title)),
+    h('div', { class: 'detail-hero' }, coverTile(work.title, { src: coverOf(workId), color: colorOf(workId) }), hero(work.title, work.format === 'Web連載' ? (volumes.length ? `Web連載・単行本${volumes.length}巻まで` : 'Web連載（巻なし）') : work.is_classic ? [work.volume_count ? '単行本' : work.from_wiki ? '漫画' : '雑誌掲載', work.publisher, work.year ? `${work.year}年〜` : ''].filter(Boolean).join('・') : '単行本'), favStar(`work:${workId}`, work.title)),
     ...(authorLinks(work.authors || work.author) ? [h('p', { class: 'section-s body' }, authorLinks(work.authors || work.author))] : []),
     ...(work.is_classic && work.magazine ? [h('p', { class: 'note section-s' }, '掲載誌：', h('a', { class: 'btn-link', href: `#search-mag-${encodeURIComponent(work.magazine)}` }, work.magazine), '（出典：Wikidata）')] : []),
     ...(work.is_classic ? [h('p', { class: 'note section-s' }, !work.volume_count ? (work.from_wiki ? '作品名だけが分かっている作品です（出典：Wikidata）。巻の情報はありません。' : '雑誌に載った作品です。単行本の情報はありません。') : work.from_library ? '巻数は、立川まんがぱーくの蔵書検索（2026年12月）にあった数です。' : work.from_ndl ? '巻数は、国立国会図書館のデータ（毎月更新）にあった数です。' : work.from_wiki ? '巻数は Wikidata の情報です。' : '巻数は2022年ごろまでの情報です。その後に出た巻は入っていません。')] : []),

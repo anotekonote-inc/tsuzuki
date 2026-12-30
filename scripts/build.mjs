@@ -13,7 +13,7 @@ import { parseCSV } from './csv.mjs';
 import { SPEC, checkAll } from './rules.mjs';
 import { loadCrawls, mergeCrawls, splitCrawledChapters, mergeSameWorks, mergeMemo, mergeHand, compactWorks, borrowColors, sheetSchedules } from './crawl-merge.mjs';
 import { toCSV } from './csv.mjs';
-import { alignReadings, plainTitle } from './readings.mjs';
+import { alignReadings, plainTitle, sameWork } from './readings.mjs';
 import { labelTags } from './label-tags.mjs';
 
 const config = JSON.parse(await readFile(new URL('../sheet.config.json', import.meta.url), 'utf8'));
@@ -219,8 +219,35 @@ const movedTo = (title, authors, id, volumes = 0) => {
   if (!one || one.id === id) return;
   (master.moved ||= {})[id] = one.id;
   if (one.row && volumes > one.row[one.vol]) one.row[one.vol] = volumes; // 巻数は、多いほうに合わせる
+  if (one.web) addBook(one.web, volumes);
 };
-for (const w of master.works) keepOne(w.title, (w.authors || []).map(a => a.name), { id: w.work_id });
+// Web連載の作品に、まとめた単行本の巻数・出版社・始まった年を足す（アプリは、話の一覧と巻の一覧の両方を出す）
+const addBook = (w, volumes, publisher, year) => {
+  if (volumes > (w.vols || 0)) w.vols = Number(volumes);
+  if (publisher && !w.book_publisher) w.book_publisher = publisher;
+  if (year && (!w.year || year < w.year)) w.year = year;
+};
+for (const w of master.works) keepOne(w.title, (w.authors || []).map(a => a.name), { id: w.work_id, web: w.from_crawl || w.from_memo ? w : null });
+// 書き写したリストの作品（Web連載）と同じ単行本の作品：Web連載のほうへまとめる。まとめたら true
+const listByTitle = new Map();
+for (const w of master.works) if (w.from_list) { const k = plain(w.title); listByTitle.set(k, [...(listByTitle.get(k) || []), w]); }
+let intoWeb = 0;
+function toWeb(prefix, r) {
+  const names = (r[3] || '').split('、').filter(Boolean);
+  const w = (listByTitle.get(plain(r[1])) || []).find(x => sameWork((x.authors || []).map(a => a.name), names, plain));
+  if (!w) return false;
+  (master.moved ||= {})[prefix + r[0]] = w.work_id;
+  addBook(w, r[6], r[4], r[7]);
+  if (!w.title_kana && r[2] && plain(r[2]) !== plain(w.title)) w.title_kana = r[2];
+  const own = labelTags(r[5]);
+  if (own.length) w.tags = [...new Set([...(w.tags || []), ...own])];
+  // 作者の書かれていないデータなどが、この作品名でもう一度足されないように
+  const k = plain(r[1]);
+  if (!taken.has(k)) taken.set(k, new Set());
+  names.forEach(a => taken.get(k).add(plain(a)));
+  intoWeb++;
+  return true;
+}
 const classic = sources.classic;
 const allClassicRows = classic.rows;
 { const n = classic.rows.length; classic.rows = classic.rows.filter(r => !NOT_WORK.test(r[1].normalize('NFKC'))); notWork += n - classic.rows.length; }
@@ -238,6 +265,7 @@ function toSheet(prefix, r) {
 }
 classic.rows.forEach(r => toSheet('m-', r));
 classic.rows = classic.rows.filter(r => {
+  if (toWeb('m-', r)) return false;
   const t = taken.get(plain(r[1])), names = r[3].split('、');
   const again = nameKeys(r[1], names).some(k => sameName.get(k)?.row); // 名前をそろえて、このファイルの中で重なったもの
   if (again || (t && names.some(a => t.has(plain(a))))) { movedTo(r[1], names, 'm-' + r[0], r[6]); return false; }
@@ -322,6 +350,8 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
       if (excluded.has(title)) continue;
       if (NOT_WORK.test(title.normalize('NFKC'))) { notWork++; continue; }
       toSheet('m2-', r);
+      const known = taken.has(plain(title));
+      if (toWeb('m2-', r)) { if (kind === 'ndl' && !known) onlyNdl.add(plain(title)); continue; }
       const k = plain(title), t = taken.get(k), names = authors ? authors.split('、').map(plain) : [];
       // すでにある作品：作者が1人でも同じ。作者が分からないとき（Wikidataの一部・蔵書の一部）は、作品名が同じだけで「ある」とみなす
       if (t && (names.some(a => t.has(a)) || !names.length || (kind !== 'madb' && !t.size) || (kind === 'wiki' && !onlyNdl.has(k)))) {
@@ -355,6 +385,7 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
     const [id, title, kana, authors, publisher, , volumes, year] = r;
     if (NOT_WORK.test(title.normalize('NFKC'))) { notWork++; continue; }
     toSheet('m3-', r);
+    if (toWeb('m3-', r)) continue;
     const k = plain(title), t = taken.get(k), names = authors ? authors.split('、').map(plain) : [];
     if (t && (names.some(a => t.has(a)) || !names.length)) { if (authors) movedTo(title, authors.split('、'), 'm3-' + id, volumes); continue; }
     if (!taken.has(k)) taken.set(k, new Set());
@@ -372,6 +403,7 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
     for (let i = 1; i <= n; i++) master.volumes.push({ volume_id: `${id}-v${String(i).padStart(2, '0')}`, work_id: id, number: i, label: null, isbn: null, release_date: null, release_month: null, chapters_complete: false, provisional: true });
     filled++;
   }
+  if (intoWeb) console.log(`単行本の作品 ${intoWeb}件を、同じ名前・同じ作者のWeb連載にまとめました`);
   if (filled) console.log(`管理表に巻がない作品 ${filled}件に、分かっている巻数だけ巻を並べました`);
   // 外した読みがなでも探せるように、残した作品の読みに入っていなければ足す
   const withKana = (title, kana, authors) => {
