@@ -116,3 +116,21 @@ export function allTags() {
   for (const map of [owner, experts, mine]) for (const list of Object.values(map)) for (const t of list) if (!t.startsWith('-')) extra.add(t);
   return [...new Set([...DEFAULT_TAGS, ...extra])];
 }
+
+// 成分の分け方（探すの絞り込みで、4つに分けて出す）。ここにない成分（あとから足したもの）は「要素」に入れる
+const GROUP_OF = {
+  ジャンル: ['ファンタジー', '恋愛', 'ラブコメ', 'ギャグ', 'コメディ', 'バトル', '冒険', '日常', 'スポーツ', 'ミステリー', 'サスペンス', 'ホラー', 'SF', '歴史', 'ヒューマンドラマ', 'エッセイ'],
+  好み: ['台詞がいい', '漫画表現が面白い', 'かわいい', '強い', 'がんばる', '青春'],
+  おすすめ: ['子どもにもおすすめ'],
+};
+export const TAG_GROUPS = ['ジャンル', '要素', '好み', 'おすすめ'];
+export const groupOfTag = (t) => Object.keys(GROUP_OF).find(g => GROUP_OF[g].includes(t)) || '要素';
+// 分けた成分の一覧。付いている作品の多い順
+export function groupedTags() {
+  const n = new Map();
+  for (const w of app.ix.works.values()) if (!w.is_adult) for (const t of tagsOf(w.work_id)) n.set(t, (n.get(t) || 0) + 1);
+  const out = Object.fromEntries(TAG_GROUPS.map(g => [g, []]));
+  for (const t of allTags()) out[groupOfTag(t)].push(t);
+  for (const g of TAG_GROUPS) out[g].sort((a, b) => (n.get(b) || 0) - (n.get(a) || 0));
+  return out;
+}

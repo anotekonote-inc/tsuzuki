@@ -1,7 +1,7 @@
 // S-01 探す：作品名・読み・作家名で探して「気になる」「読んだ」に記録。今期のアニメから探す。登録待ちメモ
 import { app } from '../state.js';
 import { h, icon, coverTile, sectionHead, toast, errorToast } from '../ui.js';
-import { tagsOf, allTags } from '../tags.js';
+import { tagsOf, groupedTags, groupOfTag, tagsVersion, TAG_GROUPS } from '../tags.js';
 import { user, addNote, deleteNote, collectionOf } from '../store.js';
 import { normalizeForSearch } from '../lib/normalize.js';
 import { classicsReady, classicsAllReady, loadClassics, loadClassicsMore, loadClassicsAdult, adultReady, ensureVolumes, isClassicId, classicsOnDevice } from '../classics.js';
@@ -95,6 +95,24 @@ function passes(w) {
   if (filter.tags.size) { const t = tagsOf(w.work_id); for (const x of filter.tags) if (!t.includes(x)) return false; }
   return true;
 }
+// 成分は「ジャンル・要素・好み・おすすめ」に分け、1つずつ開いて選ぶ。選んだ成分は、どれを開いていても上に出す
+const TAG_TOP = 12; // はじめに出す数
+let tagGroup = TAG_GROUPS[0], tagAll = false, tagLists = null, tagListsKey = '';
+function tagPicker(chip, update) {
+  const key = `${app.ix.works.size}/${tagsVersion()}`;
+  if (tagListsKey !== key) { tagLists = groupedTags(); tagListsKey = key; }
+  const list = tagLists[tagGroup], show = tagAll ? list : list.slice(0, TAG_TOP);
+  const toggle = (t) => chip(t, filter.tags.has(t), () => { filter.tags.has(t) ? filter.tags.delete(t) : filter.tags.add(t); });
+  const others = [...filter.tags].filter(t => !show.includes(t));
+  return h('div', { class: 'stack-s' }, h('p', { class: 'label' }, '成分'),
+    h('div', { class: 'seg seg-4', role: 'group', 'aria-label': '成分の種類' }, TAG_GROUPS.map(g => {
+      const on = [...filter.tags].filter(t => groupOfTag(t) === g).length;
+      return h('button', { class: 'seg-btn' + (tagGroup === g ? ' is-on' : ''), 'aria-pressed': String(tagGroup === g), onclick: () => { tagGroup = g; tagAll = false; update(); } }, on ? `${g} ${on}` : g);
+    })),
+    others.length ? h('div', { class: 'chips' }, others.map(toggle)) : null,
+    h('div', { class: 'chips' }, show.map(toggle),
+      list.length > TAG_TOP ? h('button', { class: 'chip chip-add', 'aria-expanded': String(tagAll), onclick: () => { tagAll = !tagAll; update(); } }, tagAll ? '少なくする' : `ほか${list.length - TAG_TOP}件`) : null));
+}
 function filterPanel(update) {
   const n = filterCount();
   const set = (fn) => () => { fn(); shown = query.trim() ? PAGE : FEED; update(); };
@@ -110,7 +128,7 @@ function filterPanel(update) {
   if (!filter.open) return h('div', { class: 'disclosure-wrap search-filter' }, head);
   return h('div', { class: 'disclosure-wrap search-filter' }, head, h('div', { class: 'filter-body stack' },
     group('種類', KINDS.map(([v, l]) => chip(l, filter.kind === v, () => { filter.kind = filter.kind === v ? '' : v; }))),
-    group('成分', allTags().map(t => chip(t, filter.tags.has(t), () => { filter.tags.has(t) ? filter.tags.delete(t) : filter.tags.add(t); }))),
+    tagPicker(chip, update),
     group('年代（単行本が出はじめた年）', DECADES.map(([v, l]) => chip(l, filter.decade === v, () => { filter.decade = filter.decade === v ? 0 : v; }))),
     group('出版社', PUBS.map(p => chip(p, filter.pub === p, () => { filter.pub = filter.pub === p ? '' : p; }))),
     ...(() => {
