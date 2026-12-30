@@ -1,4 +1,4 @@
-{"month":"2025-06","source":"marc","partial":true,"total":1127,"read":1127,"keys":["title","kana","authors","publisher","label","max_volume","books","adult"],"rows":[
+{"month":"2025-06","source":"marc","partial":true,"total":1126,"read":1126,"keys":["title","kana","authors","publisher","label","max_volume","books","adult"],"rows":[
 ["バーバリアンエンゼル","","メイドキメラ","東京漫画社","MARBLE COMICS",0,1,0],
 ["ハーモニィ","","","ハーパーコリンズ・ジャパン","ハーレクインオリジナル増刊",6,1,0],
 ["ヒロイン?聖女?いいえ、オールワークスメイドです〈誇〉!@COMIC","","螢子、あてきち、雪子","TOブックス","コロナ・コミックス",6,1,0],
@@ -135,7 +135,6 @@
 ["君は春までぼくのいぬ","","劣情","竹書房","Bamboo comics",0,1,0],
 ["ストラムマイボイスレス. 上","","百合アズル","竹書房","Bamboo comics",0,1,0],
 ["ストラムマイボイスレス. 下","","百合アズル","竹書房","Bamboo comics",0,1,0],
-["マギアアーカイブ","","Magica Quartet","芳文社","Manga time KR comics",3,1,0],
 ["城下町のダンデライオン","","春日歩","芳文社","Manga time KR comics",8,1,0],
 ["Escape into the light","","むぐら","芳文社","Manga time KR comics",2,1,0],
 ["江口さんちの純情サキュバス","","工藤える","芳文社","Manga time KR comics",1,1,0],

@@ -269,7 +269,7 @@ console.log(`昔の作品 ${classic.rows.length}件を classic.json に分けま
   for (const [f, d] of ndlMonths) {
     for (const r of d.rows) {
       const [title, kana, authors, publisher, label, max, books, adult] = r;
-      if (!authors || /画集|イラスト|ガイドブック|ファンブック|公式|アンソロジー|設定資料|原画|塗り絵|ぬりえ|カレンダー|小説|ノベライズ/.test(title + label)) continue;
+      if (!authors || /(?<!映)画集|イラスト(?!レーター)|ガイドブック|ファンブック|公式|アンソロジー|設定資料|原画|塗り絵|ぬりえ|カレンダー|^〈?小説(?!家)|ノベライズ/.test(title + label)) continue;
       const k = `${plain(title)}/${plain(authors.split('、')[0])}`;
       const w = ndl.get(k) || ndl.set(k, { title, kana, authors, publisher, max: 0, books: 0, year: Number(f.slice(0, 4)) }).get(k);
       w.max = Math.max(w.max, max); w.books += books; if (adult) w.adult = true; // adult は、国立国会図書館のデータにある「成年コミック」の印

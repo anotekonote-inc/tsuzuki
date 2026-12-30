@@ -9,13 +9,13 @@
 //         node tools/ndl-marc.mjs --dir フォルダ   手元にある jmo*.zip を読む（問い合わせはしない）
 //         node tools/ndl-marc.mjs --dir フォルダ --tsv jm2025.tsv   1年分の一覧ファイル（オープンデータセット）も足す。
 //             この一覧には分類がないので、レーベル（シリーズ名）で漫画を見分ける：jmo*.zip の中で9割以上が漫画だったレーベルの本だけを足す
-//             （2026年のデータで試すと、足した本の98%が漫画で、漫画の8割を拾えた）
+//             （2026年のデータで試すと、足した本の99%以上が漫画で、漫画の8〜9割を拾えた）
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { mkdir, mkdtemp, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { KEYS, people, plain, toRows } from './ndl-lib.mjs';
+import { KEYS, notManga, people, plain, toRows } from './ndl-lib.mjs';
 
 const SITE = 'https://www.ndl.go.jp', PAGE = `${SITE}/data/data_service/jnb_product`;
 const UA = 'TsuzukiBot/0.1 (+https://app.anotekonote-inc.com/tsuzuki-manga/)';
@@ -45,6 +45,7 @@ function toBook(r) {
   const id = all('001')[0]?.trim();
   if (r.status === 'd') return { id, gone: true };
   if (!all('084').some(f => sub(f, 'a').some(x => x === '726.1'))) return { id, gone: true };
+  if (notManga([...sub(all('245')[0], 'a'), ...sub(all('245')[0], 'b')].map(tidy).join(' : '))) return { id, gone: true, book: true };
   const t = all('245')[0], pub = all('264')[0] || all('260')[0];
   const read = all('880').find(f => sub(f, '6')[0]?.startsWith('245') && sub(f, '6')[0].includes('$1')) || '';
   const date = sub(pub, 'c').join(' ').normalize('NFKC').match(/(\d{4})(?:\.(\d{1,2}))?/);
@@ -71,7 +72,7 @@ async function add(name, zip) {
   for (const r of records(stdout)) {
     total++;
     const b = toBook(r);
-    if (tsv) for (const k of new Set(labelKeys(sub(r.fields.find(f => f[0] === '490')?.[1], 'a')[0]))) { const c = labels.get(k) || labels.set(k, [0, 0]).get(k); c[b.gone ? 1 : 0]++; if (b.gone) known.add(b.id); }
+    if (tsv) for (const k of new Set(labelKeys(sub(r.fields.find(f => f[0] === '490')?.[1], 'a')[0]))) { const c = labels.get(k) || labels.set(k, [0, 0]).get(k); c[b.gone && !b.book ? 1 : 0]++; if (b.gone) known.add(b.id); }
     if (!b.id || (books.get(b.id)?.week || '') > name) continue; // もう新しい週のものがある
     if (b.gone || !b.title || b.ym < FROM) { books.delete(b.id); continue; }
     books.set(b.id, { ...b, week: name }); n++;
@@ -102,12 +103,13 @@ if (dir) {
 if (tsv) {
   const isManga = s => { const c = labelKeys(s).map(k => labels.get(k)).find(Boolean); return !!c && c[0] >= 2 && c[0] / (c[0] + c[1]) >= 0.9; };
   const [head, ...lines] = (await readFile(tsv, 'utf8')).split(/\r?\n/).map(l => l.split('\t'));
-  const col = n => head.indexOf(n), T = col('タイトル・著者'), S = col('シリーズ'), P = col('出版事項'), I = col('書誌ID');
-  if ([T, S, P, I].includes(-1)) throw new Error('一覧ファイルの列の名前が、思っていたものと違います');
+  const col = n => head.indexOf(n), T = col('タイトル・著者'), S = col('シリーズ'), P = col('出版事項'), I = col('書誌ID'), F = col('FMT'), Z = col('大きさ等');
+  if ([T, S, P, I, F, Z].includes(-1)) throw new Error('一覧ファイルの列の名前が、思っていたものと違います');
   let n = 0;
   for (const r of lines) {
     const id = r[I]?.trim(), date = (r[P] || '').normalize('NFKC').match(/^(.*), \[?(\d{4})(?:\.(\d{1,2}))?/);
     if (!id || !date || books.has(id) || known.has(id) || !isManga(r[S])) continue;
+    if (r[F] !== 'BK' || /^絵はがき/.test(r[Z]) || notManga(r[T].split(' / ')[0].split(/ [=] /).join(' : '))) continue; // 漫画のレーベルから出た、漫画ではないもの
     const ym = `${date[2]}-${(date[3] || '0').padStart(2, '0')}`;
     if (ym < FROM) continue;
     const cut = r[T].lastIndexOf(' / '), left = cut > 0 ? r[T].slice(0, cut) : r[T], who = cut > 0 ? r[T].slice(cut + 3) : '';
