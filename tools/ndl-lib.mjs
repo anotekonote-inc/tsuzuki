@@ -27,3 +27,8 @@ export function toRows(books) {
   }
   return [...works.values()].map(w => [w.title, w.kana, w.authors.join('、'), w.publisher, w.label, w.max, w.n, w.adult]);
 }
+
+// 漫画のレーベルから出ていても、漫画ではない本（画集・ポストカード・ファンブック・小説版など）。副題まで含めた作品名で見る
+//   「小説」「レシピ」「図鑑」「ファン」などの言葉だけでは決めない（「小説家」「〜の図鑑」など、本物の漫画の題名に多いため）
+const NOT_MANGA = /(?<!映)画集|ポストカード|ファン\s*ブック|fan\s*book|ガイド\s*ブック|guide\s*book|visual\s*book|ビジュアルブック|キャラクターブック|設定資料|イラスト(?:コレクション|集|ブック)|公式[^\s]*(?:図鑑|レシピ|ガイド)|(?:部|代表)ガイド|塗り絵|ぬりえ|カレンダー$/i;
+export const notManga = full => { const t = (full || '').normalize('NFKC').trim(); return NOT_MANGA.test(t) || /^[〈<「]?(?:小説|ノベル)(?!家)/.test(t); };
