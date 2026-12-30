@@ -160,7 +160,7 @@ function expandCompactWorks(master) {
 }
 
 async function boot() {
-  document.getElementById('brand').replaceChildren(h('a', { href: '#mypage', class: 'logo', 'aria-label': 'ツヅキ（マイページへ）' }, logoMark(28), motif(24)), h('span', { class: 'mock-badge' }, '試作'));
+  document.getElementById('brand').replaceChildren(h('a', { href: '#mypage', class: 'logo', 'aria-label': 'ツヅキ（マイページへ）' }, logoMark(28), motif(24)));
   app.render = render;
   let master;
   try {

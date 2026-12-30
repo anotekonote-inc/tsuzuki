@@ -246,7 +246,6 @@ body.sheet-open .toast-root { bottom: auto; top: calc(var(--topbar) + var(--m));
 .toast-error::before { content: ''; display: inline-block; width: 10px; height: 10px; background: var(--warn); border-radius: 2px; margin-right: var(--s); }
 
 /* ---- 第1.1版（試作）---- */
-.mock-badge { margin-left: var(--m); font-size: 11px; line-height: 1; font-weight: 700; padding: 4px 6px; border-radius: var(--r); background: var(--tile); color: var(--text); }
 .news-list > li + li { margin-top: var(--l); }
 .news-row { display: flex; gap: var(--m); align-items: flex-start; }
 .news-row.is-hidden { opacity: 0.4; }
