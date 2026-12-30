@@ -1,4 +1,4 @@
-# 試作のあいだは検索エンジンに載せない（ページもデータも）
+# 一般公開までは検索エンジンに載せない（ページもデータも）
 <IfModule mod_headers.c>
   Header set X-Robots-Tag "noindex, nofollow"
 </IfModule>

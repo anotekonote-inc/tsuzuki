@@ -18,7 +18,7 @@
 | `scripts/rules.mjs` | 点検の決まり（管理表のGASと同じ。片方を直したら、もう片方も直す） |
 | `scripts/build.mjs` | CSVを読み、点検して、`dist/master.json` を作る |
 | `scripts/csv.mjs` | CSVの読み取り |
-| `app/` | アプリ本体（試作）。毎朝の反映で一緒に送る。検索エンジンには載せない設定（noindex） |
+| `app/` | アプリ本体。毎朝の反映で一緒に送る。一般公開までは検索エンジンに載せない設定（noindex） |
 | `.github/workflows/daily.yml` | 毎朝5時に動かす設定と、エックスサーバーへ送る手順 |
 
 ## 手で動かす
