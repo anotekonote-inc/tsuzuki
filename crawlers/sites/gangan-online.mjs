@@ -30,8 +30,38 @@ export async function listSerials(b) {
   return out;
 }
 
+// 読切：「読切」での検索結果から、連載一覧にない作品を探す。検索には連載も混ざるので、作品ページを1回だけ開き、
+// 話の名前がすべて「読切」のものだけを読切として残す（下の readTitle）。検索の結果に出ない読切は拾えない
+export async function listOneshots(b, { titles = {}, serials = new Map() } = {}) {
+  const out = new Map();
+  let d;
+  try { d = pageData(await b.get(`${BASE}/search/result?keyword=${encodeURIComponent('読切')}`)); }
+  catch (e) { console.log(`  読切の検索結果を読めませんでした：${e.message}`); return out; }
+  for (const t of (d.sections || []).flatMap(s => s.titleLinks || [])) {
+    const id = String(t.titleId || '');
+    if (!id || !t.name || serials.has(id) || (titles[id] && titles[id].kind !== '読切')) continue;
+    out.set(id, { title: decodeHtml(t.name), url: `${BASE}/title/${id}`, author: authorsOf(t.author).join('、'), thumb: t.imageUrl ? BASE + t.imageUrl : undefined });
+  }
+  return out;
+}
+
+// 「原作／東夷(ファンタジア文庫　KADOKAWA刊)　漫画／棚橋なもしろ」のような書き方から、名前だけを取り出す
+function authorsOf(author) {
+  const raw = String(author || '');
+  const roles = [...raw.matchAll(/(?:原作|漫画|作画|キャラクター原案|原案|構成|著|脚本|作)[／/：:]\s*((?:[^　(（]|\([^)]*\)|（[^）]*）)+)/g)].map(m => m[1].replace(/[(（][^)）]*[)）]/g, '').trim());
+  return (roles.length ? roles : raw.split(/[／/　]/)).map(s => s.trim()).filter(Boolean);
+}
+
 export async function readTitle(b, url) {
-  const d = pageData(await b.get(url)).default;
+  const page = pageData(await b.get(url));
+  // 「読切FES」のように、1つのページにいくつもの読切が並ぶ形。中の1作ずつを、作品名と作者つきで控える
+  if (page.oneShot) {
+    const o = page.oneShot;
+    const chapters = (o.titleSection?.titles || []).filter(t => t.chapterId && t.header)
+      .map(t => ({ cid: String(t.chapterId), label: decodeHtml(t.header), subtitle: '', date: null, badge: null, authors: authorsOf(t.author) }));
+    return { title: decodeHtml(o.titleName || ''), authors: [], total: null, schedule: '', next_update: null, chapters, volumes: [], oneshot: true, collection: true };
+  }
+  const d = page.default;
   const chapters = (d.chapters || [])
     .filter(c => c.id && !/^次回更新/.test(c.mainText || ''))
     .map(c => {
@@ -39,11 +69,9 @@ export async function readTitle(b, url) {
       return { cid: String(c.id), label: (c.mainText || '').trim(), subtitle: (c.subText || '').replace(/^※.*$/, '').trim(), date: start ? `${start[1]}/${start[2]}/${start[3]}` : null, badge: null };
     })
     .sort((a, b) => Number(a.cid) - Number(b.cid));
-  // 「原作／東夷(ファンタジア文庫　KADOKAWA刊)　漫画／棚橋なもしろ」のような書き方から、名前だけを取り出す
-  const raw = String(d.author || '');
-  const roles = [...raw.matchAll(/(?:原作|漫画|作画|キャラクター原案|原案|構成|著|脚本|作)[／/：:]\s*((?:[^　(（]|\([^)]*\)|（[^）]*）)+)/g)].map(m => m[1].replace(/[(（][^)）]*[)）]/g, '').trim());
-  const authors = (roles.length ? roles : raw.split(/[／/　]/)).map(s => s.trim()).filter(Boolean);
+  const authors = authorsOf(d.author);
   const next = (d.chapters || []).find(c => /^次回更新/.test(c.mainText || ''));
   const nx = next && next.mainText.match(/(\d{1,2})月(\d{1,2})日/);
-  return { title: decodeHtml(d.titleName || ''), authors, total: null, schedule: '', next_update: nx ? [Number(nx[1]), Number(nx[2])] : null, chapters, volumes: [] };
+  return { title: decodeHtml(d.titleName || ''), authors, total: null, schedule: '', next_update: nx ? [Number(nx[1]), Number(nx[2])] : null, chapters, volumes: [],
+    notOneshot: !chapters.length || !chapters.every(c => /読切|読み切り/.test(`${c.label} ${c.subtitle}`)) };
 }

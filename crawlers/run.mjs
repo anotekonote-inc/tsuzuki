@@ -52,7 +52,7 @@ const b = site.browser === false ? openFetcher() : await openBrowser(site.hosts 
 let checked = 0, failed = 0;
 try {
   const serials = await mod.listSerials(b, state.titles, mode === 'full' || firstRun ? 'full' : 'light');
-  const oneshots = mod.listOneshots ? await mod.listOneshots(b) : new Map();
+  const oneshots = mod.listOneshots ? await mod.listOneshots(b, { titles: state.titles, serials, mode: mode === 'full' || firstRun ? 'full' : 'light' }) : new Map();
   // 連載の一覧と中身がほとんど同じなら、読切だけの一覧ではないとみなして使わない
   const both = [...oneshots.keys()].filter(id => serials.has(id)).length;
   if (both > serials.size * 0.5) { console.log('読切の一覧が連載の一覧と同じ内容なので使いません'); oneshots.clear(); }
@@ -67,6 +67,9 @@ try {
     Object.assign(t, { kind: t.from_memo && t.kind === '読切' ? '読切' : kind, title: (info.title === '（読み取り待ち）' && t.title) || info.title || t.title || '', url: info.url, last_listed_at: now });
     if (info.schedule) t.list_schedule = info.schedule;
     if (info.thumb) t.thumb = info.thumb;
+    if (info.award) t.award = true; // 新人賞のページに出ていた作品
+    if (info.published) t.published = info.published; // 話を開かなくても、一覧に公開日が出ているとき
+    if (info.round) t.round = info.round;
     if (info.tags?.length) t.tags = info.tags; // 一覧に出ているジャンル
     if (info.rss && !t.rss) t.rss = info.rss; // 一度調べ直したRSSの場所は上書きしない
     if (info.author && !t.authors) t.authors = info.author.split(/[/／,、]/).map(s => s.trim()).filter(Boolean);
@@ -106,6 +109,9 @@ try {
         ...(d.rating ? { rating: d.rating } : {}),
         ...(d.language ? { language: d.language } : {}),
         ...(d.oneshot ? { kind: '読切' } : {}),
+        // 読切を探して開いたら読切ではなかった作品は、印を付けて、アプリに載せない・次から開かない
+        ...(d.notOneshot && t.kind === '読切' ? { kind: '対象外' } : {}),
+        ...(d.collection ? { collection: true } : {}),
         ...(d.magazine ? { magazine: d.magazine } : {}),
         chapters: d.chapters, volumes: d.volumes, checked_at: now,
       });
