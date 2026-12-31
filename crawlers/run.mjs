@@ -64,7 +64,7 @@ try {
   const touch = (id, info, kind) => {
     const old = state.titles[id];
     const t = old || { first_seen_at: now, baseline: firstRun };
-    Object.assign(t, { kind: t.from_memo && t.kind === '読切' ? '読切' : kind, title: (info.title === '（読み取り待ち）' && t.title) || info.title || t.title || '', url: info.url, last_listed_at: now });
+    Object.assign(t, { kind: (t.from_memo && t.kind === '読切') || t.site_oneshot ? '読切' : kind, title: (info.title === '（読み取り待ち）' && t.title) || info.title || t.title || '', url: info.url, last_listed_at: now });
     if (info.schedule) t.list_schedule = info.schedule;
     if (info.thumb) t.thumb = info.thumb;
     if (info.award) t.award = true; // 新人賞のページに出ていた作品
@@ -118,6 +118,8 @@ try {
         chapters: d.chapters, volumes: d.volumes, checked_at: now,
       });
       if (site.thumbVersion) t.thumb_v = site.thumbVersion; // 画像の読み方を直したサイトは、読み直し済みの印を付ける
+      // 作品ページに「読切」と書いてあった作品（カドコミなど）は、開かない日も読切のままにする（一覧だけでは見分けられないため）
+      if (d.oneshot) t.site_oneshot = true; else if (d.oneshot === false) delete t.site_oneshot;
       delete t.changed; delete t.error;
       checked++;
       console.log(`  ✓ ${t.title}：${d.chapters.length}話${d.total && d.total !== d.chapters.length ? `（サイト上は全${d.total}話）` : ''}`);
