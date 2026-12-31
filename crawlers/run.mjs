@@ -93,6 +93,8 @@ try {
   // （一覧の先頭だけを見た日は、消えたかどうか分からないので何もしない）
   if (!serials.partial) for (const [id, t] of Object.entries(state.titles)) if (t.last_listed_at && t.last_listed_at !== now) t.unlisted = true; else delete t.unlisted;
 
+  // まだ一度も読んでいない作品を先に読む（読み直しが多い日に、新しい作品が後回しにならないように）
+  todo.sort((a, c) => !!state.titles[a].checked_at - !!state.titles[c].checked_at);
   const cap = Math.min(limit, site.maxPerRun || Infinity);
   for (const id of todo.slice(0, cap)) {
     if (late()) { console.log('  時間の上限に達したので、残りは次回に読みます'); break; }
