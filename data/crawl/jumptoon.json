@@ -1,6 +1,7 @@
 {
  "site": {
   "site_id": "jumptoon",
+  "thumbVersion": 2,
   "name": "ジャンプTOON",
   "url": "https://jumptoon.com/",
   "host": "jumptoon.com",
@@ -17,7 +18,7 @@
    "kind": "連載",
    "title": "ふと思いついた物語",
    "url": "https://jumptoon.com/series/S00001/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -27,12 +28,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#A86F65",
     "#4B3B3D"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00001/w06_E8f4RASqkVVQNXl4AA.png"
+   "colors_from": "https://assets.jumptoon.com/series/S00001/w06_E8f4RASqkVVQNXl4AA.png",
+   "thumb_v": 2
   },
   "S00002": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -40,7 +42,7 @@
    "kind": "連載",
    "title": "エノク -ENOCH-",
    "url": "https://jumptoon.com/series/S00002/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -50,12 +52,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#D50B0E",
     "#EA7B7C"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00002/SrsNScP9T7-hLBSAAFgp-g.png"
+   "colors_from": "https://assets.jumptoon.com/series/S00002/SrsNScP9T7-hLBSAAFgp-g.png",
+   "thumb_v": 2
   },
   "S00003": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -63,7 +66,7 @@
    "kind": "連載",
    "title": "光と影",
    "url": "https://jumptoon.com/series/S00003/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-05-25",
    "authors": [],
    "schedule": "",
@@ -73,12 +76,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#FEFEFD",
     "#557449"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00003/F3hPYOmjSOWCus_EniXGFQ.png"
+   "colors_from": "https://assets.jumptoon.com/series/S00003/F3hPYOmjSOWCus_EniXGFQ.png",
+   "thumb_v": 2
   },
   "S00004": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -86,7 +90,7 @@
    "kind": "連載",
    "title": "外科医エリーゼ",
    "url": "https://jumptoon.com/series/S00004/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-05-25",
    "authors": [],
    "schedule": "",
@@ -96,12 +100,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#FCC27D",
     "#F5D4BA"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00004/26mHXVj1RVSU5JqUmXSbbA.png"
+   "colors_from": "https://assets.jumptoon.com/series/S00004/26mHXVj1RVSU5JqUmXSbbA.png",
+   "thumb_v": 2
   },
   "S00005": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -109,7 +114,7 @@
    "kind": "連載",
    "title": "リターン～ある外科医の逆襲～",
    "url": "https://jumptoon.com/series/S00005/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-05-25",
    "authors": [],
    "schedule": "",
@@ -119,12 +124,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#F9E5D2",
     "#AA2C29"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00005/_z4EN4tQScCKBYsZ8afc6w.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00005/_z4EN4tQScCKBYsZ8afc6w.jpg",
+   "thumb_v": 2
   },
   "S00006": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -132,7 +138,7 @@
    "kind": "連載",
    "title": "ルシア",
    "url": "https://jumptoon.com/series/S00006/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-05-25",
    "authors": [],
    "schedule": "",
@@ -142,12 +148,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#BA5B3D",
     "#D3754D"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00006/gqgx5sqwSBK9odi9jD1qVg.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00006/gqgx5sqwSBK9odi9jD1qVg.jpg",
+   "thumb_v": 2
   },
   "S00007": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -155,7 +162,7 @@
    "kind": "連載",
    "title": "お食事はいかがですか？",
    "url": "https://jumptoon.com/series/S00007/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-05-25",
    "authors": [],
    "schedule": "",
@@ -165,12 +172,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#FDFEFF",
     "#F5B595"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00007/Y1IMxx28R5qTDsyCPaKfmg.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00007/Y1IMxx28R5qTDsyCPaKfmg.jpg",
+   "thumb_v": 2
   },
   "S00008": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -178,7 +186,7 @@
    "kind": "連載",
    "title": "お嬢さんと家政夫",
    "url": "https://jumptoon.com/series/S00008/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-05-25",
    "authors": [],
    "schedule": "",
@@ -188,12 +196,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#DA9A81",
     "#BCFBFE"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00008/m_l3m35iQJW3diWQWP8HiQ.png"
+   "colors_from": "https://assets.jumptoon.com/series/S00008/m_l3m35iQJW3diWQWP8HiQ.png",
+   "thumb_v": 2
   },
   "S00009": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -201,7 +210,7 @@
    "kind": "連載",
    "title": "異世界で精霊師はじめます。",
    "url": "https://jumptoon.com/series/S00009/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-05-25",
    "authors": [],
    "schedule": "",
@@ -211,12 +220,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#3D83E4",
     "#FBE46B"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00009/gRkOxKDmQdW9p-KKfHaYjQ.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00009/gRkOxKDmQdW9p-KKfHaYjQ.jpg",
+   "thumb_v": 2
   },
   "S00010": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -224,7 +234,7 @@
    "kind": "連載",
    "title": "男主人公は丁重にお断りします！",
    "url": "https://jumptoon.com/series/S00010/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-05-25",
    "authors": [],
    "schedule": "",
@@ -234,12 +244,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#FEFBF3",
     "#DBA473"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00010/byvbiMG0QUC-48L7NOPdHA.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00010/byvbiMG0QUC-48L7NOPdHA.jpg",
+   "thumb_v": 2
   },
   "S00012": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -247,7 +258,7 @@
    "kind": "連載",
    "title": "宮に咲くは毒の華",
    "url": "https://jumptoon.com/series/S00012/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-05-25",
    "authors": [],
    "schedule": "",
@@ -257,12 +268,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#FDFCFE",
     "#B43B33"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00012/9BWnhiaKTpSJ31-DW6a_ew.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00012/9BWnhiaKTpSJ31-DW6a_ew.jpg",
+   "thumb_v": 2
   },
   "S00013": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -270,7 +282,7 @@
    "kind": "連載",
    "title": "俺は大魔導士だ！",
    "url": "https://jumptoon.com/series/S00013/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -280,12 +292,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#4C1C12",
     "#F52314"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00013/oH0rnZD7RASqhv1Oos2uJQ.png"
+   "colors_from": "https://assets.jumptoon.com/series/S00013/oH0rnZD7RASqhv1Oos2uJQ.png",
+   "thumb_v": 2
   },
   "S00014": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -293,7 +306,7 @@
    "kind": "連載",
    "title": "仕えたお嬢様がお坊ちゃまになった",
    "url": "https://jumptoon.com/series/S00014/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -303,12 +316,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#FDFDFE",
     "#FE8CA5"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00014/vHrlr5rnQqO5IRiLZUh1kA.png"
+   "colors_from": "https://assets.jumptoon.com/series/S00014/vHrlr5rnQqO5IRiLZUh1kA.png",
+   "thumb_v": 2
   },
   "S00015": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -316,7 +330,7 @@
    "kind": "連載",
    "title": "お別れを希望します。",
    "url": "https://jumptoon.com/series/S00015/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -326,12 +340,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#DABD74",
     "#6C92F2"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00015/W0WTEwJESvqM-r-tu3NI3w.png"
+   "colors_from": "https://assets.jumptoon.com/series/S00015/W0WTEwJESvqM-r-tu3NI3w.png",
+   "thumb_v": 2
   },
   "S00016": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -339,7 +354,7 @@
    "kind": "連載",
    "title": "2次元彼氏の攻略方法",
    "url": "https://jumptoon.com/series/S00016/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -349,12 +364,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#ED5532",
     "#ED8B7D"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00016/XWgiSfbXSr6Wr3uddkuHIw.png"
+   "colors_from": "https://assets.jumptoon.com/series/S00016/XWgiSfbXSr6Wr3uddkuHIw.png",
+   "thumb_v": 2
   },
   "S00017": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -362,7 +378,7 @@
    "kind": "連載",
    "title": "NEVE -溶けることのない汚れた雪-",
    "url": "https://jumptoon.com/series/S00017/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -372,12 +388,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#E2C5AB",
     "#012C33"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00017/FnTQMAZtR0SUDaUKUhwp1g.png"
+   "colors_from": "https://assets.jumptoon.com/series/S00017/FnTQMAZtR0SUDaUKUhwp1g.png",
+   "thumb_v": 2
   },
   "S00018": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -385,7 +402,7 @@
    "kind": "連載",
    "title": "不治の病にかかった皇女様はツンデレ騎士を手なずけたい",
    "url": "https://jumptoon.com/series/S00018/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-02-25",
    "authors": [],
    "schedule": "",
@@ -394,7 +411,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00018/ySm8g1B3Q6GaBJKj6ZqrZw.png",
+   "thumb_v": 2,
+   "colors": [
+    "#D9A28D",
+    "#FCF4DC"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00018/ySm8g1B3Q6GaBJKj6ZqrZw.png"
   },
   "S00019": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -402,7 +426,7 @@
    "kind": "連載",
    "title": "殺人鬼の子を産んだ",
    "url": "https://jumptoon.com/series/S00019/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-05-25",
    "authors": [],
    "schedule": "",
@@ -411,7 +435,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00019/wac7IuNkRXGnZiFuDiuaMQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#04053B",
+    "#5252A5"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00019/wac7IuNkRXGnZiFuDiuaMQ.jpg"
   },
   "S00020": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -419,7 +450,7 @@
    "kind": "連載",
    "title": "DREAM!ing",
    "url": "https://jumptoon.com/series/S00020/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -428,7 +459,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00020/voMma0hLQTGq3zBQ6sp1kA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#4B5A75",
+    "#9BE1FA"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00020/voMma0hLQTGq3zBQ6sp1kA.jpg"
   },
   "S00021": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -436,7 +474,7 @@
    "kind": "連載",
    "title": "DREAM!ing ～東雲学園の日常～",
    "url": "https://jumptoon.com/series/S00021/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -445,7 +483,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00021/rTJi2wKwT8ux4IzM4HBh6A.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#01CCFF",
+    "#FE99CB"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00021/rTJi2wKwT8ux4IzM4HBh6A.jpg"
   },
   "S00022": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -453,7 +498,7 @@
    "kind": "連載",
    "title": "あいにくるって",
    "url": "https://jumptoon.com/series/S00022/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -462,7 +507,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00022/vJnIlA73Qyyh382FaXfx9g.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FECCD2",
+    "#FF2473"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00022/vJnIlA73Qyyh382FaXfx9g.jpg"
   },
   "S00023": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -470,7 +522,7 @@
    "kind": "連載",
    "title": "スリルな彼女",
    "url": "https://jumptoon.com/series/S00023/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -479,7 +531,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00023/RtYJ5fFnRlCpXvRcBE-stw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FFFFFF",
+    "#E16593"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00023/RtYJ5fFnRlCpXvRcBE-stw.jpg"
   },
   "S00024": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -487,7 +546,7 @@
    "kind": "連載",
    "title": "ホワイトアウト",
    "url": "https://jumptoon.com/series/S00024/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -497,12 +556,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#3C3BFD",
     "#1A1334"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00024/1dsH-4ycQu6XP06GxspFtg.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00024/1dsH-4ycQu6XP06GxspFtg.jpg",
+   "thumb_v": 2
   },
   "S00025": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -510,7 +570,7 @@
    "kind": "連載",
    "title": "マッチングアプリで嘘をついたら",
    "url": "https://jumptoon.com/series/S00025/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -519,7 +579,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00025/5zgK-gPUTM-RUoFLGRM99w.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#A3825D",
+    "#FDAAFD"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00025/5zgK-gPUTM-RUoFLGRM99w.jpg"
   },
   "S00026": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -527,7 +594,7 @@
    "kind": "連載",
    "title": "リバースタワーダンジョン",
    "url": "https://jumptoon.com/series/S00026/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -536,7 +603,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00026/lfeDoQAzTcGtlmUFhRd-NQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FEFD43",
+    "#FAC43C"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00026/lfeDoQAzTcGtlmUFhRd-NQ.jpg"
   },
   "S00027": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -544,7 +618,7 @@
    "kind": "連載",
    "title": "最後まで行く",
    "url": "https://jumptoon.com/series/S00027/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -553,7 +627,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00027/eQlvFoapStKbFPVIdbIFDg.png",
+   "thumb_v": 2,
+   "colors": [
+    "#FE0100",
+    "#AC213A"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00027/eQlvFoapStKbFPVIdbIFDg.png"
   },
   "S00028": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -561,7 +642,7 @@
    "kind": "連載",
    "title": "誰にも言えない",
    "url": "https://jumptoon.com/series/S00028/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -570,7 +651,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00028/4j9hhBraS_yNaWDVr-3OFQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#343B55",
+    "#54111A"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00028/4j9hhBraS_yNaWDVr-3OFQ.jpg"
   },
   "S00029": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -578,7 +666,7 @@
    "kind": "連載",
    "title": "タテの国",
    "url": "https://jumptoon.com/series/S00029/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -587,7 +675,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00029/CPa0Gw01SSeaeiv1J_birw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#1D334C",
+    "#BEC37B"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00029/CPa0Gw01SSeaeiv1J_birw.jpg"
   },
   "S00030": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -595,7 +690,7 @@
    "kind": "連載",
    "title": "地獄楽 カラー版",
    "url": "https://jumptoon.com/series/S00030/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -605,12 +700,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#EC0272",
     "#F6EB45"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00030/WnILYsESSu2S-RcMjpvZnw.png"
+   "colors_from": "https://assets.jumptoon.com/series/S00030/WnILYsESSu2S-RcMjpvZnw.png",
+   "thumb_v": 2
   },
   "S00031": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -618,7 +714,7 @@
    "kind": "連載",
    "title": "ロマンティック・キラー",
    "url": "https://jumptoon.com/series/S00031/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -627,7 +723,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00031/M-2h_ZJvSLi74O2nUDRUJQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#BA524D",
+    "#FECB6B"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00031/M-2h_ZJvSLi74O2nUDRUJQ.jpg"
   },
   "S00032": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -635,7 +738,7 @@
    "kind": "連載",
    "title": "顔がこの世に向いてない。",
    "url": "https://jumptoon.com/series/S00032/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -644,7 +747,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00032/d-QVRjmETlaNxBPeAHjwaA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#465B76",
+    "#F49BBB"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00032/d-QVRjmETlaNxBPeAHjwaA.jpg"
   },
   "S00033": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -652,7 +762,7 @@
    "kind": "連載",
    "title": "氷の城壁",
    "url": "https://jumptoon.com/series/S00033/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -662,12 +772,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#00CFD1",
     "#D7B9A1"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00033/hQxmSpetQQWLOuZSD5nvoQ.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00033/hQxmSpetQQWLOuZSD5nvoQ.jpg",
+   "thumb_v": 2
   },
   "S00034": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -675,7 +786,7 @@
    "kind": "連載",
    "title": "ブラックナイトパレード",
    "url": "https://jumptoon.com/series/S00034/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -684,7 +795,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00034/dHIyjxbQRRi_ImWztjUDMg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FEFEFE",
+    "#D80D1A"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00034/dHIyjxbQRRi_ImWztjUDMg.jpg"
   },
   "S00035": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -692,7 +810,7 @@
    "kind": "連載",
    "title": "悪役令嬢がポンコツすぎて、王子と婚約破棄に至りません",
    "url": "https://jumptoon.com/series/S00035/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -701,7 +819,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00035/FChmFl_4QlSsExIqX834wA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#DC3A73",
+    "#328BFF"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00035/FChmFl_4QlSsExIqX834wA.jpg"
   },
   "S00036": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -709,7 +834,7 @@
    "kind": "連載",
    "title": "可愛めヤンキーと血だまりの君",
    "url": "https://jumptoon.com/series/S00036/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -719,12 +844,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#D3B5DC",
     "#C2014C"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00036/xTazvjPxQj6qQcjXsCsG2Q.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00036/xTazvjPxQj6qQcjXsCsG2Q.jpg",
+   "thumb_v": 2
   },
   "S00037": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -732,7 +858,7 @@
    "kind": "連載",
    "title": "龍王の寵愛 花嫁は草原に乱れ咲く",
    "url": "https://jumptoon.com/series/S00037/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -741,7 +867,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00037/CA-iOraIQaKQX8VrHNy2FA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FAD3BE",
+    "#7D2C24"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00037/CA-iOraIQaKQX8VrHNy2FA.jpg"
   },
   "S00038": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -749,7 +882,7 @@
    "kind": "連載",
    "title": "ABYSS―死んだらイケメン＆天才少女!?―",
    "url": "https://jumptoon.com/series/S00038/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -759,12 +892,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#FCF3E5",
     "#E59B82"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00038/vKdXjR_bQI-SVWNjkjSiyg.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00038/vKdXjR_bQI-SVWNjkjSiyg.jpg",
+   "thumb_v": 2
   },
   "S00039": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -772,7 +906,7 @@
    "kind": "連載",
    "title": "Mirage Of Mirror",
    "url": "https://jumptoon.com/series/S00039/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -781,7 +915,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00039/yED4qsXsTIqRoCj0gB82ZQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#BC9A83",
+    "#44211C"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00039/yED4qsXsTIqRoCj0gB82ZQ.jpg"
   },
   "S00040": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -789,7 +930,7 @@
    "kind": "連載",
    "title": "キョロ充に花束を",
    "url": "https://jumptoon.com/series/S00040/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -798,7 +939,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00040/cE-ppirKTzuAcbGUjgOMaQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#83945A",
+    "#AC8383"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00040/cE-ppirKTzuAcbGUjgOMaQ.jpg"
   },
   "S00041": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -806,7 +954,7 @@
    "kind": "連載",
    "title": "クロス×ラブ",
    "url": "https://jumptoon.com/series/S00041/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -815,7 +963,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00041/UFM0pEvWTMilIz-b_E154w.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#ECCCD3",
+    "#A5614A"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00041/UFM0pEvWTMilIz-b_E154w.jpg"
   },
   "S00042": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -823,7 +978,7 @@
    "kind": "連載",
    "title": "ゴーストウェディング～オレとアイツの霊婚式！～",
    "url": "https://jumptoon.com/series/S00042/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -833,12 +988,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#FEEBD3",
     "#FD135B"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00042/jph_XrCfSqqqi5LssyfXUg.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00042/jph_XrCfSqqqi5LssyfXUg.jpg",
+   "thumb_v": 2
   },
   "S00043": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -846,7 +1002,7 @@
    "kind": "連載",
    "title": "コータロー君は嘘つき",
    "url": "https://jumptoon.com/series/S00043/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -856,12 +1012,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#8B7D73",
     "#E4E3C6"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00043/n_hNcfRpR3aJOIoXFw-pXA.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00043/n_hNcfRpR3aJOIoXFw-pXA.jpg",
+   "thumb_v": 2
   },
   "S00044": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -869,7 +1026,7 @@
    "kind": "連載",
    "title": "この夜が明けたら もう一度君に恋をする。",
    "url": "https://jumptoon.com/series/S00044/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -878,7 +1035,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00044/1zsg1sk1TM-DgI5PLEwEFA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#F5F4FA",
+    "#C49BA3"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00044/1zsg1sk1TM-DgI5PLEwEFA.jpg"
   },
   "S00045": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -886,7 +1050,7 @@
    "kind": "連載",
    "title": "サレタガワのブルー",
    "url": "https://jumptoon.com/series/S00045/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -895,7 +1059,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00045/AvQZMPsXTxGv2lJG0dsM4A.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#9276EF",
+    "#5473FD"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00045/AvQZMPsXTxGv2lJG0dsM4A.jpg"
   },
   "S00046": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -903,7 +1074,7 @@
    "kind": "連載",
    "title": "すきときす",
    "url": "https://jumptoon.com/series/S00046/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -912,7 +1083,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00046/gohP8u8-RTS2hyD1pwkj6Q.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#DDB383",
+    "#FEFCF3"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00046/gohP8u8-RTS2hyD1pwkj6Q.jpg"
   },
   "S00047": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -920,7 +1098,7 @@
    "kind": "連載",
    "title": "ないものねだりな僕たちは",
    "url": "https://jumptoon.com/series/S00047/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -929,7 +1107,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00047/X8kPFGzSQqWnA2Ojtnwcnw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#33ACF2",
+    "#944B5D"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00047/X8kPFGzSQqWnA2Ojtnwcnw.jpg"
   },
   "S00048": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -937,7 +1122,7 @@
    "kind": "連載",
    "title": "ぽちゃっと恋をメシあがれ！",
    "url": "https://jumptoon.com/series/S00048/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -946,7 +1131,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00048/rH2dA_cJRqS8GOQmKTNZog.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FFFCAF",
+    "#A4BBDB"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00048/rH2dA_cJRqS8GOQmKTNZog.jpg"
   },
   "S00049": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -954,7 +1146,7 @@
    "kind": "連載",
    "title": "ミスコン炎上宣言！～わたしたち清く正しく炎上します～",
    "url": "https://jumptoon.com/series/S00049/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -964,12 +1156,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#FDFEFD",
     "#C39394"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00049/kuZ7ba8FRKar-L91H0nzJg.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00049/kuZ7ba8FRKar-L91H0nzJg.jpg",
+   "thumb_v": 2
   },
   "S00050": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -977,7 +1170,7 @@
    "kind": "連載",
    "title": "ルナルカムーン",
    "url": "https://jumptoon.com/series/S00050/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -987,12 +1180,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#9492D4",
     "#23357C"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00050/7TkVu5CVT9yaOZKu8eI1XA.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00050/7TkVu5CVT9yaOZKu8eI1XA.jpg",
+   "thumb_v": 2
   },
   "S00051": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1000,7 +1194,7 @@
    "kind": "連載",
    "title": "愛というか恋というか一生離さない",
    "url": "https://jumptoon.com/series/S00051/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1009,7 +1203,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00051/40HvKqYBR5-WBPYn9dhwBQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#F1D5D4",
+    "#C49593"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00051/40HvKqYBR5-WBPYn9dhwBQ.jpg"
   },
   "S00052": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1017,7 +1218,7 @@
    "kind": "連載",
    "title": "婚活デッドオアアライヴ",
    "url": "https://jumptoon.com/series/S00052/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1027,12 +1228,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#CA0101",
     "#FEB495"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00052/mhytK4_fS1-EyF0fHxTxZA.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00052/mhytK4_fS1-EyF0fHxTxZA.jpg",
+   "thumb_v": 2
   },
   "S00053": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1040,7 +1242,7 @@
    "kind": "連載",
    "title": "死にたい人妻と溺愛強盗",
    "url": "https://jumptoon.com/series/S00053/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1050,12 +1252,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#814D56",
     "#DB8CDD"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00053/3gClyuKbQuGxHQdx_w8P_A.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00053/3gClyuKbQuGxHQdx_w8P_A.jpg",
+   "thumb_v": 2
   },
   "S00054": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1063,7 +1266,7 @@
    "kind": "連載",
    "title": "私が恋するチグハグくん",
    "url": "https://jumptoon.com/series/S00054/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1073,12 +1276,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#FDFEFE",
     "#FBF4AC"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00054/hkXbxH7PR1y7bcY2o77H-A.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00054/hkXbxH7PR1y7bcY2o77H-A.jpg",
+   "thumb_v": 2
   },
   "S00055": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1086,7 +1290,7 @@
    "kind": "連載",
    "title": "時をかけるワイフ",
    "url": "https://jumptoon.com/series/S00055/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1095,7 +1299,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00055/3210YoLaRwaEmf2ZJNSQKQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#F3E3C4",
+    "#94E5FF"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00055/3210YoLaRwaEmf2ZJNSQKQ.jpg"
   },
   "S00056": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1103,7 +1314,7 @@
    "kind": "連載",
    "title": "泥沼婚活～王子様なんていない～",
    "url": "https://jumptoon.com/series/S00056/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1113,12 +1324,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#53556A",
     "#BD8AD9"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00056/g3kFgYBNQLWr9VB-IyBOgg.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00056/g3kFgYBNQLWr9VB-IyBOgg.jpg",
+   "thumb_v": 2
   },
   "S00057": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1126,7 +1338,7 @@
    "kind": "連載",
    "title": "転生した偽り姫は皇太子殿下のお気に入り！",
    "url": "https://jumptoon.com/series/S00057/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1136,12 +1348,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#DB4B43",
     "#F593A3"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00057/gONpBN3bQOWwZ8E9cV4VOA.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00057/gONpBN3bQOWwZ8E9cV4VOA.jpg",
+   "thumb_v": 2
   },
   "S00058": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1149,7 +1362,7 @@
    "kind": "連載",
    "title": "奈落の花",
    "url": "https://jumptoon.com/series/S00058/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1158,7 +1371,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00058/81Vy9td0R4KEvVe9toCnsA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#EACB9C",
+    "#DD967B"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00058/81Vy9td0R4KEvVe9toCnsA.jpg"
   },
   "S00059": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1166,7 +1386,7 @@
    "kind": "連載",
    "title": "未完成婚",
    "url": "https://jumptoon.com/series/S00059/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1175,7 +1395,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00059/HBZ1qNb_R3yTQ-rRMPNjSg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FF78A0",
+    "#E4C3ED"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00059/HBZ1qNb_R3yTQ-rRMPNjSg.jpg"
   },
   "S00060": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1183,7 +1410,7 @@
    "kind": "連載",
    "title": "未成年はきゅー血禁止です！",
    "url": "https://jumptoon.com/series/S00060/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1192,7 +1419,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00060/PMBzldz-RAOfsZJZmeI58A.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#D47583",
+    "#FB66A4"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00060/PMBzldz-RAOfsZJZmeI58A.jpg"
   },
   "S00061": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1200,7 +1434,7 @@
    "kind": "連載",
    "title": "明日からは清楚さん～記憶喪失のフリして私、脱ギャルします！",
    "url": "https://jumptoon.com/series/S00061/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1210,12 +1444,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#CDBA8B",
     "#CFE779"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00061/_P67RixbQuKCg7PYPAVJOg.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00061/_P67RixbQuKCg7PYPAVJOg.jpg",
+   "thumb_v": 2
   },
   "S00062": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1223,7 +1458,7 @@
    "kind": "連載",
    "title": "冷たいベッドの上で。",
    "url": "https://jumptoon.com/series/S00062/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1232,7 +1467,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00062/otZ-TZchSG-0PU-V2y8AWw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FEF3F2",
+    "#A3ABE4"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00062/otZ-TZchSG-0PU-V2y8AWw.jpg"
   },
   "S00063": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1240,7 +1482,7 @@
    "kind": "連載",
    "title": "追放ヒロイン",
    "url": "https://jumptoon.com/series/S00063/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1250,12 +1492,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#FEB3C4",
     "#DB7383"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00063/CD9m_KY2R2q0imgji7KOsg.png"
+   "colors_from": "https://assets.jumptoon.com/series/S00063/CD9m_KY2R2q0imgji7KOsg.png",
+   "thumb_v": 2
   },
   "S00065": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1263,7 +1506,7 @@
    "kind": "連載",
    "title": "ドリキャン!!",
    "url": "https://jumptoon.com/series/S00065/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1272,7 +1515,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00065/qmCb_FPGS-60r_WdzVBaYg.png",
+   "thumb_v": 2,
+   "colors": [
+    "#7A0006",
+    "#DC6401"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00065/qmCb_FPGS-60r_WdzVBaYg.png"
   },
   "S00066": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1280,7 +1530,7 @@
    "kind": "連載",
    "title": "魔王の娘に生まれました",
    "url": "https://jumptoon.com/series/S00066/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1289,7 +1539,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00066/03JXJ7wdQlGrctlXV4UAfQ.png",
+   "thumb_v": 2,
+   "colors": [
+    "#FDFEFE",
+    "#835433"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00066/03JXJ7wdQlGrctlXV4UAfQ.png"
   },
   "S00068": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1297,7 +1554,7 @@
    "kind": "連載",
    "title": "異世界スーサイド・スクワッド",
    "url": "https://jumptoon.com/series/S00068/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1306,7 +1563,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00068/el4vlI71Tgm7dGQ6it2_qg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#EBECA5",
+    "#EC2C3E"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00068/el4vlI71Tgm7dGQ6it2_qg.jpg"
   },
   "S00069": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1314,7 +1578,7 @@
    "kind": "連載",
    "title": "黒龍恋人",
    "url": "https://jumptoon.com/series/S00069/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-05-25",
    "authors": [],
    "schedule": "",
@@ -1323,7 +1587,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00069/We1Vi1bkRXyjttDYYcGl9g.png",
+   "thumb_v": 2,
+   "colors": [
+    "#ECCDA5",
+    "#DB754B"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00069/We1Vi1bkRXyjttDYYcGl9g.png"
   },
   "S00071": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1331,7 +1602,7 @@
    "kind": "連載",
    "title": "黄昏のアバンチュール",
    "url": "https://jumptoon.com/series/S00071/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-05-25",
    "authors": [],
    "schedule": "",
@@ -1340,7 +1611,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00071/8RyDpmXmR4yMkuV8-5sj8A.png",
+   "thumb_v": 2,
+   "colors": [
+    "#DA7C4C",
+    "#F5A375"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00071/8RyDpmXmR4yMkuV8-5sj8A.png"
   },
   "S00072": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1348,7 +1626,7 @@
    "kind": "連載",
    "title": "カンフーカンパニー",
    "url": "https://jumptoon.com/series/S00072/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1357,7 +1635,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00072/-EU23iPGTF-zVn4ZRKe5Sw.png",
+   "thumb_v": 2,
+   "colors": [
+    "#E5BCB4",
+    "#7B7D85"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00072/-EU23iPGTF-zVn4ZRKe5Sw.png"
   },
   "S00073": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1365,7 +1650,7 @@
    "kind": "連載",
    "title": "失踪 -MISSING-",
    "url": "https://jumptoon.com/series/S00073/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1374,7 +1659,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00073/u5okCNAJSZy7kci3dUkCsw.png",
+   "thumb_v": 2,
+   "colors": [
+    "#645C9D",
+    "#140C34"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00073/u5okCNAJSZy7kci3dUkCsw.png"
   },
   "S00074": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1382,7 +1674,7 @@
    "kind": "連載",
    "title": "All About Money",
    "url": "https://jumptoon.com/series/S00074/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1391,7 +1683,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00074/PpeNPRA4Q0K1gWPqKxPSZQ.png",
+   "thumb_v": 2,
+   "colors": [
+    "#949492",
+    "#2B3C51"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00074/PpeNPRA4Q0K1gWPqKxPSZQ.png"
   },
   "S00077": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1399,7 +1698,7 @@
    "kind": "連載",
    "title": "監禁区域レベルX",
    "url": "https://jumptoon.com/series/S00077/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1408,7 +1707,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00077/TrT_4abRR9qx7XZa5QyCHg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#3C3B7B",
+    "#E28BAC"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00077/TrT_4abRR9qx7XZa5QyCHg.jpg"
   },
   "S00078": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1416,7 +1722,7 @@
    "kind": "連載",
    "title": "小悪魔教師サイコ",
    "url": "https://jumptoon.com/series/S00078/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1425,7 +1731,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00078/ovNTs3MvS5ebkBsqEbjURQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#EB008B",
+    "#CBB5FD"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00078/ovNTs3MvS5ebkBsqEbjURQ.jpg"
   },
   "S00079": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1433,7 +1746,7 @@
    "kind": "連載",
    "title": "わたしの家族飼育日記",
    "url": "https://jumptoon.com/series/S00079/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1442,7 +1755,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00079/GuihNSk4Ry-qPo6h12bn3g.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FF017E",
+    "#813B72"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00079/GuihNSk4Ry-qPo6h12bn3g.jpg"
   },
   "S00080": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1450,7 +1770,7 @@
    "kind": "連載",
    "title": "三姉妹のお仕事",
    "url": "https://jumptoon.com/series/S00080/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1459,7 +1779,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00080/zfRwB03vT62CWZvI63_LNQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#ADBEF9",
+    "#53598C"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00080/zfRwB03vT62CWZvI63_LNQ.jpg"
   },
   "S00081": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1467,7 +1794,7 @@
    "kind": "連載",
    "title": "狂愛学園オンライン ―好感度0＝デッドエンド―",
    "url": "https://jumptoon.com/series/S00081/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1476,7 +1803,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00081/HtMDDTfUR2i-XXMkde37UQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#8B4C55",
+    "#9A0004"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00081/HtMDDTfUR2i-XXMkde37UQ.jpg"
   },
   "S00082": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1484,7 +1818,7 @@
    "kind": "連載",
    "title": "かたわれ令嬢が男装する理由",
    "url": "https://jumptoon.com/series/S00082/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1493,7 +1827,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00082/FkVC9ZnTTPe6WC41HBkadQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#E3D4E5",
+    "#833D54"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00082/FkVC9ZnTTPe6WC41HBkadQ.jpg"
   },
   "S00083": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1501,7 +1842,7 @@
    "kind": "連載",
    "title": "傷だらけ聖女より報復をこめて",
    "url": "https://jumptoon.com/series/S00083/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1510,7 +1851,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00083/sviQ92aLRUqyyfPdezyP0w.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#EBD4CC",
+    "#B30D12"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00083/sviQ92aLRUqyyfPdezyP0w.jpg"
   },
   "S00084": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1518,7 +1866,7 @@
    "kind": "連載",
    "title": "２度目の処刑はお断りです",
    "url": "https://jumptoon.com/series/S00084/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1527,7 +1875,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00084/zQgtW_8EQSe8Z9vXiQLbNQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FDF2C3",
+    "#7B5545"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00084/zQgtW_8EQSe8Z9vXiQLbNQ.jpg"
   },
   "S00085": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1535,7 +1890,7 @@
    "kind": "連載",
    "title": "シンデレラ・コンプレックス",
    "url": "https://jumptoon.com/series/S00085/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1544,7 +1899,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00085/KHfVVK60SjCvlCZ1GHoBaw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FCCCC4",
+    "#BC63AC"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00085/KHfVVK60SjCvlCZ1GHoBaw.jpg"
   },
   "S00086": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1552,7 +1914,7 @@
    "kind": "連載",
    "title": "絶倫賢者とヒミツの契約",
    "url": "https://jumptoon.com/series/S00086/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1562,12 +1924,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#F2BBBC",
     "#FE8BA4"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00086/xf2HzDNOSde4DHbGuQEyXQ.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00086/xf2HzDNOSde4DHbGuQEyXQ.jpg",
+   "thumb_v": 2
   },
   "S00087": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1575,7 +1938,7 @@
    "kind": "連載",
    "title": "婚約を破棄された悪役令嬢は荒野に生きる。",
    "url": "https://jumptoon.com/series/S00087/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1585,12 +1948,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#6C4B8B",
     "#BD8AAB"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00087/A_GAHpUiQ4GtHLCDzSjE-A.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00087/A_GAHpUiQ4GtHLCDzSjE-A.jpg",
+   "thumb_v": 2
   },
   "S00088": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1598,7 +1962,7 @@
    "kind": "連載",
    "title": "余命3ヶ月のサレ夫",
    "url": "https://jumptoon.com/series/S00088/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1607,7 +1971,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00088/2BlT85C0R12yQY8XA94Bxw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FE002C",
+    "#9B6373"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00088/2BlT85C0R12yQY8XA94Bxw.jpg"
   },
   "S00089": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1615,7 +1986,7 @@
    "kind": "連載",
    "title": "逆行令嬢の復讐計画",
    "url": "https://jumptoon.com/series/S00089/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1624,7 +1995,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00089/juQgQjt5TPaY9i6iczuLxA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#DCEAF4",
+    "#B27574"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00089/juQgQjt5TPaY9i6iczuLxA.jpg"
   },
   "S00090": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1632,7 +2010,7 @@
    "kind": "連載",
    "title": "消える私に夫の愛はいりません",
    "url": "https://jumptoon.com/series/S00090/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1641,7 +2019,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00090/kEVKkCE6R8yANWHoJA5NaQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#DCBBFD",
+    "#232D4B"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00090/kEVKkCE6R8yANWHoJA5NaQ.jpg"
   },
   "S00091": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1649,7 +2034,7 @@
    "kind": "連載",
    "title": "セイサイのシナリオ",
    "url": "https://jumptoon.com/series/S00091/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1658,7 +2043,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00091/cn1dAGAkRiusS3-jJPNhRw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#4B3B75",
+    "#1D1C3B"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00091/cn1dAGAkRiusS3-jJPNhRw.jpg"
   },
   "S00092": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1666,7 +2058,7 @@
    "kind": "連載",
    "title": "政略婚皇后は復讐の毒に咲く",
    "url": "https://jumptoon.com/series/S00092/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1675,7 +2067,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00092/xcl4NtcCRjKE4H-Hqo48fQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#F2D4FD",
+    "#EB4549"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00092/xcl4NtcCRjKE4H-Hqo48fQ.jpg"
   },
   "S00093": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1683,7 +2082,7 @@
    "kind": "連載",
    "title": "狂愛と純愛",
    "url": "https://jumptoon.com/series/S00093/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1692,7 +2091,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00093/5Tuf9XT0Qg-t7VaGDR3Myg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#CAA4A3",
+    "#F3E5BB"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00093/5Tuf9XT0Qg-t7VaGDR3Myg.jpg"
   },
   "S00094": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1700,7 +2106,7 @@
    "kind": "連載",
    "title": "宝石少女は涙を流さない",
    "url": "https://jumptoon.com/series/S00094/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1709,7 +2115,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00094/gLIMYt_QRbCUGZ03bmfG3g.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#649ADD",
+    "#1C2C63"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00094/gLIMYt_QRbCUGZ03bmfG3g.jpg"
   },
   "S00095": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1717,7 +2130,7 @@
    "kind": "連載",
    "title": "華麗なる復讐",
    "url": "https://jumptoon.com/series/S00095/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1726,7 +2139,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00095/1kfJzpmsSWyawfAXEMPtog.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#6C2C2B",
+    "#5B33D1"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00095/1kfJzpmsSWyawfAXEMPtog.jpg"
   },
   "S00096": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1734,7 +2154,7 @@
    "kind": "連載",
    "title": "純潔を失った聖女が愛に触れたら",
    "url": "https://jumptoon.com/series/S00096/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1743,7 +2163,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00096/t9nkTytXRVejY2rVSwmdSQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#7493C1",
+    "#9BBDDA"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00096/t9nkTytXRVejY2rVSwmdSQ.jpg"
   },
   "S00097": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1751,7 +2178,7 @@
    "kind": "連載",
    "title": "ゼロ0～時空魔法で未来を超える～",
    "url": "https://jumptoon.com/series/S00097/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1760,7 +2187,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00097/9NGx4-8lQdyI-TlOHPpuvA.png",
+   "thumb_v": 2,
+   "colors": [
+    "#ABECF3",
+    "#43ACB5"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00097/9NGx4-8lQdyI-TlOHPpuvA.png"
   },
   "S00098": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1768,7 +2202,7 @@
    "kind": "連載",
    "title": "俺の部下は心の声が騒がしい！",
    "url": "https://jumptoon.com/series/S00098/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1777,7 +2211,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00098/XtXxZ-Y7QVS9BG3ydbEJRw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FEF5F6",
+    "#ED7375"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00098/XtXxZ-Y7QVS9BG3ydbEJRw.jpg"
   },
   "S00099": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1785,7 +2226,7 @@
    "kind": "連載",
    "title": "骨董魔法具は令嬢アリスに囁く～王室古物商の事件録～",
    "url": "https://jumptoon.com/series/S00099/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1795,12 +2236,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#6C62E3",
     "#CCB0F2"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00099/RGP-K_TQRTGmVHJsjY75AQ.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00099/RGP-K_TQRTGmVHJsjY75AQ.jpg",
+   "thumb_v": 2
   },
   "S00100": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1808,7 +2250,7 @@
    "kind": "連載",
    "title": "JKヤクザ、戦国を征く",
    "url": "https://jumptoon.com/series/S00100/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1818,12 +2260,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#631419",
     "#FF6B0A"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00100/Q0ZYjLHsQlivbndqxAJr0w.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00100/Q0ZYjLHsQlivbndqxAJr0w.jpg",
+   "thumb_v": 2
   },
   "S00101": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1831,7 +2274,7 @@
    "kind": "連載",
    "title": "Thunderbolt Fantasy 東離劍遊紀",
    "url": "https://jumptoon.com/series/S00101/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1840,7 +2283,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00101/BeyJurr5Qiqe1K08n6uqtA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#93B3D4",
+    "#43A5F9"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00101/BeyJurr5Qiqe1K08n6uqtA.jpg"
   },
   "S00102": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1848,7 +2298,7 @@
    "kind": "連載",
    "title": "リアコイ!",
    "url": "https://jumptoon.com/series/S00102/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1857,7 +2307,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00102/nzS5dibsRTiK4AZg0ygzYQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#5C3324",
+    "#BB7C64"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00102/nzS5dibsRTiK4AZg0ygzYQ.jpg"
   },
   "S00103": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1865,7 +2322,7 @@
    "kind": "連載",
    "title": "シンデレラに「ざまぁ」されそうな意地悪な義姉です～転生した私は足を守るため悪役令嬢になります～",
    "url": "https://jumptoon.com/series/S00103/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1874,7 +2331,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00103/goQRc8eKSKm519tbs812Fw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#533C5B",
+    "#FE0000"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00103/goQRc8eKSKm519tbs812Fw.jpg"
   },
   "S00104": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1882,7 +2346,7 @@
    "kind": "連載",
    "title": "サムライ神剣",
    "url": "https://jumptoon.com/series/S00104/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1891,7 +2355,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00104/3F7k8qbWQ1C3GAr3raClbA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#5C5CB5",
+    "#848ECA"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00104/3F7k8qbWQ1C3GAr3raClbA.jpg"
   },
   "S00105": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1899,7 +2370,7 @@
    "kind": "連載",
    "title": "キスシーンは代役不可です",
    "url": "https://jumptoon.com/series/S00105/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1908,7 +2379,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00105/iKZLSzpZSxSLHJvMZlcxqg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#6573AD",
+    "#D36D33"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00105/iKZLSzpZSxSLHJvMZlcxqg.jpg"
   },
   "S00106": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1916,7 +2394,7 @@
    "kind": "連載",
    "title": "ポチ無双",
    "url": "https://jumptoon.com/series/S00106/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1926,12 +2404,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#FEBB7D",
     "#54245D"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00106/kxw5iyCxTi2cE5t9V1BQZQ.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00106/kxw5iyCxTi2cE5t9V1BQZQ.jpg",
+   "thumb_v": 2
   },
   "S00107": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1939,7 +2418,7 @@
    "kind": "連載",
    "title": "妻が口をきいてくれません",
    "url": "https://jumptoon.com/series/S00107/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-01-23",
    "authors": [],
    "schedule": "",
@@ -1948,7 +2427,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00107/dvFJHxDeS9-pyn89hS8yNQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FFFFFF",
+    "#8BBB21"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00107/dvFJHxDeS9-pyn89hS8yNQ.jpg"
   },
   "S00108": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1956,7 +2442,7 @@
    "kind": "連載",
    "title": "悪役令嬢は死神パパに復讐がしたいのに！ ～人生2周目、パパの心の声が可愛すぎてまさかの愛され物語！？～",
    "url": "https://jumptoon.com/series/S00108/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1965,7 +2451,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00108/_fmdtzOUQwaWRIAVE472YA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#442382",
+    "#9B642C"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00108/_fmdtzOUQwaWRIAVE472YA.jpg"
   },
   "S00110": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1973,7 +2466,7 @@
    "kind": "連載",
    "title": "食卓の下のブルー",
    "url": "https://jumptoon.com/series/S00110/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1982,7 +2475,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00110/vOndqBHrQsyPuB4SZ8zFOQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FFFEFD",
+    "#6A5D5A"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00110/vOndqBHrQsyPuB4SZ8zFOQ.jpg"
   },
   "S00111": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -1990,7 +2490,7 @@
    "kind": "連載",
    "title": "推しは私が守る",
    "url": "https://jumptoon.com/series/S00111/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -1999,7 +2499,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00111/8kftpcNuTf2RgQbVf9jsBg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#D4CCD4",
+    "#FD9CB4"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00111/8kftpcNuTf2RgQbVf9jsBg.jpg"
   },
   "S00112": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2007,7 +2514,7 @@
    "kind": "連載",
    "title": "Solo for Two～あなたに捧ぐヴァリエーション～",
    "url": "https://jumptoon.com/series/S00112/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2016,7 +2523,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00112/AcvJCOWLQCKQP9tcDIguRA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#7B746C",
+    "#BB9C5E"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00112/AcvJCOWLQCKQP9tcDIguRA.jpg"
   },
   "S00113": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2024,7 +2538,7 @@
    "kind": "連載",
    "title": "不滅者の終活",
    "url": "https://jumptoon.com/series/S00113/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2033,7 +2547,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00113/FuFBiEovSieowgx5xJ3t9g.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FCFDFD",
+    "#9CA3B5"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00113/FuFBiEovSieowgx5xJ3t9g.jpg"
   },
   "S00114": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2041,7 +2562,7 @@
    "kind": "連載",
    "title": "MESSIAH COMPLEX：メサイアコンプレックス",
    "url": "https://jumptoon.com/series/S00114/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2050,7 +2571,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00114/ZnoRDLwZTiuvSuPivBUgyw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#000000",
+    "#6A646C"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00114/ZnoRDLwZTiuvSuPivBUgyw.jpg"
   },
   "S00115": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2058,7 +2586,7 @@
    "kind": "連載",
    "title": "月夜幻談",
    "url": "https://jumptoon.com/series/S00115/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2067,7 +2595,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00115/iSAhZdHKTQqrLWeMAC3Yzw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FEFEFE",
+    "#9D6A8B"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00115/iSAhZdHKTQqrLWeMAC3Yzw.jpg"
   },
   "S00116": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2075,7 +2610,7 @@
    "kind": "連載",
    "title": "堕落聖女に転生した私、3人の従者たちに抱かれて困ってます",
    "url": "https://jumptoon.com/series/S00116/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2084,7 +2619,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00116/BaMJFcO7TNCF-sT2aRox6g.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#BB94E3",
+    "#845C62"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00116/BaMJFcO7TNCF-sT2aRox6g.jpg"
   },
   "S00117": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2092,7 +2634,7 @@
    "kind": "連載",
    "title": "獣医師マリアは上手に生きたい",
    "url": "https://jumptoon.com/series/S00117/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2101,7 +2643,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00117/R8x0z7jWTjqG1SPzAsSV5g.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#B33334",
+    "#FFFBC5"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00117/R8x0z7jWTjqG1SPzAsSV5g.jpg"
   },
   "S00121": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2109,7 +2658,7 @@
    "kind": "連載",
    "title": "Maximum Fury：マキシマム・フューリー",
    "url": "https://jumptoon.com/series/S00121/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2118,7 +2667,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00121/5XefaUHIT7GRNgGQKhksdw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#9C5C5A",
+    "#D394CB"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00121/5XefaUHIT7GRNgGQKhksdw.jpg"
   },
   "S00126": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2126,7 +2682,7 @@
    "kind": "連載",
    "title": "転生したら古代言語が韓国語でした",
    "url": "https://jumptoon.com/series/S00126/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2135,7 +2691,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00126/yx1TBNByRhG3WaL40CMdZw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#F3F5F5",
+    "#8C92CD"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00126/yx1TBNByRhG3WaL40CMdZw.jpg"
   },
   "S00131": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2143,7 +2706,7 @@
    "kind": "連載",
    "title": "極少数",
    "url": "https://jumptoon.com/series/S00131/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2152,7 +2715,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00131/1B0GzpmRSfKvuIZKVJ_uDw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#D6C6B9",
+    "#AC7B73"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00131/1B0GzpmRSfKvuIZKVJ_uDw.jpg"
   },
   "S00133": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2160,7 +2730,7 @@
    "kind": "連載",
    "title": "エウリュディケはいない",
    "url": "https://jumptoon.com/series/S00133/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2169,7 +2739,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00133/nT1Kk2mQTG6bMoAfvrLHtg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#8CA4BC",
+    "#3D4353"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00133/nT1Kk2mQTG6bMoAfvrLHtg.jpg"
   },
   "S00140": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2177,7 +2754,7 @@
    "kind": "連載",
    "title": "夜は二つの名前がある",
    "url": "https://jumptoon.com/series/S00140/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2186,7 +2763,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00140/T1f_hxzvTnq0rTS6MSNOeQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#9CB373",
+    "#FAF4AB"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00140/T1f_hxzvTnq0rTS6MSNOeQ.jpg"
   },
   "S00141": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2194,7 +2778,7 @@
    "kind": "連載",
    "title": "ニンゲンですが魔王に嫁ぐことになりました",
    "url": "https://jumptoon.com/series/S00141/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2203,7 +2787,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00141/sb37LdFLQzGR6itp18wBxg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#8CA2DA",
+    "#3D347D"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00141/sb37LdFLQzGR6itp18wBxg.jpg"
   },
   "S00142": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2211,7 +2802,7 @@
    "kind": "連載",
    "title": "アドニス",
    "url": "https://jumptoon.com/series/S00142/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-04-03",
    "authors": [],
    "schedule": "",
@@ -2221,12 +2812,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#0B0405",
     "#9D3253"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00142/L7cngSWzTN-VfFMOKNly8g.png"
+   "colors_from": "https://assets.jumptoon.com/series/S00142/L7cngSWzTN-VfFMOKNly8g.png",
+   "thumb_v": 2
   },
   "S00143": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2234,7 +2826,7 @@
    "kind": "連載",
    "title": "転生したら王女様になりました",
    "url": "https://jumptoon.com/series/S00143/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2243,7 +2835,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00143/Qby7iyreQTCrdhLGy1RtAA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#E5525D",
+    "#CC9AA3"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00143/Qby7iyreQTCrdhLGy1RtAA.jpg"
   },
   "S00144": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2251,7 +2850,7 @@
    "kind": "連載",
    "title": "紳士の隠密な嗜好",
    "url": "https://jumptoon.com/series/S00144/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2260,7 +2859,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00144/C1Lyk6PmQqC075csbzYEDg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FD6C64",
+    "#FEEABD"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00144/C1Lyk6PmQqC075csbzYEDg.jpg"
   },
   "S00145": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2268,7 +2874,7 @@
    "kind": "連載",
    "title": "FLOWER WAR",
    "url": "https://jumptoon.com/series/S00145/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2277,7 +2883,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00145/uVuXlKFpS8eqoKP131ovXg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#151B25",
+    "#64616C"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00145/uVuXlKFpS8eqoKP131ovXg.jpg"
   },
   "S00146": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2285,7 +2898,7 @@
    "kind": "連載",
    "title": "レディーメイドクイーン",
    "url": "https://jumptoon.com/series/S00146/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2294,7 +2907,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00146/kycffkYTTM6o2iFl2elxag.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FEF3DC",
+    "#D2AB94"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00146/kycffkYTTM6o2iFl2elxag.jpg"
   },
   "S00147": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2302,7 +2922,7 @@
    "kind": "連載",
    "title": "BLESS",
    "url": "https://jumptoon.com/series/S00147/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2311,7 +2931,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00147/I3xDOoukSzy68ks4ngAMlg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#4D111E",
+    "#D42D3B"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00147/I3xDOoukSzy68ks4ngAMlg.jpg"
   },
   "S00148": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2319,7 +2946,7 @@
    "kind": "連載",
    "title": "静かニャるロマンス",
    "url": "https://jumptoon.com/series/S00148/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2328,7 +2955,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00148/ydS816nwTB-43ih_YK__XQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#F3F3F1",
+    "#FDB4AD"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00148/ydS816nwTB-43ih_YK__XQ.jpg"
   },
   "S00149": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2336,7 +2970,7 @@
    "kind": "連載",
    "title": "愛の掛け惨",
    "url": "https://jumptoon.com/series/S00149/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2345,7 +2979,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00149/ZIypNDtpQbapRqrsGn90Jg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#4B3483",
+    "#D54C4C"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00149/ZIypNDtpQbapRqrsGn90Jg.jpg"
   },
   "S00150": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2353,7 +2994,7 @@
    "kind": "連載",
    "title": "愛する人を殺す時、私は何を思うだろう",
    "url": "https://jumptoon.com/series/S00150/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2362,7 +3003,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00150/lSVPBDOxT4OIb3Yry3Kb6w.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#F3D4D4",
+    "#1D4996"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00150/lSVPBDOxT4OIb3Yry3Kb6w.jpg"
   },
   "S00151": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2370,7 +3018,7 @@
    "kind": "連載",
    "title": "愛をくれたのは死神公爵でした",
    "url": "https://jumptoon.com/series/S00151/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2379,7 +3027,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00151/hBPSwG0mTBqam89etV0tlQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#42389B",
+    "#9B75A3"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00151/hBPSwG0mTBqam89etV0tlQ.jpg"
   },
   "S00152": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2387,7 +3042,7 @@
    "kind": "連載",
    "title": "生意気殿下の家庭教師になりました",
    "url": "https://jumptoon.com/series/S00152/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2396,7 +3051,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00152/UHR76PZCSIy1YAOGxgoeSw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#F3E58B",
+    "#F3DA74"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00152/UHR76PZCSIy1YAOGxgoeSw.jpg"
   },
   "S00153": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2404,7 +3066,7 @@
    "kind": "連載",
    "title": "？？？ランクの裏装備無双",
    "url": "https://jumptoon.com/series/S00153/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2413,7 +3075,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00153/YCs51UNIQe25PHjKJp-8Yg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#324B9A",
+    "#4414B9"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00153/YCs51UNIQe25PHjKJp-8Yg.jpg"
   },
   "S00154": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2421,7 +3090,7 @@
    "kind": "連載",
    "title": "旦那様、稼いで離婚させていただきます！",
    "url": "https://jumptoon.com/series/S00154/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2430,7 +3099,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00154/60KeUmoQSd245zsTflSAYQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FEFBF4",
+    "#FEF4B2"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00154/60KeUmoQSd245zsTflSAYQ.jpg"
   },
   "S00155": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2438,7 +3114,7 @@
    "kind": "連載",
    "title": "見返りは求めていなかった",
    "url": "https://jumptoon.com/series/S00155/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2447,7 +3123,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00155/POmx55U_S6-pepoRfnNewQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FCFB94",
+    "#826594"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00155/POmx55U_S6-pepoRfnNewQ.jpg"
   },
   "S00156": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2455,7 +3138,7 @@
    "kind": "連載",
    "title": "2周目の大魔導士は近接魔法で無双する",
    "url": "https://jumptoon.com/series/S00156/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2464,7 +3147,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00156/o1gNGpSpRNOhqR54zgiXaQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#840102",
+    "#FD0000"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00156/o1gNGpSpRNOhqR54zgiXaQ.jpg"
   },
   "S00157": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2472,7 +3162,7 @@
    "kind": "連載",
    "title": "密偵の私が5人の王子を味方にするまで",
    "url": "https://jumptoon.com/series/S00157/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2481,7 +3171,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00157/irkKOw-vRX-HqP2tRL0_CA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#E5BBC5",
+    "#4C3B82"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00157/irkKOw-vRX-HqP2tRL0_CA.jpg"
   },
   "S00158": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2489,7 +3186,7 @@
    "kind": "連載",
    "title": "君主様に胸やけ",
    "url": "https://jumptoon.com/series/S00158/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2498,7 +3195,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00158/Flhkj1-MRv2gaHRJMEYYOg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#F48A53",
+    "#FCC4AB"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00158/Flhkj1-MRv2gaHRJMEYYOg.jpg"
   },
   "S00159": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2506,7 +3210,7 @@
    "kind": "連載",
    "title": "俺だけスーパーヒーロー",
    "url": "https://jumptoon.com/series/S00159/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2515,7 +3219,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00159/TjW6RuMtQdCQBeSp2aHjlg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#537ABC",
+    "#3C53A5"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00159/TjW6RuMtQdCQBeSp2aHjlg.jpg"
   },
   "S00160": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2523,7 +3234,7 @@
    "kind": "連載",
    "title": "帝国一の悪女に溺愛がとまりません！",
    "url": "https://jumptoon.com/series/S00160/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-01-07",
    "authors": [],
    "schedule": "",
@@ -2532,7 +3243,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00160/Jp-Z3OvIQjW3gTo5OzEBWg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#B4A37A",
+    "#FE9B15"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00160/Jp-Z3OvIQjW3gTo5OzEBWg.jpg"
   },
   "S00161": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2540,7 +3258,7 @@
    "kind": "連載",
    "title": "愛されてる場合じゃないの",
    "url": "https://jumptoon.com/series/S00161/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2549,7 +3267,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00161/wqy1u8VkRkOOkBy3J89YSA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FDE5DB",
+    "#FB4B49"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00161/wqy1u8VkRkOOkBy3J89YSA.jpg"
   },
   "S00162": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2557,7 +3282,7 @@
    "kind": "連載",
    "title": "落ちこぼれ賢者はURスキル継承者で成り上がる",
    "url": "https://jumptoon.com/series/S00162/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2566,7 +3291,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00162/Gdr2Vb6pRSuiiuXMzdCzmA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FEAB02",
+    "#FFFE01"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00162/Gdr2Vb6pRSuiiuXMzdCzmA.jpg"
   },
   "S00163": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2574,7 +3306,7 @@
    "kind": "連載",
    "title": "闇金ウシジマくん【タテカラー】",
    "url": "https://jumptoon.com/series/S00163/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2583,7 +3315,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00163/izda0qZWTA-qOcsFvXGlWw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FEFEFE",
+    "#934B41"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00163/izda0qZWTA-qOcsFvXGlWw.jpg"
   },
   "S00164": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2591,7 +3330,7 @@
    "kind": "連載",
    "title": "シャーリー　私を守る君を、守りたいから。【タテ読み】",
    "url": "https://jumptoon.com/series/S00164/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-12-03",
    "authors": [],
    "schedule": "",
@@ -2600,7 +3339,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00164/SnV-ogk4QRCBMAgTTJDJBA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#932B52",
+    "#24842C"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00164/SnV-ogk4QRCBMAgTTJDJBA.jpg"
   },
   "S00165": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2608,7 +3354,7 @@
    "kind": "連載",
    "title": "SHADOW NEWT　再生能力で目指すＳ級最強！【タテ読み】",
    "url": "https://jumptoon.com/series/S00165/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-12-03",
    "authors": [],
    "schedule": "",
@@ -2617,7 +3363,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00165/bdVEVACzRbir6bY0IV1GJA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#6D242D",
+    "#726EA4"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00165/bdVEVACzRbir6bY0IV1GJA.jpg"
   },
   "S00166": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2625,7 +3378,7 @@
    "kind": "連載",
    "title": "元無双高校生【タテ読み】",
    "url": "https://jumptoon.com/series/S00166/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-10-02",
    "authors": [],
    "schedule": "",
@@ -2634,7 +3387,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00166/YIlhGC_hRbWHsSQrmZVfyQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#F62B2B",
+    "#A3493C"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00166/YIlhGC_hRbWHsSQrmZVfyQ.jpg"
   },
   "S00167": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2642,7 +3402,7 @@
    "kind": "連載",
    "title": "災禍の魔女は自由に暮らしたい【タテ読み】",
    "url": "https://jumptoon.com/series/S00167/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-10-02",
    "authors": [],
    "schedule": "",
@@ -2651,7 +3411,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00167/I3KuI61ZSMiN03d7ELWIGQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#8C7AE5",
+    "#FD2231"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00167/I3KuI61ZSMiN03d7ELWIGQ.jpg"
   },
   "S00174": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2659,7 +3426,7 @@
    "kind": "連載",
    "title": "ディアマイベイビー",
    "url": "https://jumptoon.com/series/S00174/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2668,7 +3435,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00174/xqaZA-JxTs-Km9mEZIvYOw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FEFEFE",
+    "#4C5D72"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00174/xqaZA-JxTs-Km9mEZIvYOw.jpg"
   },
   "S00175": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2676,7 +3450,7 @@
    "kind": "連載",
    "title": "公爵家のSランク神器使いの回帰",
    "url": "https://jumptoon.com/series/S00175/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2685,7 +3459,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00175/M2J8487zTW2kCqc3uRhhCw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#5483BB",
+    "#243BAC"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00175/M2J8487zTW2kCqc3uRhhCw.jpg"
   },
   "S00176": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2693,7 +3474,7 @@
    "kind": "連載",
    "title": "コピースキルの最強魔導師",
    "url": "https://jumptoon.com/series/S00176/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2702,7 +3483,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00176/QjxNWtZ7QwWYG0yswZeqag.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#647284",
+    "#CD6B33"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00176/QjxNWtZ7QwWYG0yswZeqag.jpg"
   },
   "S00177": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2710,7 +3498,7 @@
    "kind": "連載",
    "title": "恋フレ 〜恋人未満がちょうどいい〜",
    "url": "https://jumptoon.com/series/S00177/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-08-07",
    "authors": [],
    "schedule": "",
@@ -2719,7 +3507,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00177/ef8KTjo7QLGVHjEpIuUojg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FEE1D6",
+    "#FEA4CA"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00177/ef8KTjo7QLGVHjEpIuUojg.jpg"
   },
   "S00178": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2727,7 +3522,7 @@
    "kind": "連載",
    "title": "偽りのメイドはご主人様に溺愛される",
    "url": "https://jumptoon.com/series/S00178/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2736,7 +3531,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00178/aFRpKyUiQ5mgfWnaecmctQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#424C6B",
+    "#7B7CFC"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00178/aFRpKyUiQ5mgfWnaecmctQ.jpg"
   },
   "S00179": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2744,7 +3546,7 @@
    "kind": "連載",
    "title": "妖精姫が復讐を決めたわけ",
    "url": "https://jumptoon.com/series/S00179/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2753,7 +3555,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00179/zNWGjT7NTtqrEVMCa26FVA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#DCC4AC",
+    "#D5655A"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00179/zNWGjT7NTtqrEVMCa26FVA.jpg"
   },
   "S00180": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2761,7 +3570,7 @@
    "kind": "連載",
    "title": "捨てられた令嬢は魔王様に溺愛される",
    "url": "https://jumptoon.com/series/S00180/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2770,7 +3579,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00180/34NQIPQqQjS_W_JvFPE47A.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FCF3EC",
+    "#F5D996"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00180/34NQIPQqQjS_W_JvFPE47A.jpg"
   },
   "S00181": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2778,7 +3594,7 @@
    "kind": "連載",
    "title": "氷の皇帝の娘はラクじゃない",
    "url": "https://jumptoon.com/series/S00181/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2787,7 +3603,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00181/qmCzG9B0SBeNSWzOPXA7OA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#9CABE5",
+    "#141B73"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00181/qmCzG9B0SBeNSWzOPXA7OA.jpg"
   },
   "S00182": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2795,7 +3618,7 @@
    "kind": "連載",
    "title": "眠り公爵の花嫁",
    "url": "https://jumptoon.com/series/S00182/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2804,7 +3627,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00182/u-MYRlJcRUaMJjfxNfz8TA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FDFDFC",
+    "#FCCAA3"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00182/u-MYRlJcRUaMJjfxNfz8TA.jpg"
   },
   "S00183": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2812,7 +3642,7 @@
    "kind": "連載",
    "title": "だから、あなたはお終いです",
    "url": "https://jumptoon.com/series/S00183/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2821,7 +3651,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00183/BubQaHjZQ5eof-3drypZfQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#E93423",
+    "#95160A"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00183/BubQaHjZQ5eof-3drypZfQ.jpg"
   },
   "S00184": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2829,7 +3666,7 @@
    "kind": "連載",
    "title": "レッドマスク －The first MASKMEN－【タテ読み】",
    "url": "https://jumptoon.com/series/S00184/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-12-03",
    "authors": [],
    "schedule": "",
@@ -2838,7 +3675,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00184/cl_7YPxtT5a8E36mty6NpQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#DB3A34",
+    "#4B0302"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00184/cl_7YPxtT5a8E36mty6NpQ.jpg"
   },
   "S00185": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2846,7 +3690,7 @@
    "kind": "連載",
    "title": "JACK FOX　キツネ男と鋼鉄の女【タテ読み】",
    "url": "https://jumptoon.com/series/S00185/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-12-03",
    "authors": [],
    "schedule": "",
@@ -2855,7 +3699,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00185/JAsMvyCsT8C7CdT6aJjfvw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#D48B3C",
+    "#FD0000"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00185/JAsMvyCsT8C7CdT6aJjfvw.jpg"
   },
   "S00186": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2863,7 +3714,7 @@
    "kind": "連載",
    "title": "コードギアス 反逆のルルーシュ ロストストーリーズ【タテ読み】",
    "url": "https://jumptoon.com/series/S00186/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-15",
    "authors": [],
    "schedule": "",
@@ -2872,7 +3723,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00186/Ec194mN3QauT5IWCYTXIzw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#3B2C3D",
+    "#543C63"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00186/Ec194mN3QauT5IWCYTXIzw.jpg"
   },
   "S00187": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2880,7 +3738,7 @@
    "kind": "連載",
    "title": "大賢者リドルの時間逆行【タテ読み】",
    "url": "https://jumptoon.com/series/S00187/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-15",
    "authors": [],
    "schedule": "",
@@ -2889,7 +3747,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00187/yYa7kw6VQmOsVxR5FE4Vqw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#6A73BE",
+    "#4D62BC"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00187/yYa7kw6VQmOsVxR5FE4Vqw.jpg"
   },
   "S00188": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2897,7 +3762,7 @@
    "kind": "連載",
    "title": "悪女ギャラリーフェイク【タテ読み】",
    "url": "https://jumptoon.com/series/S00188/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-10-02",
    "authors": [],
    "schedule": "",
@@ -2906,7 +3771,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00188/s6xn7TmDSGmdN9DJnN0mqg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#010101",
+    "#FEE26D"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00188/s6xn7TmDSGmdN9DJnN0mqg.jpg"
   },
   "S00189": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2914,7 +3786,7 @@
    "kind": "連載",
    "title": "あなたに愛されなくても結構です",
    "url": "https://jumptoon.com/series/S00189/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2923,7 +3795,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00189/sfBpt5h6Qe616IN91dE7BQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#DBBBA4",
+    "#BD7C83"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00189/sfBpt5h6Qe616IN91dE7BQ.jpg"
   },
   "S00190": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2931,7 +3810,7 @@
    "kind": "連載",
    "title": "北部戦士の愛しい花嫁",
    "url": "https://jumptoon.com/series/S00190/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2940,7 +3819,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00190/jmYDXa00TKynrvITFG5hxA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#DD8CCB",
+    "#FEC3B3"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00190/jmYDXa00TKynrvITFG5hxA.jpg"
   },
   "S00191": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2948,7 +3834,7 @@
    "kind": "連載",
    "title": "旦那様、10年で離婚する約束でしたよね？",
    "url": "https://jumptoon.com/series/S00191/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2957,7 +3843,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00191/i-VcOV8rRJOA36RRwQNb8A.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#D4B3FD",
+    "#3D53A6"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00191/i-VcOV8rRJOA36RRwQNb8A.jpg"
   },
   "S00192": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2965,7 +3858,7 @@
    "kind": "連載",
    "title": "史上最強の竜王を継ぐ者",
    "url": "https://jumptoon.com/series/S00192/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2974,7 +3867,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00192/Ukl2BCDeQOWwZbxL-3vKTA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FEA34B",
+    "#FDD3C4"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00192/Ukl2BCDeQOWwZbxL-3vKTA.jpg"
   },
   "S00193": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2982,7 +3882,7 @@
    "kind": "連載",
    "title": "陰のハンターはSSS級悪魔と契約する",
    "url": "https://jumptoon.com/series/S00193/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -2991,7 +3891,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00193/al_QjMTsQ767cdPr34HNFg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#5D4293",
+    "#BA54EE"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00193/al_QjMTsQ767cdPr34HNFg.jpg"
   },
   "S00194": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -2999,7 +3906,7 @@
    "kind": "連載",
    "title": "復讐のトップランカー",
    "url": "https://jumptoon.com/series/S00194/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -3008,7 +3915,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00194/nS4rS2_cSDSm2BCVqB5flg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#4B1E1C",
+    "#AD4353"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00194/nS4rS2_cSDSm2BCVqB5flg.jpg"
   },
   "S00195": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3016,7 +3930,7 @@
    "kind": "連載",
    "title": "要らないのなら私がもらいます",
    "url": "https://jumptoon.com/series/S00195/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -3025,7 +3939,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00195/CzF4SbkpS-OrrfMB90vGGw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FFFC92",
+    "#EBCCAC"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00195/CzF4SbkpS-OrrfMB90vGGw.jpg"
   },
   "S00196": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3033,7 +3954,7 @@
    "kind": "連載",
    "title": "＃夫の罪を告白します",
    "url": "https://jumptoon.com/series/S00196/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -3042,7 +3963,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00196/9VOHVfFHQKuhbpAd-Vg2Yg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#8C74AB",
+    "#F184DC"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00196/9VOHVfFHQKuhbpAd-Vg2Yg.jpg"
   },
   "S00197": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3050,7 +3978,7 @@
    "kind": "連載",
    "title": "ラスボス公爵の甥っ子を育てたら溺愛されました",
    "url": "https://jumptoon.com/series/S00197/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -3059,7 +3987,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00197/I0MpbVCYTy-Us96Nf0LUVA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FEFDFC",
+    "#FEF2B3"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00197/I0MpbVCYTy-Us96Nf0LUVA.jpg"
   },
   "S00198": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3067,7 +4002,7 @@
    "kind": "連載",
    "title": "愛されなかった私たち",
    "url": "https://jumptoon.com/series/S00198/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -3076,7 +4011,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00198/e1eXlBDeSKuVmagqRhJZyg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#AB031B",
+    "#830534"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00198/e1eXlBDeSKuVmagqRhJZyg.jpg"
   },
   "S00199": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3084,7 +4026,7 @@
    "kind": "連載",
    "title": "回帰も13回目となると正直しんどい",
    "url": "https://jumptoon.com/series/S00199/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-03-03",
    "authors": [],
    "schedule": "",
@@ -3093,7 +4035,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00199/v2WfTBrvTCGuhIjip8DYDA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#D4736B",
+    "#FEA494"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00199/v2WfTBrvTCGuhIjip8DYDA.jpg"
   },
   "S00200": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3101,7 +4050,7 @@
    "kind": "連載",
    "title": "サラリーマン TAKE2【タテ読み】",
    "url": "https://jumptoon.com/series/S00200/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-15",
    "authors": [],
    "schedule": "",
@@ -3110,7 +4059,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00200/dxnckPc_TASDX_OI6fZSKg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#5C617E",
+    "#CC0102"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00200/dxnckPc_TASDX_OI6fZSKg.jpg"
   },
   "S00201": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3118,7 +4074,7 @@
    "kind": "連載",
    "title": "エリーゼのために～肉弾乙女と怪獣と救世主～【タテ読み】",
    "url": "https://jumptoon.com/series/S00201/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-15",
    "authors": [],
    "schedule": "",
@@ -3127,7 +4083,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00201/92AmFY64TLiMKhe7IDO_KA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#353D5A",
+    "#8A85AB"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00201/92AmFY64TLiMKhe7IDO_KA.jpg"
   },
   "S00202": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3135,7 +4098,7 @@
    "kind": "連載",
    "title": "黒牛【タテ読み】",
    "url": "https://jumptoon.com/series/S00202/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-15",
    "authors": [],
    "schedule": "",
@@ -3144,7 +4107,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00202/xoGINTeOTR6ozB6q0-ewbg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#544B45",
+    "#9C8C83"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00202/xoGINTeOTR6ozB6q0-ewbg.jpg"
   },
   "S00203": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3152,7 +4122,7 @@
    "kind": "連載",
    "title": "ガンエルフ【タテ読み】",
    "url": "https://jumptoon.com/series/S00203/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-09-18",
    "authors": [],
    "schedule": "",
@@ -3161,7 +4131,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00203/VKR5gEuHTB6OtW6RGaJ58A.png",
+   "thumb_v": 2,
+   "colors": [
+    "#B294C3",
+    "#BC131D"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00203/VKR5gEuHTB6OtW6RGaJ58A.png"
   },
   "S00204": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3169,7 +4146,7 @@
    "kind": "連載",
    "title": "洗浄のダンタリオン【タテ読み】",
    "url": "https://jumptoon.com/series/S00204/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-15",
    "authors": [],
    "schedule": "",
@@ -3178,7 +4155,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00204/EFAymlyWRBuQ7Hs8SsX7yQ.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#AB5E4B",
+    "#EDB474"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00204/EFAymlyWRBuQ7Hs8SsX7yQ.jpg"
   },
   "S00205": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3186,7 +4170,7 @@
    "kind": "連載",
    "title": "時時雨GRAFFITI【タテ読み】",
    "url": "https://jumptoon.com/series/S00205/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-09-18",
    "authors": [],
    "schedule": "",
@@ -3195,7 +4179,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00205/MO6Bj6C6QvOU-V8ZBy7vuA.png",
+   "thumb_v": 2,
+   "colors": [
+    "#1C213C",
+    "#238BFC"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00205/MO6Bj6C6QvOU-V8ZBy7vuA.png"
   },
   "S00206": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3203,7 +4194,7 @@
    "kind": "連載",
    "title": "武士として正々堂々後ろから暗殺します【タテ読み】",
    "url": "https://jumptoon.com/series/S00206/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -3212,7 +4203,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00206/f563QSe5R1aMhs9uXCgi-g.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#2C0D0E",
+    "#7D2C32"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00206/f563QSe5R1aMhs9uXCgi-g.jpg"
   },
   "S00207": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3220,7 +4218,7 @@
    "kind": "連載",
    "title": "犬転生　ドッグトゥザフューチャー【タテ読み】",
    "url": "https://jumptoon.com/series/S00207/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-10-02",
    "authors": [],
    "schedule": "",
@@ -3229,7 +4227,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00207/bKq5d3lLSTmf-6dAWbRcWA.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#9CD4FF",
+    "#64963B"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00207/bKq5d3lLSTmf-6dAWbRcWA.jpg"
   },
   "S00208": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3237,7 +4242,7 @@
    "kind": "連載",
    "title": "東サンディス旅客鉄道～馬車しかない異世界で鉄道会社はじめます～【タテ読み】",
    "url": "https://jumptoon.com/series/S00208/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-12-04",
    "authors": [],
    "schedule": "",
@@ -3246,7 +4251,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00208/n6zj8ux-QRKyjd7S6_LLIw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#545C6B",
+    "#5BA364"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00208/n6zj8ux-QRKyjd7S6_LLIw.jpg"
   },
   "S00209": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3254,7 +4266,7 @@
    "kind": "連載",
    "title": "異世界に救世主として喚ばれましたが、アラサーには無理なので、ひっそりブックカフェ始めました。【タテ読み】",
    "url": "https://jumptoon.com/series/S00209/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-01-23",
    "authors": [],
    "schedule": "",
@@ -3263,7 +4275,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00209/oeMewHNWQSaL_3fQkAcrww.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#9C013C",
+    "#5D3D44"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00209/oeMewHNWQSaL_3fQkAcrww.jpg"
   },
   "S00210": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3271,7 +4290,7 @@
    "kind": "連載",
    "title": "寂しい侍女は、高慢王子の一番になる【タテ読み】",
    "url": "https://jumptoon.com/series/S00210/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-10-02",
    "authors": [],
    "schedule": "",
@@ -3280,7 +4299,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00210/u4mdNlfHRGm26fOi64x-1g.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#FEFDFD",
+    "#82AD7D"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00210/u4mdNlfHRGm26fOi64x-1g.jpg"
   },
   "S00211": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3288,7 +4314,7 @@
    "kind": "連載",
    "title": "もう興味がないと離婚された令嬢の意外と楽しい新生活【タテ読み】",
    "url": "https://jumptoon.com/series/S00211/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-01-21",
    "authors": [],
    "schedule": "",
@@ -3297,7 +4323,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00211/VsLB_y9FSFGrNczq9l_rqg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#BC566A",
+    "#EACBCC"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00211/VsLB_y9FSFGrNczq9l_rqg.jpg"
   },
   "S00212": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3305,7 +4338,7 @@
    "kind": "連載",
    "title": "偽りの寵妃～後宮警備隊に入ったら、なぜか皇帝に見そめられました～【タテ読み】",
    "url": "https://jumptoon.com/series/S00212/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-10-02",
    "authors": [],
    "schedule": "",
@@ -3315,12 +4348,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#94122D",
     "#F48BAA"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00212/LTUm45Z_QoGjPZ9osanlcA.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00212/LTUm45Z_QoGjPZ9osanlcA.jpg",
+   "thumb_v": 2
   },
   "S00213": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3328,7 +4362,7 @@
    "kind": "連載",
    "title": "前世は悪役令嬢でしたが、今世は穏やかに過ごしたい【タテ読み】",
    "url": "https://jumptoon.com/series/S00213/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-10-02",
    "authors": [],
    "schedule": "",
@@ -3338,12 +4372,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#FEFEFD",
     "#FE83AB"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00213/Hw9roConQ0G0tUiYupZyhA.jpg"
+   "colors_from": "https://assets.jumptoon.com/series/S00213/Hw9roConQ0G0tUiYupZyhA.jpg",
+   "thumb_v": 2
   },
   "S00214": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3351,7 +4386,7 @@
    "kind": "連載",
    "title": "後宮を追放された稀代の悪女は離宮で愛犬をモフモフしてたい【タテ読み】",
    "url": "https://jumptoon.com/series/S00214/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-03-25",
    "authors": [],
    "schedule": "",
@@ -3361,12 +4396,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#FE7C92",
     "#D1545B"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00214/9hFsqEc5RrSxhrg66Li53w.png"
+   "colors_from": "https://assets.jumptoon.com/series/S00214/9hFsqEc5RrSxhrg66Li53w.png",
+   "thumb_v": 2
   },
   "S00215": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3374,7 +4410,7 @@
    "kind": "連載",
    "title": "愛しい婚約者が悪女だなんて馬鹿げてる！　～全てのフラグは俺が折る～【タテ読み】",
    "url": "https://jumptoon.com/series/S00215/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-10-02",
    "authors": [],
    "schedule": "",
@@ -3384,12 +4420,13 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00",
+   "checked_at": "2027-01-01T01:36:04+09:00",
    "colors": [
     "#A44D4C",
     "#E26C5D"
    ],
-   "colors_from": "https://assets.jumptoon.com/series/S00215/9DCI2C8dQRO-TXnzeHqz_Q.png"
+   "colors_from": "https://assets.jumptoon.com/series/S00215/9DCI2C8dQRO-TXnzeHqz_Q.png",
+   "thumb_v": 2
   },
   "S00216": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3397,7 +4434,7 @@
    "kind": "連載",
    "title": "マッチングアプリで嘘をついたら～向井地未来編～",
    "url": "https://jumptoon.com/series/S00216/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -3406,7 +4443,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00216/FF-JGGoFSMCkYVxY6ox8Uw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#EBBBB4",
+    "#EA7B83"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00216/FF-JGGoFSMCkYVxY6ox8Uw.jpg"
   },
   "S00217": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3414,7 +4458,7 @@
    "kind": "連載",
    "title": "神の適合者～ゴッド・オブ・インフェクテッド～",
    "url": "https://jumptoon.com/series/S00217/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2025-12-02",
    "authors": [],
    "schedule": "",
@@ -3423,7 +4467,14 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00217/UVpD4r3zTyu5_9pZ7tKmVg.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#53242D",
+    "#AB5563"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00217/UVpD4r3zTyu5_9pZ7tKmVg.jpg"
   },
   "S00218": {
    "first_seen_at": "2026-12-27T03:41:00+09:00",
@@ -3431,7 +4482,7 @@
    "kind": "連載",
    "title": "白兎先生は働かない",
    "url": "https://jumptoon.com/series/S00218/",
-   "last_listed_at": "2026-12-27T03:41:00+09:00",
+   "last_listed_at": "2027-01-01T01:36:04+09:00",
    "list_date": "2026-01-23",
    "authors": [],
    "schedule": "",
@@ -3440,16 +4491,23 @@
    "generic": true,
    "chapters": [],
    "volumes": [],
-   "checked_at": "2026-12-27T03:41:00+09:00"
+   "checked_at": "2027-01-01T01:36:04+09:00",
+   "thumb": "https://assets.jumptoon.com/series/S00218/TKOGqVh1Tqa_hNUj0KfFbw.jpg",
+   "thumb_v": 2,
+   "colors": [
+    "#E39DB5",
+    "#B6DFE3"
+   ],
+   "colors_from": "https://assets.jumptoon.com/series/S00218/TKOGqVh1Tqa_hNUj0KfFbw.jpg"
   }
  },
  "colors_run": {
-  "ok": 42,
+  "ok": 145,
   "bad": 0,
   "left": 0
  },
  "last_run": {
-  "at": "2026-12-27T03:41:00+09:00",
+  "at": "2027-01-01T01:36:04+09:00",
   "mode": "light",
   "listed": 187,
   "checked": 187,

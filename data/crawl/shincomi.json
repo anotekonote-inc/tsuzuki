@@ -1,0 +1,6380 @@
+{
+ "site": {
+  "site_id": "shincomi",
+  "name": "小学館 新人コミック大賞",
+  "url": "https://shincomi.shogakukan.co.jp/",
+  "host": "shincomi.shogakukan.co.jp",
+  "publisher": "小学館",
+  "browser": false,
+  "minList": 0
+ },
+ "first_run_at": "2027-01-01T01:27:06+09:00",
+ "titles": {
+  "98-01-201": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "アウト！！",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/98/01/201.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/98/img/1201.png",
+   "award": true,
+   "round": 98,
+   "authors": [
+    "有島ひづる"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#B4B4B4"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/98/img/1201.png"
+  },
+  "98-04-201": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "陽毬と月乃",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/98/04/201.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/98/img/4201.png",
+   "award": true,
+   "round": 98,
+   "authors": [
+    "ひらきもと"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#9C9C9C"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/98/img/4201.png"
+  },
+  "98-01-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "マジクノート",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/98/01/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/98/img/1301.png",
+   "award": true,
+   "round": 98,
+   "authors": [
+    "鈴木健太"
+   ],
+   "list_only": true,
+   "colors": [
+    "#AAAAAA",
+    "#010101"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/98/img/1301.png"
+  },
+  "98-01-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "エソラバトル",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/98/01/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/98/img/1302.png",
+   "award": true,
+   "round": 98,
+   "authors": [
+    "Gaku-tougo"
+   ],
+   "list_only": true,
+   "colors": [
+    "#A4A4A4",
+    "#FEFEFE"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/98/img/1302.png"
+  },
+  "98-02-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "スケート8",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/98/02/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/98/img/2301.png",
+   "award": true,
+   "round": 98,
+   "authors": [
+    "紀ノ"
+   ],
+   "list_only": true,
+   "colors": [
+    "#010101",
+    "#FCFCFC"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/98/img/2301.png"
+  },
+  "98-02-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "つらぬけ！ワガママン",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/98/02/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/98/img/2302.png",
+   "award": true,
+   "round": 98,
+   "authors": [
+    "幡上ハルキ"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#010101"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/98/img/2302.png"
+  },
+  "98-02-303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "立花と溝口くんの話",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/98/02/303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/98/img/2303.png",
+   "award": true,
+   "round": 98,
+   "authors": [
+    "bee"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#B4B4B4"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/98/img/2303.png"
+  },
+  "98-02-304": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "コモレビ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/98/02/304.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/98/img/2304.png",
+   "award": true,
+   "round": 98,
+   "authors": [
+    "渡邊侑耶"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#B4B4B4"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/98/img/2304.png"
+  },
+  "98-04-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "嗜癖者のマリヤ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/98/04/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/98/img/4301.png",
+   "award": true,
+   "round": 98,
+   "authors": [
+    "万屋タタラ"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#B4B4B4"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/98/img/4301.png"
+  },
+  "98-04-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "仁太の神様",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/98/04/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/98/img/4302.png",
+   "award": true,
+   "round": 98,
+   "authors": [
+    "菅原譲志郎"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FFFFFF",
+    "#AAAAAA"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/98/img/4302.png"
+  },
+  "98-01-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "悪魔洋館サティスファイ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/98/01/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/98/img/1401.png",
+   "award": true,
+   "round": 98,
+   "authors": [
+    "高橋海"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#BCBCBC"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/98/img/1401.png"
+  },
+  "98-02-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "見てるだけ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/98/02/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/98/img/2401.png",
+   "award": true,
+   "round": 98,
+   "authors": [
+    "ましまとをじ"
+   ],
+   "list_only": true,
+   "colors": [
+    "#B4B4B4",
+    "#848484"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/98/img/2401.png"
+  },
+  "98-02-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ワークレート",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/98/02/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/98/img/2402.png",
+   "award": true,
+   "round": 98,
+   "authors": [
+    "中俣浪漫"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#ABABAB"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/98/img/2402.png"
+  },
+  "98-02-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "唐辛子は小粒でもめっちゃ辛い",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/98/02/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/98/img/2403.png",
+   "award": true,
+   "round": 98,
+   "authors": [
+    "三由みやこ"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#7B7B7B"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/98/img/2403.png"
+  },
+  "98-03-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "可愛くなくちゃダメですか？",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/98/03/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/98/img/3401.png",
+   "award": true,
+   "round": 98,
+   "authors": [
+    "小園井 ゆえ"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#ABABAB"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/98/img/3401.png"
+  },
+  "98-03-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "浄花の姫と不死の王",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/98/03/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/98/img/3402.png",
+   "award": true,
+   "round": 98,
+   "authors": [
+    "この冬璃"
+   ],
+   "list_only": true,
+   "colors": [
+    "#D4D4D4",
+    "#737373"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/98/img/3402.png"
+  },
+  "98-03-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "きっとNOT推し",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/98/03/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/98/img/3403.png",
+   "award": true,
+   "round": 98,
+   "authors": [
+    "未来浪漫"
+   ],
+   "list_only": true,
+   "colors": [
+    "#A3A3A3",
+    "#FEFEFE"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/98/img/3403.png"
+  },
+  "98-04-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "追え！奴は掟破り",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/98/04/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/98/img/4401.png",
+   "award": true,
+   "round": 98,
+   "authors": [
+    "大久保和希"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#ACACAC"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/98/img/4401.png"
+  },
+  "98-04-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "小説家の友人",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/98/04/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/98/img/4402.png",
+   "award": true,
+   "round": 98,
+   "authors": [
+    "小渕リツ子"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FFFFFF",
+    "#010101"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/98/img/4402.png"
+  },
+  "98-04-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "耳かき小町のあいきさん",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/98/04/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/98/img/4403.png",
+   "award": true,
+   "round": 98,
+   "authors": [
+    "三筋クエン酸"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FFFFFF",
+    "#ACACAC"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/98/img/4403.png"
+  },
+  "97-02-201": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "機械残骸の魔法少女",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/02/201.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/2201.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "ザイノ"
+   ],
+   "list_only": true,
+   "colors": [
+    "#C4C4C4",
+    "#737373"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/2201.png"
+  },
+  "97-04-201": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "つるの恩返し",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/04/201.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/4201.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "四宮知る"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#ACACAC"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/4201.png"
+  },
+  "97-01-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "異海軍",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/01/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/1301.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "澄川ライギョ"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FFFFFF",
+    "#BCBCBC"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/1301.png"
+  },
+  "97-01-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ミッション・クライブ!!",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/01/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/1302.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "伊田桂悟"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#7B7B7B"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/1302.png"
+  },
+  "97-02-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "すべての毛を剃れ!!",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/02/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/2301.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "一湖ニコ"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#010101"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/2301.png"
+  },
+  "97-02-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "俺たちのランナーズ・ハイ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/02/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/2302.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "友近伶音"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#737373"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/2302.png"
+  },
+  "97-02-303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "明日が昨日になって今日になればいい。",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/02/303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/2303.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "ニヒナタハルタ"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#2C2C2C"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/2303.png"
+  },
+  "97-03-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "一つ星のブルー",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/03/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/3301.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "滝源サク"
+   ],
+   "list_only": true,
+   "colors": [
+    "#848484",
+    "#FEFEFE"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/3301.png"
+  },
+  "97-03-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "銀河鉄道の君を探して",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/03/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/3302.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "桜屋"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FFFFFF",
+    "#A3A3A3"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/3302.png"
+  },
+  "97-03-303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "黒に弾着",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/03/303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/3303.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "湊みろん"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#A3A3A3"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/3303.png"
+  },
+  "97-04-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "スメルズ ライク ティーン スピリット",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/04/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/4301.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "おくやままるか"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#6A6A6A"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/4301.png"
+  },
+  "97-04-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ラスト・ア・ライブ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/04/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/4302.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "スガノヨシカ"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#B4B4B4"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/4302.png"
+  },
+  "97-01-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "スパーク",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/01/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/1401.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "NEeON"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#A4A4A4"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/1401.png"
+  },
+  "97-01-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "どろまる",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/01/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/1402.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "さかなかひろき"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FDFDFD",
+    "#ACACAC"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/1402.png"
+  },
+  "97-02-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "一寸先の僕ら",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/02/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/2401.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "いとうこうたろう"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FFFFFF",
+    "#B3B3B3"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/2401.png"
+  },
+  "97-02-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "霊能と感官",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/02/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/2402.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "ほかしざくら"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#BBBBBB"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/2402.png"
+  },
+  "97-02-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "謎円部",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/02/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/2403.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "蜂河"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FFFFFF",
+    "#ACACAC"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/2403.png"
+  },
+  "97-02-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "殺し屋の恩返し",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/02/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/2404.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "小鳥遊蓼丸"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#343434"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/2404.png"
+  },
+  "97-02-405": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "飯野あかりに清き一票を！",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/02/405.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/2405.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "ぴよちま"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#010101"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/2405.png"
+  },
+  "97-02-406": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "響の言霊",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/02/406.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/2406.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "熱帯ウオ"
+   ],
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#020202"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/2406.png"
+  },
+  "97-02-407": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ゴーストシンデレラ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/02/407.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/2407.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "叭鄙はじめ"
+   ],
+   "list_only": true
+  },
+  "97-03-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "花降る国、～リナリア～",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/03/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/3401.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "モネオ"
+   ],
+   "list_only": true
+  },
+  "97-03-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "にゃんぐらすマジック！？",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/03/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/3402.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "しおたゆん"
+   ],
+   "list_only": true
+  },
+  "97-03-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "セカンド・キス",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/03/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/3403.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "結紀 結心"
+   ],
+   "list_only": true
+  },
+  "97-04-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "愛が咲いたら",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/04/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/4401.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "犬ノ畝のぼる"
+   ],
+   "list_only": true
+  },
+  "97-04-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ホモサピエンス",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/04/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/4402.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "大葉子ひな"
+   ],
+   "list_only": true
+  },
+  "97-04-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ランニングテスト",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/97/04/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/winner/97/img/4403.png",
+   "award": true,
+   "round": 97,
+   "authors": [
+    "西腹"
+   ],
+   "list_only": true
+  },
+  "96-04-201": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "In The Raw",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/96/04/201.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/4201.png",
+   "award": true,
+   "round": 96,
+   "authors": [
+    "蓼然ん候"
+   ],
+   "list_only": true
+  },
+  "96-01-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "INKED HERO",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/96/01/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/1301.png",
+   "award": true,
+   "round": 96,
+   "authors": [
+    "茉離阿"
+   ],
+   "list_only": true
+  },
+  "96-01-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "マコトにウマい！",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/96/01/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/1302.png",
+   "award": true,
+   "round": 96,
+   "authors": [
+    "姫宮鴑羅ミ☆"
+   ],
+   "list_only": true
+  },
+  "96-02-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "野球の神様によろしく",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/96/02/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/2301.png",
+   "award": true,
+   "round": 96,
+   "authors": [
+    "嶋地天太"
+   ],
+   "list_only": true
+  },
+  "96-02-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ノイギアと竜",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/96/02/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/2302.png",
+   "award": true,
+   "round": 96,
+   "authors": [
+    "兼竹槿"
+   ],
+   "list_only": true
+  },
+  "96-02-303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "恋心delete店",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/96/02/303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/2303.png",
+   "award": true,
+   "round": 96,
+   "authors": [
+    "冨田チカラ"
+   ],
+   "list_only": true
+  },
+  "96-04-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "飲みたい",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/96/04/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/4301.png",
+   "award": true,
+   "round": 96,
+   "authors": [
+    "岩佐一光"
+   ],
+   "list_only": true
+  },
+  "96-01-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "RPG",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/96/01/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/1401.png",
+   "award": true,
+   "round": 96,
+   "authors": [
+    "加賀谷南"
+   ],
+   "list_only": true
+  },
+  "96-01-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "みちびきの迷子",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/96/01/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/1402.png",
+   "award": true,
+   "round": 96,
+   "authors": [
+    "ひさご市民"
+   ],
+   "list_only": true
+  },
+  "96-02-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "掻き鳴らすインサイド",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/96/02/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/2401.png",
+   "award": true,
+   "round": 96,
+   "authors": [
+    "三上えこ"
+   ],
+   "list_only": true
+  },
+  "96-02-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "JUNK!!DELUCA―ジャンク・デ＝ルーカー",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/96/02/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/2402.png",
+   "award": true,
+   "round": 96,
+   "authors": [
+    "ぴぴちゃん"
+   ],
+   "list_only": true
+  },
+  "96-03-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ごめんね一緒にかえろう",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/96/03/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/3401.png",
+   "award": true,
+   "round": 96,
+   "authors": [
+    "チキン・ノリコ"
+   ],
+   "list_only": true
+  },
+  "96-03-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "真夏のメアリ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/96/03/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/3402.png",
+   "award": true,
+   "round": 96,
+   "authors": [
+    "いずお哉子"
+   ],
+   "list_only": true
+  },
+  "96-03-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ステップアップ・デイズ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/96/03/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/3403.png",
+   "award": true,
+   "round": 96,
+   "authors": [
+    "かない花梨"
+   ],
+   "list_only": true
+  },
+  "96-03-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "倍率の高すぎる恋",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/96/03/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/3404.png",
+   "award": true,
+   "round": 96,
+   "authors": [
+    "糸雪絢"
+   ],
+   "list_only": true
+  },
+  "96-04-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "陰影",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/96/04/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/4401.png",
+   "award": true,
+   "round": 96,
+   "authors": [
+    "本家"
+   ],
+   "list_only": true
+  },
+  "96-04-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ジンセエゲーム",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/96/04/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/4402.png",
+   "award": true,
+   "round": 96,
+   "authors": [
+    "森本大百科"
+   ],
+   "list_only": true
+  },
+  "96-04-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "Where I Belong",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/96/04/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/4403.png",
+   "award": true,
+   "round": 96,
+   "authors": [
+    "川澄 圭"
+   ],
+   "list_only": true
+  },
+  "95-04-201": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ランドリー",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/04/201.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/4201.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "市井市蔵"
+   ],
+   "list_only": true
+  },
+  "95-01-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "描き変えガンマ！",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/01/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/1301.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "虎島一歩"
+   ],
+   "list_only": true
+  },
+  "95-01-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "アツアツ温泉記",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/01/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/1302.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "星ゆずる"
+   ],
+   "list_only": true
+  },
+  "95-02-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "私がダンジョンに潜る理由",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/02/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/2301.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "椙山明"
+   ],
+   "list_only": true
+  },
+  "95-04-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "夜一つ越えただけ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/04/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/4301.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "守ロリョウ"
+   ],
+   "list_only": true
+  },
+  "95-04-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ナインティーンナインティナイン",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/04/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/4302.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "ユナン"
+   ],
+   "list_only": true
+  },
+  "95-01-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "夜の国から明日をお届け",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/01/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/1401.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "暁本トモリ"
+   ],
+   "list_only": true
+  },
+  "95-01-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "わたしメリーさん",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/01/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/1402.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "中澤孝良"
+   ],
+   "list_only": true
+  },
+  "95-01-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "バンチョーシステム！",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/01/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/1403.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "木藤古マサキ"
+   ],
+   "list_only": true
+  },
+  "95-02-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "図書室の友達",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/02/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/2401.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "片井りんと"
+   ],
+   "list_only": true
+  },
+  "95-02-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ツバサPODIUM",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/02/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/2402.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "有江絵琉"
+   ],
+   "list_only": true
+  },
+  "95-02-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "NAbduction",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/02/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/2403.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "天梃てん",
+    "こおる"
+   ],
+   "list_only": true
+  },
+  "95-02-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "いかりはかば",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/02/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/2404.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "何処かの誰か"
+   ],
+   "list_only": true
+  },
+  "95-03-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "人が虎になった話",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/03/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/3401.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "富山フジカレー"
+   ],
+   "list_only": true
+  },
+  "95-03-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "拝啓、愛しの先輩どこですか!?",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/03/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/3402.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "飯田くるむ"
+   ],
+   "list_only": true
+  },
+  "95-03-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ともだちって",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/03/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/3403.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "渡辺のぎ"
+   ],
+   "list_only": true
+  },
+  "95-03-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "高坂くん、校則違反です！",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/03/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/3404.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "愛夏うらら"
+   ],
+   "list_only": true
+  },
+  "95-03-405": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "北山先輩はかくしたい",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/03/405.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/3405.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "樹野恵実"
+   ],
+   "list_only": true
+  },
+  "95-03-406": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "キミのあおいろっ！",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/03/406.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/3406.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "梅花まこ"
+   ],
+   "list_only": true
+  },
+  "95-04-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "クライクレイクレイジ一",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/04/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/4401.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "依和尾 阿弥"
+   ],
+   "list_only": true
+  },
+  "95-04-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "キンモクセイ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/04/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/4402.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "子硯"
+   ],
+   "list_only": true
+  },
+  "95-04-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "片隅に生きる君へ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/95/04/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/4403.png",
+   "award": true,
+   "round": 95,
+   "authors": [
+    "むつ さとし"
+   ],
+   "list_only": true
+  },
+  "94-04-201": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "君がいないと毎日は生きれない",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/94/04/201.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/94/4201.png",
+   "award": true,
+   "round": 94,
+   "authors": [
+    "壽久"
+   ],
+   "list_only": true
+  },
+  "94-01-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "読書奇譚",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/94/01/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/94/1301.png",
+   "award": true,
+   "round": 94,
+   "authors": [
+    "紳月士郎"
+   ],
+   "list_only": true
+  },
+  "94-02-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ERICA",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/94/02/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/94/2301.png",
+   "award": true,
+   "round": 94,
+   "authors": [
+    "南川"
+   ],
+   "list_only": true
+  },
+  "94-02-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "コール・フォー・ユーエフオー",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/94/02/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/94/2302.png",
+   "award": true,
+   "round": 94,
+   "authors": [
+    "出路かし魚"
+   ],
+   "list_only": true
+  },
+  "94-02-303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "雪のうんこ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/94/02/303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/94/2303.png",
+   "award": true,
+   "round": 94,
+   "authors": [
+    "坂本暖"
+   ],
+   "list_only": true
+  },
+  "94-03-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ペイパードールの裏は花色",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/94/03/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/94/3301.png",
+   "award": true,
+   "round": 94,
+   "authors": [
+    "七喜まゆ"
+   ],
+   "list_only": true
+  },
+  "94-04-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "しえん",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/94/04/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/94/4301.png",
+   "award": true,
+   "round": 94,
+   "authors": [
+    "市井市蔵"
+   ],
+   "list_only": true
+  },
+  "94-01-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "終天のカナン",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/94/01/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/94/1401.png",
+   "award": true,
+   "round": 94,
+   "authors": [
+    "よだかのからあげ"
+   ],
+   "list_only": true
+  },
+  "94-01-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "タナカカナタ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/94/01/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/94/1402.png",
+   "award": true,
+   "round": 94,
+   "authors": [
+    "夜太丸"
+   ],
+   "list_only": true
+  },
+  "94-01-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "もっちり！もちおくん",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/94/01/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/94/1403.png",
+   "award": true,
+   "round": 94,
+   "authors": [
+    "島田シマーフ"
+   ],
+   "list_only": true
+  },
+  "94-01-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "Hell or Heaven?",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/94/01/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/94/1404.png",
+   "award": true,
+   "round": 94,
+   "authors": [
+    "慈雨"
+   ],
+   "list_only": true
+  },
+  "94-02-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "轟",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/94/02/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/94/2401.png",
+   "award": true,
+   "round": 94,
+   "authors": [
+    "白田ジョゼ"
+   ],
+   "list_only": true
+  },
+  "94-02-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "サリムの魔法の服",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/94/02/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/94/2402.png",
+   "award": true,
+   "round": 94,
+   "authors": [
+    "きつき"
+   ],
+   "list_only": true
+  },
+  "94-02-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "鳥の眼",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/94/02/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/94/2403.png",
+   "award": true,
+   "round": 94,
+   "authors": [
+    "葉山一樹"
+   ],
+   "list_only": true
+  },
+  "94-03-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "キミの魔法つかいになりたい",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/94/03/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/94/3401.png",
+   "award": true,
+   "round": 94,
+   "authors": [
+    "鈴咲ひかり"
+   ],
+   "list_only": true
+  },
+  "94-03-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "アイスクリーム、溶けた。",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/94/03/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/94/3402.png",
+   "award": true,
+   "round": 94,
+   "authors": [
+    "さなだ麦"
+   ],
+   "list_only": true
+  },
+  "94-04-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "しろいとり",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/94/04/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/94/4401.png",
+   "award": true,
+   "round": 94,
+   "authors": [
+    "添田おうげん"
+   ],
+   "list_only": true
+  },
+  "94-04-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "初めての殺人",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/94/04/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/94/4402.png",
+   "award": true,
+   "round": 94,
+   "authors": [
+    "井上宗"
+   ],
+   "list_only": true
+  },
+  "94-04-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "おカネしか勝たん",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/94/04/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/94/4403.png",
+   "award": true,
+   "round": 94,
+   "authors": [
+    "カゲワサビ"
+   ],
+   "list_only": true
+  },
+  "93-02-201": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "雨ときどき宇宙人",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/02/201.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/2201.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "米井ミライ"
+   ],
+   "list_only": true
+  },
+  "93-04-201": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "コースロープ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/04/201.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/4201.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "かわじろう"
+   ],
+   "list_only": true
+  },
+  "93-01-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "忍者の身代りくん",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/01/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/1301.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "金暮銀",
+    "踊り子ねずみ"
+   ],
+   "list_only": true
+  },
+  "93-01-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ラッシャッセ！めんたにくん",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/01/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/1302.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "なべのしめじ"
+   ],
+   "list_only": true
+  },
+  "93-03-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "穏やかなオム・ファタル",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/03/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/3301.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "市庭いぬ子"
+   ],
+   "list_only": true
+  },
+  "93-04-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "アヤビバレンス",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/04/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/4301.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "牧みどり",
+    "ナイハラ"
+   ],
+   "list_only": true
+  },
+  "93-01-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "フジミの盾",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/01/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/1401.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "はくらびゆう"
+   ],
+   "list_only": true
+  },
+  "93-01-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "落ちこぼれフルスイング",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/01/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/1402.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "鶴田あきら"
+   ],
+   "list_only": true
+  },
+  "93-01-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "天才二人",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/01/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/1403.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "三田聖"
+   ],
+   "list_only": true
+  },
+  "93-01-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "シャベルの冒険",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/01/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/1404.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "中園まさと"
+   ],
+   "list_only": true
+  },
+  "93-02-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "徒花譚",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/02/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/2401.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "Nichica"
+   ],
+   "list_only": true
+  },
+  "93-02-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "怪獣・オタク・ハートビート",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/02/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/2402.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "心煮イッキ"
+   ],
+   "list_only": true
+  },
+  "93-02-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "グッバイニサン",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/02/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/2403.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "犬田白安"
+   ],
+   "list_only": true
+  },
+  "93-02-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "幻肢幽霊",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/02/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/2404.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "慶"
+   ],
+   "list_only": true
+  },
+  "93-02-405": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "夜空には揺れる月",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/02/405.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/2405.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "森みなも"
+   ],
+   "list_only": true
+  },
+  "93-02-406": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "あこと龍之介",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/02/406.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/2406.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "森川佐太郎"
+   ],
+   "list_only": true
+  },
+  "93-03-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "思春期エラー",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/03/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/3401.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "名寄匠"
+   ],
+   "list_only": true
+  },
+  "93-03-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ハロー、アゲイン",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/03/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/3402.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "望月らむ"
+   ],
+   "list_only": true
+  },
+  "93-03-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "親愛なるあなたへ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/03/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/3403.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "柊スミレ"
+   ],
+   "list_only": true
+  },
+  "93-04-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "さよならバードランド",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/04/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/4401.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "赤城ナツイチ"
+   ],
+   "list_only": true
+  },
+  "93-04-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "アンドロイドは夢を見る",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/04/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/4402.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "和島直樹"
+   ],
+   "list_only": true
+  },
+  "93-04-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ペットボトルの向かう先",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/04/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/4403.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "あいだ朮"
+   ],
+   "list_only": true
+  },
+  "93-04-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "裸の内側",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/93/04/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/93/4404.png",
+   "award": true,
+   "round": 93,
+   "authors": [
+    "ナシウヒカ"
+   ],
+   "list_only": true
+  },
+  "92-04-201": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "メダカの学校",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/92/04/201.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/92/4201.png",
+   "award": true,
+   "round": 92,
+   "authors": [
+    "福岡ゆい"
+   ],
+   "list_only": true
+  },
+  "92-04-202": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "煙が目に染みる。",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/92/04/202.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/92/4202.png",
+   "award": true,
+   "round": 92,
+   "authors": [
+    "安田翔哉"
+   ],
+   "list_only": true
+  },
+  "92-01-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "天使のおちこぼれ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/92/01/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/92/1301.png",
+   "award": true,
+   "round": 92,
+   "authors": [
+    "B"
+   ],
+   "list_only": true
+  },
+  "92-02-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "比翼の竜",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/92/02/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/92/2301.png",
+   "award": true,
+   "round": 92,
+   "authors": [
+    "空草たろ"
+   ],
+   "list_only": true
+  },
+  "92-04-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "坂道に建つ家",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/92/04/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/92/4301.png",
+   "award": true,
+   "round": 92,
+   "authors": [
+    "風上吹人"
+   ],
+   "list_only": true
+  },
+  "92-04-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "スイッチスイッチ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/92/04/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/92/4302.png",
+   "award": true,
+   "round": 92,
+   "authors": [
+    "牛抱未練"
+   ],
+   "list_only": true
+  },
+  "92-04-303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "Loveless Heartless",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/92/04/303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/92/4303.png",
+   "award": true,
+   "round": 92,
+   "authors": [
+    "西馬宗志"
+   ],
+   "list_only": true
+  },
+  "92-01-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ニコニコねこ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/92/01/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/92/1401.png",
+   "award": true,
+   "round": 92,
+   "authors": [
+    "木村大祐"
+   ],
+   "list_only": true
+  },
+  "92-01-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "才能アプリ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/92/01/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/92/1402.png",
+   "award": true,
+   "round": 92,
+   "authors": [
+    "竹映葉"
+   ],
+   "list_only": true
+  },
+  "92-01-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "メダチタイヨウは目立ちたい！",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/92/01/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/92/1403.png",
+   "award": true,
+   "round": 92,
+   "authors": [
+    "藤森裕糸"
+   ],
+   "list_only": true
+  },
+  "92-02-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "5月の川にこいのぼり",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/92/02/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/92/2401.png",
+   "award": true,
+   "round": 92,
+   "authors": [
+    "光莉"
+   ],
+   "list_only": true
+  },
+  "92-02-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "すずのね",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/92/02/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/92/2402.png",
+   "award": true,
+   "round": 92,
+   "authors": [
+    "ササトコウ"
+   ],
+   "list_only": true
+  },
+  "92-03-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "鮫ノ野さんと鯱島くんはすれ違う",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/92/03/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/92/3401.png",
+   "award": true,
+   "round": 92,
+   "authors": [
+    "七篠ユリ"
+   ],
+   "list_only": true
+  },
+  "92-03-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "Contrast",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/92/03/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/92/3402.png",
+   "award": true,
+   "round": 92,
+   "authors": [
+    "中田れい"
+   ],
+   "list_only": true
+  },
+  "92-03-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "あふれるこぼれる",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/92/03/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/92/3403.png",
+   "award": true,
+   "round": 92,
+   "authors": [
+    "Fumi"
+   ],
+   "list_only": true
+  },
+  "92-04-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "詰襟の夢",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/92/04/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/92/4401.png",
+   "award": true,
+   "round": 92,
+   "authors": [
+    "山崎幸信"
+   ],
+   "list_only": true
+  },
+  "91-04-201": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "花に風",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/91/04/201.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/91/4201.png",
+   "award": true,
+   "round": 91,
+   "authors": [
+    "野咲ソウ"
+   ],
+   "list_only": true
+  },
+  "91-02-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "文学的タイムトラベラー",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/91/02/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/91/2301.png",
+   "award": true,
+   "round": 91,
+   "authors": [
+    "鷽月正直"
+   ],
+   "list_only": true
+  },
+  "91-02-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "心のレプリカ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/91/02/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/91/2302.png",
+   "award": true,
+   "round": 91,
+   "authors": [
+    "藤千華"
+   ],
+   "list_only": true
+  },
+  "91-04-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "チェンジスター",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/91/04/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/91/4301.png",
+   "award": true,
+   "round": 91,
+   "authors": [
+    "黒田カズキ"
+   ],
+   "list_only": true
+  },
+  "91-01-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "虫けらロック",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/91/01/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/91/1401.png",
+   "award": true,
+   "round": 91,
+   "authors": [
+    "コバヤシ友星"
+   ],
+   "list_only": true
+  },
+  "91-01-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "タマシール!",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/91/01/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/91/1402.png",
+   "award": true,
+   "round": 91,
+   "authors": [
+    "ふじこう"
+   ],
+   "list_only": true
+  },
+  "91-01-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "木になるヤツ。",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/91/01/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/91/1403.png",
+   "award": true,
+   "round": 91,
+   "authors": [
+    "加美ことね"
+   ],
+   "list_only": true
+  },
+  "91-02-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "想い日に咲く",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/91/02/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/91/2401.png",
+   "award": true,
+   "round": 91,
+   "authors": [
+    "今田佗"
+   ],
+   "list_only": true
+  },
+  "91-02-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "君と駆ける",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/91/02/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/91/2402.png",
+   "award": true,
+   "round": 91,
+   "authors": [
+    "椎野つばめ"
+   ],
+   "list_only": true
+  },
+  "91-02-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "MONEY IS TIME",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/91/02/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/91/2403.png",
+   "award": true,
+   "round": 91,
+   "authors": [
+    "柴田橋"
+   ],
+   "list_only": true
+  },
+  "91-02-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "花山院の魔法少女",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/91/02/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/91/2404.png",
+   "award": true,
+   "round": 91,
+   "authors": [
+    "ほしづきせれな"
+   ],
+   "list_only": true
+  },
+  "91-02-405": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "千秋と執事",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/91/02/405.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/91/2405.png",
+   "award": true,
+   "round": 91,
+   "authors": [
+    "時雨潤"
+   ],
+   "list_only": true
+  },
+  "91-03-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "5円玉ヒプノティズム",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/91/03/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/91/3401.png",
+   "award": true,
+   "round": 91,
+   "authors": [
+    "きらきひろ"
+   ],
+   "list_only": true
+  },
+  "91-03-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "渡り鳥のアズール",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/91/03/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/91/3402.png",
+   "award": true,
+   "round": 91,
+   "authors": [
+    "緒川みのる"
+   ],
+   "list_only": true
+  },
+  "91-03-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "恵お嬢様は運命をつかみたい！",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/91/03/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/91/3403.png",
+   "award": true,
+   "round": 91,
+   "authors": [
+    "東野くも"
+   ],
+   "list_only": true
+  },
+  "91-03-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "きみだけのエナジー",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/91/03/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/91/3404.png",
+   "award": true,
+   "round": 91,
+   "authors": [
+    "五木愛"
+   ],
+   "list_only": true
+  },
+  "91-04-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "イエローインザブルー",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/91/04/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/91/4401.png",
+   "award": true,
+   "round": 91,
+   "authors": [
+    "大越早苗"
+   ],
+   "list_only": true
+  },
+  "91-04-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "うしろあるき",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/91/04/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/91/4402.png",
+   "award": true,
+   "round": 91,
+   "authors": [
+    "餡作まくら"
+   ],
+   "list_only": true
+  },
+  "90-04-201": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "君の笑顔にそう誓う。",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/04/201.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/4201.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "畠本レモン"
+   ],
+   "list_only": true
+  },
+  "90-01-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "もぐら(仮)",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/01/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/1301.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "やましたれお"
+   ],
+   "list_only": true
+  },
+  "90-01-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "硬派戦士ハード・ガイ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/01/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/1302.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "秋雄つばさ"
+   ],
+   "list_only": true
+  },
+  "90-02-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "天使にジョブチェンジを",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/02/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/2301.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "東野 トシ"
+   ],
+   "list_only": true
+  },
+  "90-02-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "握るは刀開けば梅",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/02/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/2302.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "優希"
+   ],
+   "list_only": true
+  },
+  "90-02-303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "リベルタの墓守",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/02/303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/2303.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "箭坪 幹"
+   ],
+   "list_only": true
+  },
+  "90-04-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "指枷",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/04/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/4301.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "國光恐竜"
+   ],
+   "list_only": true
+  },
+  "90-04-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "K7百",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/04/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/4302.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "野利のり太"
+   ],
+   "list_only": true
+  },
+  "90-04-303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "解脱",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/04/303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/4303.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "磯部 薫"
+   ],
+   "list_only": true
+  },
+  "90-01-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ギンガの銀河",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/01/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/1401.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "塩山むすび"
+   ],
+   "list_only": true
+  },
+  "90-01-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "死計課捜査官 生永らえ太",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/01/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/1402.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "朝海ハヤト"
+   ],
+   "list_only": true
+  },
+  "90-02-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "HOUND×DOG",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/02/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/2401.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "稲上 燐"
+   ],
+   "list_only": true
+  },
+  "90-02-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "恋の翼",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/02/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/2402.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "蚊っさん"
+   ],
+   "list_only": true
+  },
+  "90-02-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "鉄屑のしらべ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/02/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/2403.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "夏嶋 柑"
+   ],
+   "list_only": true
+  },
+  "90-02-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "PRIMO PIZZA",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/02/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/2404.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "狛江 裏々"
+   ],
+   "list_only": true
+  },
+  "90-02-405": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "逆夢の獏",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/02/405.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/2405.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "森本 淳士"
+   ],
+   "list_only": true
+  },
+  "90-03-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "会長はヒミツ主義",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/03/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/3401.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "柏木 こねる"
+   ],
+   "list_only": true
+  },
+  "90-03-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ディアマイファミリィ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/03/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/3402.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "桜庭 あも"
+   ],
+   "list_only": true
+  },
+  "90-03-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "神様への恋",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/03/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/3403.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "月形 みさ"
+   ],
+   "list_only": true
+  },
+  "90-03-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "アンダー・ザ・シー",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/03/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/3404.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "万路 とら"
+   ],
+   "list_only": true
+  },
+  "90-04-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "赤色の青春",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/04/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/4401.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "田中中田"
+   ],
+   "list_only": true
+  },
+  "90-04-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "綺麗だと伝えて",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/90/04/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/90/4402.png",
+   "award": true,
+   "round": 90,
+   "authors": [
+    "流川桐伍"
+   ],
+   "list_only": true
+  },
+  "89-04-201": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "さらば太陽",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/89/04/201.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/89/4201.png",
+   "award": true,
+   "round": 89,
+   "authors": [
+    "瀬澤ノブコ"
+   ],
+   "list_only": true
+  },
+  "89-01-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "言魂使いゲン",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/89/01/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/89/1301.png",
+   "award": true,
+   "round": 89,
+   "authors": [
+    "山鷹景"
+   ],
+   "list_only": true
+  },
+  "89-01-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "三ツ星★★★セボンくん",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/89/01/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/89/1302.png",
+   "award": true,
+   "round": 89,
+   "authors": [
+    "鈴間くさり"
+   ],
+   "list_only": true
+  },
+  "89-01-303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "マキフン大使グングニル",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/89/01/303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/89/1303.png",
+   "award": true,
+   "round": 89,
+   "authors": [
+    "クリストファー・アイゼンフィールド"
+   ],
+   "list_only": true
+  },
+  "89-02-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "Manoel",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/89/02/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/89/2301.png",
+   "award": true,
+   "round": 89,
+   "authors": [
+    "乙亀ハル"
+   ],
+   "list_only": true
+  },
+  "89-02-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ある悪夢の中",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/89/02/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/89/2302.png",
+   "award": true,
+   "round": 89,
+   "authors": [
+    "山川 映"
+   ],
+   "list_only": true
+  },
+  "89-02-303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "Monster Punch",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/89/02/303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/89/2303.png",
+   "award": true,
+   "round": 89,
+   "authors": [
+    "本間仁助"
+   ],
+   "list_only": true
+  },
+  "89-04-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "葬送",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/89/04/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/89/4301.png",
+   "award": true,
+   "round": 89,
+   "authors": [
+    "鈴木サキ"
+   ],
+   "list_only": true
+  },
+  "89-04-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "childhood",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/89/04/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/89/4302.png",
+   "award": true,
+   "round": 89,
+   "authors": [
+    "羅門タロス"
+   ],
+   "list_only": true
+  },
+  "89-04-303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "あなたは美しい",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/89/04/303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/89/4303.png",
+   "award": true,
+   "round": 89,
+   "authors": [
+    "桃奈"
+   ],
+   "list_only": true
+  },
+  "89-02-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ユーレイ屋敷に花が咲く",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/89/02/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/89/2401.png",
+   "award": true,
+   "round": 89,
+   "authors": [
+    "桐島 豊"
+   ],
+   "list_only": true
+  },
+  "89-02-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "竜葬師ビアンナ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/89/02/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/89/2402.png",
+   "award": true,
+   "round": 89,
+   "authors": [
+    "けー"
+   ],
+   "list_only": true
+  },
+  "89-02-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "レンタルキャットボーイ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/89/02/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/89/2403.png",
+   "award": true,
+   "round": 89,
+   "authors": [
+    "鈴野スケ"
+   ],
+   "list_only": true
+  },
+  "89-02-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "recapture",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/89/02/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/89/2404.png",
+   "award": true,
+   "round": 89,
+   "authors": [
+    "墨ノ春秋"
+   ],
+   "list_only": true
+  },
+  "89-03-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "スーパープラトニック・ラブ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/89/03/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/89/3401.png",
+   "award": true,
+   "round": 89,
+   "authors": [
+    "かなむら麻"
+   ],
+   "list_only": true
+  },
+  "89-03-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "リモ恋!!",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/89/03/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/89/3402.png",
+   "award": true,
+   "round": 89,
+   "authors": [
+    "宮部りな"
+   ],
+   "list_only": true
+  },
+  "89-03-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ニワトリの国のジョージ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/89/03/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/89/3403.png",
+   "award": true,
+   "round": 89,
+   "authors": [
+    "兎さか"
+   ],
+   "list_only": true
+  },
+  "89-04-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "端本に会いたい",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/89/04/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/89/4401.png",
+   "award": true,
+   "round": 89,
+   "authors": [
+    "翡翠こはく"
+   ],
+   "list_only": true
+  },
+  "89-04-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "本心で、語らせて",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/89/04/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/89/4402.png",
+   "award": true,
+   "round": 89,
+   "authors": [
+    "笹竹のこ"
+   ],
+   "list_only": true
+  },
+  "89-04-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "悪女のてほどき",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/89/04/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/89/4403.png",
+   "award": true,
+   "round": 89,
+   "authors": [
+    "清水 善"
+   ],
+   "list_only": true
+  },
+  "88-02-201": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ローリング・ウィズ・ユー",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/02/201.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/2201.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "Arata"
+   ],
+   "list_only": true
+  },
+  "88-04-201": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "GIANT TORTOISE KILLING",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/04/201.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/4201.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "南賀なん"
+   ],
+   "list_only": true
+  },
+  "88-04-202": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ア・ピリオド・イン・ウィンター",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/04/202.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/4202.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "岩崎 真"
+   ],
+   "list_only": true
+  },
+  "88-01-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "マジックリング",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/01/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/1301.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "大円坊真"
+   ],
+   "list_only": true
+  },
+  "88-01-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "鉱石使いのラグ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/01/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/1302.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "スギミツ"
+   ],
+   "list_only": true
+  },
+  "88-02-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "Change & Lover",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/02/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/2301.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "富士太郎"
+   ],
+   "list_only": true
+  },
+  "88-02-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "キューピッド失格者",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/02/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/2302.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "いがらしゆうすけ"
+   ],
+   "list_only": true
+  },
+  "88-02-303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "PM5:00",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/02/303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/2303.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "龍真"
+   ],
+   "list_only": true
+  },
+  "88-04-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "変な薔薇",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/04/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/4301.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "鈴木友人"
+   ],
+   "list_only": true
+  },
+  "88-04-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "日陰の芽",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/04/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/4302.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "横川タナシ"
+   ],
+   "list_only": true
+  },
+  "88-04-303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "Bカメ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/04/303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/4303.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "瀬澤ノブコ"
+   ],
+   "list_only": true
+  },
+  "88-01-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ウンコが登場したら即終了するマンガ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/01/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/1401.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "柴田直樹"
+   ],
+   "list_only": true
+  },
+  "88-02-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "名無しの名画",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/02/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/2401.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "気晴すぅ"
+   ],
+   "list_only": true
+  },
+  "88-02-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "アンラッキーヒロイン",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/02/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/2402.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "城奈"
+   ],
+   "list_only": true
+  },
+  "88-02-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "少女事変",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/02/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/2403.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "みつたに"
+   ],
+   "list_only": true
+  },
+  "88-02-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "清くんの潔癖事情",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/02/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/2404.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "増田"
+   ],
+   "list_only": true
+  },
+  "88-03-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "キミだけのfunny☆smile!!",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/03/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/3401.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "喜瀬りっか"
+   ],
+   "list_only": true
+  },
+  "88-03-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "天使と悪魔のララバイ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/03/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/3402.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "雪下よよ"
+   ],
+   "list_only": true
+  },
+  "88-03-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "君との距離",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/03/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/3403.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "松田みさと"
+   ],
+   "list_only": true
+  },
+  "88-04-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "アンダンテ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/04/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/4401.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "小島有賀"
+   ],
+   "list_only": true
+  },
+  "88-04-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "赤いべべきた可愛い子",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/04/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/4402.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "湯中鯛"
+   ],
+   "list_only": true
+  },
+  "88-04-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "Teenage Dirtbag",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/04/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/4403.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "くそごり"
+   ],
+   "list_only": true
+  },
+  "88-04-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "変体と夜",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/88/04/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/88/4404.png",
+   "award": true,
+   "round": 88,
+   "authors": [
+    "小雀入内"
+   ],
+   "list_only": true
+  },
+  "87-04-201": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "トリックスター",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/04/201.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/4201.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "日々曜"
+   ],
+   "list_only": true
+  },
+  "87-02-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "帳",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/02/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/2301.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "ｏＡ"
+   ],
+   "list_only": true
+  },
+  "87-02-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "魔王様にはまだはやい!!",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/02/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/2302.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "夏葉かんな"
+   ],
+   "list_only": true
+  },
+  "87-02-303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ストレート",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/02/303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/2303.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "石川波人"
+   ],
+   "list_only": true
+  },
+  "87-02-304": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "JKと合法的にHなことをする方法",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/02/304.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/2304.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "月足透水"
+   ],
+   "list_only": true
+  },
+  "87-02-305": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ひとりごちる",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/02/305.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/2305.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "唐橋和也"
+   ],
+   "list_only": true
+  },
+  "87-04-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "独善的人生",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/04/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/4301.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "剛田洋"
+   ],
+   "list_only": true
+  },
+  "87-04-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "合計1,580円",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/04/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/4302.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "すぎやますみれ"
+   ],
+   "list_only": true
+  },
+  "87-01-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ブレイブキッズ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/01/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/1401.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "SOU"
+   ],
+   "list_only": true
+  },
+  "87-01-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "闘筆少年カンジ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/01/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/1402.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "梯図ミキヤ"
+   ],
+   "list_only": true
+  },
+  "87-01-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "Release",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/01/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/1403.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "アキヅ"
+   ],
+   "list_only": true
+  },
+  "87-02-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "46億年ロボットアイビー",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/02/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/2401.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "東矢雪助"
+   ],
+   "list_only": true
+  },
+  "87-02-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "パラダイムシフト",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/02/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/2402.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "佐伯一"
+   ],
+   "list_only": true
+  },
+  "87-02-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ちやほやするのじゃ！",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/02/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/2403.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "頼間リヨ"
+   ],
+   "list_only": true
+  },
+  "87-02-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ニコラ・テスラVSジャック・ザ・リッパー",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/02/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/2404.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "山本悠介"
+   ],
+   "list_only": true
+  },
+  "87-02-405": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "すっぽん、月を描く。",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/02/405.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/2405.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "ゆみこ"
+   ],
+   "list_only": true
+  },
+  "87-02-406": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "彼女のいる町は。",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/02/406.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/2406.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "がぶと"
+   ],
+   "list_only": true
+  },
+  "87-03-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "コールアンドレスポンス！！！",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/03/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/3401.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "相庭"
+   ],
+   "list_only": true
+  },
+  "87-03-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ももきば！",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/03/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/3402.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "ひので淘汰"
+   ],
+   "list_only": true
+  },
+  "87-03-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "私がずっと欲しかったのは",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/03/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/3403.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "広瀬りさ"
+   ],
+   "list_only": true
+  },
+  "87-04-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "かつことかずま",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/04/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/4401.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "市井市蔵"
+   ],
+   "list_only": true
+  },
+  "87-04-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "高良町フォリーズ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/87/04/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/87/4402.png",
+   "award": true,
+   "round": 87,
+   "authors": [
+    "瀬澤ノブコ"
+   ],
+   "list_only": true
+  },
+  "86-01-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "アース・ゲッター",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/86/01/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/86/1301.png",
+   "award": true,
+   "round": 86,
+   "authors": [
+    "あんどろめだ"
+   ],
+   "list_only": true
+  },
+  "86-02-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "俺が花火に勝てるとしたら",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/86/02/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/86/2301.png",
+   "award": true,
+   "round": 86,
+   "authors": [
+    "由田果"
+   ],
+   "list_only": true
+  },
+  "86-04-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ウンナ母斑",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/86/04/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/86/4301.png",
+   "award": true,
+   "round": 86,
+   "authors": [
+    "sacco"
+   ],
+   "list_only": true
+  },
+  "86-04-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "しののめ高校美術部日記",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/86/04/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/86/4302.png",
+   "award": true,
+   "round": 86,
+   "authors": [
+    "二階の窓"
+   ],
+   "list_only": true
+  },
+  "86-04-303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ボクククボタ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/86/04/303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/86/4303.png",
+   "award": true,
+   "round": 86,
+   "authors": [
+    "後藤杏奈"
+   ],
+   "list_only": true
+  },
+  "86-01-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "紙神草子",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/86/01/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/86/1401.png",
+   "award": true,
+   "round": 86,
+   "authors": [
+    "ひなしょ"
+   ],
+   "list_only": true
+  },
+  "86-01-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "私の能力はギャグ補正",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/86/01/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/86/1402.png",
+   "award": true,
+   "round": 86,
+   "authors": [
+    "矢広"
+   ],
+   "list_only": true
+  },
+  "86-02-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "終雪に立つ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/86/02/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/86/2401.png",
+   "award": true,
+   "round": 86,
+   "authors": [
+    "壱原ちぐさ"
+   ],
+   "list_only": true
+  },
+  "86-02-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "赤色移り",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/86/02/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/86/2402.png",
+   "award": true,
+   "round": 86,
+   "authors": [
+    "野村UFO"
+   ],
+   "list_only": true
+  },
+  "86-02-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "猫に花",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/86/02/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/86/2403.png",
+   "award": true,
+   "round": 86,
+   "authors": [
+    "山口和海"
+   ],
+   "list_only": true
+  },
+  "86-02-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "希望は君のためにある",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/86/02/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/86/2404.png",
+   "award": true,
+   "round": 86,
+   "authors": [
+    "紅川ぎょにく"
+   ],
+   "list_only": true
+  },
+  "86-02-405": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "恋はいつも、すれ違い",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/86/02/405.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/86/2405.png",
+   "award": true,
+   "round": 86,
+   "authors": [
+    "二宮ユウキ"
+   ],
+   "list_only": true
+  },
+  "86-02-406": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "3Bとお姉ちゃん",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/86/02/406.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/86/2406.png",
+   "award": true,
+   "round": 86,
+   "authors": [
+    "村越ゆずお"
+   ],
+   "list_only": true
+  },
+  "86-02-407": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "花ちゃんの鼻くそ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/86/02/407.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/86/2407.png",
+   "award": true,
+   "round": 86,
+   "authors": [
+    "染知佑果"
+   ],
+   "list_only": true
+  },
+  "86-03-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "マジカルピーチ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/86/03/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/86/3401.png",
+   "award": true,
+   "round": 86,
+   "authors": [
+    "雨音奈子"
+   ],
+   "list_only": true
+  },
+  "86-03-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ぎゅっと、好きって、だきしめて！！",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/86/03/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/86/3402.png",
+   "award": true,
+   "round": 86,
+   "authors": [
+    "こまたしいな"
+   ],
+   "list_only": true
+  },
+  "86-03-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ヨモギノハナ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/86/03/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/86/3403.png",
+   "award": true,
+   "round": 86,
+   "authors": [
+    "足立原ひかり×小野ゆりえ"
+   ],
+   "list_only": true
+  },
+  "86-04-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "デザインの先生",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/86/04/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/86/4401.png",
+   "award": true,
+   "round": 86,
+   "authors": [
+    "月森キツネ"
+   ],
+   "list_only": true
+  },
+  "86-04-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "春の襲来",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/86/04/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/86/4402.png",
+   "award": true,
+   "round": 86,
+   "authors": [
+    "ヤニ村カス美"
+   ],
+   "list_only": true
+  },
+  "85-02-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ちょっととなりの異世界さん",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/85/02/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/85/2301.png",
+   "award": true,
+   "round": 85,
+   "authors": [
+    "中川喬文"
+   ],
+   "list_only": true
+  },
+  "85-04-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "夢の中の鬼ごっこ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/85/04/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/85/4301.png",
+   "award": true,
+   "round": 85,
+   "authors": [
+    "失敗戦記"
+   ],
+   "list_only": true
+  },
+  "85-04-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "そうやって迎える日",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/85/04/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/85/4302.png",
+   "award": true,
+   "round": 85,
+   "authors": [
+    "モイタナナミ"
+   ],
+   "list_only": true
+  },
+  "85-01-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ディアボロ！",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/85/01/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/85/1401.png",
+   "award": true,
+   "round": 85,
+   "authors": [
+    "金洋"
+   ],
+   "list_only": true
+  },
+  "85-01-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "キング魔界王伝記",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/85/01/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/85/1402.png",
+   "award": true,
+   "round": 85,
+   "authors": [
+    "タイセキ"
+   ],
+   "list_only": true
+  },
+  "85-02-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "恋渕先生と好きについての相談",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/85/02/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/85/2401.png",
+   "award": true,
+   "round": 85,
+   "authors": [
+    "尾崎"
+   ],
+   "list_only": true
+  },
+  "85-02-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "MY HERO",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/85/02/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/85/2402.png",
+   "award": true,
+   "round": 85,
+   "authors": [
+    "ハンズツー"
+   ],
+   "list_only": true
+  },
+  "85-02-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "砂漠の王",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/85/02/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/85/2403.png",
+   "award": true,
+   "round": 85,
+   "authors": [
+    "斉藤亮太"
+   ],
+   "list_only": true
+  },
+  "85-02-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ポリューションアベック",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/85/02/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/85/2404.png",
+   "award": true,
+   "round": 85,
+   "authors": [
+    "大神田にくみ"
+   ],
+   "list_only": true
+  },
+  "85-02-405": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "UNDEAD MUSIC",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/85/02/405.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/85/2405.png",
+   "award": true,
+   "round": 85,
+   "authors": [
+    "祭ノ群"
+   ],
+   "list_only": true
+  },
+  "85-02-406": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "アンプラウド デッドヒート",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/85/02/406.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/85/2406.png",
+   "award": true,
+   "round": 85,
+   "authors": [
+    "中野シドー"
+   ],
+   "list_only": true
+  },
+  "85-03-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "自由の花嫁",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/85/03/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/85/3401.png",
+   "award": true,
+   "round": 85,
+   "authors": [
+    "岡本ありさ"
+   ],
+   "list_only": true
+  },
+  "85-03-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "あやり",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/85/03/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/85/3402.png",
+   "award": true,
+   "round": 85,
+   "authors": [
+    "七星ひなの"
+   ],
+   "list_only": true
+  },
+  "85-03-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ネコ型ロボ ミケタマ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/85/03/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/85/3403.png",
+   "award": true,
+   "round": 85,
+   "authors": [
+    "ウサト サヤ"
+   ],
+   "list_only": true
+  },
+  "85-03-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "にこちゃんはいつも",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/85/03/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/85/3404.png",
+   "award": true,
+   "round": 85,
+   "authors": [
+    "戸倉そう"
+   ],
+   "list_only": true
+  },
+  "85-04-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "HOOP BROS",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/85/04/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/85/4401.png",
+   "award": true,
+   "round": 85,
+   "authors": [
+    "薗田亮介"
+   ],
+   "list_only": true
+  },
+  "85-04-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "Fake Children",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/85/04/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/85/4402.png",
+   "award": true,
+   "round": 85,
+   "authors": [
+    "齊藤真聖"
+   ],
+   "list_only": true
+  },
+  "85-04-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "羽音色",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/85/04/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/85/4403.png",
+   "award": true,
+   "round": 85,
+   "authors": [
+    "よほん"
+   ],
+   "list_only": true
+  },
+  "84-04-201": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "Ms.NOBOTAN",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/84/04/201.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/84/4201.png",
+   "award": true,
+   "round": 84,
+   "authors": [
+    "赤井千歳"
+   ],
+   "list_only": true
+  },
+  "84-01-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "スーパーバトラーシツジくん",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/84/01/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/84/1301.png",
+   "award": true,
+   "round": 84,
+   "authors": [
+    "のだみさき"
+   ],
+   "list_only": true
+  },
+  "84-02-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "Halation Temple",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/84/02/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/84/2301.png",
+   "award": true,
+   "round": 84,
+   "authors": [
+    "小松翔太"
+   ],
+   "list_only": true
+  },
+  "84-02-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "代行者（パシリ）達のファンファーレ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/84/02/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/84/2302.png",
+   "award": true,
+   "round": 84,
+   "authors": [
+    "彌"
+   ],
+   "list_only": true
+  },
+  "84-02-303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "もやもや",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/84/02/303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/84/2303.png",
+   "award": true,
+   "round": 84,
+   "authors": [
+    "ちゃんやつ"
+   ],
+   "list_only": true
+  },
+  "84-04-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "悪者のすべて",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/84/04/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/84/4301.png",
+   "award": true,
+   "round": 84,
+   "authors": [
+    "岩田ユキ"
+   ],
+   "list_only": true
+  },
+  "84-01-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ヴァン×パイア",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/84/01/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/84/1401.png",
+   "award": true,
+   "round": 84,
+   "authors": [
+    "ギャル王子"
+   ],
+   "list_only": true
+  },
+  "84-01-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "全力だゼ！ガチおくん",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/84/01/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/84/1402.png",
+   "award": true,
+   "round": 84,
+   "authors": [
+    "とし山じゅん"
+   ],
+   "list_only": true
+  },
+  "84-01-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ギョギョッとヒーロー魚（ギョ）ッピー！",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/84/01/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/84/1403.png",
+   "award": true,
+   "round": 84,
+   "authors": [
+    "築亞 亜門"
+   ],
+   "list_only": true
+  },
+  "84-02-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "魔女だって楽じゃない",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/84/02/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/84/2401.png",
+   "award": true,
+   "round": 84,
+   "authors": [
+    "伏見ダイキ"
+   ],
+   "list_only": true
+  },
+  "84-02-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "据え膳食わぬは男の意地",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/84/02/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/84/2402.png",
+   "award": true,
+   "round": 84,
+   "authors": [
+    "旗町マコ"
+   ],
+   "list_only": true
+  },
+  "84-02-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "FLAVOR",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/84/02/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/84/2403.png",
+   "award": true,
+   "round": 84,
+   "authors": [
+    "能島翔太"
+   ],
+   "list_only": true
+  },
+  "84-02-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "腹ペコ幽霊悲鳴合戦",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/84/02/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/84/2404.png",
+   "award": true,
+   "round": 84,
+   "authors": [
+    "染谷吏輝"
+   ],
+   "list_only": true
+  },
+  "84-03-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "お憑かれアミーゴ！",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/84/03/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/84/3401.png",
+   "award": true,
+   "round": 84,
+   "authors": [
+    "はれのちハンドレ"
+   ],
+   "list_only": true
+  },
+  "84-03-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "もうシロップはいらない",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/84/03/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/84/3402.png",
+   "award": true,
+   "round": 84,
+   "authors": [
+    "日置モモ"
+   ],
+   "list_only": true
+  },
+  "84-03-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ぼくたちの失恋処方箋",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/84/03/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/84/3403.png",
+   "award": true,
+   "round": 84,
+   "authors": [
+    "朱音りか"
+   ],
+   "list_only": true
+  },
+  "84-04-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "艶罪",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/84/04/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/84/4401.png",
+   "award": true,
+   "round": 84,
+   "authors": [
+    "腋野怜太"
+   ],
+   "list_only": true
+  },
+  "84-04-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "鬼",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/84/04/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/84/4402.png",
+   "award": true,
+   "round": 84,
+   "authors": [
+    "浄土るる"
+   ],
+   "list_only": true
+  },
+  "84-04-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "飛べない鳥達",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/84/04/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/84/4403.png",
+   "award": true,
+   "round": 84,
+   "authors": [
+    "薄羽"
+   ],
+   "list_only": true
+  },
+  "83-04-301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "メタモルフォーシ人",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/83/04/301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/83/4301.png",
+   "award": true,
+   "round": 83,
+   "authors": [
+    "うすくらふみ"
+   ],
+   "list_only": true
+  },
+  "83-04-302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "インタレスト",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/83/04/302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/83/4302.png",
+   "award": true,
+   "round": 83,
+   "authors": [
+    "ツジコマコ"
+   ],
+   "list_only": true
+  },
+  "83-04-303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ピカレスク",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/83/04/303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/83/4303.png",
+   "award": true,
+   "round": 83,
+   "authors": [
+    "秋川星"
+   ],
+   "list_only": true
+  },
+  "83-01-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ダンディ・エッグ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/83/01/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/83/1401.png",
+   "award": true,
+   "round": 83,
+   "authors": [
+    "高尾ひでおみ"
+   ],
+   "list_only": true
+  },
+  "83-01-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "学校のふしぎくん",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/83/01/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/83/1402.png",
+   "award": true,
+   "round": 83,
+   "authors": [
+    "くろださや"
+   ],
+   "list_only": true
+  },
+  "83-01-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "DJ小学生シャイニング",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/83/01/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/83/1403.png",
+   "award": true,
+   "round": 83,
+   "authors": [
+    "プンタ"
+   ],
+   "list_only": true
+  },
+  "83-02-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ドキドキドウキ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/83/02/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/83/2401.png",
+   "award": true,
+   "round": 83,
+   "authors": [
+    "由季"
+   ],
+   "list_only": true
+  },
+  "83-02-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "あなたに幸せを",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/83/02/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/83/2402.png",
+   "award": true,
+   "round": 83,
+   "authors": [
+    "紺沢ろく"
+   ],
+   "list_only": true
+  },
+  "83-02-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ミーちゃんと絵日記",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/83/02/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/83/2403.png",
+   "award": true,
+   "round": 83,
+   "authors": [
+    "ほりきげんき"
+   ],
+   "list_only": true
+  },
+  "83-02-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "冷たい檻の中から",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/83/02/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/83/2404.png",
+   "award": true,
+   "round": 83,
+   "authors": [
+    "阪口孟司"
+   ],
+   "list_only": true
+  },
+  "83-02-405": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "トヨトミゴールドマイン",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/83/02/405.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/83/2405.png",
+   "award": true,
+   "round": 83,
+   "authors": [
+    "藤田三司"
+   ],
+   "list_only": true
+  },
+  "83-02-406": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "四里たい子は全部知りたい!!",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/83/02/406.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/83/2406.png",
+   "award": true,
+   "round": 83,
+   "authors": [
+    "小野寺こころ"
+   ],
+   "list_only": true
+  },
+  "83-02-407": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "王たる所以",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/83/02/407.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/83/2407.png",
+   "award": true,
+   "round": 83,
+   "authors": [
+    "イマイ悠"
+   ],
+   "list_only": true
+  },
+  "83-03-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "シエナのねがいごと",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/83/03/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/83/3401.png",
+   "award": true,
+   "round": 83,
+   "authors": [
+    "岬かいり"
+   ],
+   "list_only": true
+  },
+  "83-03-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ようこそマジカール学園へ！",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/83/03/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/83/3402.png",
+   "award": true,
+   "round": 83,
+   "authors": [
+    "赤咲すみれ"
+   ],
+   "list_only": true
+  },
+  "83-03-403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "シェア",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/83/03/403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/83/3403.png",
+   "award": true,
+   "round": 83,
+   "authors": [
+    "竹河継"
+   ],
+   "list_only": true
+  },
+  "83-03-404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "摂氏820℃でキスして",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/83/03/404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/83/3404.png",
+   "award": true,
+   "round": 83,
+   "authors": [
+    "雪嶌シウリ"
+   ],
+   "list_only": true
+  },
+  "83-04-401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "わるいのさがし",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/83/04/401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/83/4401.png",
+   "award": true,
+   "round": 83,
+   "authors": [
+    "雪由宇"
+   ],
+   "list_only": true
+  },
+  "83-04-402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "面接",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/83/04/402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/83/4402.png",
+   "award": true,
+   "round": 83,
+   "authors": [
+    "門司圭一"
+   ],
+   "list_only": true
+  },
+  "82-04-0201": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "縁を切る男",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/04/0201.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/4201.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "関野葵"
+   ],
+   "list_only": true
+  },
+  "82-01-0301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "名探偵 ホーミン",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/01/0301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/1301.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "住吉なん吉"
+   ],
+   "list_only": true
+  },
+  "82-02-0301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "Try again?",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/02/0301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/2301.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "渡辺神威"
+   ],
+   "list_only": true
+  },
+  "82-02-0302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "デスドクター",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/02/0302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/2302.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "田埜宗一"
+   ],
+   "list_only": true
+  },
+  "82-02-0303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "僕の一番長い日",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/02/0303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/2303.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "日下部裕平"
+   ],
+   "list_only": true
+  },
+  "82-02-0304": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "FLY FLY HERO",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/02/0304.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/2304.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "丸山聡"
+   ],
+   "list_only": true
+  },
+  "82-02-0305": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "Dear My Fear",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/02/0305.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/2305.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "柴田啓介"
+   ],
+   "list_only": true
+  },
+  "82-02-0306": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "魔のシャツの彼は親族一の善人",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/02/0306.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/2306.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "緒木鈴人"
+   ],
+   "list_only": true
+  },
+  "82-03-0301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "臓物ごと愛している",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/03/0301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/3301.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "柳トキハ"
+   ],
+   "list_only": true
+  },
+  "82-03-0302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "しゃぼん玉とんだ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/03/0302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/3302.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "絢瀬もも子"
+   ],
+   "list_only": true
+  },
+  "82-04-0301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "誰にとってもどうでもいい人",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/04/0301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/4301.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "石田和人"
+   ],
+   "list_only": true
+  },
+  "82-01-0401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "いちにちいちぜん！！コメ・ライヌ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/01/0401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/1401.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "ベラボウ"
+   ],
+   "list_only": true
+  },
+  "82-01-0402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ハリネズミ ハリ丸",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/01/0402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/1402.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "風野リサ"
+   ],
+   "list_only": true
+  },
+  "82-01-0403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "悪夢のバクくん",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/01/0403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/1403.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "小泉いくや"
+   ],
+   "list_only": true
+  },
+  "82-02-0401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "中学三十年生",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/02/0401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/2401.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "卯月正志"
+   ],
+   "list_only": true
+  },
+  "82-02-0402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "MEET UP",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/02/0402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/2402.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "アベツカサ"
+   ],
+   "list_only": true
+  },
+  "82-02-0403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "五六四屋さんは殺し屋さん",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/02/0403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/2403.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "天野里咲"
+   ],
+   "list_only": true
+  },
+  "82-02-0404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "トイレの神様",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/02/0404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/2404.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "海上潤"
+   ],
+   "list_only": true
+  },
+  "82-02-0405": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "シショートデシ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/02/0405.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/2405.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "福沢エス"
+   ],
+   "list_only": true
+  },
+  "82-02-0406": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "最後のワガママ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/02/0406.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/2406.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "水田満"
+   ],
+   "list_only": true
+  },
+  "82-03-0401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "放たれた矢は戻らない",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/03/0401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/3401.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "いわさきふみ"
+   ],
+   "list_only": true
+  },
+  "82-03-0402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "青春☆スターティング",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/03/0402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/3402.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "三ツ星しずく"
+   ],
+   "list_only": true
+  },
+  "82-03-0403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "秘密の心花",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/03/0403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/3403.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "ほなみみほ"
+   ],
+   "list_only": true
+  },
+  "82-04-0401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "夢見るふたりの怨念旅行",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/04/0401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/4401.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "伊藤まい紀"
+   ],
+   "list_only": true
+  },
+  "82-04-0402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "メでたいぼくら",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/04/0402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/4402.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "山田睦"
+   ],
+   "list_only": true
+  },
+  "82-04-0403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "仕分け職人",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/04/0403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/4403.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "ユミコロドリゲス"
+   ],
+   "list_only": true
+  },
+  "82-04-0404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ここにいてもいいですか？",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/04/0404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/4404.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "むん"
+   ],
+   "list_only": true
+  },
+  "82-04-0405": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "犬も食わない話。",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/82/04/0405.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/82/4405.png",
+   "award": true,
+   "round": 82,
+   "authors": [
+    "小玉しゅーじ"
+   ],
+   "list_only": true
+  },
+  "81-01-0301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "悪魔の子育て",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/01/0301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/1301.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "織田一輝"
+   ],
+   "list_only": true
+  },
+  "81-01-0302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "奇怪の魔杖アルカナ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/01/0302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/1302.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "合田富美"
+   ],
+   "list_only": true
+  },
+  "81-02-0301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "この劇場の中で･･･",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/02/0301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/2301.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "斎藤キミオ"
+   ],
+   "list_only": true
+  },
+  "81-02-0302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "見えない死神",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/02/0302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/2302.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "高橋雄一"
+   ],
+   "list_only": true
+  },
+  "81-02-0303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "泡色ノスタルジー",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/02/0303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/2303.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "羊歯葉"
+   ],
+   "list_only": true
+  },
+  "81-02-0304": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "魔女に恋した少年の話",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/02/0304.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/2304.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "ミノシタキノ"
+   ],
+   "list_only": true
+  },
+  "81-02-0305": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "湯の球",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/02/0305.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/2305.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "諸隈俊志"
+   ],
+   "list_only": true
+  },
+  "81-04-0301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "たまご",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/04/0301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/4301.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "光用千春"
+   ],
+   "list_only": true
+  },
+  "81-04-0302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ビート・イン",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/04/0302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/4302.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "宙林佑馬"
+   ],
+   "list_only": true
+  },
+  "81-04-0303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "レッツゴーヤングおー！おー！",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/04/0303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/4303.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "奥川気化"
+   ],
+   "list_only": true
+  },
+  "81-04-0304": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "河原ガール",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/04/0304.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/4304.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "丸たろう"
+   ],
+   "list_only": true
+  },
+  "81-01-0401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "イカすぜ!!ランドセルくん",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/01/0401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/1401.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "中元みお"
+   ],
+   "list_only": true
+  },
+  "81-01-0402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ウイルスハンター三銃士",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/01/0402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/1402.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "野田Ａ助"
+   ],
+   "list_only": true
+  },
+  "81-02-0401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "フロア・ベイビー",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/02/0401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/2401.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "初丸うげべそ"
+   ],
+   "list_only": true
+  },
+  "81-02-0402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "アシスト!!",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/02/0402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/2402.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "近藤トシノブ"
+   ],
+   "list_only": true
+  },
+  "81-02-0403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "バイロケーター",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/02/0403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/2403.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "田辺狭介"
+   ],
+   "list_only": true
+  },
+  "81-02-0404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ベンチウォーマーズ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/02/0404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/2404.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "中山ゆき"
+   ],
+   "list_only": true
+  },
+  "81-02-0405": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "桃から生まれたデストロイヤー",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/02/0405.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/2405.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "愛須冷蔵"
+   ],
+   "list_only": true
+  },
+  "81-02-0406": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "相対性（恋）理論",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/02/0406.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/2406.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "カワバタオ"
+   ],
+   "list_only": true
+  },
+  "81-02-0407": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "虎徹!!強くなる",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/02/0407.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/2407.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "行翔葉"
+   ],
+   "list_only": true
+  },
+  "81-02-0408": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "かっぱにあった日",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/02/0408.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/2408.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "的野安珠"
+   ],
+   "list_only": true
+  },
+  "81-03-0401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "サヨナラリフレイン",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/03/0401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/3401.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "清水かえる"
+   ],
+   "list_only": true
+  },
+  "81-03-0402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ドンドンビギナー",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/03/0402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/3402.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "花まみも"
+   ],
+   "list_only": true
+  },
+  "81-03-0403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ほんとのココロ☆コロン",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/03/0403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/3403.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "綿雨りん"
+   ],
+   "list_only": true
+  },
+  "81-03-0404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "幸あれ☆シンデレラ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/03/0404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/3404.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "宮沢サヤ"
+   ],
+   "list_only": true
+  },
+  "81-03-0405": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "わたしのために死んで",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/03/0405.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/3405.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "杏乃"
+   ],
+   "list_only": true
+  },
+  "81-04-0401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "サブマリン",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/04/0401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/4401.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "伊藤アメ"
+   ],
+   "list_only": true
+  },
+  "81-04-0402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "僕達の青い星",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/04/0402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/4402.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "後々午後"
+   ],
+   "list_only": true
+  },
+  "81-04-0403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "漁火の村",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/04/0403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/4403.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "奈樫マユミ"
+   ],
+   "list_only": true
+  },
+  "81-04-0404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "クロヒョウ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/04/0404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/4404.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "橘稔"
+   ],
+   "list_only": true
+  },
+  "81-04-0405": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "彼と人形",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/04/0405.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/4405.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "子月弦"
+   ],
+   "list_only": true
+  },
+  "81-04-0406": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "私のを、あげる。",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/81/04/0406.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/81/4406.png",
+   "award": true,
+   "round": 81,
+   "authors": [
+    "池田ルイ"
+   ],
+   "list_only": true
+  },
+  "80-01-0301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "イル駆ル！サンゴ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/01/0301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/1301.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "高出なおたか"
+   ],
+   "list_only": true
+  },
+  "80-02-0301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "REASON",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/02/0301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/2301.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "茂木ヨモギ"
+   ],
+   "list_only": true
+  },
+  "80-02-0302": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "キラ☆ばん！！",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/02/0302.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/2302.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "藤原 翼"
+   ],
+   "list_only": true
+  },
+  "80-02-0303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "知らない海の底",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/02/0303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/2303.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "紺野アキラ"
+   ],
+   "list_only": true
+  },
+  "80-02-0304": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ヒミツガール・トップシークレット",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/02/0304.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/2304.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "牧彰久"
+   ],
+   "list_only": true
+  },
+  "80-04-0301": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "君を知ること",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/04/0301.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/4301.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "山中拓郎"
+   ],
+   "list_only": true
+  },
+  "80-04-0303": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "8畳とプラズマ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/04/0303.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/4303.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "大石日々"
+   ],
+   "list_only": true
+  },
+  "80-04-0304": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "TENCHO",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/04/0304.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/4304.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "川口倖平"
+   ],
+   "list_only": true
+  },
+  "80-04-0305": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "僕はトイレが怖いんです。",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/04/0305.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/4305.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "浦部はいむ"
+   ],
+   "list_only": true
+  },
+  "80-01-0401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "チェンジ・ライフ！",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/01/0401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/1401.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "中村夏寿紀"
+   ],
+   "list_only": true
+  },
+  "80-02-0401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ドーテー先輩私を描いて",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/02/0401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/2401.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "トビー"
+   ],
+   "list_only": true
+  },
+  "80-02-0402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "シンすなわち",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/02/0402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/2402.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "石橋岳大"
+   ],
+   "list_only": true
+  },
+  "80-02-0403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "アクノミカタ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/02/0403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/2403.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "高木祐太"
+   ],
+   "list_only": true
+  },
+  "80-02-0404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "怪物も悩むんです",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/02/0404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/2404.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "仲里由多加"
+   ],
+   "list_only": true
+  },
+  "80-02-0405": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "不死身気味の田中",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/02/0405.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/2405.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "太川善之"
+   ],
+   "list_only": true
+  },
+  "80-02-0406": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "神デレラ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/02/0406.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/2406.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "西村マリコ"
+   ],
+   "list_only": true
+  },
+  "80-02-0407": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "矛谷君と梃山君",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/02/0407.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/2407.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "島田依夜"
+   ],
+   "list_only": true
+  },
+  "80-03-0401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "婚活サイトのススメ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/03/0401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/3401.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "大塩七華"
+   ],
+   "list_only": true
+  },
+  "80-03-0402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "甘く苦く満たして",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/03/0402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/3402.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "逆巻詩音"
+   ],
+   "list_only": true
+  },
+  "80-03-0403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "おまじない☆Honey",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/03/0403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/3403.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "大和わこ"
+   ],
+   "list_only": true
+  },
+  "80-03-0404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "初恋コーヒーミルク",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/03/0404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/3404.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "羽山ゆあ"
+   ],
+   "list_only": true
+  },
+  "80-04-0401": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "ドリーマー",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/04/0401.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/4401.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "森"
+   ],
+   "list_only": true
+  },
+  "80-04-0402": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "面影と手土産は実家に置いて",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/04/0402.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/4402.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "小川小春"
+   ],
+   "list_only": true
+  },
+  "80-04-0403": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "しののめののしめ",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/04/0403.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/4403.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "明太子"
+   ],
+   "list_only": true
+  },
+  "80-04-0404": {
+   "first_seen_at": "2027-01-01T01:27:06+09:00",
+   "baseline": true,
+   "kind": "読切",
+   "title": "7次元の宿題",
+   "url": "https://shincomi.shogakukan.co.jp/viewer/80/04/0404.html",
+   "last_listed_at": "2027-01-01T01:27:06+09:00",
+   "thumb": "https://shincomi.shogakukan.co.jp/eximages/winner/80/4404.png",
+   "award": true,
+   "round": 80,
+   "authors": [
+    "若里実"
+   ],
+   "list_only": true
+  }
+ },
+ "colors_run": {
+  "ok": 40,
+  "bad": 0,
+  "left": 370
+ },
+ "last_run": {
+  "at": "2027-01-01T01:27:06+09:00",
+  "mode": "light",
+  "listed": 410,
+  "checked": 0,
+  "failed": 0,
+  "left": 0
+ }
+}
