@@ -1,0 +1,7 @@
+# 「今期のアニメ」の一番下と、作品名での検索にだけ出す作品（BL・大人向けなど）。1行に1つ、管理表の作品IDを書く
+# おすすめ・絞り込み・似た作品には出さない（設定で「BL・TL・成人向けも表示する」を選んだ人には出す）
+shota-oni
+aoharu-once-more
+karada-ni-ii-otoko
+hagure-idol
+seishun-yarinaoshi

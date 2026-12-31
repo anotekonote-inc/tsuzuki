@@ -14,7 +14,7 @@ import { workLink, coverOf, colorOf, statusLabel } from './common.js';
 
 const MAX = 12;
 const namesOf = (w) => (w.authors || []).map(a => a.name).filter(Boolean);
-const hidden = (w) => (w.is_adult || looksAdult(w.title)) && !user.settings.show_adult;
+const hidden = (w) => (w.is_adult || w.quiet || looksAdult(w.title)) && !user.settings.show_adult;
 
 // 成分 → 作品ID の索引。作品の数か成分の中身が変わったときだけ作り直す
 let index = null, indexKey = '';

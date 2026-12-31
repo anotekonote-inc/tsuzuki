@@ -32,13 +32,13 @@ let mixed = { of: null, month: '', list: [] };
 function randomWorks() {
   const month = monthOf();
   if (mixed.of !== app.ix.worksSorted || mixed.month !== month) {
-    const list = app.ix.worksSorted.filter(w => !looksAdult(w.title)).map(w => [monthlyOrder(w.work_id, month), w]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+    const list = app.ix.worksSorted.filter(w => !w.quiet && !looksAdult(w.title)).map(w => [monthlyOrder(w.work_id, month), w]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
     mixed = { of: app.ix.worksSorted, month, list };
   }
   return mixed.list;
 }
-const defaultWorks = () => [...new Set([...getPicks().map(id => app.ix.works.get(id)).filter(w => w && !w.is_adult),
-  ...getWants().map(id => app.ix.works.get(id)).filter(w => w && !w.is_adult && !looksAdult(w.title)), ...randomWorks()])];
+const defaultWorks = () => [...new Set([...getPicks().map(id => app.ix.works.get(id)).filter(w => w && !w.is_adult && !w.quiet),
+  ...getWants().map(id => app.ix.works.get(id)).filter(w => w && !w.is_adult && !w.quiet && !looksAdult(w.title)), ...randomWorks()])];
 // 「気になる」「読んだ」「お気に入り」にした作品は、この一覧には出さない。
 // ただし、ここを開いているあいだに記録したものは、開き直すまで残す（新着と同じ。続けて出る入力や取り消しができるように）
 const seenNow = new Set();
@@ -194,7 +194,7 @@ export function renderSearch(root, arg) {
     filters.replaceChildren(filterPanel(update));
     const narrowed = filterCount() > 0;
     // 絞り込み中は、読切や昔の単行本もふくめた全部から探す（単行本の条件のときは、そのデータも読む）
-    const base = !query.trim() && narrowed ? [...new Set([...defaultWorks(), ...app.ix.oneshots.map(o => app.ix.works.get(o.oneshot_id)), ...(app.ix.classics || []), ...(app.ix.classicsMore || []), ...(showAdult() ? app.ix.classicsAdult || [] : [])])] : searchWorks(query);
+    const base = !query.trim() && narrowed ? [...new Set([...defaultWorks(), ...app.ix.oneshots.map(o => app.ix.works.get(o.oneshot_id)), ...(app.ix.classics || []), ...(app.ix.classicsMore || []), ...(showAdult() ? [...app.ix.worksSorted.filter(w => w.quiet), ...(app.ix.classicsAdult || [])] : [])])] : searchWorks(query);
     const found = narrowed ? base.filter(passes) : base;
     // 検索語がないときの一覧では、興味なしにした作品を隠す（検索すれば出る）
     const hiddenCount = query.trim() || narrowed ? 0 : found.filter(w => isHidden(w.work_id)).length;
@@ -251,6 +251,9 @@ export function renderSearch(root, arg) {
 function animeList() {
   const cour = app.master.current_cour || null;
   const seasons = (app.master.anime_seasons || []).filter(s => cour && s.cour === cour.id);
+  // BL・大人向けなど（quiet）は、一番下にまとめる
+  const low = (s) => (app.ix.works.get(s.work_id)?.quiet ? 1 : 0);
+  seasons.sort((a, b) => low(a) - low(b));
   if (!seasons.length) return h('p', { class: 'note' }, '今期のアニメはまだ登録されていません。');
   return h('div', { class: 'stack' },
     h('p', { class: 'note' }, `${cour.label}に放送中のアニメ（${seasons.length}本）。作品を開くと「アニメの何話まで観た→原作の続きはどこから」を確かめられます。`),

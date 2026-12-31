@@ -170,6 +170,9 @@ const memoRows = mergeMemo(master, memo, crawls);
 // 「手入力」タブ（作品名・作者・サイト名・URL・連載曜日）
 mergeHand(master, await optionalTab(16)).forEach(l => console.log('手入力：' + l));
 // 手元で書き写した作品リスト（data/hand-list.csv）。「手入力」タブに同じ作品があれば、そちらを優先する。ファイルを消せば丸ごと外れる
+// 「今期のアニメ」の一番下と検索にだけ出す作品（data/quiet-works.txt）
+const quiet = new Set((await readFile('data/quiet-works.txt', 'utf8').catch(() => '')).split('\n').map(s => s.trim()).filter(s => s && !s.startsWith('#')));
+for (const w of master.works) if (quiet.has(w.work_id)) w.quiet = true;
 // アプリに載せない作品（data/exclude.txt）
 const excluded = new Set((await readFile('data/exclude.txt', 'utf8').catch(() => '')).split('\n').map(s => s.trim()).filter(s => s && !s.startsWith('#')));
 const handList = await readFile('data/hand-list.csv', 'utf8').then(t => parseCSV(t).slice(1).filter(r => !excluded.has((Array.isArray(r) ? r[0] : r.title || '').trim())), () => []);
