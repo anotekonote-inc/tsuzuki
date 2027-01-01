@@ -114,7 +114,7 @@
    "kind": "連載",
    "title": "ハニー",
    "url": "https://manga-mee.jp/detail/253",
-   "last_listed_at": "2026-12-31T02:33:18+09:00",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
    "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/6531/title_thumbnail_list_single/6531.webp?hash=PVGbbUPAxO-tdx0H2Gcsyw&expires=2145884400",
    "generic": true,
    "authors": [
@@ -258,7 +258,7 @@
    "kind": "連載",
    "title": "これは愛じゃないので、よろしく",
    "url": "https://manga-mee.jp/detail/277",
-   "last_listed_at": "2026-12-31T02:33:18+09:00",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
    "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/3821/title_thumbnail_list_single/3821.webp?hash=QoPPycClXc7N_EvjKd9MLA&expires=2145884400",
    "generic": true,
    "authors": [
@@ -426,7 +426,7 @@
    "kind": "連載",
    "title": "I Love you Baby",
    "url": "https://manga-mee.jp/detail/829",
-   "last_listed_at": "2026-12-31T02:33:18+09:00",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
    "thumb": "https://prod-img.manga-mee.jp/secure/1700627487/title/877/title_thumbnail_list_single/877.webp?hash=-iUVrXcePF8tBcRU2zRhAA&expires=2145884400",
    "generic": true,
    "authors": [
@@ -786,7 +786,7 @@
    "kind": "連載",
    "title": "ボクは狼。",
    "url": "https://manga-mee.jp/detail/892",
-   "last_listed_at": "2026-12-31T02:33:18+09:00",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
    "thumb": "https://prod-img.manga-mee.jp/secure/1700627487/title/940/title_thumbnail_list_single/940.webp?hash=AlGuTK99APRpesaNXAe1JQ&expires=2145884400",
    "generic": true,
    "authors": [
@@ -810,7 +810,7 @@
    "kind": "連載",
    "title": "桜姫華伝",
    "url": "https://manga-mee.jp/detail/895",
-   "last_listed_at": "2026-12-31T02:33:18+09:00",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
    "thumb": "https://prod-img.manga-mee.jp/secure/1700627487/title/2217/title_thumbnail_list_single/2217.webp?hash=V6ahkksDsfe0Y5LzxykBBA&expires=2145884400",
    "generic": true,
    "authors": [
@@ -996,6 +996,30 @@
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/2813/title_thumbnail_list_single/2813.webp"
   },
+  "928": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "僕らはみんな死んでいる♪",
+   "url": "https://manga-mee.jp/detail/928",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700627487/title/1774/title_thumbnail_list_single/1774.webp?hash=HWmQTapcBJtVw9tcqmWtqw&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "きら"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#8D233C",
+    "#423C04"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700627487/title/1774/title_thumbnail_list_single/1774.webp"
+  },
   "934": {
    "first_seen_at": "2026-12-30T02:29:04+09:00",
    "baseline": false,
@@ -1026,7 +1050,7 @@
    "kind": "連載",
    "title": "修羅の棺",
    "url": "https://manga-mee.jp/detail/937",
-   "last_listed_at": "2026-12-31T02:33:18+09:00",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
    "thumb": "https://prod-img.manga-mee.jp/secure/1700627487/title/3122/title_thumbnail_list_single/3122.webp?hash=5R-Z3Lp7y4kFFeNX1Q1qDw&expires=2145884400",
    "generic": true,
    "authors": [
@@ -1308,6 +1332,30 @@
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/1036/title_thumbnail_list_single/1036.webp"
   },
+  "991": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "君はなにも知らない",
+   "url": "https://manga-mee.jp/detail/991",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700627487/title/4957/title_thumbnail_list_single/4957.webp?hash=RXiRONJkseEOsCGK4RYkYQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "花野リサ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#FEDCB3",
+    "#F3F4FB"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700627487/title/4957/title_thumbnail_list_single/4957.webp"
+  },
   "997": {
    "first_seen_at": "2027-01-01T02:22:07+09:00",
    "baseline": false,
@@ -1452,6 +1500,30 @@
     "#FF65BC"
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/1069/title_thumbnail_list_single/1069.webp"
+  },
+  "1024": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "おひとりさま出産",
+   "url": "https://manga-mee.jp/detail/1024",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/1072/title_thumbnail_list_single/1072.webp?hash=xBsP_s92QRxemMQCX--MFw&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "七尾ゆず"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#D1015E",
+    "#C97914"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/1072/title_thumbnail_list_single/1072.webp"
   },
   "1027": {
    "first_seen_at": "2026-12-29T02:28:18+09:00",
@@ -1766,6 +1838,30 @@
     "#FEC645"
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700627889/title/3983/title_thumbnail_list_single/3983.webp"
+  },
+  "50085": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ハツカレ",
+   "url": "https://manga-mee.jp/detail/50085",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700627889/title/1206/title_thumbnail_list_single/1206.webp?hash=HAZRynmFus-TRKffXbgzdQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "桃森ミヨシ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#FDE4EB",
+    "#FF89B1"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700627889/title/1206/title_thumbnail_list_single/1206.webp"
   },
   "50101": {
    "first_seen_at": "2026-12-30T02:29:04+09:00",
@@ -2248,6 +2344,30 @@
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700627889/title/2489/title_thumbnail_list_single/2489.webp"
   },
+  "50242": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "僕の家においで",
+   "url": "https://manga-mee.jp/detail/50242",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/4975/title_thumbnail_list_single/4975.webp?hash=Oo8c9RmzVBKF5-xaYE9BQg&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "優木なち"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#EDE9EA",
+    "#FE018C"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/4975/title_thumbnail_list_single/4975.webp"
+  },
   "50245": {
    "first_seen_at": "2026-12-29T02:28:18+09:00",
    "baseline": false,
@@ -2296,6 +2416,30 @@
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700627889/title/1369/title_thumbnail_list_single/1369.webp"
   },
+  "50251": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "CRASH!",
+   "url": "https://manga-mee.jp/detail/50251",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700627889/title/2534/title_thumbnail_list_single/2534.webp?hash=JR8zHlW2qPFsrmGdgjgMOA&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "藤原ゆか"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#FE7A71",
+    "#FFDC8A"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700627889/title/2534/title_thumbnail_list_single/2534.webp"
+  },
   "50254": {
    "first_seen_at": "2026-12-28T10:29:12+09:00",
    "baseline": false,
@@ -2343,6 +2487,30 @@
     "#8ECF1F"
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700629234/title/1381/title_thumbnail_list_single/1381.webp"
+  },
+  "50266": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "花より男子",
+   "url": "https://manga-mee.jp/detail/50266",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700629234/title/5320/title_thumbnail_list_single/5320.webp?hash=gjClN8JibunOdZbXRYoyQw&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "神尾葉子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#FF8BBC",
+    "#FFF202"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700629234/title/5320/title_thumbnail_list_single/5320.webp"
   },
   "50281": {
    "first_seen_at": "2026-12-30T02:29:04+09:00",
@@ -2872,6 +3040,30 @@
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/1645/title_thumbnail_list_single/1645.webp"
   },
+  "50425": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "乙女の放課後",
+   "url": "https://manga-mee.jp/detail/50425",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700629234/title/1651/title_thumbnail_list_single/1651.webp?hash=ZnBSPV5W8vLUdK0xDmBJsw&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "安理由香"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#F4EEB4",
+    "#B2DD5C"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700629234/title/1651/title_thumbnail_list_single/1651.webp"
+  },
   "50428": {
    "first_seen_at": "2026-12-28T10:29:12+09:00",
    "baseline": false,
@@ -2895,6 +3087,30 @@
     "#FBA31D"
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1741913834/title/1654/title_thumbnail_list_single/1654.webp"
+  },
+  "50479": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ラブ★コン",
+   "url": "https://manga-mee.jp/detail/50479",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700629234/title/10081/title_thumbnail_list_single/10081.webp?hash=3m77j4OMk9QFm0KJv4Z0ew&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "中原アヤ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#A94E24",
+    "#FF569C"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700629234/title/10081/title_thumbnail_list_single/10081.webp"
   },
   "50515": {
    "first_seen_at": "2026-12-29T02:28:18+09:00",
@@ -2944,6 +3160,30 @@
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/3497/title_thumbnail_list_single/3497.webp"
   },
+  "50539": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "青空エール",
+   "url": "https://manga-mee.jp/detail/50539",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/4432/title_thumbnail_list_single/4432.webp?hash=rmdaE3gBvQcHJ3p-JinOog&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "河原和音"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#FDFEFE",
+    "#0274C3"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/4432/title_thumbnail_list_single/4432.webp"
+  },
   "50542": {
    "first_seen_at": "2026-12-29T02:28:18+09:00",
    "baseline": false,
@@ -2967,6 +3207,30 @@
     "#FFB3F3"
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1701066304/title/1795/title_thumbnail_list_single/1795.webp"
+  },
+  "50551": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "たゆたう種子",
+   "url": "https://manga-mee.jp/detail/50551",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1736410749/title/7013/title_thumbnail_list_single/7013.webp?hash=Au_gDTCGF202fpDDvq9gWQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "中陸なか"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#545C7C",
+    "#B29D95"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1736410749/title/7013/title_thumbnail_list_single/7013.webp"
   },
   "50554": {
    "first_seen_at": "2026-12-28T00:08:36+09:00",
@@ -3041,6 +3305,30 @@
     "#A29C9C"
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700632681/title/7016/title_thumbnail_list_single/7016.webp"
+  },
+  "50566": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "欲情(C)MAX",
+   "url": "https://manga-mee.jp/detail/50566",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/4195/title_thumbnail_list_single/4195.webp?hash=0w9oN2n2-02A61BT0iX0kg&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "右京あやね"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#C31A24",
+    "#73151B"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/4195/title_thumbnail_list_single/4195.webp"
   },
   "50569": {
    "first_seen_at": "2026-12-31T02:33:18+09:00",
@@ -3210,6 +3498,30 @@
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/1944/title_thumbnail_list_single/1944.webp"
   },
+  "50658": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "離婚予定日",
+   "url": "https://manga-mee.jp/detail/50658",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/7222/title_thumbnail_list_single/7222.webp?hash=eEDwubZF88-rxOApFPD3zw&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "粕谷紀子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#BC93E5",
+    "#C2B4CD"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/7222/title_thumbnail_list_single/7222.webp"
+  },
   "50661": {
    "first_seen_at": "2026-12-30T02:29:04+09:00",
    "baseline": false,
@@ -3257,6 +3569,30 @@
     "#ECB494"
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700632681/title/1959/title_thumbnail_list_single/1959.webp"
+  },
+  "50670": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "世田谷シンクロニシティ",
+   "url": "https://manga-mee.jp/detail/50670",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1736410749/title/7019/title_thumbnail_list_single/7019.webp?hash=yGYzDYRMMfhBVUndo6o5bg&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "本郷地下"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#E4B48B",
+    "#E5E4E3"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1736410749/title/7019/title_thumbnail_list_single/7019.webp"
   },
   "50673": {
    "first_seen_at": "2026-12-30T02:29:04+09:00",
@@ -3330,6 +3666,30 @@
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700632681/title/2022/title_thumbnail_list_single/2022.webp"
   },
+  "50715": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ご近所物語",
+   "url": "https://manga-mee.jp/detail/50715",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700632681/title/3590/title_thumbnail_list_single/3590.webp?hash=7LpmIQxxrs8MZONktoAuVQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "矢沢あい"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#E3942B",
+    "#F62493"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700632681/title/3590/title_thumbnail_list_single/3590.webp"
+  },
   "50718": {
    "first_seen_at": "2026-12-28T10:29:12+09:00",
    "baseline": false,
@@ -3378,6 +3738,54 @@
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700632681/title/2040/title_thumbnail_list_single/2040.webp"
   },
+  "50727": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ときめきトゥナイト",
+   "url": "https://manga-mee.jp/detail/50727",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700632681/title/6785/title_thumbnail_list_single/6785.webp?hash=JwFIDAwg2WuiQvFn3raxUw&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "池野恋"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#F9E5FE",
+    "#017445"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700632681/title/6785/title_thumbnail_list_single/6785.webp"
+  },
+  "50730": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "姫ちゃんのリボン",
+   "url": "https://manga-mee.jp/detail/50730",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700632681/title/2046/title_thumbnail_list_single/2046.webp?hash=iHffWHuBYrCTw3_UZjjJZQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "水沢めぐみ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#FFF6C3",
+    "#FFB332"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700632681/title/2046/title_thumbnail_list_single/2046.webp"
+  },
   "50739": {
    "first_seen_at": "2027-01-01T02:22:07+09:00",
    "baseline": false,
@@ -3401,6 +3809,30 @@
     "#042B73"
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/10189/title_thumbnail_list_single/10189.webp"
+  },
+  "50742": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ほしいのは あなただけ。",
+   "url": "https://manga-mee.jp/detail/50742",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/2061/title_thumbnail_list_single/2061.webp?hash=unl0gGZ1oprb9dL-74ZHWQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "Maria"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#FEFDFC",
+    "#FCA3BC"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/2061/title_thumbnail_list_single/2061.webp"
   },
   "50745": {
    "first_seen_at": "2026-12-30T02:29:04+09:00",
@@ -3714,6 +4146,78 @@
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/5968/title_thumbnail_list_single/5968.webp"
   },
+  "50909": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "媚薬カフェ",
+   "url": "https://manga-mee.jp/detail/50909",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700633385/title/2303/title_thumbnail_list_single/2303.webp?hash=kbffT4z3jFRunFjP3_G5lA&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "右京あやね"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#EC8C74",
+    "#FF93BB"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700633385/title/2303/title_thumbnail_list_single/2303.webp"
+  },
+  "50960": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "悪い子でもいいの",
+   "url": "https://manga-mee.jp/detail/50960",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700633385/title/2390/title_thumbnail_list_single/2390.webp?hash=N_Hdyp-KfnepFEqSAh-7-Q&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "花野リサ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#FCAB95",
+    "#FECCDC"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700633385/title/2390/title_thumbnail_list_single/2390.webp"
+  },
+  "50963": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ごくせん",
+   "url": "https://manga-mee.jp/detail/50963",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700633385/title/3827/title_thumbnail_list_single/3827.webp?hash=80z841rqEYTRH37uZtkCoA&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "森本梢子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#F9141D",
+    "#F4C33B"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700633385/title/3827/title_thumbnail_list_single/3827.webp"
+  },
   "50966": {
    "first_seen_at": "2026-12-30T02:29:04+09:00",
    "baseline": false,
@@ -3930,6 +4434,30 @@
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700633892/title/10054/title_thumbnail_list_single/10054.webp"
   },
+  "51161": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "彼までラブkm",
+   "url": "https://manga-mee.jp/detail/51161",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700633892/title/2642/title_thumbnail_list_single/2642.webp?hash=abgAX-KXZY9suEa3xZ6f1A&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "原田妙子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#E9AD6C",
+    "#FE4494"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700633892/title/2642/title_thumbnail_list_single/2642.webp"
+  },
   "51170": {
    "first_seen_at": "2026-12-28T00:08:36+09:00",
    "baseline": true,
@@ -4073,6 +4601,54 @@
     "#4C3B82"
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700633892/title/2750/title_thumbnail_list_single/2750.webp"
+  },
+  "51239": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "林檎と蜂蜜",
+   "url": "https://manga-mee.jp/detail/51239",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700633892/title/2777/title_thumbnail_list_single/2777.webp?hash=aj4VDLQTr_-Dj4QymxboVQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "宮川匡代"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#FFBADD",
+    "#EB9C6D"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700633892/title/2777/title_thumbnail_list_single/2777.webp"
+  },
+  "51311": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ダメな私に恋してくださいR",
+   "url": "https://manga-mee.jp/detail/51311",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/2870/title_thumbnail_list_single/2870.webp?hash=96JB4bM1Rwvbmlj05rCD5w&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "中原アヤ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#FFF1AA",
+    "#ED726A"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/2870/title_thumbnail_list_single/2870.webp"
   },
   "51314": {
    "first_seen_at": "2026-12-29T02:28:18+09:00",
@@ -4434,6 +5010,30 @@
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700634229/title/3224/title_thumbnail_list_single/3224.webp"
   },
+  "51554": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "きみとユリイカ",
+   "url": "https://manga-mee.jp/detail/51554",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700634229/title/3227/title_thumbnail_list_single/3227.webp?hash=FQwoTX52TBHFuW07Es-pbw&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "香魚子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#F4D5CB",
+    "#52ACE5"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700634229/title/3227/title_thumbnail_list_single/3227.webp"
+  },
   "51557": {
    "first_seen_at": "2026-12-28T10:29:12+09:00",
    "baseline": false,
@@ -4506,6 +5106,30 @@
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700634229/title/3305/title_thumbnail_list_single/3305.webp"
   },
+  "51611": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "Wピンチ!!",
+   "url": "https://manga-mee.jp/detail/51611",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700634229/title/9785/title_thumbnail_list_single/9785.webp?hash=l5WHj97T_LpLMPpuNSlrxQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "亜月亮"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#FFA46A",
+    "#FE020A"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700634229/title/9785/title_thumbnail_list_single/9785.webp"
+  },
   "51614": {
    "first_seen_at": "2026-12-29T02:28:18+09:00",
    "baseline": false,
@@ -4577,6 +5201,54 @@
     "#6C3D6B"
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700634229/title/3335/title_thumbnail_list_single/3335.webp"
+  },
+  "51626": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ラブゾンビ!?",
+   "url": "https://manga-mee.jp/detail/51626",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700634229/title/3338/title_thumbnail_list_single/3338.webp?hash=bidvDeD6APzZOUgSesNj8w&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "森乃なっぱ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#FCC564",
+    "#C28453"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700634229/title/3338/title_thumbnail_list_single/3338.webp"
+  },
+  "51632": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "はじめての鮫島くん",
+   "url": "https://manga-mee.jp/detail/51632",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700634229/title/3344/title_thumbnail_list_single/3344.webp?hash=fAW7JWfwW0Gs0moGJzh4Uw&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "日下あき"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#24FEFF",
+    "#C56954"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700634229/title/3344/title_thumbnail_list_single/3344.webp"
   },
   "51674": {
    "first_seen_at": "2027-01-01T02:22:07+09:00",
@@ -4746,6 +5418,30 @@
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700634229/title/3476/title_thumbnail_list_single/3476.webp"
   },
+  "51722": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "おやすみリバイバル",
+   "url": "https://manga-mee.jp/detail/51722",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700634229/title/3479/title_thumbnail_list_single/3479.webp?hash=hWOBSnXEr5lEcUXO63-z5w&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "みやの真琴"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#FEECFD",
+    "#5583E2"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700634229/title/3479/title_thumbnail_list_single/3479.webp"
+  },
   "51725": {
    "first_seen_at": "2026-12-29T02:28:18+09:00",
    "baseline": false,
@@ -4866,6 +5562,30 @@
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700634893/title/3698/title_thumbnail_list_single/3698.webp"
   },
+  "51815": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "群青にサイレン",
+   "url": "https://manga-mee.jp/detail/51815",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700634893/title/3701/title_thumbnail_list_single/3701.webp?hash=2QknHOP9wLtNNLhC1vczwQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "桃栗みかん"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#1CB3F4",
+    "#C3A263"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700634893/title/3701/title_thumbnail_list_single/3701.webp"
+  },
   "51818": {
    "first_seen_at": "2026-12-30T02:29:04+09:00",
    "baseline": false,
@@ -4914,6 +5634,30 @@
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700634893/title/3713/title_thumbnail_list_single/3713.webp"
   },
+  "51842": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "濃密ハニーブラッド～吸血令嬢はあらがえない～",
+   "url": "https://manga-mee.jp/detail/51842",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700634893/title/3851/title_thumbnail_list_single/3851.webp?hash=F5jBYkAQKRpwEyLYdRfbaQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "ひない菜月"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#E8393D",
+    "#FDA5AA"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700634893/title/3851/title_thumbnail_list_single/3851.webp"
+  },
   "51863": {
    "first_seen_at": "2026-12-29T02:28:18+09:00",
    "baseline": false,
@@ -4937,6 +5681,54 @@
     "#FCAA5A"
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700634893/title/3884/title_thumbnail_list_single/3884.webp"
+  },
+  "51872": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "Jewelry―はねと小鳥の素晴らしき日々―",
+   "url": "https://manga-mee.jp/detail/51872",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700634893/title/3893/title_thumbnail_list_single/3893.webp?hash=gZetN16OkLkEo0t6HBvtmA&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "岩ちか"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#FFFEFE",
+    "#EC864B"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700634893/title/3893/title_thumbnail_list_single/3893.webp"
+  },
+  "51893": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "やっと君とめぐり逢えたんだ",
+   "url": "https://manga-mee.jp/detail/51893",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700634893/title/3929/title_thumbnail_list_single/3929.webp?hash=bw20291mv2wIHe8mJ5HLiA&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "雨花深衣"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#F2DD84",
+    "#FEBDCE"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700634893/title/3929/title_thumbnail_list_single/3929.webp"
   },
   "51896": {
    "first_seen_at": "2026-12-28T10:29:12+09:00",
@@ -5441,6 +6233,30 @@
     "#FEDC74"
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700634893/title/4357/title_thumbnail_list_single/4357.webp"
+  },
+  "52084": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "花のち晴れ～花男 Next Season～",
+   "url": "https://manga-mee.jp/detail/52084",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1791360978/title/4390/title_thumbnail_list_single/4390.webp?hash=MiKcZ1iI4mUoKV0oJyfrXg&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "神尾葉子"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#F3D381",
+    "#FF0389"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1791360978/title/4390/title_thumbnail_list_single/4390.webp"
   },
   "52087": {
    "first_seen_at": "2026-12-28T10:29:12+09:00",
@@ -6044,6 +6860,30 @@
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700635830/title/5170/title_thumbnail_list_single/5170.webp"
   },
+  "52501": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "天然コケッコー",
+   "url": "https://manga-mee.jp/detail/52501",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700635830/title/5179/title_thumbnail_list_single/5179.webp?hash=KBpaxHTJ-NXw9xn30U_h7w&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "くらもちふさこ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#F37435",
+    "#5175FD"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700635830/title/5179/title_thumbnail_list_single/5179.webp"
+  },
   "52519": {
    "first_seen_at": "2026-12-30T02:29:04+09:00",
    "baseline": false,
@@ -6187,6 +7027,30 @@
     "#FE94E3"
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1736410749/title/7025/title_thumbnail_list_single/7025.webp"
+  },
+  "52624": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "スパデート",
+   "url": "https://manga-mee.jp/detail/52624",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700635830/title/5404/title_thumbnail_list_single/5404.webp?hash=55yiwE8pwTtzigUCprnW7w&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "聖千秋"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#A4A2A3",
+    "#2759FF"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700635830/title/5404/title_thumbnail_list_single/5404.webp"
   },
   "52630": {
    "first_seen_at": "2026-12-30T02:29:04+09:00",
@@ -6430,6 +7294,30 @@
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700637137/title/5563/title_thumbnail_list_single/5563.webp"
   },
+  "52687": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "スパークリングブルー",
+   "url": "https://manga-mee.jp/detail/52687",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700637137/title/5569/title_thumbnail_list_single/5569.webp?hash=M0-V1_M-P9eFKkdYVrvJCQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "ことのは紬"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#FCD354",
+    "#BA7C2D"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700637137/title/5569/title_thumbnail_list_single/5569.webp"
+  },
   "52690": {
    "first_seen_at": "2026-12-29T02:28:18+09:00",
    "baseline": false,
@@ -6575,6 +7463,54 @@
     "#FE82AC"
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700637137/title/5659/title_thumbnail_list_single/5659.webp"
+  },
+  "52744": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "mellow mellow",
+   "url": "https://manga-mee.jp/detail/52744",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700637137/title/5665/title_thumbnail_list_single/5665.webp?hash=KRsYEz-xLKfuFDylXKBzQQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "四元シマコ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#FFEDF1",
+    "#8B7579"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700637137/title/5665/title_thumbnail_list_single/5665.webp"
+  },
+  "52759": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "百色ロマンチカ",
+   "url": "https://manga-mee.jp/detail/52759",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700637137/title/5716/title_thumbnail_list_single/5716.webp?hash=QXizoPrRmlOYaDkU_tKASQ&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "本田楓"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#FFFEFD",
+    "#AC8B7B"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700637137/title/5716/title_thumbnail_list_single/5716.webp"
   },
   "52768": {
    "first_seen_at": "2026-12-29T02:28:18+09:00",
@@ -6987,6 +7923,30 @@
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700637756/title/6300/title_thumbnail_list_single/6300.webp"
   },
+  "53019": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "圏外バケーション",
+   "url": "https://manga-mee.jp/detail/53019",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1700637756/title/6309/title_thumbnail_list_single/6309.webp?hash=Vy2aPZczrrNS4PXpfxU4iA&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "ゆず未来"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#4A3A64",
+    "#3C8494"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1700637756/title/6309/title_thumbnail_list_single/6309.webp"
+  },
   "53031": {
    "first_seen_at": "2026-12-28T10:29:12+09:00",
    "baseline": false,
@@ -7010,6 +7970,30 @@
     "#C4B464"
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700637756/title/6321/title_thumbnail_list_single/6321.webp"
+  },
+  "53042": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "おとなの恋は、やぶさかにつき。",
+   "url": "https://manga-mee.jp/detail/53042",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1796347218/title/11636/title_thumbnail_list_single/11636.webp?hash=A-E3Y6NsxSBWC5hO2_lHLA&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "たまこ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#FFD2D2",
+    "#FF7196"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1796347218/title/11636/title_thumbnail_list_single/11636.webp"
   },
   "53072": {
    "first_seen_at": "2027-01-01T02:22:07+09:00",
@@ -7426,6 +8410,30 @@
     "#332C83"
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1700636695/title/7340/title_thumbnail_list_single/7340.webp"
+  },
+  "53429": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "包帯ごっこ",
+   "url": "https://manga-mee.jp/detail/53429",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1793853103/title/11453/title_thumbnail_list_single/11453.webp?hash=qG1JvBLL03iYQ0HOCn6zpw&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "山形あおな"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#74E3E9",
+    "#CB8B7E"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1793853103/title/11453/title_thumbnail_list_single/11453.webp"
   },
   "53432": {
    "first_seen_at": "2026-12-30T02:29:04+09:00",
@@ -8263,6 +9271,30 @@
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1770599908/title/11657/title_thumbnail_list_single/11657.webp"
   },
+  "54094": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ケロケロちゃいむ",
+   "url": "https://manga-mee.jp/detail/54094",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1751606811/title/9773/title_thumbnail_list_single/9773.webp?hash=Xg6IRsydiyBvtl5K6tqxfg&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "藤田まぐろ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#C3FEBB",
+    "#FF84C3"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1751606811/title/9773/title_thumbnail_list_single/9773.webp"
+  },
   "54113": {
    "first_seen_at": "2026-12-31T02:33:18+09:00",
    "baseline": false,
@@ -8356,6 +9388,32 @@
     "#9E7CA2"
    ],
    "colors_from": "https://prod-img.manga-mee.jp/secure/1761270245/title/10114/title_thumbnail_list_single/10114.webp"
+  },
+  "54181": {
+   "first_seen_at": "2027-01-02T01:35:16+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "九条愛子に、凄惨なる死を",
+   "url": "https://manga-mee.jp/detail/54181",
+   "last_listed_at": "2027-01-02T01:35:16+09:00",
+   "thumb": "https://prod-img.manga-mee.jp/secure/1798781270/title/10574/title_thumbnail_list_single/10574.webp?hash=nzZdZt_fQGRV8ju2Ag1bqA&expires=2145884400",
+   "generic": true,
+   "authors": [
+    "さいマサ（エブリスタ）",
+    "送料込 線画：真森人互",
+    "Studio Mee"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:35:16+09:00",
+   "colors": [
+    "#AA0235",
+    "#944D4B"
+   ],
+   "colors_from": "https://prod-img.manga-mee.jp/secure/1798781270/title/10574/title_thumbnail_list_single/10574.webp"
   },
   "54205": {
    "first_seen_at": "2026-12-28T10:29:12+09:00",
@@ -9167,15 +10225,15 @@
   }
  },
  "colors_run": {
-  "ok": 60,
+  "ok": 44,
   "bad": 0,
   "left": 0
  },
  "last_run": {
-  "at": "2027-01-01T02:22:07+09:00",
+  "at": "2027-01-02T01:35:16+09:00",
   "mode": "light",
-  "listed": 66,
-  "checked": 60,
+  "listed": 50,
+  "checked": 44,
   "failed": 0,
   "left": 0
  }
