@@ -1,0 +1,2385 @@
+{
+ "site": {
+  "site_id": "twi4",
+  "name": "ツイ4",
+  "url": "https://sai-zen-sen.jp/comics/twi4/",
+  "host": "sai-zen-sen.jp",
+  "publisher": "星海社",
+  "browser": false,
+  "minList": 1,
+  "maxPerRun": 800
+ },
+ "first_run_at": "2027-01-02T02:25:16+09:00",
+ "titles": {
+  "fatemahjong": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "Fate/mahjong night 聖牌戦争",
+   "url": "https://sai-zen-sen.jp/comics/twi4/fatemahjong/0208.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2017-07-31T21:25:03+09:00",
+   "authors": [
+    "サテー",
+    "TYPE-MOON"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/fatemahjong/works/0208.jpg?202312081052",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#A4A4A2"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/fatemahjong/works/0208.jpg"
+  },
+  "anchan": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "あ〜んちゃんのあ〜ん",
+   "url": "https://sai-zen-sen.jp/comics/twi4/anchan/0328.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2020-02-21T17:25:03+09:00",
+   "authors": [
+    "かねこもとき"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/anchan/works/0328.febf5c99388869b5f0c94890e07ffabd.jpg?202312011451",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#ABABAB"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/anchan/works/0328.febf5c99388869b5f0c94890e07ffabd.jpg"
+  },
+  "iromegane": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "いろめがね",
+   "url": "https://sai-zen-sen.jp/comics/twi4/iromegane/0030.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2020-05-29T21:25:03+09:00",
+   "authors": [
+    "ぽんとごたんだ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/iromegane/works/0030.a7b207d4aae8a771b77fda879f93368a.jpg?202311281502",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#ADA4A3"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/iromegane/works/0030.a7b207d4aae8a771b77fda879f93368a.jpg"
+  },
+  "erinna": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "うたえ！エーリンナ",
+   "url": "https://sai-zen-sen.jp/comics/twi4/erinna/0116.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2018-03-31T08:55:03+09:00",
+   "authors": [
+    "佐藤二葉"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/erinna/works/0116.1ddda2dc1497522cac480684611848d9.jpg?202312051701",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#BCBCBC"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/erinna/works/0116.1ddda2dc1497522cac480684611848d9.jpg"
+  },
+  "seitokaityou": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "うちの生徒会長を××したい！",
+   "url": "https://sai-zen-sen.jp/comics/twi4/seitokaityou/0030.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2021-02-15T17:55:03+09:00",
+   "authors": [
+    "広間月下"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/seitokaityou/works/0030.25f35d2dc9f4b2240a7a11b5f12c05b6.jpg?202311171819",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#636374"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/seitokaityou/works/0030.25f35d2dc9f4b2240a7a11b5f12c05b6.jpg"
+  },
+  "namadol": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "おとうとは生ドル！",
+   "url": "https://sai-zen-sen.jp/comics/twi4/namadol/0030.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2017-03-24T17:31:39+09:00",
+   "authors": [
+    "絢川三"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/namadol/works/0030.jpg?202312061550",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#A3A3A3"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/namadol/works/0030.jpg"
+  },
+  "oshinobi": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "お忍び同棲",
+   "url": "https://sai-zen-sen.jp/comics/twi4/oshinobi/0030.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2020-12-23T07:55:03+09:00",
+   "authors": [
+    "ぽんとごたんだ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/oshinobi/works/0030.cffa8937c69e19bf5a71745edfbb7fa2.jpg?202311221146",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#ACACAC"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/oshinobi/works/0030.cffa8937c69e19bf5a71745edfbb7fa2.jpg"
+  },
+  "ohanari": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "お話になりません",
+   "url": "https://sai-zen-sen.jp/comics/twi4/ohanari/0525.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2016-04-07T16:45:42+09:00",
+   "authors": [
+    "255"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/ohanari/works/0525.jpg?202312111145",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#E5E5E4",
+    "#FFFFFF"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/ohanari/works/0525.jpg"
+  },
+  "konodan": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "この男子、シェアハウスで小説書いてます。",
+   "url": "https://sai-zen-sen.jp/comics/twi4/konodan/0246.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2017-07-07T11:25:03+09:00",
+   "authors": [
+    "山本蒼美"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/konodan/works/0246.jpg?202312061723",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#ACADAB"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/konodan/works/0246.jpg"
+  },
+  "kowahen": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "こわい男とへんなねこ",
+   "url": "https://sai-zen-sen.jp/comics/twi4/kowahen/0323.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2023-01-06T21:55:04+09:00",
+   "authors": [
+    "大沖"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/kowahen/works/0323.e6b7c186a66e6f65920e2e5af667d25e.jpg?202311171358",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#FDE4C6"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/kowahen/works/0323.e6b7c186a66e6f65920e2e5af667d25e.jpg"
+  },
+  "joshiyon": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "じょしよん",
+   "url": "https://sai-zen-sen.jp/comics/twi4/joshiyon/0175.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2023-09-22T21:45:58+09:00",
+   "authors": [
+    "なるあすく"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/joshiyon/works/0175.jpg?202311131539",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FFFFFF",
+    "#1C1C1C"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/joshiyon/works/0175.jpg"
+  },
+  "tomotuku": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ともだちをつくろう。",
+   "url": "https://sai-zen-sen.jp/comics/twi4/tomotuku/0350.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2016-04-14T12:01:42+09:00",
+   "authors": [
+    "ショウマケイト"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/tomotuku/works/0350.jpg?202312081703",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#EBEBEB",
+    "#ACADAA"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/tomotuku/works/0350.jpg"
+  },
+  "yakubaneko": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "のんびり村の役場猫",
+   "url": "https://sai-zen-sen.jp/comics/twi4/yakubaneko/0529.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2025-09-24T18:25:05+09:00",
+   "authors": [
+    "あべまん"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/yakubaneko/res/images/cover.png?202511121006",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FDF7E1",
+    "#F6AD56"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/yakubaneko/res/images/cover.png"
+  },
+  "aquarium": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "はぴほの",
+   "url": "https://sai-zen-sen.jp/comics/twi4/aquarium/0030.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2021-10-22T11:25:04+09:00",
+   "authors": [
+    "栗原陽平＆パッパポルペン"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/aquarium/works/0030.369490b592a8a4ab4be1791bdfe93b0a.jpg?202311171605",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#ACC9FE"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/aquarium/works/0030.369490b592a8a4ab4be1791bdfe93b0a.jpg"
+  },
+  "fushigineko": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ふしぎねこのきゅーちゃん",
+   "url": "https://sai-zen-sen.jp/comics/twi4/fushigineko/0870.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2022-12-02T06:55:04+09:00",
+   "authors": [
+    "にとりささみ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/fushigineko/works/0870.31cbc6789e4fd859b7431e5a1ba3348b.jpg?202312041657",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FDFDFD",
+    "#C2A1B6"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/fushigineko/works/0870.31cbc6789e4fd859b7431e5a1ba3348b.jpg"
+  },
+  "buddhacafe": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ぶっカフェ！",
+   "url": "https://sai-zen-sen.jp/comics/twi4/buddhacafe/0661.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2020-11-11T16:55:03+09:00",
+   "authors": [
+    "小林ロク"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/buddhacafe/works/0661.c572dd5c80ff3e62f92416895ff20b64.jpg?202312061055",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#9C9C9C"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/buddhacafe/works/0661.c572dd5c80ff3e62f92416895ff20b64.jpg"
+  },
+  "bokuone": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ぼくの年下のおねえちゃん",
+   "url": "https://sai-zen-sen.jp/comics/twi4/bokuone/0030.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2016-11-04T12:52:44+09:00",
+   "authors": [
+    "流川夕夏"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/bokuone/works/0030.jpg?202312070950",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#1C1C1C"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/bokuone/works/0030.jpg"
+  },
+  "ungyohime": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ぼくの彼女は馬魚姫！",
+   "url": "https://sai-zen-sen.jp/comics/twi4/ungyohime/0030.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2019-03-15T19:25:03+09:00",
+   "authors": [
+    "ツジツマ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/ungyohime/works/0030.9950e92226451730e93ae691a9e8e58a.jpg?202311301332",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#BBBBBB"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/ungyohime/works/0030.9950e92226451730e93ae691a9e8e58a.jpg"
+  },
+  "poyostar": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ぽよぽよ侵略スターダム！",
+   "url": "https://sai-zen-sen.jp/comics/twi4/poyostar/0221.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2024-12-26T19:55:05+09:00",
+   "authors": [
+    "銀河セレモニー☆☆☆"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/poyostar/res/images/cover.png?202502101628",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FF4C84",
+    "#FF6954"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/poyostar/res/images/cover.png"
+  },
+  "maouwork": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "まおーわーく",
+   "url": "https://sai-zen-sen.jp/comics/twi4/maouwork/0175.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2015-01-22T15:58:01+09:00",
+   "authors": [
+    "ずんだコロッケ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/maouwork/works/0175.jpg?202311131602",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#A9A9A6"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/maouwork/works/0175.jpg"
+  },
+  "mochipome": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "もちはポメラニアン",
+   "url": "https://sai-zen-sen.jp/comics/twi4/mochipome/0110.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2019-04-10T17:55:03+09:00",
+   "authors": [
+    "mal"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/mochipome/works/0110.6511d9f63da7b9bb83f05b65cb080ced.jpg?202312011752",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#BBB4B3"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/mochipome/works/0110.6511d9f63da7b9bb83f05b65cb080ced.jpg"
+  },
+  "yarakita": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "やらかし王子が家に来た！",
+   "url": "https://sai-zen-sen.jp/comics/twi4/yarakita/0349.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2025-09-04T17:25:05+09:00",
+   "authors": [
+    "遠藤海成"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/yarakita/res/images/cover.png?202511121138",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#ABE4FB",
+    "#E3D983"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/yarakita/res/images/cover.png"
+  },
+  "sakichan": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "よいこ系不良サキュバス サキちゃん",
+   "url": "https://sai-zen-sen.jp/comics/twi4/sakichan/0199.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2019-09-06T20:55:03+09:00",
+   "authors": [
+    "ショウマケイト"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/sakichan/works/0199.e33c14f3f6c56f0861e4b4e5d05514cf.jpg?202312011529",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FDFDFD",
+    "#8B8B8B"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/sakichan/works/0199.e33c14f3f6c56f0861e4b4e5d05514cf.jpg"
+  },
+  "after5": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "アフター5の女王たち",
+   "url": "https://sai-zen-sen.jp/comics/twi4/after5/0371.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2023-09-22T21:40:17+09:00",
+   "authors": [
+    "六反りょう"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/after5/works/0371.jpg?202312081009",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#221D1A"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/after5/works/0371.jpg"
+  },
+  "annakomnene": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "アンナ・コムネナ",
+   "url": "https://sai-zen-sen.jp/comics/twi4/annakomnene/0637.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2025-05-22T08:55:04+09:00",
+   "authors": [
+    "佐藤二葉"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/annakomnene/res/images/cover.png?202505291256",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#9D833B",
+    "#E38D62"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/annakomnene/res/images/cover.png"
+  },
+  "itakoma": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "イタリア人の彼氏がクズでもじょこは困ってます！",
+   "url": "https://sai-zen-sen.jp/comics/twi4/itakoma/0112.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2016-08-18T20:05:16+09:00",
+   "authors": [
+    "もじょこ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/itakoma/works/0112.jpg?202312071318",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#8C8C8C"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/itakoma/works/0112.jpg"
+  },
+  "otagal": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "オタクに優しいギャルに私はなる！",
+   "url": "https://sai-zen-sen.jp/comics/twi4/otagal/0441.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2025-07-31T11:55:04+09:00",
+   "authors": [
+    "sugar."
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/otagal/res/images/cover.png?202509101504",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#812A3B",
+    "#FECADD"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/otagal/res/images/cover.png"
+  },
+  "kanifulife": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "カニフライフ",
+   "url": "https://sai-zen-sen.jp/comics/twi4/kanifulife/0175.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2015-03-19T14:38:00+09:00",
+   "authors": [
+    "sattou"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/kanifulife/works/0175.jpg?202312071740",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#EBEBEB",
+    "#959491"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/kanifulife/works/0175.jpg"
+  },
+  "galcthu": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ギャルとクトゥルフ",
+   "url": "https://sai-zen-sen.jp/comics/twi4/galcthu/0319.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2023-01-18T20:55:05+09:00",
+   "authors": [
+    "ぽんとごたんだ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/galcthu/works/0319.ea6bab43ad5f5336ff749dc57e690a4b.jpg?202311171530",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#3E2C15"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/galcthu/works/0319.ea6bab43ad5f5336ff749dc57e690a4b.jpg"
+  },
+  "bungakushoujo": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "クズとメガネと文学少女（偽）",
+   "url": "https://sai-zen-sen.jp/comics/twi4/bungakushoujo/0195.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2018-05-30T15:25:03+09:00",
+   "authors": [
+    "谷川ニコ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/bungakushoujo/works/0195.7ca25232a8a1c74ef4d4fe0b175d3335.jpg?202312061209",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#DCDCDC",
+    "#1C1C1C"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/bungakushoujo/works/0195.7ca25232a8a1c74ef4d4fe0b175d3335.jpg"
+  },
+  "gothic": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ゴスな女子とロリ男子",
+   "url": "https://sai-zen-sen.jp/comics/twi4/gothic/0113.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2024-11-13T10:56:29+09:00",
+   "authors": [
+    "ウサギ・炉月"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/gothic/res/images/cover.png?202411151901",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#CBC5C3",
+    "#8D6C82"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/gothic/res/images/cover.png"
+  },
+  "tomochan": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "トモちゃんは女の子！",
+   "url": "https://sai-zen-sen.jp/comics/twi4/tomochan/0070.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2022-09-13T10:30:42+09:00",
+   "authors": [
+    "柳田史太"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/tomochan/works/0070.Uy09tCTLS4M6cZQn6Ilu5bdWVxzs0TnH.jpg?202312081625",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#A4A4A4"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/tomochan/works/0070.Uy09tCTLS4M6cZQn6Ilu5bdWVxzs0TnH.jpg"
+  },
+  "nisekyouyou": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ニセ教養お姉さん",
+   "url": "https://sai-zen-sen.jp/comics/twi4/nisekyouyou/0281.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2026-12-06T18:55:03+09:00",
+   "authors": [
+    "銀河セレモニー☆☆☆"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/nisekyouyou/res/images/cover.png?202612251116",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#34C9CD",
+    "#FEEB7C"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/nisekyouyou/res/images/cover.png"
+  },
+  "nekodamashi": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ネコダマシ",
+   "url": "https://sai-zen-sen.jp/comics/twi4/nekodamashi/0213.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2023-06-18T18:25:04+09:00",
+   "authors": [
+    "あべまん"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/nekodamashi/works/0213.cK1QJQOlbG951lck7pljrfOOkWBR5pqT.jpg?202311141158",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#631E1F",
+    "#7A5F4C"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/nekodamashi/works/0213.cK1QJQOlbG951lck7pljrfOOkWBR5pqT.jpg"
+  },
+  "nohimanga": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ノヒマンガ",
+   "url": "https://sai-zen-sen.jp/comics/twi4/nohimanga/0365.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2015-07-30T16:21:12+09:00",
+   "authors": [
+    "ポン"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/nohimanga/works/0365.jpg?202312111626",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#ACACAA"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/nohimanga/works/0365.jpg"
+  },
+  "honeycome": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ハニカムチャッカ",
+   "url": "https://sai-zen-sen.jp/comics/twi4/honeycome/0452.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2020-07-06T19:55:04+09:00",
+   "authors": [
+    "大川ぶくぶ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/honeycome/works/0452.ca453961607c386246ad619931ab6e7d.jpg?202312071409",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#B3B3B3"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/honeycome/works/0452.ca453961607c386246ad619931ab6e7d.jpg"
+  },
+  "harry": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ハリネズミのハリー",
+   "url": "https://sai-zen-sen.jp/comics/twi4/harry/0308.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2017-12-13T06:55:03+09:00",
+   "authors": [
+    "村松まつり"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/harry/works/0308.jpg?202312061624",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#4CE465",
+    "#6DC47C"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/harry/works/0308.jpg"
+  },
+  "herocom": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ヒロイック・コンプレックス",
+   "url": "https://sai-zen-sen.jp/comics/twi4/herocom/0209.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2021-01-16T18:25:03+09:00",
+   "authors": [
+    "スズキダイチ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/herocom/works/0209.e359a8588e3fef48a2d89325373987c7.jpg?202311281656",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#ABABAB"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/herocom/works/0209.e359a8588e3fef48a2d89325373987c7.jpg"
+  },
+  "takashi": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ベテラン小学生タカシ",
+   "url": "https://sai-zen-sen.jp/comics/twi4/takashi/0359.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2018-02-15T10:25:03+09:00",
+   "authors": [
+    "ショウマケイト"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/takashi/works/0359.217a416316f5df00f26849bc878bd67d.jpg?202312071035",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FDFDFD",
+    "#26211E"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/takashi/works/0359.217a416316f5df00f26849bc878bd67d.jpg"
+  },
+  "marian": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "マリアンといっしょ！",
+   "url": "https://sai-zen-sen.jp/comics/twi4/marian/0259.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2017-11-10T15:55:02+09:00",
+   "authors": [
+    "つきよみ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/marian/works/0259.jpg?202312071008",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FDFDFD",
+    "#A4A4A4"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/marian/works/0259.jpg"
+  },
+  "mobamin": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "モバミン　それでもＭＯＢＡがやめられない",
+   "url": "https://sai-zen-sen.jp/comics/twi4/mobamin/0229.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2025-12-13T20:55:04+09:00",
+   "authors": [
+    "ずんだコロッケ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/mobamin/res/images/cover.png?202602101350",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#092C85",
+    "#CAB304"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/mobamin/res/images/cover.png"
+  },
+  "yaoman": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ヤオマン。",
+   "url": "https://sai-zen-sen.jp/comics/twi4/yaoman/0030.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2021-04-21T17:55:04+09:00",
+   "authors": [
+    "荒井ユースケ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/yaoman/works/0030.eea44deddf14c77e7f4b68c070d76f93.jpg?202311171736",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#E5AD93"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/yaoman/works/0030.eea44deddf14c77e7f4b68c070d76f93.jpg"
+  },
+  "twins": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ヤンキーと双子の作り方",
+   "url": "https://sai-zen-sen.jp/comics/twi4/twins/0357.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2024-11-13T12:56:27+09:00",
+   "authors": [
+    "岡野く仔"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/twins/res/images/cover.png?202411152004",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEEAD4",
+    "#C5A124"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/twins/res/images/cover.png"
+  },
+  "yuzunokoto": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ユズのこと",
+   "url": "https://sai-zen-sen.jp/comics/twi4/yuzunokoto/0030.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2018-12-14T20:25:03+09:00",
+   "authors": [
+    "新井祥"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/yuzunokoto/works/0030.11fd2296fadb231ddadd39d9120578e7.jpg?202311301449",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#B4B4B4"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/yuzunokoto/works/0030.11fd2296fadb231ddadd39d9120578e7.jpg"
+  },
+  "lily": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "リリィ・トライアングル",
+   "url": "https://sai-zen-sen.jp/comics/twi4/lily/0324.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2021-11-12T11:55:04+09:00",
+   "authors": [
+    "ツナミノユウ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/lily/works/0324.c8d34bfaf405c61ce281fc05e4f0ff6f.jpg?202311281425",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#94848B"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/lily/works/0324.c8d34bfaf405c61ce281fc05e4f0ff6f.jpg"
+  },
+  "re-re-reincarnation": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "リ・リ・リィンカーネーション",
+   "url": "https://sai-zen-sen.jp/comics/twi4/re-re-reincarnation/0216.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2026-10-08T11:25:02+09:00",
+   "authors": [
+    "水藤流"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/re-re-reincarnation/res/images/cover.png?202610291358",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#B6C99B",
+    "#C5C4C5"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/re-re-reincarnation/res/images/cover.png"
+  },
+  "rekiai": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "レキアイ！ 歴史と愛",
+   "url": "https://sai-zen-sen.jp/comics/twi4/rekiai/0225.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2019-02-07T11:55:03+09:00",
+   "authors": [
+    "亀"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/rekiai/works/0225.187f11ff0cb8b18996d6848e16b45ecb.jpg?202312041504",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FFFFFF",
+    "#9B9B9B"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/rekiai/works/0225.187f11ff0cb8b18996d6848e16b45ecb.jpg"
+  },
+  "rentalfriend": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "レンタルフレンド",
+   "url": "https://sai-zen-sen.jp/comics/twi4/rentalfriend/0012.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2023-03-09T15:55:41+09:00",
+   "authors": [
+    "HERO"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/rentalfriend/works/0012.MtnfowL1nWBSdurSVJXjwWMBlqm2xMsf.jpg?202401241129",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#95DEDA"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/rentalfriend/works/0012.MtnfowL1nWBSdurSVJXjwWMBlqm2xMsf.jpg"
+  },
+  "otomedanshi": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "乙女男子に恋する乙女",
+   "url": "https://sai-zen-sen.jp/comics/twi4/otomedanshi/0604.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2020-06-13T11:25:03+09:00",
+   "authors": [
+    "島崎無印"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/otomedanshi/works/tw/0604.0e74a5f2685cc31bf2d15abc36ea1230.png?04051102",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FFFFFF",
+    "#A3A3A3"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/otomedanshi/works/tw/0604.0e74a5f2685cc31bf2d15abc36ea1230.png"
+  },
+  "hogomao": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "保護者な魔王と子ども勇者",
+   "url": "https://sai-zen-sen.jp/comics/twi4/hogomao/0327.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2025-02-24T18:55:05+09:00",
+   "authors": [
+    "大沖"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/hogomao/res/images/cover.png?202504021044",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FE0155",
+    "#FF9CBA"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/hogomao/res/images/cover.png"
+  },
+  "jyunishi": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "十二支とネズミとはぐれ猫",
+   "url": "https://sai-zen-sen.jp/comics/twi4/jyunishi/0224.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2022-06-07T19:55:04+09:00",
+   "authors": [
+    "ぬら次郎"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/jyunishi/works/0224.c5ac4d2c738c7b8c87a3204547f65597.jpg?202311171716",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#F6BB7C",
+    "#CC7D63"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/jyunishi/works/0224.c5ac4d2c738c7b8c87a3204547f65597.jpg"
+  },
+  "kimishini": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "君、死にたまえ。",
+   "url": "https://sai-zen-sen.jp/comics/twi4/kimishini/0030.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2021-02-25T07:55:04+09:00",
+   "authors": [
+    "猫又ヨオスケ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/kimishini/works/0030.2d5bd7c29617ee3681166444972cec4e.jpg?202311171801",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#83B6CA"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/kimishini/works/0030.2d5bd7c29617ee3681166444972cec4e.jpg"
+  },
+  "kimikowa": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "君が死ぬほどコワい話",
+   "url": "https://sai-zen-sen.jp/comics/twi4/kimikowa/0032.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2021-08-29T18:55:04+09:00",
+   "authors": [
+    "スズキダイチ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/kimikowa/works/0032.40ba214c536eb5fb9d9aa40aa46790d4.jpg?202311171617",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#9D9D9D",
+    "#0A0A0B"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/kimikowa/works/0032.40ba214c536eb5fb9d9aa40aa46790d4.jpg"
+  },
+  "shitennou": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "四天王最弱の吾輩が中小IT企業の社畜に転職してみた",
+   "url": "https://sai-zen-sen.jp/comics/twi4/shitennou/0030.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2018-04-03T22:55:03+09:00",
+   "authors": [
+    "ずんだコロッケ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/shitennou/works/0030.b83d66860cf41460423634544d2b9409.jpg?202312041409",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#B3B3B3"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/shitennou/works/0030.b83d66860cf41460423634544d2b9409.jpg"
+  },
+  "chikyuukun": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "地球くんの「今日は何の日？」",
+   "url": "https://sai-zen-sen.jp/comics/twi4/chikyuukun/0007.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2016-09-07T13:02:51+09:00",
+   "authors": [
+    "ポン"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/chikyuukun/works/0007.jpg?202312071113",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#2BA43C"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/chikyuukun/works/0007.jpg"
+  },
+  "tengokumate": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "天獄トラブルメイト",
+   "url": "https://sai-zen-sen.jp/comics/twi4/tengokumate/0077.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2024-06-25T20:55:05+09:00",
+   "authors": [
+    "ペプチド"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/tengokumate/works/0077.dWD8eFvpxOwkTu26RjHHJwdPTg2N8pNa.jpg?202406252055",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FFFFFF",
+    "#B5B5B5"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/tengokumate/works/0077.dWD8eFvpxOwkTu26RjHHJwdPTg2N8pNa.jpg"
+  },
+  "doujinkake": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "夫の遺言が「同人誌描け」だったもので",
+   "url": "https://sai-zen-sen.jp/comics/twi4/doujinkake/0322.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2025-10-22T19:25:05+09:00",
+   "authors": [
+    "むんこ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/doujinkake/works/0322.hJ2RfRAi3K0clRkzFcxcG2azyRNak6tV.jpg?202512101128",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FFFFFF",
+    "#BBBBBB"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/doujinkake/works/0322.hJ2RfRAi3K0clRkzFcxcG2azyRNak6tV.jpg"
+  },
+  "onakin": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "女の友情と筋肉",
+   "url": "https://sai-zen-sen.jp/comics/twi4/onakin/0059.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2022-09-15T14:20:42+09:00",
+   "authors": [
+    "KANA"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/onakin/works/0059.xGeavljBQCq7HKwd8GHoLvL8J5yNWhhA.jpg?202312111135",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FFFFFF",
+    "#A2A2A2"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/onakin/works/0059.xGeavljBQCq7HKwd8GHoLvL8J5yNWhhA.jpg"
+  },
+  "moutele": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "妄想テレパシー",
+   "url": "https://sai-zen-sen.jp/comics/twi4/moutele/0718.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2020-04-12T14:55:04+09:00",
+   "authors": [
+    "NOBEL"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/moutele/works/0718.0b462d2940da2de33efcd035e1baf48f.jpg?202312071523",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#424242"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/moutele/works/0718.0b462d2940da2de33efcd035e1baf48f.jpg"
+  },
+  "gakuseihuuhu": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "学び生きるは夫婦のつとめ",
+   "url": "https://sai-zen-sen.jp/comics/twi4/gakuseihuuhu/0396.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2019-11-08T09:15:03+09:00",
+   "authors": [
+    "小雨大豆"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/gakuseihuuhu/works/0396.2087f4225d4a35043cc2e2436e0d9197.jpg?202312051105",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#BBBBBB"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/gakuseihuuhu/works/0396.2087f4225d4a35043cc2e2436e0d9197.jpg"
+  },
+  "isoro": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "居候の鬼",
+   "url": "https://sai-zen-sen.jp/comics/twi4/isoro/0030.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2022-09-01T19:55:04+09:00",
+   "authors": [
+    "じゅんた"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/isoro/works/0030.8900b198a1b952a0a57f66a33ad0cd29.jpg?202311171341",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#FCDBAA"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/isoro/works/0030.8900b198a1b952a0a57f66a33ad0cd29.jpg"
+  },
+  "zondeatta": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "屍人警官ゾンデッタ",
+   "url": "https://sai-zen-sen.jp/comics/twi4/zondeatta/0030.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2016-09-08T20:29:44+09:00",
+   "authors": [
+    "剣吉人"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/zondeatta/works/0030.jpg?202312071115",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#B4B4B4"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/zondeatta/works/0030.jpg"
+  },
+  "kanako": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "幸せカナコの殺し屋生活",
+   "url": "https://sai-zen-sen.jp/comics/twi4/kanako/0780.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2026-08-16T07:25:03+09:00",
+   "authors": [
+    "若林稔弥"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/kanako/works/0780.4diJDUgQebDHgWe9qwnOD6pvND63z2Dt.jpg?202609111228",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#4B5475",
+    "#9C937A"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/kanako/works/0780.4diJDUgQebDHgWe9qwnOD6pvND63z2Dt.jpg"
+  },
+  "osakuzu": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "幼馴染のクズに大事にされています",
+   "url": "https://sai-zen-sen.jp/comics/twi4/osakuzu/0032.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2025-02-11T12:55:04+09:00",
+   "authors": [
+    "岡野く仔"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/osakuzu/works/0032.81XUb6SsrEBgsL3dilBpHzJVdFD8XYfd.jpg?202502111255",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FFFFFF",
+    "#9C9C9C"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/osakuzu/works/0032.81XUb6SsrEBgsL3dilBpHzJVdFD8XYfd.jpg"
+  },
+  "tsuyojoshi": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "強くてカッコイイ女子は好きですか？",
+   "url": "https://sai-zen-sen.jp/comics/twi4/tsuyojoshi/0252.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2015-05-21T15:29:34+09:00",
+   "authors": [
+    "川村一真"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/tsuyojoshi/works/0252.jpg?202311131626",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#393531"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/tsuyojoshi/works/0252.jpg"
+  },
+  "chameleon": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "彼はカメレオン",
+   "url": "https://sai-zen-sen.jp/comics/twi4/chameleon/0009.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2024-03-28T15:55:05+09:00",
+   "authors": [
+    "HERO"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/chameleon/works/0009.sAOVRs8JwnT2JykD4SDZKHkW2utqZbyW.jpg?202411221639",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FFFFFF",
+    "#2D3C63"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/chameleon/works/0009.sAOVRs8JwnT2JykD4SDZKHkW2utqZbyW.jpg"
+  },
+  "kareneko": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "彼氏のネコがかわいくない！",
+   "url": "https://sai-zen-sen.jp/comics/twi4/kareneko/0110.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2018-01-24T12:55:03+09:00",
+   "authors": [
+    "真枝アキ"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/kareneko/works/0110.46121e6c1b1bb1d363becf52f7366287.jpg?202312061025",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#DBDBDB",
+    "#FFFFFF"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/kareneko/works/0110.46121e6c1b1bb1d363becf52f7366287.jpg"
+  },
+  "tsuredure": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "徒然チルドレン",
+   "url": "https://sai-zen-sen.jp/comics/twi4/tsuredure/1218.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2026-12-07T15:55:04+09:00",
+   "authors": [
+    "若林稔弥"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/tsuredure/res/images/cover.png?202612251153",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#B6D2EE",
+    "#FCD2A7"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/tsuredure/res/images/cover.png"
+  },
+  "koibilli": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "恋するビリオネア 金龍院セイラの華麗なる運命操作",
+   "url": "https://sai-zen-sen.jp/comics/twi4/koibilli/0208.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2021-05-11T20:55:05+09:00",
+   "authors": [
+    "ショウマケイト"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/koibilli/works/0208.8666f2f0bcdbd9e7c085957266d728f2.jpg?202311281527",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FDFDFD",
+    "#9B9B9B"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/koibilli/works/0208.8666f2f0bcdbd9e7c085957266d728f2.jpg"
+  },
+  "renphony": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "恋愛しんふぉに〜",
+   "url": "https://sai-zen-sen.jp/comics/twi4/renphony/0300.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2018-11-12T20:25:03+09:00",
+   "authors": [
+    "千氏夜"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/renphony/works/0300.eb7b0a1531c03ecbb49ea924bd6cbe8e.jpg?202312051715",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#7A4C34"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/renphony/works/0300.eb7b0a1531c03ecbb49ea924bd6cbe8e.jpg"
+  },
+  "ongaeshi-juutai": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "恩返しは大渋滞！",
+   "url": "https://sai-zen-sen.jp/comics/twi4/ongaeshi-juutai/0030.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2019-07-17T21:25:03+09:00",
+   "authors": [
+    "まの瀬"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/ongaeshi-juutai/works/0030.8a8231841025acd4cea49edb5aa886ab.jpg?202311291043",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FDFDFD",
+    "#A3A3A3"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/ongaeshi-juutai/works/0030.8a8231841025acd4cea49edb5aa886ab.jpg"
+  },
+  "yojouhan": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "悪役令嬢の四畳半",
+   "url": "https://sai-zen-sen.jp/comics/twi4/yojouhan/0614.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2026-12-07T12:55:03+09:00",
+   "authors": [
+    "岡野く仔"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/yojouhan/works/0614.1mfwOJpyJBj9PbCCwGq73I01G4x21wBE.jpg?202612091342",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#9D9D9D"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/yojouhan/works/0614.1mfwOJpyJBj9PbCCwGq73I01G4x21wBE.jpg"
+  },
+  "catherine-in-love": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "悪役令嬢の四畳半外伝　恋するキャサリン",
+   "url": "https://sai-zen-sen.jp/comics/twi4/catherine-in-love/0044.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2026-05-29T13:26:10+09:00",
+   "authors": [
+    "岡野く仔・炉月"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/catherine-in-love/works/0044.6dzIrWO4k7f7C7qvI8iHqc27E1y0586N.jpg?202605291326",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FFFFFF",
+    "#B3B3B3"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/catherine-in-love/works/0044.6dzIrWO4k7f7C7qvI8iHqc27E1y0586N.jpg"
+  },
+  "fgoizin": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "教えてFGO！ 偉人と神話のぐらんどおーだー",
+   "url": "https://sai-zen-sen.jp/comics/twi4/fgoizin/0214.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2020-03-31T22:25:03+09:00",
+   "authors": [
+    "津留崎優",
+    "(C)TYPE-MOON",
+    "/",
+    "FGO",
+    "PROJECT"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/fgoizin/works/0214.8565650349177cbaff1a6eea3ce82cc9.jpg?202312071127",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#959592"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/fgoizin/works/0214.8565650349177cbaff1a6eea3ce82cc9.jpg"
+  },
+  "yonmyoji": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "本格幻想よんみょうじ！",
+   "url": "https://sai-zen-sen.jp/comics/twi4/yonmyoji/0210.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2018-07-09T20:55:03+09:00",
+   "authors": [
+    "大葉タカナ",
+    "本格幻想RPG「陰陽師」"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/yonmyoji/works/0210.464185b450a61017667c5bb47c9a84a0.jpg?202312060956",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FDFDFD",
+    "#ABABAB"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/yonmyoji/works/0210.464185b450a61017667c5bb47c9a84a0.jpg"
+  },
+  "togeari": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "棘ありメイドとポンコツ先生",
+   "url": "https://sai-zen-sen.jp/comics/twi4/togeari/0030.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2020-12-12T19:25:03+09:00",
+   "authors": [
+    "梶谷きり"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/togeari/works/0030.24c628a4f90a0a9f864f6cb0dd31e300.jpg?202311281341",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#B4B4B4"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/togeari/works/0030.24c628a4f90a0a9f864f6cb0dd31e300.jpg"
+  },
+  "nekonote": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "猫の手だって役に立つ",
+   "url": "https://sai-zen-sen.jp/comics/twi4/nekonote/0309.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2024-11-24T14:55:04+09:00",
+   "authors": [
+    "NOBEL"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/nekonote/works/0309.hF6tYeHZ2n8VxCdAA9Wyp6gzeOPFr2P3.jpg?202501232003",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#E9CDC1",
+    "#DAB369"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/nekonote/works/0309.hF6tYeHZ2n8VxCdAA9Wyp6gzeOPFr2P3.jpg"
+  },
+  "marx": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "異世界転生!!マルクスくん",
+   "url": "https://sai-zen-sen.jp/comics/twi4/marx/0030.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2022-01-31T10:55:04+09:00",
+   "authors": [
+    "亀"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/marx/works/0030.2d04df54acb6e957a110bee5d6c1c10a.jpg?202311171346",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#B4B4B4"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/marx/works/0030.2d04df54acb6e957a110bee5d6c1c10a.jpg"
+  },
+  "nihonshu": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "白熱日本酒教室",
+   "url": "https://sai-zen-sen.jp/comics/twi4/nihonshu/0305.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2019-10-04T18:25:03+09:00",
+   "authors": [
+    "アザミユウコ",
+    "杉村啓"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/nihonshu/works/0305.e9e27ee3d15d48a635d317aebe71eb8e.jpg?202312051028",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#BCBCBC"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/nihonshu/works/0305.e9e27ee3d15d48a635d317aebe71eb8e.jpg"
+  },
+  "aidoku": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "相棒に毒がありまして！",
+   "url": "https://sai-zen-sen.jp/comics/twi4/aidoku/0317.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2026-08-28T16:55:03+09:00",
+   "authors": [
+    "④"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/aidoku/works/0317.zKMZKxJy2q44RPzSe94meKd1SSts1nBj.jpg?202608281655",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FFFFFF",
+    "#9C9C9C"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/aidoku/works/0317.zKMZKxJy2q44RPzSe94meKd1SSts1nBj.jpg"
+  },
+  "hodoyasan": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "程谷さんを転がしたい",
+   "url": "https://sai-zen-sen.jp/comics/twi4/hodoyasan/0030.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2019-09-07T11:55:03+09:00",
+   "authors": [
+    "夏くるる"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/hodoyasan/works/0030.6ca4f93cff80bfbadb030735dc591455.jpg?202311281720",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#010101"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/hodoyasan/works/0030.6ca4f93cff80bfbadb030735dc591455.jpg"
+  },
+  "aizen": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "素直になれない愛染さん",
+   "url": "https://sai-zen-sen.jp/comics/twi4/aizen/0028.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2019-07-23T20:25:04+09:00",
+   "authors": [
+    "千氏夜"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/aizen/works/0028.eeda3106269c10c7f64cecf384fcd750.jpg?202311291030",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#DD6B52",
+    "#BC8B63"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/aizen/works/0028.eeda3106269c10c7f64cecf384fcd750.jpg"
+  },
+  "oiranjk": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "花魁系ＪＫ",
+   "url": "https://sai-zen-sen.jp/comics/twi4/oiranjk/0224.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2025-03-31T17:55:05+09:00",
+   "authors": [
+    "Ｒ君"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/oiranjk/res/images/cover.png?202505161739",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#C20E24",
+    "#DA717B"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/oiranjk/res/images/cover.png"
+  },
+  "kusanagi": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "草薙先生は試されている。",
+   "url": "https://sai-zen-sen.jp/comics/twi4/kusanagi/0360.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2019-10-20T16:25:03+09:00",
+   "authors": [
+    "安田剛助"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/kusanagi/works/0360.b608cab993fe2489bf1d1a43595d594f.jpg?202312051536",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FDFDFD",
+    "#ACACAC"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/kusanagi/works/0360.b608cab993fe2489bf1d1a43595d594f.jpg"
+  },
+  "kanoke": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "覆面レスラー「棺桶」",
+   "url": "https://sai-zen-sen.jp/comics/twi4/kanoke/0030.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2022-12-21T11:25:15+09:00",
+   "authors": [
+    "たまがるご"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/kanoke/works/0030.jpg?202312061718",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#C5B984"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/kanoke/works/0030.jpg"
+  },
+  "kaguyaluna": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "輝夜月ガチ勢の日常",
+   "url": "https://sai-zen-sen.jp/comics/twi4/kaguyaluna/0104.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2019-01-27T19:25:03+09:00",
+   "authors": [
+    "おのでらさん"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/kaguyaluna/works/0104.1440967f3a9db024a464e18b6ee07c55.jpg?202312041350",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#BCBCBC"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/kaguyaluna/works/0104.1440967f3a9db024a464e18b6ee07c55.jpg"
+  },
+  "juhanmitei": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "重版未定／異世界で出版社はじめました。",
+   "url": "https://sai-zen-sen.jp/comics/twi4/juhanmitei/0030.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2017-06-26T21:55:03+09:00",
+   "authors": [
+    "川崎昌平"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/juhanmitei/works/0030.jpg?202312061037",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#E4E4E4",
+    "#A4A4A4"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/juhanmitei/works/0030.jpg"
+  },
+  "anikaku": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "集え！アニマル昔話革命団",
+   "url": "https://sai-zen-sen.jp/comics/twi4/anikaku/0205.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2022-01-31T17:25:04+09:00",
+   "authors": [
+    "あべまん"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/anikaku/works/0205.d1e5fb36dd8f850935595f1fddf03cd9.jpg?202311171741",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#1C9BFE",
+    "#23941B"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/anikaku/works/0205.d1e5fb36dd8f850935595f1fddf03cd9.jpg"
+  },
+  "tsuyukisan": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "露木さんはフラれてない",
+   "url": "https://sai-zen-sen.jp/comics/twi4/tsuyukisan/0030.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2018-10-26T10:25:03+09:00",
+   "authors": [
+    "ピコラス"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/tsuyukisan/works/0030.ed3a632f79080f7ffc04a82b8e71577c.jpg?202312011729",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#838383"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/tsuyukisan/works/0030.ed3a632f79080f7ffc04a82b8e71577c.jpg"
+  },
+  "occulteen": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "青春オカルティーン！",
+   "url": "https://sai-zen-sen.jp/comics/twi4/occulteen/0002.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2019-07-10T12:00:42+09:00",
+   "authors": [
+    "小林ロク"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/occulteen/works/0002.jpg?202407101515",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#939393"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/occulteen/works/0002.jpg"
+  },
+  "taihai": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "頽廃の花売り",
+   "url": "https://sai-zen-sen.jp/comics/twi4/taihai/0125.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2019-07-14T21:55:03+09:00",
+   "authors": [
+    "うさみみき"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/taihai/works/0125.7e17c6961e2022e94ec69db05e895655.jpg?202312051342",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#ADADAB"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/taihai/works/0125.7e17c6961e2022e94ec69db05e895655.jpg"
+  },
+  "takasugisan": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "高杉さんのチビヤンヒーロー",
+   "url": "https://sai-zen-sen.jp/comics/twi4/takasugisan/0200.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2020-05-19T17:55:03+09:00",
+   "authors": [
+    "とみさー"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/takasugisan/works/0200.1b0d16f7ce7c136f7ac5a90eebe125cf.jpg?202311291112",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#1B1B1B"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/takasugisan/works/0200.1b0d16f7ce7c136f7ac5a90eebe125cf.jpg"
+  },
+  "torimi": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "鳥見部の小鳥遊さん",
+   "url": "https://sai-zen-sen.jp/comics/twi4/torimi/0030.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2018-11-08T15:55:03+09:00",
+   "authors": [
+    "一日一種"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/torimi/works/0030.7fde4b69f2da10453f0446eb8cdcb2be.jpg?202312011648",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FDFDFD",
+    "#CCDEB5"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/torimi/works/0030.7fde4b69f2da10453f0446eb8cdcb2be.jpg"
+  },
+  "shisho": {
+   "first_seen_at": "2027-01-02T02:25:16+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "鷹の師匠、狩りのお時間です！",
+   "url": "https://sai-zen-sen.jp/comics/twi4/shisho/0222.html",
+   "last_listed_at": "2027-01-02T02:25:16+09:00",
+   "list_date": "2017-06-12T18:55:03+09:00",
+   "authors": [
+    "ごまきち"
+   ],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://sai-zen-sen.jp/comics/twi4/shisho/works/0222.jpg?202312071243",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:25:16+09:00",
+   "colors": [
+    "#FDFDFD",
+    "#010101"
+   ],
+   "colors_from": "https://sai-zen-sen.jp/comics/twi4/shisho/works/0222.jpg"
+  }
+ },
+ "colors_run": {
+  "ok": 94,
+  "bad": 0,
+  "left": 0
+ },
+ "last_run": {
+  "at": "2027-01-02T02:25:16+09:00",
+  "mode": "light",
+  "listed": 94,
+  "checked": 94,
+  "failed": 0,
+  "left": 0
+ }
+}

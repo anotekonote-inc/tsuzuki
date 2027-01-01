@@ -1,0 +1,200 @@
+{
+ "site": {
+  "site_id": "erotics-f",
+  "name": "マンガ・エロティクス・エフ",
+  "url": "https://erotics-f.com/",
+  "host": "erotics-f.com",
+  "publisher": "太田出版",
+  "browser": false,
+  "minList": 1,
+  "maxPerRun": 800
+ },
+ "first_run_at": "2027-01-02T02:24:06+09:00",
+ "titles": {
+  "orgadoll": {
+   "first_seen_at": "2027-01-02T02:24:06+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "この世界には有機人形がいる",
+   "url": "https://erotics-f.com/rensai/orgadoll-s1",
+   "last_listed_at": "2027-01-02T02:24:06+09:00",
+   "list_date": "2026-12-30T16:43:11+09:00",
+   "authors": [],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://erotics-f.com/cms/wp-content/uploads/2025/09/orgadoll_bnr.jpg",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:24:06+09:00",
+   "colors": [
+    "#EDEBEC",
+    "#B27484"
+   ],
+   "colors_from": "https://erotics-f.com/cms/wp-content/uploads/2025/09/orgadoll_bnr.jpg"
+  },
+  "mizuiro": {
+   "first_seen_at": "2027-01-02T02:24:06+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "水色の部屋",
+   "url": "https://erotics-f.com/rensai/mizuiro-s1",
+   "last_listed_at": "2027-01-02T02:24:06+09:00",
+   "list_date": "2026-12-30T16:42:21+09:00",
+   "authors": [],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://erotics-f.com/cms/wp-content/uploads/2025/10/F_mizuiro_main_bnr.jpg",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:24:06+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#019CEB"
+   ],
+   "colors_from": "https://erotics-f.com/cms/wp-content/uploads/2025/10/F_mizuiro_main_bnr.jpg"
+  },
+  "kousoku-kaisen": {
+   "first_seen_at": "2027-01-02T02:24:06+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "高速回線は光うさぎの夢を見るか？",
+   "url": "https://erotics-f.com/rensai/kousoku-kaisen-s1",
+   "last_listed_at": "2027-01-02T02:24:06+09:00",
+   "list_date": "2026-12-30T16:40:11+09:00",
+   "authors": [],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://erotics-f.com/cms/wp-content/uploads/2025/08/kousoku-kaiten-bnr.jpg",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:24:06+09:00",
+   "colors": [
+    "#010101",
+    "#2244AA"
+   ],
+   "colors_from": "https://erotics-f.com/cms/wp-content/uploads/2025/08/kousoku-kaiten-bnr.jpg"
+  },
+  "nakushita": {
+   "first_seen_at": "2027-01-02T02:24:06+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "なくした",
+   "url": "https://erotics-f.com/rensai/nakushita-s2",
+   "last_listed_at": "2027-01-02T02:24:06+09:00",
+   "list_date": "2026-12-30T16:35:23+09:00",
+   "authors": [],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://erotics-f.com/cms/wp-content/uploads/2025/05/nakushita_tanwa_2_thumb_400.jpg",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:24:06+09:00",
+   "colors": [
+    "#A3A3A3",
+    "#0D0D0D"
+   ],
+   "colors_from": "https://erotics-f.com/cms/wp-content/uploads/2025/05/nakushita_tanwa_2_thumb_400.jpg"
+  },
+  "shinjuu": {
+   "first_seen_at": "2027-01-02T02:24:06+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "僕たちの心中",
+   "url": "https://erotics-f.com/rensai/shinjuu-s7",
+   "last_listed_at": "2027-01-02T02:24:06+09:00",
+   "list_date": "2026-12-30T16:33:11+09:00",
+   "authors": [],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://erotics-f.com/cms/wp-content/uploads/2025/04/shinjuu_mainbnr.jpg",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:24:06+09:00",
+   "colors": [
+    "#010101",
+    "#3B0A0D"
+   ],
+   "colors_from": "https://erotics-f.com/cms/wp-content/uploads/2025/04/shinjuu_mainbnr.jpg"
+  },
+  "kawaikunai": {
+   "first_seen_at": "2027-01-02T02:24:06+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "かわいくないかわいいあの子",
+   "url": "https://erotics-f.com/rensai/kawaikunai-s4",
+   "last_listed_at": "2027-01-02T02:24:06+09:00",
+   "list_date": "2026-12-30T16:25:15+09:00",
+   "authors": [],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://erotics-f.com/cms/wp-content/uploads/2025/07/F_Kawako_main_bnr0717.jpg",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:24:06+09:00",
+   "colors": [
+    "#7DCCF4",
+    "#D46BC3"
+   ],
+   "colors_from": "https://erotics-f.com/cms/wp-content/uploads/2025/07/F_Kawako_main_bnr0717.jpg"
+  },
+  "yamamoto": {
+   "first_seen_at": "2027-01-02T02:24:06+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "",
+   "url": "https://erotics-f.com/rensai/yamamoto-s3",
+   "last_listed_at": "2027-01-02T02:24:06+09:00",
+   "changed": true,
+   "list_date": "2026-12-30T16:16:17+09:00",
+   "error": "作品名を読み取れませんでした"
+  },
+  "eve-and-adam": {
+   "first_seen_at": "2027-01-02T02:24:06+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "イヴとアダム",
+   "url": "https://erotics-f.com/rensai/eve-and-adam-s7",
+   "last_listed_at": "2027-01-02T02:24:06+09:00",
+   "list_date": "2026-12-30T16:03:44+09:00",
+   "authors": [],
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "thumb": "https://erotics-f.com/cms/wp-content/uploads/2025/04/F_eveadam_main_bnr0327.jpg",
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:24:06+09:00",
+   "colors": [
+    "#E3A295",
+    "#D5CD14"
+   ],
+   "colors_from": "https://erotics-f.com/cms/wp-content/uploads/2025/04/F_eveadam_main_bnr0327.jpg"
+  }
+ },
+ "colors_run": {
+  "ok": 7,
+  "bad": 0,
+  "left": 0
+ },
+ "last_run": {
+  "at": "2027-01-02T02:24:06+09:00",
+  "mode": "light",
+  "listed": 8,
+  "checked": 7,
+  "failed": 1,
+  "left": 0
+ }
+}

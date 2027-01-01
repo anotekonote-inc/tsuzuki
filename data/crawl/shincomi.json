@@ -823,7 +823,12 @@
    "authors": [
     "叭鄙はじめ"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FFFFFF",
+    "#A3A3A3"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/2407.png"
   },
   "97-03-401": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -838,7 +843,12 @@
    "authors": [
     "モネオ"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#C3C3C3",
+    "#5B5B5B"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/3401.png"
   },
   "97-03-402": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -853,7 +863,12 @@
    "authors": [
     "しおたゆん"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FDFDFD",
+    "#010101"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/3402.png"
   },
   "97-03-403": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -868,7 +883,12 @@
    "authors": [
     "結紀 結心"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#ACACAC"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/3403.png"
   },
   "97-04-401": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -883,7 +903,12 @@
    "authors": [
     "犬ノ畝のぼる"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#B4B4B4"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/4401.png"
   },
   "97-04-402": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -898,7 +923,12 @@
    "authors": [
     "大葉子ひな"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#010101",
+    "#FEFEFE"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/4402.png"
   },
   "97-04-403": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -913,7 +943,12 @@
    "authors": [
     "西腹"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FFFFFF",
+    "#A4A4A4"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/winner/97/img/4403.png"
   },
   "96-04-201": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -928,7 +963,12 @@
    "authors": [
     "蓼然ん候"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#B4B4B4"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/4201.png"
   },
   "96-01-301": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -943,7 +983,12 @@
    "authors": [
     "茉離阿"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#010101"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/1301.png"
   },
   "96-01-302": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -958,7 +1003,12 @@
    "authors": [
     "姫宮鴑羅ミ☆"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FFFFFF",
+    "#BBBBBB"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/1302.png"
   },
   "96-02-301": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -973,7 +1023,12 @@
    "authors": [
     "嶋地天太"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FFFFFF",
+    "#BCBCBC"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/2301.png"
   },
   "96-02-302": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -988,7 +1043,12 @@
    "authors": [
     "兼竹槿"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#020202"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/2302.png"
   },
   "96-02-303": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1003,7 +1063,12 @@
    "authors": [
     "冨田チカラ"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#737373"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/2303.png"
   },
   "96-04-301": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1018,7 +1083,12 @@
    "authors": [
     "岩佐一光"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FFFFFF",
+    "#9C9C9C"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/4301.png"
   },
   "96-01-401": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1033,7 +1103,12 @@
    "authors": [
     "加賀谷南"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#010101"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/1401.png"
   },
   "96-01-402": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1048,7 +1123,12 @@
    "authors": [
     "ひさご市民"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#ABABAB"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/1402.png"
   },
   "96-02-401": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1063,7 +1143,12 @@
    "authors": [
     "三上えこ"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#CBCBCB",
+    "#5C5C5C"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/2401.png"
   },
   "96-02-402": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1078,7 +1163,12 @@
    "authors": [
     "ぴぴちゃん"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#7B7B7B"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/2402.png"
   },
   "96-03-401": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1093,7 +1183,12 @@
    "authors": [
     "チキン・ノリコ"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FDFDFD",
+    "#BCBCBC"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/3401.png"
   },
   "96-03-402": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1108,7 +1203,12 @@
    "authors": [
     "いずお哉子"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#ABABAB"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/3402.png"
   },
   "96-03-403": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1123,7 +1223,12 @@
    "authors": [
     "かない花梨"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#CCCCCC",
+    "#7C7C7C"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/3403.png"
   },
   "96-03-404": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1138,7 +1243,12 @@
    "authors": [
     "糸雪絢"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FFFFFF",
+    "#545454"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/3404.png"
   },
   "96-04-401": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1153,7 +1263,12 @@
    "authors": [
     "本家"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#E4E4E4",
+    "#A4A4A4"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/4401.png"
   },
   "96-04-402": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1168,7 +1283,12 @@
    "authors": [
     "森本大百科"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FFFFFF",
+    "#C4C4C4"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/4402.png"
   },
   "96-04-403": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1183,7 +1303,12 @@
    "authors": [
     "川澄 圭"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#020202"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/96/4403.png"
   },
   "95-04-201": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1198,7 +1323,12 @@
    "authors": [
     "市井市蔵"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#B3B3B3"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/4201.png"
   },
   "95-01-301": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1213,7 +1343,12 @@
    "authors": [
     "虎島一歩"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#010101"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/1301.png"
   },
   "95-01-302": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1228,7 +1363,12 @@
    "authors": [
     "星ゆずる"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FFFFFF",
+    "#BCBCBC"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/1302.png"
   },
   "95-02-301": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1243,7 +1383,12 @@
    "authors": [
     "椙山明"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#BBBBBB",
+    "#010101"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/2301.png"
   },
   "95-04-301": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1258,7 +1403,12 @@
    "authors": [
     "守ロリョウ"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FFFFFF",
+    "#737373"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/4301.png"
   },
   "95-04-302": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1273,7 +1423,12 @@
    "authors": [
     "ユナン"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#ABABAB"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/4302.png"
   },
   "95-01-401": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1288,7 +1443,12 @@
    "authors": [
     "暁本トモリ"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#020202",
+    "#5B5B5B"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/1401.png"
   },
   "95-01-402": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1303,7 +1463,12 @@
    "authors": [
     "中澤孝良"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#A4A4A4",
+    "#FEFEFE"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/1402.png"
   },
   "95-01-403": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1318,7 +1483,12 @@
    "authors": [
     "木藤古マサキ"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#939393"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/1403.png"
   },
   "95-02-401": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1333,7 +1503,12 @@
    "authors": [
     "片井りんと"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#737373"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/2401.png"
   },
   "95-02-402": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1348,7 +1523,12 @@
    "authors": [
     "有江絵琉"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#BCBCBC",
+    "#FEFEFE"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/2402.png"
   },
   "95-02-403": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1364,7 +1544,12 @@
     "天梃てん",
     "こおる"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#ACACAC",
+    "#FDFDFD"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/2403.png"
   },
   "95-02-404": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1379,7 +1564,12 @@
    "authors": [
     "何処かの誰か"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#B4B4B4"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/2404.png"
   },
   "95-03-401": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1394,7 +1584,12 @@
    "authors": [
     "富山フジカレー"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FFFFFF",
+    "#ABABAB"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/3401.png"
   },
   "95-03-402": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -1409,7 +1604,12 @@
    "authors": [
     "飯田くるむ"
    ],
-   "list_only": true
+   "list_only": true,
+   "colors": [
+    "#FEFEFE",
+    "#A4A4A4"
+   ],
+   "colors_from": "https://shincomi.shogakukan.co.jp/eximages/viewer/95/3402.png"
   },
   "95-03-403": {
    "first_seen_at": "2027-01-01T01:27:06+09:00",
@@ -6367,12 +6567,12 @@
  "colors_run": {
   "ok": 40,
   "bad": 0,
-  "left": 370
+  "left": 330
  },
  "last_run": {
-  "at": "2027-01-01T01:27:06+09:00",
+  "at": "2027-01-02T01:28:14+09:00",
   "mode": "light",
-  "listed": 410,
+  "listed": 0,
   "checked": 0,
   "failed": 0,
   "left": 0

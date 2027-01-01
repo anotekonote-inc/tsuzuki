@@ -1,0 +1,1377 @@
+{
+ "site": {
+  "site_id": "gorakuweb",
+  "name": "ゴラクうぇぶ！",
+  "url": "https://gorakuweb.com/",
+  "host": "gorakuweb.com",
+  "publisher": "日本文芸社",
+  "browser": false
+ },
+ "first_run_at": "2027-01-02T02:15:55+09:00",
+ "titles": {
+  "5048945969157145591": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "アブソリュートキル",
+   "url": "https://gorakuweb.com/episode/5048945969157145591/5629208707311849044",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/5048945969157145591/6889690522773087602.webp",
+   "authors": [
+    "愛南ぜろ"
+   ],
+   "list_date": "2025/05/23",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#98272D",
+    "#BC7C83"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/5048945969157145591/6889690522773087602.webp"
+  },
+  "7517327303775547815": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "異世界ソープランド輝夜",
+   "url": "https://gorakuweb.com/episode/7517327303775547815/5500571209130102810",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/7517327303775547815/8283853146815491774.webp",
+   "authors": [
+    "猪熊しのぶ"
+   ],
+   "list_date": "2026/12/25",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#F5D2CB",
+    "#DC7A9A"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/7517327303775547815/8283853146815491774.webp"
+  },
+  "8652553469303421434": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "一級建築士矩子の設計思考",
+   "url": "https://gorakuweb.com/episode/8652553469303421434/5762933476218031010",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/8652553469303421434/3217682563807042746.webp",
+   "authors": [
+    "鬼ノ仁"
+   ],
+   "list_date": "2026/12/25",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#FD8D88",
+    "#FECCCA"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/8652553469303421434/3217682563807042746.webp"
+  },
+  "1778636663673823603": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "イメル・フウリ",
+   "url": "https://gorakuweb.com/episode/1778636663673823603/3617966641344401030",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/1778636663673823603/3371585836883482655.webp",
+   "authors": [
+    "こうの史代"
+   ],
+   "list_date": "2027/01/01",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#FDF4C3",
+    "#BA8419"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/1778636663673823603/3371585836883482655.webp"
+  },
+  "1424681132628405015": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "鶯谷デッドゾーン",
+   "url": "https://gorakuweb.com/episode/1424681132628405015/3289027279964946488",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/1424681132628405015/3526299828665317746.webp",
+   "authors": [
+    "井深みつ 三日閉両"
+   ],
+   "list_date": "2026/12/18",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#8D3C72",
+    "#632A4C"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/1424681132628405015/3526299828665317746.webp"
+  },
+  "2182584535145566737": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "うれしょん！",
+   "url": "https://gorakuweb.com/episode/2182584535145566737/2252269624984173610",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2182584535145566737/6346913527790248268.webp",
+   "authors": [
+    "かずみ義幸"
+   ],
+   "list_date": "2025/03/01",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#E1FF3A",
+    "#F2FFA5"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2182584535145566737/6346913527790248268.webp"
+  },
+  "7530039365779428126": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "お嬢さまから始める結婚生活",
+   "url": "https://gorakuweb.com/episode/7530039365779428126/5505339915302954730",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/7530039365779428126/8458476863870089377.webp",
+   "authors": [
+    "佐々木ミノル"
+   ],
+   "list_date": "2025/03/01",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#A68C6B",
+    "#F4929E"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/7530039365779428126/8458476863870089377.webp"
+  },
+  "2319284769883687304": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "堕ちた剣聖、腐神に拾われる",
+   "url": "https://gorakuweb.com/episode/2319284769883687304/3085460306393393553",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2319284769883687304/2670680745630665183.webp",
+   "authors": [
+    "谷川人鳥 田鵺功空"
+   ],
+   "list_date": "2026/12/04",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#FC0200",
+    "#4B0201"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2319284769883687304/2670680745630665183.webp"
+  },
+  "5216055947637884768": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "俺たちってどうヤッてたっけ!?",
+   "url": "https://gorakuweb.com/episode/5216055947637884768/7793733838232667336",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/5216055947637884768/2348439744518297080.webp",
+   "authors": [
+    "早坂啓吾"
+   ],
+   "list_date": "2026/12/25",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#F0868E",
+    "#49C4D1"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/5216055947637884768/2348439744518297080.webp"
+  },
+  "7433511809740255553": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "解獣めし",
+   "url": "https://gorakuweb.com/episode/7433511809740255553/9160519875681952234",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/7433511809740255553/4799674709870542427.webp",
+   "authors": [
+    "関達也 リュウジ"
+   ],
+   "list_date": "2026/12/18",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#8C1201",
+    "#B9424B"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/7433511809740255553/4799674709870542427.webp"
+  },
+  "4211767856679353998": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "貸出妻M",
+   "url": "https://gorakuweb.com/episode/4211767856679353998/2464387165820766310",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/4211767856679353998/8935714466534177880.webp",
+   "authors": [
+    "松本救助"
+   ],
+   "list_date": "2025/04/01",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#BC172C",
+    "#6C131D"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/4211767856679353998/8935714466534177880.webp"
+  },
+  "2867367875171123372": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "彼女とつーぴー",
+   "url": "https://gorakuweb.com/episode/2867367875171123372/8887335384768314298",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2867367875171123372/6537361373660011623.webp",
+   "authors": [
+    "森井暁正"
+   ],
+   "list_date": "2025/03/01",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#DCECF2",
+    "#7BBCE4"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2867367875171123372/6537361373660011623.webp"
+  },
+  "7117656626196165181": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "キノコ・ブラザーズ",
+   "url": "https://gorakuweb.com/episode/7117656626196165181/3975619819880131609",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/7117656626196165181/5945311301566010362.webp",
+   "authors": [
+    "烏山英司 尾藤麻論"
+   ],
+   "list_date": "2025/03/28",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#DA02A3",
+    "#320201"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/7117656626196165181/5945311301566010362.webp"
+  },
+  "6941835038751755604": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "銀牙伝説ウィード",
+   "url": "https://gorakuweb.com/episode/6941835038751755604/7077630533563091311",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/6941835038751755604/9146618366013326317.webp",
+   "authors": [
+    "高橋よしひろ"
+   ],
+   "list_date": "2025/04/25",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#3155A4",
+    "#839ABB"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/6941835038751755604/9146618366013326317.webp"
+  },
+  "7186874316827862488": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "銀牙伝説外伝番犬ジョン！",
+   "url": "https://gorakuweb.com/episode/7186874316827862488/7147892337957171955",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/7186874316827862488/7083162322688279144.webp",
+   "authors": [
+    "高橋よしひろ つじつかさ"
+   ],
+   "list_date": "2025/05/23",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#5BBC2C",
+    "#3E117B"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/7186874316827862488/7083162322688279144.webp"
+  },
+  "9182395618416140436": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ケガレタチ",
+   "url": "https://gorakuweb.com/episode/9182395618416140436/6992501806715565707",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/9182395618416140436/1130106502334016798.webp",
+   "authors": [
+    "仁藤砂雨 竹添裕史"
+   ],
+   "list_date": "2026/12/04",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#CD9DA3",
+    "#9B9573"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/9182395618416140436/1130106502334016798.webp"
+  },
+  "8468895524814093923": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "今宵、妻が。",
+   "url": "https://gorakuweb.com/episode/8468895524814093923/6359537089849583863",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/8468895524814093923/3281832223730565086.webp",
+   "authors": [
+    "佐野タカシ"
+   ],
+   "list_date": "2026/12/04",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#D4EA9C",
+    "#6D5C3D"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/8468895524814093923/3281832223730565086.webp"
+  },
+  "2013942501412562314": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "最強パシリ",
+   "url": "https://gorakuweb.com/episode/2013942501412562314/5080304263782294293",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2013942501412562314/1243293246572398786.webp",
+   "authors": [
+    "ハンコウキ 山本康人"
+   ],
+   "list_date": "2025/06/01",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#FFFFFE",
+    "#DD8D83"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2013942501412562314/1243293246572398786.webp"
+  },
+  "5023904757253394351": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "しいちゃん、あのね",
+   "url": "https://gorakuweb.com/episode/5023904757253394351/2595974064594660921",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/5023904757253394351/4564635896800132642.webp",
+   "authors": [
+    "東裏友希"
+   ],
+   "list_date": "2025/05/02",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#54B5FD",
+    "#7C0D21"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/5023904757253394351/4564635896800132642.webp"
+  },
+  "2411407074277465048": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "シェアハウス葵葉湯",
+   "url": "https://gorakuweb.com/episode/2411407074277465048/8413209351459033054",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2411407074277465048/8835199643753833037.webp",
+   "authors": [
+    "キナミブンタ"
+   ],
+   "list_date": "2025/04/25",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#ECE3D5",
+    "#F9D1A2"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2411407074277465048/8835199643753833037.webp"
+  },
+  "3581708220971864535": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "シュルスの魔女",
+   "url": "https://gorakuweb.com/episode/3581708220971864535/9042585286683921201",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/3581708220971864535/5713483337524914852.webp",
+   "authors": [
+    "小田原みづえ"
+   ],
+   "list_date": "2025/03/01",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#D2D69D",
+    "#9BB5D2"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/3581708220971864535/5713483337524914852.webp"
+  },
+  "5557738074393382785": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "心霊を探すだけの簡単なお仕事",
+   "url": "https://gorakuweb.com/episode/5557738074393382785/7487412931882867630",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/5557738074393382785/3456507595754052710.webp",
+   "authors": [
+    "沖田龍児"
+   ],
+   "list_date": "2027/01/01",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#090303",
+    "#831314"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/5557738074393382785/3456507595754052710.webp"
+  },
+  "2223168537170524318": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "情熱と天使",
+   "url": "https://gorakuweb.com/episode/2223168537170524318/8508611172595987812",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2223168537170524318/5871034481572372258.webp",
+   "authors": [
+    "町田響"
+   ],
+   "list_date": "2025/05/02",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#BB927C",
+    "#6C361B"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2223168537170524318/5871034481572372258.webp"
+  },
+  "2155363412471047367": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ソウヨク～零戦と隼～",
+   "url": "https://gorakuweb.com/episode/2155363412471047367/5565626731438242936",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2155363412471047367/5896856707923858620.webp",
+   "authors": [
+    "滝沢聖峰"
+   ],
+   "list_date": "2025/06/06",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#4CC6E9",
+    "#9C332D"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2155363412471047367/5896856707923858620.webp"
+  },
+  "3253626055689860570": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "そして、ミナになった。",
+   "url": "https://gorakuweb.com/episode/3253626055689860570/2942264712653978408",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/3253626055689860570/4340158227334121476.webp",
+   "authors": [
+    "のざわたけし ナンジョウヨシミ"
+   ],
+   "list_date": "2025/04/11",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#010101",
+    "#B3241B"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/3253626055689860570/4340158227334121476.webp"
+  },
+  "1537979550093648922": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "その猫！大五郎！！",
+   "url": "https://gorakuweb.com/episode/1537979550093648922/2623337213922151124",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/1537979550093648922/7356692925780840967.webp",
+   "authors": [
+    "岩渕竜子"
+   ],
+   "list_date": "2026/11/28",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#FD8B5B",
+    "#BB7B59"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/1537979550093648922/7356692925780840967.webp"
+  },
+  "4653516738177605007": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "玉屋一代　花火心中",
+   "url": "https://gorakuweb.com/episode/4653516738177605007/5244228390508054105",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/4653516738177605007/3806881984587824435.webp",
+   "authors": [
+    "関達也"
+   ],
+   "list_date": "2025/04/01",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#FEFEFB",
+    "#FD9B49"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/4653516738177605007/3806881984587824435.webp"
+  },
+  "1530362884994927616": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ツイキュー～刑事ポチの追嗅事件簿～",
+   "url": "https://gorakuweb.com/episode/1530362884994927616/2318558099431320391",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/1530362884994927616/7429906759418140766.webp",
+   "authors": [
+    "早坂ガブ"
+   ],
+   "list_date": "2025/06/20",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#00F2E1",
+    "#FCC600"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/1530362884994927616/7429906759418140766.webp"
+  },
+  "8059359085696511476": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ツナガール‼",
+   "url": "https://gorakuweb.com/episode/8059359085696511476/2295357149427520476",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/8059359085696511476/8036673709763238353.webp",
+   "authors": [
+    "町田とし子"
+   ],
+   "list_date": "2027/01/01",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#BBA296",
+    "#3C62CC"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/8059359085696511476/8036673709763238353.webp"
+  },
+  "4277139173052068563": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "デパーデッド",
+   "url": "https://gorakuweb.com/episode/4277139173052068563/2239851787293817395",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/4277139173052068563/9084323490789860419.webp",
+   "authors": [
+    "森ノ宮 黒川清作"
+   ],
+   "list_date": "2025/06/27",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#B20202",
+    "#53231A"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/4277139173052068563/9084323490789860419.webp"
+  },
+  "8221177493325489812": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "刀剣乱舞～日本号つれづれ酒～",
+   "url": "https://gorakuweb.com/episode/8221177493325489812/5243856634496672453",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/8221177493325489812/6912055478576134139.webp",
+   "authors": [
+    "「刀剣乱舞ONLINE」より（DMM GAMES",
+    "NITRO PLUS） 岡村賢二"
+   ],
+   "list_date": "2025/03/28",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#E3D38C",
+    "#ADE4B5"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/8221177493325489812/6912055478576134139.webp"
+  },
+  "4722667705029131308": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "時先生は着替えたい",
+   "url": "https://gorakuweb.com/episode/4722667705029131308/3132194237210985151",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/4722667705029131308/1282303885373946668.webp",
+   "authors": [
+    "高山としのり"
+   ],
+   "list_date": "2027/01/01",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#F9DCD5",
+    "#2B2D5A"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/4722667705029131308/1282303885373946668.webp"
+  },
+  "2806561923079899346": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "Dr.アシュラ",
+   "url": "https://gorakuweb.com/episode/2806561923079899346/8804229375978685310",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2806561923079899346/8683365056144077622.webp",
+   "authors": [
+    "こしのりょう"
+   ],
+   "list_date": "2025/03/01",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#0184C9",
+    "#33459B"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2806561923079899346/8683365056144077622.webp"
+  },
+  "2096145489917631223": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ドクバナ～美しい女には毒がある～",
+   "url": "https://gorakuweb.com/episode/2096145489917631223/3854688087810770816",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2096145489917631223/6707371634987305009.webp",
+   "authors": [
+    "咲原かえで"
+   ],
+   "list_date": "2026/12/18",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#9DAADC",
+    "#FEFEFE"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2096145489917631223/6707371634987305009.webp"
+  },
+  "8673371806278653610": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "奴隷先生",
+   "url": "https://gorakuweb.com/episode/8673371806278653610/3211329172403399932",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/8673371806278653610/4507152997277378727.webp",
+   "authors": [
+    "村生ミオ 友野ヒロ"
+   ],
+   "list_date": "2026/12/25",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#933B5D",
+    "#DCBAAC"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/8673371806278653610/4507152997277378727.webp"
+  },
+  "6792293602011262189": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ノーメモリー",
+   "url": "https://gorakuweb.com/episode/6792293602011262189/4204868510049423046",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/6792293602011262189/4980043334738108769.webp",
+   "authors": [
+    "昌原光一"
+   ],
+   "list_date": "2026/12/04",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#010101"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/6792293602011262189/4980043334738108769.webp"
+  },
+  "7600601266585935575": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "灰色の女神さま",
+   "url": "https://gorakuweb.com/episode/7600601266585935575/7335749850403794001",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/7600601266585935575/8844820389520312885.webp",
+   "authors": [
+    "くろもとみつぐ"
+   ],
+   "list_date": "2026/12/18",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#CCBBBA"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/7600601266585935575/8844820389520312885.webp"
+  },
+  "4632579990158199795": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "はぐれアイドル地獄変",
+   "url": "https://gorakuweb.com/episode/4632579990158199795/3221545205871693426",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/4632579990158199795/6645524064155581999.webp",
+   "authors": [
+    "高遠るい"
+   ],
+   "list_date": "2027/01/01",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#F373C4",
+    "#E6138B"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/4632579990158199795/6645524064155581999.webp"
+  },
+  "2365653781078052081": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ヒグマグマ",
+   "url": "https://gorakuweb.com/episode/2365653781078052081/1797327771489271847",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2365653781078052081/2879269911406264137.webp",
+   "authors": [
+    "奥谷通教"
+   ],
+   "list_date": "2026/12/18",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#02141B",
+    "#E2010C"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2365653781078052081/2879269911406264137.webp"
+  },
+  "6805235447712541202": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "百鬼往来～京の狐は妖をおくる～",
+   "url": "https://gorakuweb.com/episode/6805235447712541202/7746209485034320784",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/6805235447712541202/8741638378628411701.webp",
+   "authors": [
+    "市ヶ谷茅"
+   ],
+   "list_date": "2026/12/25",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#CDADE3",
+    "#EEDE2A"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/6805235447712541202/8741638378628411701.webp"
+  },
+  "8426157601765068942": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ビターショコラストロベリー",
+   "url": "https://gorakuweb.com/episode/8426157601765068942/5837729161756644694",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/8426157601765068942/8646867415688405487.webp",
+   "authors": [
+    "阿弥陀しずく"
+   ],
+   "list_date": "2025/03/01",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#FEFEFE",
+    "#4E4A41"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/8426157601765068942/8646867415688405487.webp"
+  },
+  "3624589044781175484": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ふたりの夏が終わるまで",
+   "url": "https://gorakuweb.com/episode/3624589044781175484/6307025298357606945",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/3624589044781175484/3172158886093235629.webp",
+   "authors": [
+    "艶々"
+   ],
+   "list_date": "2025/06/01",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#166DC4",
+    "#DD9D7C"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/3624589044781175484/3172158886093235629.webp"
+  },
+  "5677303457652827150": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ヘッドランナー",
+   "url": "https://gorakuweb.com/episode/5677303457652827150/5949295470786806559",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/5677303457652827150/1364608803105383879.webp",
+   "authors": [
+    "梶山昊頌"
+   ],
+   "list_date": "2025/04/11",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#FED4BD",
+    "#FDEA34"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/5677303457652827150/1364608803105383879.webp"
+  },
+  "2777947457798612801": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ほたるロードマップ",
+   "url": "https://gorakuweb.com/episode/2777947457798612801/7035002303666192272",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2777947457798612801/8516611612741297121.webp",
+   "authors": [
+    "安堂ミキオ"
+   ],
+   "list_date": "2026/11/06",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#C4DCE4",
+    "#83252C"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2777947457798612801/8516611612741297121.webp"
+  },
+  "6014168490136534153": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "撲殺ピンク外伝 バイバイピンク",
+   "url": "https://gorakuweb.com/episode/6014168490136534153/2754829553997710117",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/6014168490136534153/1222238631646503140.webp",
+   "authors": [
+    "山本晃司"
+   ],
+   "list_date": "2026/12/31",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#F713A4",
+    "#990B53"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/6014168490136534153/1222238631646503140.webp"
+  },
+  "4286260776059849604": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "撲殺ピンク～性犯罪者処刑人～",
+   "url": "https://gorakuweb.com/episode/4286260776059849604/4869093562638555195",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/4286260776059849604/1881216076554062585.webp",
+   "authors": [
+    "山本晃司"
+   ],
+   "list_date": "2027/01/01",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#F34944",
+    "#3D0000"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/4286260776059849604/1881216076554062585.webp"
+  },
+  "9173741377634401305": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ぼくたちの死体さがし",
+   "url": "https://gorakuweb.com/episode/9173741377634401305/5078803169555509567",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/9173741377634401305/1487552753110569266.webp",
+   "authors": [
+    "山崎峰水"
+   ],
+   "list_date": "2025/05/16",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#2A63AD",
+    "#95321C"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/9173741377634401305/1487552753110569266.webp"
+  },
+  "9040660156296102865": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "ボンデージ",
+   "url": "https://gorakuweb.com/episode/9040660156296102865/9051748644445383710",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/9040660156296102865/4763426204166077987.webp",
+   "authors": [
+    "さおとめやぎ"
+   ],
+   "list_date": "2026/06/26",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#7C7B8A",
+    "#44444B"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/9040660156296102865/4763426204166077987.webp"
+  },
+  "3086278893302254313": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "マーダーホテル",
+   "url": "https://gorakuweb.com/episode/3086278893302254313/5137124117665733173",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/3086278893302254313/8009639202850352377.webp",
+   "authors": [
+    "民谷剛"
+   ],
+   "list_date": "2025/04/11",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#946165",
+    "#3D2A2A"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/3086278893302254313/8009639202850352377.webp"
+  },
+  "2546188256875882915": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "メン地下アイドル沼エンドレス",
+   "url": "https://gorakuweb.com/episode/2546188256875882915/7629840217303178854",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2546188256875882915/3970357593105977566.webp",
+   "authors": [
+    "大久保ニュー"
+   ],
+   "list_date": "2027/01/01",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#EBE305",
+    "#E51A2E"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2546188256875882915/3970357593105977566.webp"
+  },
+  "7438953084312512272": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "モンキーピーク",
+   "url": "https://gorakuweb.com/episode/7438953084312512272/1442945081474758656",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/7438953084312512272/1134063049104382931.webp",
+   "authors": [
+    "志名坂高次 粂田晃宏"
+   ],
+   "list_date": "2025/06/06",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#850202",
+    "#AB0303"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/7438953084312512272/1134063049104382931.webp"
+  },
+  "4361505222602744782": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "慾のたてまえ",
+   "url": "https://gorakuweb.com/episode/4361505222602744782/8630468132529284770",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/4361505222602744782/4649149913798396765.webp",
+   "authors": [
+    "山本中学"
+   ],
+   "list_date": "2026/12/18",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#FFFFFF",
+    "#EBC4EC"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/4361505222602744782/4649149913798396765.webp"
+  },
+  "2323536371237840096": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "隣人X",
+   "url": "https://gorakuweb.com/episode/2323536371237840096/1907925330089575839",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2323536371237840096/5536926042759532809.webp",
+   "authors": [
+    "楠本哲"
+   ],
+   "list_date": "2026/12/25",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#94231E",
+    "#B46B2B"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2323536371237840096/5536926042759532809.webp"
+  },
+  "2387240724373316667": {
+   "first_seen_at": "2027-01-02T02:15:55+09:00",
+   "baseline": true,
+   "kind": "連載",
+   "title": "私のかわいい犬だから",
+   "url": "https://gorakuweb.com/episode/2387240724373316667/9127897941862863907",
+   "last_listed_at": "2027-01-02T02:15:55+09:00",
+   "thumb": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2387240724373316667/5894770014333208624.webp",
+   "authors": [
+    "廣島ガウォ 艶々"
+   ],
+   "list_date": "2025/06/01",
+   "schedule": "",
+   "next_update": null,
+   "total": null,
+   "generic": true,
+   "chapters": [],
+   "volumes": [],
+   "checked_at": "2027-01-02T02:15:55+09:00",
+   "colors": [
+    "#4B5392",
+    "#D3395E"
+   ],
+   "colors_from": "https://gorakuweb-asset.akamaized.net/store/3886381979290837684/title-banner/2387240724373316667/5894770014333208624.webp"
+  }
+ },
+ "colors_run": {
+  "ok": 54,
+  "bad": 0,
+  "left": 0
+ },
+ "last_run": {
+  "at": "2027-01-02T02:15:55+09:00",
+  "mode": "light",
+  "listed": 54,
+  "checked": 54,
+  "failed": 0,
+  "left": 0
+ }
+}
