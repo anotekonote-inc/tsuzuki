@@ -16,7 +16,7 @@
    "kind": "連載",
    "title": "転生したらスライムだった件 異聞 ～魔国暮らしのトリニティ～",
    "url": "https://manga.nicovideo.jp/comic/40047",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "伏瀬 戸野タエ みっつばー"
    ],
@@ -98,7 +98,7 @@
    "kind": "連載",
    "title": "実は俺、最強でした？",
    "url": "https://manga.nicovideo.jp/comic/40386",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "原作：澄守 彩 漫画：高橋 愛"
    ],
@@ -236,14 +236,14 @@
    "kind": "連載",
    "title": "よくわからないけれど異世界に転生していたようです",
    "url": "https://manga.nicovideo.jp/comic/43977",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "内々けやき あし カオミン"
    ],
-   "list_date": "12/25更新",
+   "list_date": "01/01更新",
    "schedule": "",
    "next_update": null,
-   "total": 369,
+   "total": 370,
    "chapters": [
     {
      "cid": "mg426069",
@@ -274,13 +274,6 @@
      "badge": null
     },
     {
-     "cid": "mg1175794",
-     "label": "第166話",
-     "subtitle": "よくわからないけれど怪しい塔があるみたいです（２）",
-     "date": "2026/12/04",
-     "badge": null
-    },
-    {
      "cid": "mg1178154",
      "label": "第167話",
      "subtitle": "よくわからないけれど魔王の迷宮みたいです（１）",
@@ -300,17 +293,23 @@
      "subtitle": "よくわからないけれど新コンビ誕生みたいです（１）",
      "date": "2026/12/25",
      "badge": null
+    },
+    {
+     "cid": "mg1184335",
+     "label": "第168話",
+     "subtitle": "よくわからないけれど新コンビ誕生みたいです（２）",
+     "date": "2027/01/01",
+     "badge": null
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-27T06:48:55+09:00",
+   "checked_at": "2027-01-02T01:22:08+09:00",
    "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/9689496q",
    "colors": [
     "#3E0C53",
     "#141333"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/9689496q",
-   "changed": false
+   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/9689496q"
   },
   "44248": {
    "first_seen_at": "2026-12-25T15:42:25+09:00",
@@ -436,7 +435,7 @@
    "kind": "連載",
    "title": "俺の『鑑定』スキルがチートすぎて ～伝説の勇者を読み“盗り”最強へ～",
    "url": "https://manga.nicovideo.jp/comic/49564",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "原作：澄守　彩 漫画：龍牙 翔"
    ],
@@ -525,7 +524,7 @@
    "kind": "連載",
    "title": "「ククク……。奴は四天王の中でも最弱」と解雇された俺、なぜか勇者と聖女の師匠になる",
    "url": "https://manga.nicovideo.jp/comic/52033",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "漫画：芳橋アツシ 原作：延野正行 キャラクター原案：坂野杏梨"
    ],
@@ -1027,7 +1026,8 @@
     "#6D5BB8"
    ],
    "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/22024919q",
-   "changed": false
+   "changed": false,
+   "unlisted": true
   },
   "52651": {
    "first_seen_at": "2026-12-25T15:42:25+09:00",
@@ -1035,7 +1035,7 @@
    "kind": "連載",
    "title": "転生大聖女の異世界のんびり紀行",
    "url": "https://manga.nicovideo.jp/comic/52651",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "キダニエル 四葉夕ト"
    ],
@@ -1481,7 +1481,7 @@
    "kind": "連載",
    "title": "わがまま王女に仕えた万能執事、隣の帝国で最強の軍人に成り上がり無双する",
    "url": "https://manga.nicovideo.jp/comic/54400",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/11715210q?1626800903",
    "authors": [
     "原作:すかいふぁーむ 漫画:れーが"
@@ -1591,7 +1591,7 @@
    "kind": "連載",
    "title": "勇者パーティを追い出された器用貧乏　～パーティ事情で付与術士をやっていた剣士、万能へと至る～",
    "url": "https://manga.nicovideo.jp/comic/55382",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/17746978q?1767542635",
    "authors": [
     "漫画：よねぞう 原作：都神樹 キャラクター原案：きさらぎゆり"
@@ -1660,13 +1660,87 @@
    "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/17746978q",
    "changed": false
   },
+  "55624": {
+   "first_seen_at": "2027-01-02T01:22:08+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。",
+   "url": "https://manga.nicovideo.jp/comic/55624",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
+   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/11995931q?1634577927",
+   "authors": [
+    "六志麻あさ 業務用餅 kisui"
+   ],
+   "list_date": "01/01更新",
+   "schedule": "",
+   "next_update": null,
+   "total": 124,
+   "chapters": [
+    {
+     "cid": "mg603678",
+     "label": "第1話",
+     "subtitle": "",
+     "date": "2021/11/08",
+     "badge": null
+    },
+    {
+     "cid": "mg756468",
+     "label": "祝! 次にくるマンガ大賞のWebマンガ部門に『チート付与魔術師』がノミネート!",
+     "subtitle": "",
+     "date": "2023/06/30",
+     "badge": null
+    },
+    {
+     "cid": "mg809768",
+     "label": "『チート付与魔術師』8巻&9巻が２か月連続発売!!",
+     "subtitle": "",
+     "date": "2024/01/26",
+     "badge": null
+    },
+    {
+     "cid": "mg834256",
+     "label": "単行本宣伝話",
+     "subtitle": "",
+     "date": "2024/05/03",
+     "badge": null
+    },
+    {
+     "cid": "mg994729",
+     "label": "おまけ漫画",
+     "subtitle": "",
+     "date": "2026/01/16",
+     "badge": null
+    },
+    {
+     "cid": "mg1185722",
+     "label": "第100話",
+     "subtitle": "",
+     "date": "2027/01/01",
+     "badge": null
+    },
+    {
+     "cid": "mg1185725",
+     "label": "休載特別漫画",
+     "subtitle": "",
+     "date": "2026/12/18",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:22:08+09:00",
+   "colors": [
+    "#FEFEDB",
+    "#E4027D"
+   ],
+   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/11995931q"
+  },
   "55938": {
    "first_seen_at": "2026-12-25T15:42:25+09:00",
    "baseline": true,
    "kind": "連載",
    "title": "落ちこぼれだった兄が実は最強 ～史上最強の勇者は転生し、学園で無自覚に無双する～",
    "url": "https://manga.nicovideo.jp/comic/55938",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "村上よしゆき 茨木野 あるてら"
    ],
@@ -1748,12 +1822,13 @@
    ],
    "volumes": [],
    "checked_at": "2027-01-01T01:22:24+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/material/5cf7df/12060426qa?1636455292",
+   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/12060424q?1636455291",
    "colors": [
-    "#F3B364",
-    "#624462"
+    "#F3B363",
+    "#BD75A3"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/material/5cf7df/12060426qa"
+   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/12060424q",
+   "changed": false
   },
   "56472": {
    "first_seen_at": "2026-12-25T15:42:25+09:00",
@@ -1809,7 +1884,7 @@
    "kind": "連載",
    "title": "花織さんは転生しても喧嘩がしたい",
    "url": "https://manga.nicovideo.jp/comic/57073",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "氷川へきる"
    ],
@@ -1864,13 +1939,350 @@
    "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/12313348q",
    "changed": false
   },
+  "57354": {
+   "first_seen_at": "2027-01-02T01:22:08+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "底辺冒険者だけど魔法を極めてみることにした ～無能スキルから神スキルに進化した【魔法創造】と【アイテム作成】で無双する～",
+   "url": "https://manga.nicovideo.jp/comic/57354",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
+   "thumb": "https://deliver.cdn.nicomanga.jp/material/a07196/12378298qa?1645427268",
+   "authors": [
+    "蒼乃白兎 坂野杏梨 かわく"
+   ],
+   "list_date": "01/01更新",
+   "schedule": "",
+   "next_update": null,
+   "total": 116,
+   "chapters": [
+    {
+     "cid": "mg630866",
+     "label": "第1話",
+     "subtitle": "壊れスキル【魔法創造】",
+     "date": "2022/03/04",
+     "badge": null
+    },
+    {
+     "cid": "mg633372",
+     "label": "第2話",
+     "subtitle": "(前編)はじめての魔法創造",
+     "date": "2022/03/18",
+     "badge": null
+    },
+    {
+     "cid": "mg636655",
+     "label": "第2話",
+     "subtitle": "(後編)FランクからEランクへ",
+     "date": "2022/04/01",
+     "badge": null
+    },
+    {
+     "cid": "mg640241",
+     "label": "第3話",
+     "subtitle": "(前編) 孤立した少女",
+     "date": "2022/04/15",
+     "badge": null
+    },
+    {
+     "cid": "mg640248",
+     "label": "第3話",
+     "subtitle": "(後編) VS.キングフロッグ",
+     "date": "2022/05/06",
+     "badge": null
+    },
+    {
+     "cid": "mg652627",
+     "label": "第1巻発売しました！！",
+     "subtitle": "",
+     "date": "2022/06/06",
+     "badge": null
+    },
+    {
+     "cid": "mg734735",
+     "label": "第３巻4月20日(木)発売!!",
+     "subtitle": "",
+     "date": "2023/04/20",
+     "badge": null
+    },
+    {
+     "cid": "mg777023",
+     "label": "第４巻9月20日(水)発売!!",
+     "subtitle": "",
+     "date": "2023/09/20",
+     "badge": null
+    },
+    {
+     "cid": "mg817983",
+     "label": "第５巻2月20日(火)発売！",
+     "subtitle": "",
+     "date": "2024/02/20",
+     "badge": null
+    },
+    {
+     "cid": "mg1170253",
+     "label": "第60話",
+     "subtitle": "(後編) ソニアの過去",
+     "date": "2026/11/20",
+     "badge": null
+    },
+    {
+     "cid": "mg1183374",
+     "label": "第61話",
+     "subtitle": "故郷",
+     "date": "2026/12/04",
+     "badge": null
+    },
+    {
+     "cid": "mg1185669",
+     "label": "第62話",
+     "subtitle": "(前編) 再会",
+     "date": "2027/01/01",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:22:08+09:00",
+   "colors": [
+    "#52024B",
+    "#8C5485"
+   ],
+   "colors_from": "https://deliver.cdn.nicomanga.jp/material/a07196/12378298qa"
+  },
+  "57357": {
+   "first_seen_at": "2027-01-02T01:22:08+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "追放された転生重騎士はゲーム知識で無双する",
+   "url": "https://manga.nicovideo.jp/comic/57357",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
+   "thumb": "https://deliver.cdn.nicomanga.jp/material/dcfb30/12379043qa?1645432610",
+   "authors": [
+    "猫子 武六甲理衣 じゃいあん"
+   ],
+   "list_date": "01/01更新",
+   "schedule": "",
+   "next_update": null,
+   "total": 202,
+   "chapters": [
+    {
+     "cid": "mg635160",
+     "label": "第1話",
+     "subtitle": "\"欠陥\"クラス【重騎士】",
+     "date": "2022/03/25",
+     "badge": null
+    },
+    {
+     "cid": "mg636658",
+     "label": "第2話",
+     "subtitle": "格上の敵",
+     "date": "2022/04/01",
+     "badge": null
+    },
+    {
+     "cid": "mg638453",
+     "label": "第3話",
+     "subtitle": "決着、猿蜘蛛",
+     "date": "2022/04/08",
+     "badge": null
+    },
+    {
+     "cid": "mg640237",
+     "label": "第4話",
+     "subtitle": "レイドクエスト",
+     "date": "2022/04/15",
+     "badge": null
+    },
+    {
+     "cid": "mg640238",
+     "label": "第5話",
+     "subtitle": "アンデッドの群れ",
+     "date": "2022/04/22",
+     "badge": null
+    },
+    {
+     "cid": "mg643609",
+     "label": "第6話",
+     "subtitle": "存在進化",
+     "date": "2022/04/29",
+     "badge": null
+    },
+    {
+     "cid": "mg643613",
+     "label": "第7話",
+     "subtitle": "マッドヘッド",
+     "date": "2022/05/06",
+     "badge": null
+    },
+    {
+     "cid": "mg643615",
+     "label": "第8話",
+     "subtitle": "決着",
+     "date": "2022/05/13",
+     "badge": null
+    },
+    {
+     "cid": "mg643617",
+     "label": "第9話",
+     "subtitle": "〈狂鬼の盾〉",
+     "date": "2022/05/20",
+     "badge": null
+    },
+    {
+     "cid": "mg652639",
+     "label": "第１巻発売!!!!!!!",
+     "subtitle": "",
+     "date": "2022/06/06",
+     "badge": null
+    },
+    {
+     "cid": "mg694569",
+     "label": "第３巻11月18日(金)発売!!!",
+     "subtitle": "",
+     "date": "2022/11/18",
+     "badge": null
+    },
+    {
+     "cid": "mg714150",
+     "label": "第4巻2月6日(月)発売！",
+     "subtitle": "",
+     "date": "2023/02/03",
+     "badge": null
+    },
+    {
+     "cid": "mg734734",
+     "label": "第5巻、4月20日(木)発売!!",
+     "subtitle": "",
+     "date": "2023/04/20",
+     "badge": null
+    },
+    {
+     "cid": "mg760632",
+     "label": "第6巻、7月20日(木)発売!!",
+     "subtitle": "",
+     "date": "2023/07/20",
+     "badge": null
+    },
+    {
+     "cid": "mg785153",
+     "label": "第7巻 10月19日(木)発売！!",
+     "subtitle": "",
+     "date": "2023/10/19",
+     "badge": null
+    },
+    {
+     "cid": "mg801575",
+     "label": "第8巻 12月20日(水)発売！！",
+     "subtitle": "",
+     "date": "2023/12/20",
+     "badge": null
+    },
+    {
+     "cid": "mg850723",
+     "label": "第9巻発売中！！",
+     "subtitle": "",
+     "date": "2024/08/09",
+     "badge": null
+    },
+    {
+     "cid": "mg850727",
+     "label": "第10巻発売中！！",
+     "subtitle": "",
+     "date": "2024/08/09",
+     "badge": null
+    },
+    {
+     "cid": "mg856798",
+     "label": "第11巻 9月5日(木)発売！！",
+     "subtitle": "",
+     "date": "2024/08/30",
+     "badge": null
+    },
+    {
+     "cid": "mg911410",
+     "label": "第12巻発売中！！",
+     "subtitle": "",
+     "date": "2025/03/22",
+     "badge": null
+    },
+    {
+     "cid": "mg912222",
+     "label": "第13巻発売中！！",
+     "subtitle": "",
+     "date": "2025/03/27",
+     "badge": null
+    },
+    {
+     "cid": "mg963137",
+     "label": "第15巻 10月6日(月)発売！",
+     "subtitle": "",
+     "date": "2025/10/05",
+     "badge": null
+    },
+    {
+     "cid": "mg993994",
+     "label": "第16巻 1月6日(火)発売！",
+     "subtitle": "",
+     "date": "2026/01/06",
+     "badge": null
+    },
+    {
+     "cid": "mg1014542",
+     "label": "第17巻 4月6日(月)発売！",
+     "subtitle": "",
+     "date": "2026/04/05",
+     "badge": null
+    },
+    {
+     "cid": "mg1107159",
+     "label": "第18巻 7月6日(月)発売！",
+     "subtitle": "",
+     "date": "2026/07/05",
+     "badge": null
+    },
+    {
+     "cid": "mg1163284",
+     "label": "第19巻 10月6日(火)発売!!",
+     "subtitle": "",
+     "date": "2026/10/05",
+     "badge": null
+    },
+    {
+     "cid": "mg1151508",
+     "label": "第180話",
+     "subtitle": "隙",
+     "date": "2026/12/11",
+     "badge": null
+    },
+    {
+     "cid": "mg1172050",
+     "label": "第181話",
+     "subtitle": "雪解け",
+     "date": "2026/12/18",
+     "badge": null
+    },
+    {
+     "cid": "mg1172633",
+     "label": "第182話",
+     "subtitle": "息子として",
+     "date": "2027/01/01",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:22:08+09:00",
+   "colors": [
+    "#013276",
+    "#9CC3FE"
+   ],
+   "colors_from": "https://deliver.cdn.nicomanga.jp/material/dcfb30/12379043qa"
+  },
   "58219": {
    "first_seen_at": "2026-12-25T15:42:25+09:00",
    "baseline": true,
    "kind": "連載",
    "title": "独身貴族は異世界を謳歌する ～結婚しない男の優雅なおひとりさまライフ～",
    "url": "https://manga.nicovideo.jp/comic/58219",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "漫画：駒鳥 ひわ 原作：錬金王 キャラクター原案：三登 いつき"
    ],
@@ -2050,7 +2462,7 @@
    "kind": "連載",
    "title": "公爵家の料理番様 ～300年生きる小さな料理人～",
    "url": "https://manga.nicovideo.jp/comic/61810",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/13503739q?1672222314",
    "authors": [
     "延野正行 斎藤 縹 中村ゆきひろ TAPI岡"
@@ -2104,7 +2516,7 @@
    "kind": "連載",
    "title": "バーサス",
    "url": "https://manga.nicovideo.jp/comic/61985",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "原作：ONE 漫画：あずま京太郎 構成：bose"
    ],
@@ -2179,7 +2591,7 @@
    "kind": "連載",
    "title": "地元のいじめっ子達に仕返ししようとしたら、別の戦いが始まった。",
    "url": "https://manga.nicovideo.jp/comic/62682",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "マツモトケンゴ"
    ],
@@ -2338,7 +2750,7 @@
    "kind": "連載",
    "title": "【パクパクですわ】追放されたお嬢様の『モンスターを食べるほど強くなる』スキルは、１食で１レベルアップする前代未聞の最強スキルでした。３日で人類最強になりましたわ～！",
    "url": "https://manga.nicovideo.jp/comic/63420",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/13938692q?1682093948",
    "authors": [
     "島知宏 音速炒飯 有都あらゆる"
@@ -2440,7 +2852,7 @@
    "kind": "連載",
    "title": "世界最強の魔女、始めました 〜私だけ『攻略サイト』を見れる世界で自由に生きます〜",
    "url": "https://manga.nicovideo.jp/comic/64159",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "戸賀 環 坂木持丸 riritto"
    ],
@@ -2522,14 +2934,14 @@
    "kind": "連載",
    "title": "ヤニねこ",
    "url": "https://manga.nicovideo.jp/comic/64497",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "にゃんにゃんファクトリー"
    ],
-   "list_date": "12/25更新",
+   "list_date": "01/01更新",
    "schedule": "",
    "next_update": null,
-   "total": 429,
+   "total": 430,
    "chapters": [
     {
      "cid": "mg757360",
@@ -2553,29 +2965,21 @@
      "badge": null
     },
     {
-     "cid": "mg1183399",
-     "label": "426mg",
+     "cid": "mg1185863",
+     "label": "428mg",
      "subtitle": "",
-     "date": "2026/12/21",
-     "badge": null
-    },
-    {
-     "cid": "mg1185861",
-     "label": "427mg",
-     "subtitle": "",
-     "date": "2026/12/25",
+     "date": "2027/01/01",
      "badge": null
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-27T06:48:55+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/14220282q?1688117512",
+   "checked_at": "2027-01-02T01:22:08+09:00",
+   "thumb": "https://deliver.cdn.nicomanga.jp/material/96cbba/14220284qa?1688117514",
    "colors": [
     "#F9F6F3",
-    "#E4B3A4"
+    "#B48274"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/14220282q",
-   "changed": false
+   "colors_from": "https://deliver.cdn.nicomanga.jp/material/96cbba/14220284qa"
   },
   "66017": {
    "first_seen_at": "2026-12-25T15:42:25+09:00",
@@ -2583,7 +2987,7 @@
    "kind": "連載",
    "title": "強制的に悪役令嬢にされていたのでまずはおかゆを食べようと思います。",
    "url": "https://manga.nicovideo.jp/comic/66017",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "漫画：壱乃ナナ 原作：雨傘ヒョウゴ キャラクター原案：鈴ノ助"
    ],
@@ -2658,7 +3062,7 @@
    "kind": "連載",
    "title": "転生したらスライムだった件　美食伝 ～ペコとリムルの料理手帖～",
    "url": "https://manga.nicovideo.jp/comic/66422",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "原作：伏瀬 漫画：中谷チカ キャラクター原案：みっつばー"
    ],
@@ -2719,7 +3123,7 @@
    "kind": "連載",
    "title": "王太子様、私今度こそあなたに殺されたくないんです！〜聖女に嵌められた貧乏令嬢、二度目は串刺し回避します！〜",
    "url": "https://manga.nicovideo.jp/comic/68321",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "おしばなお 岡達英茉 先崎真琴"
    ],
@@ -2840,7 +3244,8 @@
     "#BBBDFD"
    ],
    "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/15251747q",
-   "changed": false
+   "changed": false,
+   "unlisted": true
   },
   "68717": {
    "first_seen_at": "2026-12-25T15:42:25+09:00",
@@ -2848,7 +3253,7 @@
    "kind": "連載",
    "title": "自由気ままな精霊姫",
    "url": "https://manga.nicovideo.jp/comic/68717",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "めざし 比良純香 しょくむら"
    ],
@@ -3126,7 +3531,7 @@
    "kind": "連載",
    "title": "シャドウ・アサシンズ・ワールド ～影は薄いけど、最強忍者やってます～",
    "url": "https://manga.nicovideo.jp/comic/70775",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "空山トキ 五色安未 泉乃せん 伍長"
    ],
@@ -3194,7 +3599,7 @@
    "kind": "連載",
    "title": "最弱貴族に転生したので悪役たちを集めてみた",
    "url": "https://manga.nicovideo.jp/comic/70916",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "空野進 sorani ファルまろ"
    ],
@@ -3262,7 +3667,7 @@
    "kind": "連載",
    "title": "ゲーム中盤で死ぬ悪役貴族に転生したので、外れスキル【テイム】を駆使して最強を目指してみた",
    "url": "https://manga.nicovideo.jp/comic/72383",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "八又ナガト 月山可也"
    ],
@@ -3526,12 +3931,12 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-31T01:21:35+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/material/23c622/16575538qa?1745285917",
+   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/16575536q?1745285916",
    "colors": [
     "#E5D9C5",
-    "#FC7C7C"
+    "#FD8382"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/material/23c622/16575538qa",
+   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/16575536q",
    "changed": false
   },
   "72867": {
@@ -3540,7 +3945,7 @@
    "kind": "連載",
    "title": "スキル【万物支配】に目覚めたおっさんは、ダンジョンで生計を立てることにしました～無職から始める支配者無双～",
    "url": "https://manga.nicovideo.jp/comic/72867",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "岸本和葉 原田 臙 シミズヒロノリ 吉武"
    ],
@@ -3682,7 +4087,8 @@
     "#31668C"
    ],
    "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/16915435q",
-   "changed": false
+   "changed": false,
+   "unlisted": true
   },
   "73887": {
    "first_seen_at": "2027-01-01T01:22:24+09:00",
@@ -3690,8 +4096,8 @@
    "kind": "連載",
    "title": "追放された底辺職「盗賊」はゲーム知識で無双する。一緒に召喚された先生も外れジョブだったけど効率的に成り上がります",
    "url": "https://manga.nicovideo.jp/comic/73887",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/material/07c72a/17074852qa?1756801666",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
+   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/17074850q?1756801665",
    "authors": [
     "ケンノジ 菅原イチバ カラスBTK"
    ],
@@ -3732,10 +4138,11 @@
    "volumes": [],
    "checked_at": "2027-01-01T01:22:24+09:00",
    "colors": [
-    "#3C6543",
-    "#4575BA"
+    "#4575BA",
+    "#63945C"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/material/07c72a/17074852qa"
+   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/17074850q",
+   "changed": false
   },
   "74033": {
    "first_seen_at": "2026-12-25T15:42:25+09:00",
@@ -3743,7 +4150,7 @@
    "kind": "連載",
    "title": "婚約破棄された飯炊き令嬢の私は冷酷公爵と専属契約しました～ですが胃袋を掴んだ結果、冷たかった公爵様がどんどん優しくなっています～",
    "url": "https://manga.nicovideo.jp/comic/74033",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "青空あかな 七福あくび 黒裄"
    ],
@@ -3937,7 +4344,7 @@
    "kind": "連載",
    "title": "邪神に拾われた聖女が、もう一度初恋を取り戻すまで",
    "url": "https://manga.nicovideo.jp/comic/74135",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "イタガキコマリ 沢野いずみ"
    ],
@@ -4075,7 +4482,7 @@
    "kind": "連載",
    "title": "異世界帰りの剣聖は、自分の実力に気がつかない　～SSSランクの隠しクエストを受けて帰ってきたらレベル１のF級探索者になったけど、異世界で鍛え上げた剣術が強すぎて王女やS級英雄たちが俺を放ってくれません",
    "url": "https://manga.nicovideo.jp/comic/74290",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "夜桜ユノ 吉田屋敷 もきゅ"
    ],
@@ -4115,12 +4522,12 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-31T01:21:35+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/material/4b1d35/17430313qa?1764224663",
+   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/17430312q?1764224663",
    "colors": [
-    "#73644C",
-    "#FD2422"
+    "#33240E",
+    "#F71213"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/material/4b1d35/17430313qa",
+   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/17430312q",
    "changed": false
   },
   "74344": {
@@ -4129,7 +4536,7 @@
    "kind": "連載",
    "title": "私の魔法は絶対に当たるんです　～スローライフを守るために魔法を撃ち続けていたら、いつの間にか森の聖女になっていました～",
    "url": "https://manga.nicovideo.jp/comic/74344",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "天坂つばさ 大庭下門 みきさい"
    ],
@@ -4162,12 +4569,12 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-31T01:21:35+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/material/f47083/17659735qa?1765358378",
+   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/17659735q?1765358378",
    "colors": [
     "#E5B3E3",
-    "#D2C39B"
+    "#D3C39C"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/material/f47083/17659735qa",
+   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/17659735q",
    "changed": false
   },
   "74546": {
@@ -4176,7 +4583,7 @@
    "kind": "連載",
    "title": "妹は知っている",
    "url": "https://manga.nicovideo.jp/comic/74546",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "雁木万里"
    ],
@@ -4223,12 +4630,13 @@
    ],
    "volumes": [],
    "checked_at": "2027-01-01T01:22:24+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/material/5c2c75/17183640qa?1759452823",
+   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/17183638q?1759466292",
    "colors": [
-    "#FBAC01",
-    "#B2827B"
+    "#FCAB01",
+    "#D2BE80"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/material/5c2c75/17183640qa"
+   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/17183638q",
+   "changed": false
   },
   "75181": {
    "first_seen_at": "2026-12-25T15:42:25+09:00",
@@ -4236,7 +4644,7 @@
    "kind": "連載",
    "title": "仲間を守って死んだら二十年後の同じ世界に生まれ変わった件……でも俺、転生二回目なんだけど？",
    "url": "https://manga.nicovideo.jp/comic/75181",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "みょん（原作） 樋野友行（漫画） ひやしみらの（キャラクター原案）"
    ],
@@ -4395,7 +4803,7 @@
    "kind": "連載",
    "title": "異世界町工場無双　～信頼と実績の異世界征服～",
    "url": "https://manga.nicovideo.jp/comic/75253",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "見ル野栄司 アビディ井上"
    ],
@@ -4442,14 +4850,14 @@
    "kind": "連載",
    "title": "限界集落を脱村した錬金術士、都会で\"最強\"なのがバレまくる。～老害どもにはいい加減愛想が尽きました～",
    "url": "https://manga.nicovideo.jp/comic/75289",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "海空りく 西田拓矢"
    ],
-   "list_date": "12/25更新",
+   "list_date": "01/01更新",
    "schedule": "",
    "next_update": null,
-   "total": 50,
+   "total": 51,
    "chapters": [
     {
      "cid": "mg978924",
@@ -4485,17 +4893,23 @@
      "subtitle": "急襲",
      "date": "2026/12/25",
      "badge": null
+    },
+    {
+     "cid": "mg1186455",
+     "label": "第51話",
+     "subtitle": "少女たちの決意",
+     "date": "2027/01/01",
+     "badge": null
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-27T06:48:55+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/17663110q?1765391986",
+   "checked_at": "2027-01-02T01:22:08+09:00",
+   "thumb": "https://deliver.cdn.nicomanga.jp/material/6dd2ff/17663110qa?1765391986",
    "colors": [
-    "#FBCCC4",
-    "#F47D7B"
+    "#F3BBB3",
+    "#F36B6C"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/17663110q",
-   "changed": false
+   "colors_from": "https://deliver.cdn.nicomanga.jp/material/6dd2ff/17663110qa"
   },
   "75417": {
    "first_seen_at": "2026-12-25T15:42:25+09:00",
@@ -4535,7 +4949,8 @@
     "#FA84E3"
    ],
    "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/17825266q",
-   "changed": false
+   "changed": false,
+   "unlisted": true
   },
   "75817": {
    "first_seen_at": "2026-12-25T15:42:25+09:00",
@@ -4543,7 +4958,7 @@
    "kind": "連載",
    "title": "牛山さん",
    "url": "https://manga.nicovideo.jp/comic/75817",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "相沢春芳"
    ],
@@ -4905,7 +5320,7 @@
    "kind": "連載",
    "title": "エルフのモンちゃん高校生!!",
    "url": "https://manga.nicovideo.jp/comic/76649",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "志羽よう"
    ],
@@ -4952,14 +5367,14 @@
    "kind": "連載",
    "title": "ドラゴンの胃でおやすみ",
    "url": "https://manga.nicovideo.jp/comic/78251",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "大橋ユウ 西村隆"
    ],
-   "list_date": "12/25更新",
+   "list_date": "01/01更新",
    "schedule": "",
    "next_update": null,
-   "total": 27,
+   "total": 28,
    "chapters": [
     {
      "cid": "mg1038028",
@@ -4983,29 +5398,28 @@
      "badge": null
     },
     {
-     "cid": "mg1183410",
-     "label": "第25話",
-     "subtitle": "ダチのためにおやすみ",
-     "date": "2026/12/18",
-     "badge": null
-    },
-    {
      "cid": "mg1183411",
      "label": "第26話",
      "subtitle": "球遊びでおやすみ",
      "date": "2026/12/25",
      "badge": null
+    },
+    {
+     "cid": "mg1185991",
+     "label": "第27話",
+     "subtitle": "隣人とおやすみ",
+     "date": "2027/01/01",
+     "badge": null
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-27T06:48:55+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/20617320q?1782093692",
+   "checked_at": "2027-01-02T01:22:08+09:00",
+   "thumb": "https://deliver.cdn.nicomanga.jp/material/a27bbd/20617320qa?1782093692",
    "colors": [
-    "#FBF1E5",
-    "#F5C5A4"
+    "#2B2B3B",
+    "#BD6BB3"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/20617320q",
-   "changed": false
+   "colors_from": "https://deliver.cdn.nicomanga.jp/material/a27bbd/20617320qa"
   },
   "78253": {
    "first_seen_at": "2026-12-25T15:42:25+09:00",
@@ -5013,7 +5427,7 @@
    "kind": "連載",
    "title": "異世界出稼ぎ～年収一兆円を持ち帰る簡単なお仕事",
    "url": "https://manga.nicovideo.jp/comic/78253",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "三木なずな 田村拓也"
    ],
@@ -5060,12 +5474,12 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-31T01:21:35+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/material/14b17c/19476249qa?1780637057",
+   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/19476249q?1780637057",
    "colors": [
-    "#FE6363",
-    "#FD9BF6"
+    "#FD9BF6",
+    "#FE5C5B"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/material/14b17c/19476249qa",
+   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/19476249q",
    "changed": false
   },
   "78611": {
@@ -5074,14 +5488,14 @@
    "kind": "連載",
    "title": "卒業アルバムの彼女たち",
    "url": "https://manga.nicovideo.jp/comic/78611",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "伸びた髪 三河ごーすと"
    ],
-   "list_date": "12/25更新",
+   "list_date": "01/01更新",
    "schedule": "",
    "next_update": null,
-   "total": 20,
+   "total": 21,
    "chapters": [
     {
      "cid": "mg1110405",
@@ -5105,13 +5519,6 @@
      "badge": null
     },
     {
-     "cid": "mg1110559",
-     "label": "第18話",
-     "subtitle": "廻争奪戦",
-     "date": "2026/12/11",
-     "badge": null
-    },
-    {
      "cid": "mg1110562",
      "label": "第19話",
      "subtitle": "煩悩の犬は追えども去らず",
@@ -5124,17 +5531,23 @@
      "subtitle": "ハジライマックスしゃぶり授乳風ダブル肉厚ミートバーガー",
      "date": "2026/12/25",
      "badge": null
+    },
+    {
+     "cid": "mg1121532",
+     "label": "第21話",
+     "subtitle": "全部諦めたくない",
+     "date": "2027/01/01",
+     "badge": null
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-27T06:48:55+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/21695002q?1785300372",
+   "checked_at": "2027-01-02T01:22:08+09:00",
+   "thumb": "https://deliver.cdn.nicomanga.jp/material/0be42b/21695002qa?1785300372",
    "colors": [
     "#FEFDFE",
-    "#DBA2AB"
+    "#DB9DA4"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/21695002q",
-   "changed": false
+   "colors_from": "https://deliver.cdn.nicomanga.jp/material/0be42b/21695002qa"
   },
   "79162": {
    "first_seen_at": "2026-12-25T15:42:25+09:00",
@@ -5142,7 +5555,7 @@
    "kind": "連載",
    "title": "種生産　～このスキルがチートだとまだ誰も気付いていない～",
    "url": "https://manga.nicovideo.jp/comic/79162",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "Reppuu まるやす"
    ],
@@ -5245,14 +5658,14 @@
    "kind": "連載",
    "title": "保知矢さんはあまりある",
    "url": "https://manga.nicovideo.jp/comic/79559",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "misekiss"
    ],
-   "list_date": "12/25更新",
+   "list_date": "01/01更新",
    "schedule": "",
    "next_update": null,
-   "total": 24,
+   "total": 25,
    "chapters": [
     {
      "cid": "mg1064335",
@@ -5276,29 +5689,28 @@
      "badge": null
     },
     {
-     "cid": "mg1179534",
-     "label": "第23話",
-     "subtitle": "炒飯の味",
-     "date": "2026/12/18",
-     "badge": null
-    },
-    {
      "cid": "mg1179535",
      "label": "第24話",
      "subtitle": "あわないレンズ",
      "date": "2026/12/25",
      "badge": null
+    },
+    {
+     "cid": "mg1186003",
+     "label": "第25話",
+     "subtitle": "静かなプール掃除",
+     "date": "2027/01/01",
+     "badge": null
     }
    ],
    "volumes": [],
-   "checked_at": "2026-12-27T06:48:55+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/20744338q?1782184573",
+   "checked_at": "2027-01-02T01:22:08+09:00",
+   "thumb": "https://deliver.cdn.nicomanga.jp/material/56e770/20744338qa?1782184573",
    "colors": [
-    "#558682",
-    "#83543B"
+    "#CBB4FE",
+    "#83553C"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/20744338q",
-   "changed": false
+   "colors_from": "https://deliver.cdn.nicomanga.jp/material/56e770/20744338qa"
   },
   "80313": {
    "first_seen_at": "2026-12-25T15:42:25+09:00",
@@ -5306,7 +5718,7 @@
    "kind": "連載",
    "title": "魔力枯れのダークエルフ",
    "url": "https://manga.nicovideo.jp/comic/80313",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "板橋大祐"
    ],
@@ -5354,13 +5766,73 @@
    "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/19959489q",
    "changed": false
   },
+  "80314": {
+   "first_seen_at": "2027-01-02T01:22:08+09:00",
+   "baseline": false,
+   "kind": "連載",
+   "title": "ローワライ",
+   "url": "https://manga.nicovideo.jp/comic/80314",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
+   "thumb": "https://deliver.cdn.nicomanga.jp/material/24273c/19959986qa?1781500351",
+   "authors": [
+    "雪野朝哉"
+   ],
+   "list_date": "01/01更新",
+   "schedule": "",
+   "next_update": null,
+   "total": 30,
+   "chapters": [
+    {
+     "cid": "mg1074788",
+     "label": "第1話",
+     "subtitle": "結成",
+     "date": "2026/06/26",
+     "badge": null
+    },
+    {
+     "cid": "mg1074789",
+     "label": "第2話",
+     "subtitle": "カレーとラーメン",
+     "date": "2026/06/26",
+     "badge": null
+    },
+    {
+     "cid": "mg1074790",
+     "label": "第3話",
+     "subtitle": "Ｇｏ　Ｔｏ　Ｚｏｏ",
+     "date": "2026/06/26",
+     "badge": null
+    },
+    {
+     "cid": "mg1123689",
+     "label": "次にくる漫画大賞2026コミックス部門第12位！",
+     "subtitle": "",
+     "date": "2026/09/18",
+     "badge": null
+    },
+    {
+     "cid": "mg1185958",
+     "label": "第29話",
+     "subtitle": "ひとりみ",
+     "date": "2027/01/01",
+     "badge": null
+    }
+   ],
+   "volumes": [],
+   "checked_at": "2027-01-02T01:22:08+09:00",
+   "colors": [
+    "#ECF2A3",
+    "#84542C"
+   ],
+   "colors_from": "https://deliver.cdn.nicomanga.jp/material/24273c/19959986qa"
+  },
   "83725": {
    "first_seen_at": "2026-12-25T15:42:25+09:00",
    "baseline": true,
    "kind": "連載",
    "title": "MADE IN YAMATO",
    "url": "https://manga.nicovideo.jp/comic/83725",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "卯月まさゆき"
    ],
@@ -5421,7 +5893,7 @@
    "kind": "連載",
    "title": "転生武神 天寿を全うする気はないので強者を求めて旅をする ～いずれ再び武神と呼ばれる最強少女の無双録～",
    "url": "https://manga.nicovideo.jp/comic/84193",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "樽戸アキ 平成オワリ 巻羊"
    ],
@@ -5468,7 +5940,7 @@
    "kind": "連載",
    "title": "仲間に裏切られ処刑された死霊術師、アンデッド化していた英雄10000人を蘇生し最強の王国を作り復讐を開始する　～暗翳の玉座に英霊は集う～",
    "url": "https://manga.nicovideo.jp/comic/84195",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "熊乃げん骨 赤羽明 大鐘いしや 詰め木"
    ],
@@ -5515,12 +5987,12 @@
    ],
    "volumes": [],
    "checked_at": "2026-12-31T01:21:35+09:00",
-   "thumb": "https://deliver.cdn.nicomanga.jp/material/47b103/22277154qa?1788943599",
+   "thumb": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/22277154q?1788943599",
    "colors": [
-    "#241D1D",
-    "#554C84"
+    "#ACABAB",
+    "#1D1C3D"
    ],
-   "colors_from": "https://deliver.cdn.nicomanga.jp/material/47b103/22277154qa",
+   "colors_from": "https://deliver.cdn.nicomanga.jp/thumb/mg_icon/22277154q",
    "changed": false
   },
   "84959": {
@@ -5570,7 +6042,7 @@
    "kind": "連載",
    "title": "平穏に生きたい【ステータスオール１】は今日も今日とて世界を救う。",
    "url": "https://manga.nicovideo.jp/comic/85075",
-   "last_listed_at": "2027-01-01T01:22:24+09:00",
+   "last_listed_at": "2027-01-02T01:22:08+09:00",
    "authors": [
     "鍋敷 うろざね Genyaky"
    ],
@@ -5668,15 +6140,15 @@
   }
  },
  "last_run": {
-  "at": "2027-01-01T01:22:24+09:00",
+  "at": "2027-01-02T01:22:08+09:00",
   "mode": "light",
   "listed": 50,
-  "checked": 3,
+  "checked": 10,
   "failed": 0,
   "left": 0
  },
  "colors_run": {
-  "ok": 6,
+  "ok": 17,
   "bad": 0,
   "left": 0
  }
